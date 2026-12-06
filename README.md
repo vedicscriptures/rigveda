@@ -6,10 +6,10 @@ The canonical JSON lives in `mandalas/`, with one file per mandala. The [website
 
 | GET endpoint | Response |
 | --- | --- |
-| [/rigveda/](https://vedicscriptures.github.io/rigveda/) | Edition, sources, totals and mandala index |
+| [/rigveda/](https://vedicscriptures.github.io/rigveda/) | Edition totals and mandala index |
 | [/rigveda/1/](https://vedicscriptures.github.io/rigveda/1/) | Mandala 1 and its sukta index |
 | [/rigveda/1/1/](https://vedicscriptures.github.io/rigveda/1/1/) | All nine mantras of the first sukta |
-| [/rigveda/1/1/1/](https://vedicscriptures.github.io/rigveda/1/1/1/) | The opening mantra with its source and license |
+| [/rigveda/1/1/1/](https://vedicscriptures.github.io/rigveda/1/1/1/) | The opening Sanskrit mantra |
 
 ## Source and license
 
