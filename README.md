@@ -21,3 +21,7 @@ The transcription is credited to Sanskrit Wikisource contributors and shared und
 The import replaces the prefixed line identifiers with numeric mandala, sukta and mantra fields. It preserves the wording, accents, punctuation and line breaks within each mantra. Numbering follows these revisions, including all 103 suktas of mandala 8. Each mandala file identifies its specific source revision and license.
 
 To reproduce the checked-in files, run `python3 scripts/import_rigveda.py` with Python 3.9 or later and an internet connection. Website builds use the checked-in JSON.
+
+## Regenerating IAST
+
+The `iast` field gives the Roman reading of each numbered Sanskrit passage. After importing Sanskrit, run `python scripts/update_iast.py ../rigveda` from a sibling website checkout with `indic-transliteration==2.3.110` installed. Add `--check` to verify every field against its source. [Generator and conventions](https://github.com/vedicscriptures/vedicscriptures.github.io#languages-and-translation-editions)
