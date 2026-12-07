@@ -1473,7 +1473,107 @@ Of the 1,955 mantras awaiting Hindi when this review began, 39 in mandala 8 and 
 
 Pandit Jvalaprasada Bhargava Sharma’s historical *Brahmabhāṣya* on the Sāmaveda supplies 25 further interpretations. The Hindi follows the first *Bhāṣārtha* after the Sanskrit verse. We transcribed the printed Pūrvārcika, separated words for reading, and omitted the interlinear word numbers and final verse number. Each link opens the printed Hindi. The interpretation of 10.134.1 continues onto the next page, and 10.73.9 begins on the preceding page. The catalogue records the Agra publication of the Sanskrit and Hindi commentary in 1890–91. [British Museum catalogue](https://dsal.uchicago.edu/bibliographic/bmcatalogs/Z7049.I3B81.pdf#page=175) · [Scanned volume](https://archive.org/details/in.ernet.dli.2015.405436)
 
-**Sources for the remaining gaps.** The British Museum catalogue describes Madhavaprasada Tripathi’s *Hindī Ṛgvedabhāṣya*, published at Lakhimpur in 1891, covering 10.1–84 (shelfmark 14154.e.43). A copy is also catalogued in Japan. A verse-level transcription requires access to the printed pages. Jayadeva Sharma’s later volumes cover both mandalas. We could verify the editions but could not establish permission for this dataset to redistribute those volumes. [British Museum catalogue](https://dsal.uchicago.edu/bibliographic/bmcatalogs/Z7049.I3B81.pdf#page=175) · [CiNii library record](https://ci.nii.ac.jp/ncid/BB00885714?l=en) · [Historical bibliography](https://vishvasa.github.io/vedAH/meta/shAkhA/articles/agarvAla-vishAlaH/)
+#### Madhavaprasada Tripathi’s 1891 Hindi commentary
+
+The Tokyo University of Foreign Studies holds a digitized copy of Pandit Madhavaprasada Tripathi’s *Hindī Ṛgvedabhāṣya* (Lakhimpur, 1891). Printed pages 1–106 cover Rigveda 10.1–84. The British Museum catalogue independently identifies the same hymns under shelfmark 14154.e.43. [Title page](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=4) · [Library record](https://doi.org/10.15026/56902) · [British Museum catalogue](https://dsal.uchicago.edu/bibliographic/bmcatalogs/Z7049.I3B81.pdf#page=175)
+
+**Reuse status.** The library record offers the scan for reading and gives no republication licence. The translator’s year of death is unverified, so the Indian copyright term for his Hindi commentary remains unresolved. This edition is indexed here for comparison. [Repository record](https://tufs.repo.nii.ac.jp/records/11397) · [Indian Copyright Act, section 22](https://copyright.gov.in/Copyright_Act_1957/chapter_v.html)
+
+<details>
+<summary>Find the printed opening page of each of the 84 suktas and the mantras awaiting Hindi</summary>
+
+[Dataset revision 3fea9f9](https://github.com/vedicscriptures/rigveda/blob/3fea9f99c519c857efcfff5e008eda3e145b417e/mandalas/10.json) has Hindi for 149 of the 868 mantras in this range. The last column lists the other 719 by mantra number within each sukta. Each page link opens the two-page scan containing the sukta heading. The print sometimes groups mantras or refers back to an earlier explanation.
+
+| Sukta in the reader | Printed opening page | Mantras awaiting Hindi at that revision |
+| --- | ---: | --- |
+| [10.1](https://vedicscriptures.github.io/docs/rigveda/10/1/) | [1](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=7) | 2–7 |
+| [10.2](https://vedicscriptures.github.io/docs/rigveda/10/2/) | [2](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=8) | 1–7 |
+| [10.3](https://vedicscriptures.github.io/docs/rigveda/10/3/) | [3](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=8) | 1–7 |
+| [10.4](https://vedicscriptures.github.io/docs/rigveda/10/4/) | [4](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=9) | 1–7 |
+| [10.5](https://vedicscriptures.github.io/docs/rigveda/10/5/) | [5](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=9) | 1–7 |
+| [10.6](https://vedicscriptures.github.io/docs/rigveda/10/6/) | [6](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=10) | 1–7 |
+| [10.7](https://vedicscriptures.github.io/docs/rigveda/10/7/) | [6](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=10) | 1–7 |
+| [10.8](https://vedicscriptures.github.io/docs/rigveda/10/8/) | [7](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=10) | 1–5, 7–9 |
+| [10.9](https://vedicscriptures.github.io/docs/rigveda/10/9/) | [8](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=11) | — |
+| [10.10](https://vedicscriptures.github.io/docs/rigveda/10/10/) | [9](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=11) | 1–4, 9, 12–14 |
+| [10.11](https://vedicscriptures.github.io/docs/rigveda/10/11/) | [11](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=12) | 1–2, 4–5, 7 |
+| [10.12](https://vedicscriptures.github.io/docs/rigveda/10/12/) | [12](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=13) | 4 |
+| [10.13](https://vedicscriptures.github.io/docs/rigveda/10/13/) | [13](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=13) | 2–5 |
+| [10.14](https://vedicscriptures.github.io/docs/rigveda/10/14/) | [14](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=14) | 1–5, 7–8, 10–16 |
+| [10.15](https://vedicscriptures.github.io/docs/rigveda/10/15/) | [16](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=15) | 8–12, 14 |
+| [10.16](https://vedicscriptures.github.io/docs/rigveda/10/16/) | [18](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=16) | 1–5, 7–11, 13–14 |
+| [10.17](https://vedicscriptures.github.io/docs/rigveda/10/17/) | [19](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=16) | 1–2, 4, 7–14 |
+| [10.18](https://vedicscriptures.github.io/docs/rigveda/10/18/) | [21](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=17) | 1–3, 5–7, 9–14 |
+| [10.19](https://vedicscriptures.github.io/docs/rigveda/10/19/) | [23](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=18) | 1–8 |
+| [10.20](https://vedicscriptures.github.io/docs/rigveda/10/20/) | [24](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=19) | 1–10 |
+| [10.21](https://vedicscriptures.github.io/docs/rigveda/10/21/) | [25](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=19) | 1–8 |
+| [10.22](https://vedicscriptures.github.io/docs/rigveda/10/22/) | [26](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=20) | 1–15 |
+| [10.23](https://vedicscriptures.github.io/docs/rigveda/10/23/) | [27](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=20) | 1–2, 6–7 |
+| [10.24](https://vedicscriptures.github.io/docs/rigveda/10/24/) | [28](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=21) | 1–6 |
+| [10.25](https://vedicscriptures.github.io/docs/rigveda/10/25/) | [29](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=21) | 1–11 |
+| [10.26](https://vedicscriptures.github.io/docs/rigveda/10/26/) | [30](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=22) | 1–9 |
+| [10.27](https://vedicscriptures.github.io/docs/rigveda/10/27/) | [31](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=22) | 1–24 |
+| [10.28](https://vedicscriptures.github.io/docs/rigveda/10/28/) | [34](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=24) | 1–12 |
+| [10.29](https://vedicscriptures.github.io/docs/rigveda/10/29/) | [35](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=24) | — |
+| [10.30](https://vedicscriptures.github.io/docs/rigveda/10/30/) | [37](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=25) | 1–15 |
+| [10.31](https://vedicscriptures.github.io/docs/rigveda/10/31/) | [39](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=26) | 1–11 |
+| [10.32](https://vedicscriptures.github.io/docs/rigveda/10/32/) | [40](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=27) | 1–9 |
+| [10.33](https://vedicscriptures.github.io/docs/rigveda/10/33/) | [41](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=27) | 1–9 |
+| [10.34](https://vedicscriptures.github.io/docs/rigveda/10/34/) | [42](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=28) | 1–14 |
+| [10.35](https://vedicscriptures.github.io/docs/rigveda/10/35/) | [44](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=29) | 1–12, 14 |
+| [10.36](https://vedicscriptures.github.io/docs/rigveda/10/36/) | [45](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=29) | 1–11, 13–14 |
+| [10.37](https://vedicscriptures.github.io/docs/rigveda/10/37/) | [47](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=30) | 2–12 |
+| [10.38](https://vedicscriptures.github.io/docs/rigveda/10/38/) | [48](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=31) | 1–5 |
+| [10.39](https://vedicscriptures.github.io/docs/rigveda/10/39/) | [49](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=31) | 1–14 |
+| [10.40](https://vedicscriptures.github.io/docs/rigveda/10/40/) | [50](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=32) | 1, 3–14 |
+| [10.41](https://vedicscriptures.github.io/docs/rigveda/10/41/) | [52](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=33) | 1–3 |
+| [10.42](https://vedicscriptures.github.io/docs/rigveda/10/42/) | [53](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=33) | 5, 9 |
+| [10.43](https://vedicscriptures.github.io/docs/rigveda/10/43/) | [54](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=34) | 3 |
+| [10.44](https://vedicscriptures.github.io/docs/rigveda/10/44/) | [55](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=34) | 4 |
+| [10.45](https://vedicscriptures.github.io/docs/rigveda/10/45/) | [57](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=35) | 4, 7–8, 10 |
+| [10.46](https://vedicscriptures.github.io/docs/rigveda/10/46/) | [58](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=36) | 1–6, 8–10 |
+| [10.47](https://vedicscriptures.github.io/docs/rigveda/10/47/) | [59](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=36) | 1–8 |
+| [10.48](https://vedicscriptures.github.io/docs/rigveda/10/48/) | [60](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=37) | 1–11 |
+| [10.49](https://vedicscriptures.github.io/docs/rigveda/10/49/) | [62](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=38) | 1–11 |
+| [10.50](https://vedicscriptures.github.io/docs/rigveda/10/50/) | [63](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=38) | 2–7 |
+| [10.51](https://vedicscriptures.github.io/docs/rigveda/10/51/) | [64](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=39) | 1–9 |
+| [10.52](https://vedicscriptures.github.io/docs/rigveda/10/52/) | [65](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=39) | 1–5 |
+| [10.53](https://vedicscriptures.github.io/docs/rigveda/10/53/) | [66](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=40) | 1–11 |
+| [10.54](https://vedicscriptures.github.io/docs/rigveda/10/54/) | [67](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=40) | 1–6 |
+| [10.55](https://vedicscriptures.github.io/docs/rigveda/10/55/) | [68](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=41) | 1–4, 6–8 |
+| [10.56](https://vedicscriptures.github.io/docs/rigveda/10/56/) | [69](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=41) | 1–7 |
+| [10.57](https://vedicscriptures.github.io/docs/rigveda/10/57/) | [70](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=42) | 1–4 |
+| [10.58](https://vedicscriptures.github.io/docs/rigveda/10/58/) | [71](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=42) | 1–12 |
+| [10.59](https://vedicscriptures.github.io/docs/rigveda/10/59/) | [71](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=42) | 1–5, 8–10 |
+| [10.60](https://vedicscriptures.github.io/docs/rigveda/10/60/) | [72](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=43) | 1–11 |
+| [10.61](https://vedicscriptures.github.io/docs/rigveda/10/61/) | [74](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=44) | 1–27 |
+| [10.62](https://vedicscriptures.github.io/docs/rigveda/10/62/) | [77](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=45) | 2–11 |
+| [10.63](https://vedicscriptures.github.io/docs/rigveda/10/63/) | [79](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=46) | 1–9, 11–17 |
+| [10.64](https://vedicscriptures.github.io/docs/rigveda/10/64/) | [81](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=47) | 1–17 |
+| [10.65](https://vedicscriptures.github.io/docs/rigveda/10/65/) | [82](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=48) | 1–5, 7–15 |
+| [10.66](https://vedicscriptures.github.io/docs/rigveda/10/66/) | [84](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=49) | 1–15 |
+| [10.67](https://vedicscriptures.github.io/docs/rigveda/10/67/) | [86](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=50) | 11 |
+| [10.68](https://vedicscriptures.github.io/docs/rigveda/10/68/) | [87](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=50) | 2–4 |
+| [10.69](https://vedicscriptures.github.io/docs/rigveda/10/69/) | [89](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=51) | 1–12 |
+| [10.70](https://vedicscriptures.github.io/docs/rigveda/10/70/) | [91](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=52) | 1–11 |
+| [10.71](https://vedicscriptures.github.io/docs/rigveda/10/71/) | [92](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=53) | 1–3, 6–11 |
+| [10.72](https://vedicscriptures.github.io/docs/rigveda/10/72/) | [94](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=54) | 1–9 |
+| [10.73](https://vedicscriptures.github.io/docs/rigveda/10/73/) | [94](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=54) | 2–8, 10–11 |
+| [10.74](https://vedicscriptures.github.io/docs/rigveda/10/74/) | [96](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=55) | 1–6 |
+| [10.75](https://vedicscriptures.github.io/docs/rigveda/10/75/) | [97](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=55) | 1–9 |
+| [10.76](https://vedicscriptures.github.io/docs/rigveda/10/76/) | [98](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=56) | 1–8 |
+| [10.77](https://vedicscriptures.github.io/docs/rigveda/10/77/) | [99](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=56) | 1–8 |
+| [10.78](https://vedicscriptures.github.io/docs/rigveda/10/78/) | [100](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=57) | 1–8 |
+| [10.79](https://vedicscriptures.github.io/docs/rigveda/10/79/) | [101](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=57) | 1–7 |
+| [10.80](https://vedicscriptures.github.io/docs/rigveda/10/80/) | [102](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=58) | 1–7 |
+| [10.81](https://vedicscriptures.github.io/docs/rigveda/10/81/) | [103](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=58) | 6 |
+| [10.82](https://vedicscriptures.github.io/docs/rigveda/10/82/) | [103](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=58) | 1, 5 |
+| [10.83](https://vedicscriptures.github.io/docs/rigveda/10/83/) | [104](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=59) | 1–2, 4–7 |
+| [10.84](https://vedicscriptures.github.io/docs/rigveda/10/84/) | [105](https://tufs.repo.nii.ac.jp/record/11397/files/56902.pdf#page=59) | 1, 3–4, 6–7 |
+
+</details>
+
+Jayadeva Sharma’s later Rigveda volumes cover mandalas 8 and 10. The title page of the fifth volume gives 1935 as the year of its first printing. Sharma died in 1961. That volume has a different publication history from his 1926 Sāmaveda commentary, catalogued by the India Office Library under San. B. 896. [India Office catalogue, p. 54 of the scan](https://www.ebharatisampat.in/pdfs/1749444397.pdf#page=54) · [Biographical record](https://aryasamaj.site/haryana-ke-abhiyutthan-mein-arya-vibhutiyon-ka-yogdan/) · [Digitized editions](https://archive.org/details/rigveda-yajurveda-samveda-atharvaveda-hindi-by-pandit-jaydev-sharma-collection)
 
 | Rigveda mantra | Hindi commentator | Source passage |
 | --- | --- | --- |
