@@ -1,6 +1,16 @@
-# Rigveda
+<a href="https://vedicscriptures.github.io/docs/rigveda/"><img align="right" width="250" src="https://vedicscriptures.github.io/assets/images/covers/rigveda.webp" alt="The sacrificial fire at dawn"></a>
+
+# Rigveda API
 
 The [Rigveda API](https://vedicscriptures.github.io/rigveda/) serves the Sanskrit Wikisource Saṃhitā transcription in accented Devanagari. This edition contains 10 mandalas, 1,028 suktas and 10,552 numbered mantras.
+
+[Reader & API reference](https://vedicscriptures.github.io/docs/rigveda/) · [JSON index](https://vedicscriptures.github.io/rigveda/) · [Playground](https://vedicscriptures.github.io/?resource=rigveda/1/1/1#playground) · [Kaggle download](https://www.kaggle.com/datasets/ptprashanttripathi/rigveda-api-database)
+
+**Read the opening mantra to Agni**
+
+```sh
+curl -fsSL https://vedicscriptures.github.io/rigveda/1/1/1/
+```
 
 The canonical JSON lives in `mandalas/`, with one file per mandala. The [website build](https://github.com/vedicscriptures/vedicscriptures.github.io) reads these files to publish the following endpoints.
 
