@@ -27,7 +27,7 @@ The Sanskrit text follows the accented *Ṛgveda Saṃhitā*. [Dataset license](
 
 The import replaces the prefixed line identifiers with numeric mandala, sukta and mantra fields. It preserves the wording, accents, punctuation and line breaks within each mantra. Numbering follows this edition, including all 103 suktas of mandala 8. Each mandala file identifies its specific source revision and license.
 
-To reproduce the checked-in files, run `python3 scripts/import_rigveda.py` with Python 3.9 or later and an internet connection. The importer retains IAST and translations when the Sanskrit matches and asks for review if a translated mantra changes. Website builds use the checked-in JSON.
+Maintainers can refresh this dataset using a sibling checkout of the private `scaraper` repository. From this dataset checkout, run `python3 ../scaraper/scripts/import_rigveda.py`. The importer retains IAST and translations when the Sanskrit matches and asks for review if a translated mantra changes. Website builds use the checked-in JSON.
 
 ## Translation pages for mandala 1
 
