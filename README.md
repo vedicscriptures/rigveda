@@ -2,7 +2,7 @@
 
 # Rigveda API
 
-The [Rigveda API](https://vedicscriptures.github.io/rigveda/) serves the Sanskrit Wikisource Saṃhitā transcription in accented Devanagari. This edition contains 10 mandalas, 1,028 suktas and 10,552 numbered mantras. All 10,552 mantras include English. Hindi is available for 8,597 mantras. See the [coverage and sources for mandalas 6–10](#translation-sources-for-mandalas-610) for the remaining gaps.
+The [Rigveda API](https://vedicscriptures.github.io/rigveda/) serves the Sanskrit Wikisource Saṃhitā transcription in accented Devanagari. This edition contains 10 mandalas, 1,028 suktas and 10,552 numbered mantras. All 10,552 mantras include English. Hindi is available for 8,766 mantras. See the [coverage and sources for mandalas 6–10](#translation-sources-for-mandalas-610) for the remaining gaps.
 
 [Reader & API reference](https://vedicscriptures.github.io/docs/rigveda/) · [JSON index](https://vedicscriptures.github.io/rigveda/) · [Playground](https://vedicscriptures.github.io/?resource=rigveda/1/1/1#playground) · [Kaggle download](https://www.kaggle.com/datasets/ptprashanttripathi/rigveda-api-database)
 
@@ -520,27 +520,27 @@ All 2,362 mantras in these four mandalas have Hindi and English translations. Ea
 
 ## Translation sources for mandalas 6–10
 
-All 6,184 mantras in these five mandalas have an English translation. For 4,229 there is also a Hindi interpretation from a published historical commentary. When we could not establish a redistributable published Hindi gloss for the mantra, the API omits `translations.hi`. Individual mantra endpoints and their parent suktas use the same fields. [Try the opening of the Nāsadīya hymn](https://vedicscriptures.github.io/?resource=rigveda/10/129/1#playground) · [Read the complete hymn](https://vedicscriptures.github.io/docs/rigveda/10/129/)
+All 6,184 mantras in these five mandalas have an English translation. For 4,398 there is also a Hindi interpretation from a published historical commentary. When we could not establish a redistributable published Hindi gloss for the mantra, the API omits `translations.hi`. Individual mantra endpoints and their parent suktas use the same fields. [Try the opening of the Nāsadīya hymn](https://vedicscriptures.github.io/?resource=rigveda/10/129/1#playground) · [Read the complete hymn](https://vedicscriptures.github.io/docs/rigveda/10/129/)
 
 | Mandala | Suktas | English | Hindi | Awaiting a Hindi source |
 | --- | ---: | ---: | ---: | ---: |
 | 6 | 75 | 765 | 765 | 0 |
 | 7 | 104 | 841 | 841 | 0 |
-| 8 | 103 | 1,716 | 1,284 | 432 |
+| 8 | 103 | 1,716 | 1,323 | 393 |
 | 9 | 114 | 1,108 | 1,108 | 0 |
-| 10 | 191 | 1,754 | 231 | 1,523 |
+| 10 | 191 | 1,754 | 361 | 1,393 |
 
 **Hindi editions.** Swami Dayananda Saraswati’s *Ṛgvedabhāṣyam* provides the Hindi word glosses for mandala 6 and through 7.61.2. Pandit Aryamuni’s continuation provides the remaining 325 mantras of mandala 7, 576 in mandala 8, and all 1,108 in mandala 9. The six historical volumes of Aryamuni’s commentary appeared in Varanasi in Vikram Saṃvat 1974–1980. The text of 9.7.2 was transcribed from printed p. 59. [Dayananda, mandala 6](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf) · [Dayananda, mandala 7](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf) · [Historical bibliography](https://vishvasa.github.io/vedAH/meta/shAkhA/articles/agarvAla-vishAlaH/) · [Aryamuni, p. 59](https://archive.org/details/bRon_rigveda-bhashyam-by-arya-muni-vol-3-1973-benaras-chandra-prabha-yantralay/page/n124/mode/1up)
 
 Pandit Shivshankar Sharma Kavyatirtha’s published *Ṛgvedabhāṣya* supplies another 647 mantras in mandala 8. In part of the online transcription the Hindi commentary is attached three mantras later than the Sanskrit it explains. The table links to the actual location of the Hindi text, and the API places it with its Sanskrit mantra. The gloss for 8.74.14 follows printed p. 282. [Ajmer printing, 1930](https://archive.org/details/yzDH_rigved-bhashya-by-pt.-pravar-shivshankar-sharma-1930-ajmeir-vedic-yantralay/page/n2/mode/1up) · [Printed p. 282](https://archive.org/details/yzDH_rigved-bhashya-by-pt.-pravar-shivshankar-sharma-1930-ajmeir-vedic-yantralay/page/n285/mode/1up)
 
-Dayananda also quotes and explains individual mantras in his separately published *Ṛgvedādibhāṣyabhūmikā*. This supplies 37 Hindi passages beyond his running Rigveda commentary. Another 255 mantras repeat the Sanskrit of a passage with a published Hindi interpretation in Dayananda’s Rigveda or Yajurveda commentary, or Kshemkarandas Trivedi’s Atharvaveda commentary. Matches were made on the full Sanskrit verse, disregarding accents, punctuation and spacing. The source addresses below distinguish these interpretations from commentary written at the Rigveda address. Source verse numbers follow the cited edition. In 10.81.1–3 the Bhūmikā edition quotes Dayananda’s Yajurveda commentary. At 10.90.1, 5 and 11 and 10.189.1 it comments on a parallel reading with minor wording differences. At 10.129.2 it explains only the opening words, so this edition leaves the complete Hindi translation open. [Bhūmikā, creation chapter](https://sa.wikisource.org/w/index.php?oldid=313822) · [Trivedi’s edition and scans](https://github.com/vedicscriptures/atharvaveda#source-and-license)
+Dayananda also quotes and explains individual mantras in his separately published *Ṛgvedādibhāṣyabhūmikā*. This supplies 37 Hindi passages beyond his running Rigveda commentary. The initial release identified 255 mantras that repeat the Sanskrit of a passage with a published Hindi interpretation in Dayananda’s Rigveda or Yajurveda commentary, or Kshemkarandas Trivedi’s Atharvaveda commentary. Matches were made on the full Sanskrit verse, disregarding accents, punctuation and spacing. The source addresses below distinguish these interpretations from commentary written at the Rigveda address. Source verse numbers follow the cited edition. In 10.81.1–3 the Bhūmikā edition quotes Dayananda’s Yajurveda commentary. At 10.90.1, 5 and 11 and 10.189.1 it comments on a parallel reading with minor wording differences. At 10.129.2 the Bhūmikā explains only the opening words. For 10.129.2–6, see [Sapre’s complete rendering](#additional-hindi-sources-for-mandalas-8-and-10). [Bhūmikā, creation chapter](https://sa.wikisource.org/w/index.php?oldid=313822) · [Trivedi’s edition and scans](https://github.com/vedicscriptures/atharvaveda#source-and-license)
 
 **English editions.** Ralph T. H. Griffith’s *The Hymns of the Rigveda*, second edition (Benares, 1896–97), is the principal English edition. API hymns 8.49–59 correspond to the eleven Vālakhilya hymns printed separately. API hymns 8.60–103 correspond to Griffith’s regular hymns 49–92. In his appendix Griffith quotes H. H. Wilson’s translation of 10.106.5–8 and also gives the translations for hymns 10.162, 10.163 and 10.184. At 10.61.5–9 and 10.86.16–17 the English follows H. H. Wilson, *Rig-Veda-Sanhita*, vol. VI. Griffith also quotes Wilson’s rendering of 10.61.9 in his appendix. Hymn 10.34 and mantra 10.86.14 follow Griffith’s historical text. Lines are joined within each API mantra. Verse boundaries and transcription errors were checked against the printed editions. [Griffith, vol. I](https://archive.org/details/in.ernet.dli.2015.104118) · [Griffith, vol. II and appendix](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) · [Wilson, 10.61](https://ignca.gov.in/eBooks/RigVeda_Samhita_Vol_06.pdf#page=110) · [Wilson, 10.86](https://ignca.gov.in/eBooks/RigVeda_Samhita_Vol_06.pdf#page=163)
 
 **Reuse and attribution.** These historical printed commentaries and translations are in the public domain. The Hindi edition links identify the published wording transcribed on Ved Portal. Credit English Wikisource contributors for the Griffith transcription and Sanskrit Wikisource contributors for the Bhūmikā transcription. This dataset, including its transcription corrections and arrangement, is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-The tables list the mantra numbers covered by each Hindi source within a sukta. Each linked name opens its first cited passage in that sukta. The final table identifies the individual Bhūmikā citations and parallel editions.
+The tables list the mantra numbers covered by each Hindi source within a sukta. Each linked name opens its first cited passage in that sukta. The tables below identify the individual Bhūmikā citations and parallel editions. The [additional Hindi sources](#additional-hindi-sources-for-mandalas-8-and-10) give the edition for each subsequent addition.
 
 <details><summary>Mandala 6 · sources by sukta</summary>
 
@@ -770,9 +770,9 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 8.29 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/29/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397595) |
 | 8.30 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397598) |
 | 8.31 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/31/2) 2–18 | 1 | [English](https://en.wikisource.org/w/index.php?oldid=14397599) |
-| 8.32 | — | 1–30 | [English](https://en.wikisource.org/w/index.php?oldid=14397600) |
-| 8.33 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/52/1) 1–3, 7 | 4–6, 8–19 | [English](https://en.wikisource.org/w/index.php?oldid=14397601) |
-| 8.34 | — | 1–18 | [English](https://en.wikisource.org/w/index.php?oldid=14397602) |
+| 8.32 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/6/45) 30 | 1–29 | [English](https://en.wikisource.org/w/index.php?oldid=14397600) |
+| 8.33 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/52/1) 1–3, 7 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/57/0/12) 8–9 | 4–6, 10–19 | [English](https://en.wikisource.org/w/index.php?oldid=14397601) |
+| 8.34 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n248/mode/1up) 1 | 2–18 | [English](https://en.wikisource.org/w/index.php?oldid=14397602) |
 | 8.35 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/35/1) 1–24 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397603) |
 | 8.36 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397604) |
 | 8.37 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397605) |
@@ -788,10 +788,10 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 8.47 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/47/4) 1–18 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397617) |
 | 8.48 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/48/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397618) |
 | 8.49 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/51/1) 1–2 | 3–10 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08093.htm) |
-| 8.50 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/51/3) 1 | 2–10 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08094.htm) |
+| 8.50 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/51/3) 1 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/51/0/4) 2 | 3–10 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08094.htm) |
 | 8.51 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/34) 7, 10 | 1–6, 8–9 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08095.htm) |
-| 8.52 | — | 1–10 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08096.htm) |
-| 8.53 | — | 1–8 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08097.htm) |
+| 8.52 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/119/0/1) 9 | 1–8, 10 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08096.htm) |
+| 8.53 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n205/mode/1up) 5 | 1–4, 6–8 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08097.htm) |
 | 8.54 | — | 1–8 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08098.htm) |
 | 8.55 | — | 1–5 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08099.htm) |
 | 8.56 | — | 1–5 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08100.htm) |
@@ -807,41 +807,41 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 8.66 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/66/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397628) |
 | 8.67 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/67/4) 1–21 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397629) |
 | 8.68 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/68/4) 1–19 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397631) |
-| 8.69 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/69/4) 1–9 · [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/92/8) 11, 14–15, 18 | 10, 12–13, 16–17 | [English](https://en.wikisource.org/w/index.php?oldid=16182721) |
+| 8.69 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/69/4) 1–9 · [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/92/8) 11, 14–15, 18 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/92/0/7) 10, 13, 16–17 | 12 | [English](https://en.wikisource.org/w/index.php?oldid=16182721) |
 | 8.70 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/70/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397633) |
 | 8.71 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/71/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397635) |
 | 8.72 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/72/4) 1–3 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/19) 12 | 4–11, 13–18 | [English](https://en.wikisource.org/w/index.php?oldid=14397636) |
 | 8.73 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/73/4) 1–18 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397637) |
 | 8.74 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/74/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397638) |
 | 8.75 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/75/4) 1–16 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397639) |
-| 8.76 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/76/4) 1–11 | 12 | [English](https://en.wikisource.org/w/index.php?oldid=14397640) |
+| 8.76 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/76/4) 1–11 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/42/0/1) 12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397640) |
 | 8.77 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/77/4) 1–3, 5–11 | 4 | [English](https://en.wikisource.org/w/index.php?oldid=14397641) |
 | 8.78 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/78/4) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397642) |
 | 8.79 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/79/4) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397643) |
 | 8.80 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/80/4) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397644) |
 | 8.81 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/81/4) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397646) |
-| 8.82 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397647) |
-| 8.83 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397648) |
+| 8.82 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n139/mode/1up) 7 | 1–6, 8–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397647) |
+| 8.83 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n127/mode/1up) 1 | 2–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397648) |
 | 8.84 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397649) |
 | 8.85 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397650) |
 | 8.86 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397651) |
 | 8.87 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397652) |
 | 8.88 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/49/4) 1–2 | 3–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397653) |
 | 8.89 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/20/30) 1–3 | 4–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397654) |
-| 8.90 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/104/3) 1 | 2–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397655) |
+| 8.90 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/104/3) 1 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/104/0/4) 2 | 3–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397655) |
 | 8.91 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397657) |
-| 8.92 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/110/2) 20–21, 28, 30 | 1–19, 22–27, 29, 31–33 | [English](https://en.wikisource.org/w/index.php?oldid=14397658) |
-| 8.93 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/7/1) 1–5, 7–8, 19 | 6, 9–18, 20–34 | [English](https://en.wikisource.org/w/index.php?oldid=14631067) |
-| 8.94 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397660) |
-| 8.95 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397661) |
-| 8.96 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/7) 13–15, 17 | 1–12, 16, 18–21 | [English](https://en.wikisource.org/w/index.php?oldid=14397662) |
-| 8.97 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/55/2) 1–2, 10–13 | 3–9, 14–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397663) |
-| 8.98 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/62/5) 1–2, 4–12 | 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397664) |
+| 8.92 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/110/2) 20–21, 28, 30 · [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n136/mode/1up) 1, 7, 22 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/110/0/1) 19, 29 | 2–6, 8–18, 23–27, 31–33 | [English](https://en.wikisource.org/w/index.php?oldid=14397658) |
+| 8.93 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/7/1) 1–5, 7–8, 19 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/112/0/3) 6, 9 · [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n394/mode/1up) 13, 28, 31, 34 | 10–12, 14–18, 20–27, 29–30, 32–33 | [English](https://en.wikisource.org/w/index.php?oldid=14631067) |
+| 8.94 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n133/mode/1up) 1, 4 | 2–3, 5–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397660) |
+| 8.95 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n247/mode/1up) 4 | 1–3, 5–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397661) |
+| 8.96 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/7) 13–15, 17 · [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n232/mode/1up) 7 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/137/0/10) 16 | 1–6, 8–12, 18–21 | [English](https://en.wikisource.org/w/index.php?oldid=14397662) |
+| 8.97 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/55/2) 1–2, 10–13 · [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n194/mode/1up) 4 | 3, 5–9, 14–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397663) |
+| 8.98 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/62/5) 1–2, 4–12 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/62/0/7) 3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397664) |
 | 8.99 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/58/1) 3–7 | 1–2, 8 | [English](https://en.wikisource.org/w/index.php?oldid=14397665) |
 | 8.100 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397666) |
-| 8.101 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/85) 9, 12 | 1–8, 10–11, 13–16 | [English](https://en.wikisource.org/w/index.php?oldid=14397668) |
-| 8.102 | — | 1–22 | [English](https://en.wikisource.org/w/index.php?oldid=14397669) |
-| 8.103 | — | 1–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397670) |
+| 8.101 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/85) 9, 12 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/33/87) 1 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/58/0/3) 11 | 2–8, 10, 13–16 | [English](https://en.wikisource.org/w/index.php?oldid=14397668) |
+| 8.102 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n32/mode/1up) 4, 7, 13 | 1–3, 5–6, 8–12, 14–22 | [English](https://en.wikisource.org/w/index.php?oldid=14397669) |
+| 8.103 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n111/mode/1up) 8 | 1–7, 9–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397670) |
 
 </details>
 
@@ -970,63 +970,63 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 
 | Sukta | Hindi source and mantra numbers | Awaiting Hindi | English hymn |
 | --- | --- | --- | --- |
-| 10.1 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396922) |
+| 10.1 | [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/12/13) 1 | 2–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396922) |
 | 10.2 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397025) |
 | 10.3 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397037) |
 | 10.4 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397048) |
 | 10.5 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397059) |
 | 10.6 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397071) |
 | 10.7 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397082) |
-| 10.8 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397093) |
-| 10.9 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/5/1) 1–5, 7–9 | 6 | [English](https://en.wikisource.org/w/index.php?oldid=14397106) |
-| 10.10 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/5) 5–6, 8 | 1–4, 7, 9–14 | [English](https://en.wikisource.org/w/index.php?oldid=14396923) |
-| 10.11 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/23) 6, 8–9 | 1–5, 7 | [English](https://en.wikisource.org/w/index.php?oldid=14396934) |
-| 10.12 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/30) 2, 7, 9 | 1, 3–6, 8 | [English](https://en.wikisource.org/w/index.php?oldid=14396945) |
+| 10.8 | [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/15/23) 6 | 1–5, 7–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397093) |
+| 10.9 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/5/1) 1–5, 7–9 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/1/6/0/2) 6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397106) |
+| 10.10 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/5) 5–6, 8 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/8) 7, 10–11 | 1–4, 9, 12–14 | [English](https://en.wikisource.org/w/index.php?oldid=14396923) |
+| 10.11 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/23) 6, 8–9 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/20) 3 | 1–2, 4–5, 7 | [English](https://en.wikisource.org/w/index.php?oldid=14396934) |
+| 10.12 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/30) 2, 7, 9 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/29) 1, 3, 5–6, 8 | 4 | [English](https://en.wikisource.org/w/index.php?oldid=14396945) |
 | 10.13 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313798) 1 | 2–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396956) |
 | 10.14 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/58) 6, 9 | 1–5, 7–8, 10–16 | [English](https://en.wikisource.org/w/index.php?oldid=14396967) |
-| 10.15 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/19/68) 2 | 1, 3–14 | [English](https://en.wikisource.org/w/index.php?oldid=14396978) |
-| 10.16 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/3/55) 6 | 1–5, 7–14 | [English](https://en.wikisource.org/w/index.php?oldid=14396990) |
-| 10.17 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/2/54) 3, 6 | 1–2, 4–5, 7–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397001) |
-| 10.18 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) 8 | 1–7, 9–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397012) |
+| 10.15 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/19/68) 2 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/19/49) 1, 4–6, 13 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/45) 3, 7 | 8–12, 14 | [English](https://en.wikisource.org/w/index.php?oldid=14396978) |
+| 10.16 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/3/55) 6 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/19/70) 12 | 1–5, 7–11, 13–14 | [English](https://en.wikisource.org/w/index.php?oldid=14396990) |
+| 10.17 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/2/54) 3, 6 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/7/9/0/2) 5 | 1–2, 4, 7–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397001) |
+| 10.18 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) 8 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/35/15) 4 | 1–3, 5–7, 9–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397012) |
 | 10.19 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397023) |
 | 10.20 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14397027) |
 | 10.21 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397028) |
 | 10.22 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397029) |
-| 10.23 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/73/4) 3, 5 | 1–2, 4, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397030) |
+| 10.23 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/73/4) 3, 5 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/73/0/5) 4 | 1–2, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397030) |
 | 10.24 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397031) |
 | 10.25 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397032) |
 | 10.26 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397033) |
 | 10.27 | — | 1–24 | [English](https://en.wikisource.org/w/index.php?oldid=14397034) |
 | 10.28 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397035) |
-| 10.29 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/76/2) 2, 4–5, 7 | 1, 3, 6, 8 | [English](https://en.wikisource.org/w/index.php?oldid=14397036) |
+| 10.29 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/76/2) 2, 4–5, 7 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/76/0/1) 1, 3, 6, 8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397036) |
 | 10.30 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397038) |
 | 10.31 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397039) |
 | 10.32 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397040) |
 | 10.33 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397041) |
 | 10.34 | — | 1–14 | [English](https://archive.sacred-texts.com/hin/rigveda/rv10034.htm) |
-| 10.35 | — | 1–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397043) |
+| 10.35 | [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/18/31) 13 | 1–12, 14 | [English](https://en.wikisource.org/w/index.php?oldid=14397043) |
 | 10.36 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/17) 12 | 1–11, 13–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397044) |
 | 10.37 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/4/35) 1 | 2–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397045) |
 | 10.38 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397046) |
 | 10.39 | — | 1–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397047) |
 | 10.40 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) 2 | 1, 3–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397049) |
 | 10.41 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397050) |
-| 10.42 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/1) 1–4, 6–7, 10 | 5, 8–9, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397051) |
-| 10.43 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/17/5) 5–6, 10 | 1–4, 7–9, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397052) |
-| 10.44 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/94/1) 1, 3, 5, 8, 10 | 2, 4, 6–7, 9, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397053) |
-| 10.45 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/18) 1–3, 9, 11 | 4–8, 10, 12 | [English](https://en.wikisource.org/w/index.php?oldid=14397054) |
-| 10.46 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14397055) |
+| 10.42 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/1) 1–4, 6–7, 10 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/89/0/8) 8, 11 | 5, 9 | [English](https://en.wikisource.org/w/index.php?oldid=14397051) |
+| 10.43 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/17/5) 5–6, 10 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/17/0/1) 1–2, 4, 7–9, 11 | 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397052) |
+| 10.44 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/94/1) 1, 3, 5, 8, 10 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/94/0/2) 2, 6–7, 9, 11 | 4 | [English](https://en.wikisource.org/w/index.php?oldid=14397053) |
+| 10.45 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/18) 1–3, 9, 11 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/12/22) 5–6, 12 | 4, 7–8, 10 | [English](https://en.wikisource.org/w/index.php?oldid=14397054) |
+| 10.46 | [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/33/1) 7 | 1–6, 8–10 | [English](https://en.wikisource.org/w/index.php?oldid=14397055) |
 | 10.47 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397056) |
 | 10.48 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397057) |
 | 10.49 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397058) |
-| 10.50 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397060) |
+| 10.50 | [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/33/23) 1 | 2–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397060) |
 | 10.51 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14430057) |
 | 10.52 | [Parallel](https://vedicscriptures.github.io/rigveda/3/9/9) 6 | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397062) |
 | 10.53 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397063) |
 | 10.54 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397064) |
-| 10.55 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397065) |
+| 10.55 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n233/mode/1up) 5 | 1–4, 6–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397065) |
 | 10.56 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397067) |
-| 10.57 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/56) 6 | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397068) |
+| 10.57 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/56) 6 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/3/55) 5 | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397068) |
 | 10.58 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397069) |
 | 10.59 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313803) 6–7 | 1–5, 8–10 | [English](https://en.wikisource.org/w/index.php?oldid=14397070) |
 | 10.60 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/13/6) 12 | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397072) |
@@ -1036,13 +1036,13 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 10.64 | — | 1–17 | [English](https://en.wikisource.org/w/index.php?oldid=14397076) |
 | 10.65 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313821) 6 | 1–5, 7–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397077) |
 | 10.66 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397078) |
-| 10.67 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/1) 1–3, 5, 7–10, 12 | 4, 6, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397079) |
-| 10.68 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/1) 1, 6, 8–12 | 2–5, 7 | [English](https://en.wikisource.org/w/index.php?oldid=14397080) |
+| 10.67 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/1) 1–3, 5, 7–10, 12 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/91/0/4) 4, 6 | 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397079) |
+| 10.68 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/1) 1, 6, 8–12 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/16/0/5) 5, 7 | 2–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397080) |
 | 10.69 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397081) |
 | 10.70 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397083) |
 | 10.71 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313810) 4–5 | 1–3, 6–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397084) |
 | 10.72 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397085) |
-| 10.73 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/64) 1 | 2–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397086) |
+| 10.73 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/64) 1 · [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n237/mode/1up) 9 | 2–8, 10–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397086) |
 | 10.74 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397087) |
 | 10.75 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397088) |
 | 10.76 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397089) |
@@ -1050,36 +1050,36 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 10.78 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397091) |
 | 10.79 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397092) |
 | 10.80 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397094) |
-| 10.81 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=201524) 1–3 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/20) 4, 7 | 5–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397095) |
-| 10.82 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/30) 6–7 | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397096) |
+| 10.81 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=201524) 1–3 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/20) 4, 7 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/17/21) 5 | 6 | [English](https://en.wikisource.org/w/index.php?oldid=14397095) |
+| 10.82 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/30) 6–7 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/17/26) 2–4 | 1, 5 | [English](https://en.wikisource.org/w/index.php?oldid=14397096) |
 | 10.83 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/32/3) 3 | 1–2, 4–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397098) |
 | 10.84 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/31/2) 2, 5 | 1, 3–4, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397099) |
-| 10.85 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/1) 1–2, 7–9, 12, 16, 25, 28, 39 · [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313804) 36, 40, 42, 45 | 3–6, 10–11, 13–15, 17–24, 26–27, 29–35, 37–38, 41, 43–44, 46–47 | [English](https://en.wikisource.org/w/index.php?oldid=14397100) |
-| 10.86 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/1) 1–3, 5–6, 8–9, 11, 15–16, 18–21, 23 | 4, 7, 10, 12–14, 17, 22 | [English](https://en.wikisource.org/w/index.php?oldid=14397101) |
-| 10.87 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/1) 1, 9–10, 13, 16 | 2–8, 11–12, 14–15, 17–25 | [English](https://en.wikisource.org/w/index.php?oldid=14397103) |
+| 10.85 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/1) 1–2, 7–9, 12, 16, 25, 28, 39 · [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313804) 36, 40, 42, 45 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/14/1/0/5) 4, 41 | 3, 5–6, 10–11, 13–15, 17–24, 26–27, 29–35, 37–38, 43–44, 46–47 | [English](https://en.wikisource.org/w/index.php?oldid=14397100) |
+| 10.86 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/1) 1–3, 5–6, 8–9, 11, 15–16, 18–21, 23 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/126/0/4) 4, 7, 10, 12, 14, 22 | 13, 17 | [English](https://en.wikisource.org/w/index.php?oldid=14397101) |
+| 10.87 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/1) 1, 9–10, 13, 16 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/11/26) 22 | 2–8, 11–12, 14–15, 17–21, 23–25 | [English](https://en.wikisource.org/w/index.php?oldid=14397103) |
 | 10.88 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313803) 15 | 1–14, 16–19 | [English](https://en.wikisource.org/w/index.php?oldid=14397104) |
 | 10.89 | [Parallel](https://vedicscriptures.github.io/rigveda/3/30/22) 18 | 1–17 | [English](https://en.wikisource.org/w/index.php?oldid=14397105) |
 | 10.90 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) 1–2, 4–12, 14–16 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/31/3) 3, 13 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397107) |
-| 10.91 | [Parallel](https://vedicscriptures.github.io/rigveda/2/1/2) 10, 14 | 1–9, 11–13, 15 | [English](https://en.wikisource.org/w/index.php?oldid=14397108) |
+| 10.91 | [Parallel](https://vedicscriptures.github.io/rigveda/2/1/2) 10, 14 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/20/79) 15 | 1–9, 11–13 | [English](https://en.wikisource.org/w/index.php?oldid=14397108) |
 | 10.92 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397109) |
 | 10.93 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397110) |
 | 10.94 | — | 1–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397111) |
 | 10.95 | — | 1–18 | [English](https://en.wikisource.org/w/index.php?oldid=14397112) |
-| 10.96 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/30/1) 1, 3–6, 8, 11–12 | 2, 7, 9–10, 13 | [English](https://en.wikisource.org/w/index.php?oldid=14397113) |
-| 10.97 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/78) 4–5, 8, 11–13, 17 | 1–3, 6–7, 9–10, 14–16, 18–23 | [English](https://en.wikisource.org/w/index.php?oldid=14397114) |
+| 10.96 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/30/1) 1, 3–6, 8, 11–12 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/30/0/2) 2, 7, 9–10, 13 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397113) |
+| 10.97 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/78) 4–5, 8, 11–13, 17 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/12/75) 1–3, 6, 14–15, 19, 21, 23 | 7, 9–10, 16, 18, 20, 22 | [English](https://en.wikisource.org/w/index.php?oldid=14397114) |
 | 10.98 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397115) |
 | 10.99 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397116) |
 | 10.100 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14396924) |
 | 10.101 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313798) 3 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/67) 4, 12 | 1–2, 5–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396925) |
 | 10.102 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14396926) |
-| 10.103 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/34) 2–3, 6, 9, 12 | 1, 4–5, 7–8, 10–11, 13 | [English](https://en.wikisource.org/w/index.php?oldid=14396927) |
-| 10.104 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/33/1) 2–3, 11 | 1, 4–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396928) |
+| 10.103 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/34) 2–3, 6, 9, 12 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/17/33) 1, 5, 8, 11, 13 | 4, 7, 10 | [English](https://en.wikisource.org/w/index.php?oldid=14396927) |
+| 10.104 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/33/1) 2–3, 11 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/33/0/3) 4 | 1, 5–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396928) |
 | 10.105 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396929) |
 | 10.106 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396930) |
 | 10.107 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396931) |
 | 10.108 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396932) |
-| 10.109 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/17/5) 5 | 1–4, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=15040191) |
-| 10.110 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/1) 1, 4–7, 9–10 | 2–3, 8, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14396935) |
+| 10.109 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/17/5) 5 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/5/17/0/2) 2 | 1, 3–4, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=15040191) |
+| 10.110 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/1) 1, 4–7, 9–10 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/29/26) 2–3, 11 | 8 | [English](https://en.wikisource.org/w/index.php?oldid=14396935) |
 | 10.111 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396936) |
 | 10.112 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396937) |
 | 10.113 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396938) |
@@ -1089,27 +1089,27 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 10.117 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396942) |
 | 10.118 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396943) |
 | 10.119 | — | 1–13 | [English](https://en.wikisource.org/w/index.php?oldid=14396944) |
-| 10.120 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/107/5) 2, 5 | 1, 3–4, 6–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396946) |
+| 10.120 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/107/5) 2, 5 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/33/80) 1 | 3–4, 6–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396946) |
 | 10.121 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) 1 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/25/13) 2–4, 8 | 5–7, 9–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396947) |
 | 10.122 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396948) |
-| 10.123 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396949) |
+| 10.123 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/18/3/0/66) 6 | 1–5, 7–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396949) |
 | 10.124 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396950) |
-| 10.125 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396951) |
+| 10.125 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/4/30/0/1) 1, 6 | 2–5, 7–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396951) |
 | 10.126 | [Parallel](https://vedicscriptures.github.io/rigveda/4/12/6) 8 | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396952) |
 | 10.127 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396953) |
-| 10.128 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396954) |
-| 10.129 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) 1, 7 | 2–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396955) |
-| 10.130 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313797) 3 | 1–2, 4–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396957) |
-| 10.131 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/125/2) 2–5 | 1, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396958) |
+| 10.128 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/5/3/0/1) 1 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/34/46) 9 | 2–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396954) |
+| 10.129 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) 1, 7 · [Sapre](https://hi.wikisource.org/w/index.php?oldid=414568) 2–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14396955) |
+| 10.130 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313797) 3 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/34/49) 7 | 1–2, 4–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396957) |
+| 10.131 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/125/2) 2–5 · [Dayananda](https://www.xn--j2b3a4c.com/rigveda/6/47/12) 6–7 | 1 | [English](https://en.wikisource.org/w/index.php?oldid=14396958) |
 | 10.132 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396959) |
-| 10.133 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/95/2) 1–2 | 3–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396960) |
-| 10.134 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396961) |
+| 10.133 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/95/2) 1–2 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/95/0/4) 3 | 4–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396960) |
+| 10.134 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n266/mode/1up) 1 | 2–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396961) |
 | 10.135 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396962) |
 | 10.136 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396963) |
 | 10.137 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/13/1) 1 | 2–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396964) |
 | 10.138 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396965) |
-| 10.139 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396966) |
-| 10.140 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/106) 1–2, 4–5 | 3, 6 | [English](https://en.wikisource.org/w/index.php?oldid=14396968) |
+| 10.139 | [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/17/58) 1 | 2–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396966) |
+| 10.140 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/106) 1–2, 4–5 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/12/108) 3, 6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14396968) |
 | 10.141 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/3/20/7) 5 | 1–4, 6 | [English](https://en.wikisource.org/w/index.php?oldid=14396969) |
 | 10.142 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396970) |
 | 10.143 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396971) |
@@ -1121,36 +1121,36 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 10.149 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396977) |
 | 10.150 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396979) |
 | 10.151 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396980) |
-| 10.152 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/21/3) 3 | 1–2, 4–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396981) |
-| 10.153 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/93/4) 1–4 | 5 | [English](https://en.wikisource.org/w/index.php?oldid=14396982) |
-| 10.154 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396983) |
-| 10.155 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/1) 4 | 1–3, 5 | [English](https://en.wikisource.org/w/index.php?oldid=14396984) |
+| 10.152 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/21/3) 3 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/18/70) 4 | 1–2, 5 | [English](https://en.wikisource.org/w/index.php?oldid=14396981) |
+| 10.153 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/93/4) 1–4 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/93/0/8) 5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14396982) |
+| 10.154 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/18/2/0/14) 1–3, 5 | 4 | [English](https://en.wikisource.org/w/index.php?oldid=14396983) |
+| 10.155 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/1) 4 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/35/18) 5 | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14396984) |
 | 10.156 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396985) |
 | 10.157 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396986) |
 | 10.158 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396987) |
 | 10.159 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396989) |
 | 10.160 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14396991) |
-| 10.161 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396992) |
-| 10.162 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/12) 2–3, 5–6 | 1, 4 | [English](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) |
+| 10.161 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/3/11/0/2) 2 | 1, 3–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396992) |
+| 10.162 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/12) 2–3, 5–6 · [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/20/96/0/11) 1, 4 | — | [English](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) |
 | 10.163 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/2/33/1) 1–2 | 3–6 | [English](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) |
 | 10.164 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396995) |
-| 10.165 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14781653) |
+| 10.165 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/6/27/0/1) 1 | 2–5 | [English](https://en.wikisource.org/w/index.php?oldid=14781653) |
 | 10.166 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396997) |
 | 10.167 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14396998) |
 | 10.168 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14396999) |
 | 10.169 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397000) |
 | 10.170 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/30) 1 | 2–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397002) |
 | 10.171 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397003) |
-| 10.172 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397004) |
-| 10.173 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397005) |
+| 10.172 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n303/mode/1up) 1 | 2–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397004) |
+| 10.173 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/6/88/0/2) 5 | 1–4, 6 | [English](https://en.wikisource.org/w/index.php?oldid=14397005) |
 | 10.174 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397006) |
 | 10.175 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397007) |
 | 10.176 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397008) |
 | 10.177 | [Parallel](https://vedicscriptures.github.io/rigveda/1/164/31) 3 | 1–2 | [English](https://en.wikisource.org/w/index.php?oldid=14397009) |
 | 10.178 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397010) |
-| 10.179 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397011) |
-| 10.180 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/84/2) 3 | 1–2 | [English](https://en.wikisource.org/w/index.php?oldid=14397013) |
-| 10.181 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397014) |
+| 10.179 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/7/72/0/2) 2 | 1, 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397011) |
+| 10.180 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/84/2) 3 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/18/71) 2 | 1 | [English](https://en.wikisource.org/w/index.php?oldid=14397013) |
+| 10.181 | [Jvalaprasada](https://archive.org/details/in.ernet.dli.2015.405436/page/n396/mode/1up) 1 | 2–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397014) |
 | 10.182 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397015) |
 | 10.183 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397016) |
 | 10.184 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/25/5) 1 | 2–3 | [English](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) |
@@ -1158,9 +1158,9 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 10.186 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397019) |
 | 10.187 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/34/1) 1–2, 4–5 | 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397020) |
 | 10.188 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397021) |
-| 10.189 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313821) 1 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/7) 2 | 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397022) |
+| 10.189 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313821) 1 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/7) 2 · [Dayananda](https://www.xn--j2b3a4c.com/yajurveda/3/8) 3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397022) |
 | 10.190 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397024) |
-| 10.191 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14395948) |
+| 10.191 | [Trivedi](https://www.xn--j2b3a4c.com/atharvaveda/6/63/0/4) 1, 4 | 2–3 | [English](https://en.wikisource.org/w/index.php?oldid=14395948) |
 
 </details>
 
@@ -1462,6 +1462,190 @@ The tables list the mantra numbers covered by each Hindi source within a sukta. 
 | 10.189.2 | [yajurveda/3/7](https://www.xn--j2b3a4c.com/yajurveda/3/7/) |
 
 </details>
+
+## Additional Hindi sources for mandalas 8 and 10
+
+Of the 1,955 mantras awaiting Hindi when this review began, 39 in mandala 8 and 130 in mandala 10 now have a published Hindi interpretation. The table gives the edition used for each entry. [Open 8.32.30 in the playground](https://vedicscriptures.github.io/?resource=rigveda/8/32/30#playground) · [Read the complete Nāsadīya hymn](https://vedicscriptures.github.io/docs/rigveda/10/129/)
+
+**Nāsadīya hymn.** For 10.129.2–6, the Hindi follows the *Bhāvāntara* column in Madhavrao Sapre’s 1917 Hindi edition of Bal Gangadhar Tilak’s *Gītārahasya*, printed pp. 252–254. The Sanskrit and Hindi appear in adjacent columns. The transcription follows the printed Hindi, joins line breaks and omits footnote markers and verse numbers. Mantras 1 and 7 retain Dayananda’s previously published interpretation. Tilak died in 1920 and Sapre in 1926. This historical Hindi edition is in the public domain. [Edition and scan](https://commons.wikimedia.org/wiki/File:गीतारहस्य_अथवा_कर्मयोगशास्त्र.djvu) · [Sapre’s author record](https://hi.wikisource.org/wiki/लेखक:माधवराव_सप्रे)
+
+**Shared mantras.** Swami Dayananda Saraswati’s *Yajurvedabhāṣya* supplies 50 glosses. Kshemkarandas Trivedi’s *Atharvavedabhāṣya* supplies 86. Two more glosses come from Dayananda’s Rigveda commentary at 6.47.12–13, and one from Pandit Aryamuni at 8.6.45. Each gloss is attributed at the address where its author interpreted the mantra. The comparison used the complete Sanskrit, allowing differences in accents, word division, punctuation and sandhi spelling. Where Sanskrit transcriptions differ, the cited edition identifies the reading used. Hindi word glosses retain the commentator’s interpretation. Terminal source verse numbers and presentation markup are omitted. The historical commentaries are in the public domain. [Atharvaveda editions and page references](https://github.com/vedicscriptures/atharvaveda#source-and-license) · [Rigveda editions](#translation-sources-for-mandalas-610)
+
+Pandit Jvalaprasada Bhargava Sharma’s historical *Brahmabhāṣya* on the Sāmaveda supplies 25 further interpretations. The Hindi follows the first *Bhāṣārtha* after the Sanskrit verse. We transcribed the printed Pūrvārcika, separated words for reading, and omitted the interlinear word numbers and final verse number. Each link opens the printed Hindi. The interpretation of 10.134.1 continues onto the next page, and 10.73.9 begins on the preceding page. The catalogue records the Agra publication of the Sanskrit and Hindi commentary in 1890–91. [British Museum catalogue](https://dsal.uchicago.edu/bibliographic/bmcatalogs/Z7049.I3B81.pdf#page=175) · [Scanned volume](https://archive.org/details/in.ernet.dli.2015.405436)
+
+**Sources for the remaining gaps.** The British Museum catalogue describes Madhavaprasada Tripathi’s *Hindī Ṛgvedabhāṣya*, published at Lakhimpur in 1891, covering 10.1–84 (shelfmark 14154.e.43). A copy is also catalogued in Japan. A verse-level transcription requires access to the printed pages. Jayadeva Sharma’s later volumes cover both mandalas. We could verify the editions but could not establish permission for this dataset to redistribute those volumes. [British Museum catalogue](https://dsal.uchicago.edu/bibliographic/bmcatalogs/Z7049.I3B81.pdf#page=175) · [CiNii library record](https://ci.nii.ac.jp/ncid/BB00885714?l=en) · [Historical bibliography](https://vishvasa.github.io/vedAH/meta/shAkhA/articles/agarvAla-vishAlaH/)
+
+| Rigveda mantra | Hindi commentator | Source passage |
+| --- | --- | --- |
+| 8.32.30 | Aryamuni | [Rigveda 8.6.45](https://www.xn--j2b3a4c.com/rigveda/8/6/45) |
+| 8.33.8 | Trivedi | [Atharvaveda 20.57.12](https://www.xn--j2b3a4c.com/atharvaveda/20/57/0/12) |
+| 8.33.9 | Trivedi | [Atharvaveda 20.53.3](https://www.xn--j2b3a4c.com/atharvaveda/20/53/0/3) |
+| 8.34.1 | Jvalaprasada | [Sāmaveda, Pūrvārcika 348](https://archive.org/details/in.ernet.dli.2015.405436/page/n248/mode/1up) |
+| 8.50.2 | Trivedi | [Atharvaveda 20.51.4](https://www.xn--j2b3a4c.com/atharvaveda/20/51/0/4) |
+| 8.52.9 | Trivedi | [Atharvaveda 20.119.1](https://www.xn--j2b3a4c.com/atharvaveda/20/119/0/1) |
+| 8.53.5 | Jvalaprasada | [Sāmaveda, Pūrvārcika 282](https://archive.org/details/in.ernet.dli.2015.405436/page/n205/mode/1up) |
+| 8.69.10 | Trivedi | [Atharvaveda 20.92.7](https://www.xn--j2b3a4c.com/atharvaveda/20/92/0/7) |
+| 8.69.13 | Trivedi | [Atharvaveda 20.92.10](https://www.xn--j2b3a4c.com/atharvaveda/20/92/0/10) |
+| 8.69.16 | Trivedi | [Atharvaveda 20.92.13](https://www.xn--j2b3a4c.com/atharvaveda/20/92/0/13) |
+| 8.69.17 | Trivedi | [Atharvaveda 20.92.14](https://www.xn--j2b3a4c.com/atharvaveda/20/92/0/14) |
+| 8.76.12 | Trivedi | [Atharvaveda 20.42.1](https://www.xn--j2b3a4c.com/atharvaveda/20/42/0/1) |
+| 8.82.7 | Jvalaprasada | [Sāmaveda, Pūrvārcika 162](https://archive.org/details/in.ernet.dli.2015.405436/page/n139/mode/1up) |
+| 8.83.1 | Jvalaprasada | [Sāmaveda, Pūrvārcika 138](https://archive.org/details/in.ernet.dli.2015.405436/page/n127/mode/1up) |
+| 8.90.2 | Trivedi | [Atharvaveda 20.104.4](https://www.xn--j2b3a4c.com/atharvaveda/20/104/0/4) |
+| 8.92.1 | Jvalaprasada | [Sāmaveda, Pūrvārcika 155](https://archive.org/details/in.ernet.dli.2015.405436/page/n136/mode/1up) |
+| 8.92.7 | Jvalaprasada | [Sāmaveda, Pūrvārcika 170](https://archive.org/details/in.ernet.dli.2015.405436/page/n143/mode/1up) |
+| 8.92.19 | Trivedi | [Atharvaveda 20.110.1](https://www.xn--j2b3a4c.com/atharvaveda/20/110/0/1) |
+| 8.92.22 | Jvalaprasada | [Sāmaveda, Pūrvārcika 197](https://archive.org/details/in.ernet.dli.2015.405436/page/n157/mode/1up) |
+| 8.92.29 | Trivedi | [Atharvaveda 20.60.2](https://www.xn--j2b3a4c.com/atharvaveda/20/60/0/2) |
+| 8.93.6 | Trivedi | [Atharvaveda 20.112.3](https://www.xn--j2b3a4c.com/atharvaveda/20/112/0/3) |
+| 8.93.9 | Trivedi | [Atharvaveda 20.137.14](https://www.xn--j2b3a4c.com/atharvaveda/20/137/0/14) |
+| 8.93.13 | Jvalaprasada | [Sāmaveda, Pūrvārcika 595](https://archive.org/details/in.ernet.dli.2015.405436/page/n394/mode/1up) |
+| 8.93.28 | Jvalaprasada | [Sāmaveda, Pūrvārcika 173](https://archive.org/details/in.ernet.dli.2015.405436/page/n145/mode/1up) |
+| 8.93.31 | Jvalaprasada | [Sāmaveda, Pūrvārcika 150](https://archive.org/details/in.ernet.dli.2015.405436/page/n133/mode/1up) |
+| 8.93.34 | Jvalaprasada | [Sāmaveda, Pūrvārcika 199](https://archive.org/details/in.ernet.dli.2015.405436/page/n158/mode/1up) |
+| 8.94.1 | Jvalaprasada | [Sāmaveda, Pūrvārcika 149](https://archive.org/details/in.ernet.dli.2015.405436/page/n133/mode/1up) |
+| 8.94.4 | Jvalaprasada | [Sāmaveda, Pūrvārcika 174](https://archive.org/details/in.ernet.dli.2015.405436/page/n145/mode/1up) |
+| 8.95.4 | Jvalaprasada | [Sāmaveda, Pūrvārcika 346](https://archive.org/details/in.ernet.dli.2015.405436/page/n247/mode/1up) |
+| 8.96.7 | Jvalaprasada | [Sāmaveda, Pūrvārcika 324](https://archive.org/details/in.ernet.dli.2015.405436/page/n232/mode/1up) |
+| 8.96.16 | Trivedi | [Atharvaveda 20.137.10](https://www.xn--j2b3a4c.com/atharvaveda/20/137/0/10) |
+| 8.97.4 | Jvalaprasada | [Sāmaveda, Pūrvārcika 264](https://archive.org/details/in.ernet.dli.2015.405436/page/n194/mode/1up) |
+| 8.98.3 | Trivedi | [Atharvaveda 20.62.7](https://www.xn--j2b3a4c.com/atharvaveda/20/62/0/7) |
+| 8.101.1 | Dayananda | [Yajurveda 33.87](https://www.xn--j2b3a4c.com/yajurveda/33/87) |
+| 8.101.11 | Trivedi | [Atharvaveda 20.58.3](https://www.xn--j2b3a4c.com/atharvaveda/20/58/0/3) |
+| 8.102.4 | Jvalaprasada | [Sāmaveda, Pūrvārcika 18](https://archive.org/details/in.ernet.dli.2015.405436/page/n32/mode/1up) |
+| 8.102.7 | Jvalaprasada | [Sāmaveda, Pūrvārcika 21](https://archive.org/details/in.ernet.dli.2015.405436/page/n35/mode/1up) |
+| 8.102.13 | Jvalaprasada | [Sāmaveda, Pūrvārcika 13](https://archive.org/details/in.ernet.dli.2015.405436/page/n27/mode/1up) |
+| 8.103.8 | Jvalaprasada | [Sāmaveda, Pūrvārcika 107](https://archive.org/details/in.ernet.dli.2015.405436/page/n111/mode/1up) |
+| 10.1.1 | Dayananda | [Yajurveda 12.13](https://www.xn--j2b3a4c.com/yajurveda/12/13) |
+| 10.8.6 | Dayananda | [Yajurveda 15.23](https://www.xn--j2b3a4c.com/yajurveda/15/23) |
+| 10.9.6 | Trivedi | [Atharvaveda 1.6.2](https://www.xn--j2b3a4c.com/atharvaveda/1/6/0/2) |
+| 10.10.7 | Trivedi | [Atharvaveda 18.1.8](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/8) |
+| 10.10.10 | Trivedi | [Atharvaveda 18.1.11](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/11) |
+| 10.10.11 | Trivedi | [Atharvaveda 18.1.12](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/12) |
+| 10.11.3 | Trivedi | [Atharvaveda 18.1.20](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/20) |
+| 10.12.1 | Trivedi | [Atharvaveda 18.1.29](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/29) |
+| 10.12.3 | Trivedi | [Atharvaveda 18.1.32](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/32) |
+| 10.12.5 | Trivedi | [Atharvaveda 18.1.33](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/33) |
+| 10.12.6 | Trivedi | [Atharvaveda 18.1.34](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/34) |
+| 10.12.8 | Trivedi | [Atharvaveda 18.1.36](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/36) |
+| 10.15.1 | Dayananda | [Yajurveda 19.49](https://www.xn--j2b3a4c.com/yajurveda/19/49) |
+| 10.15.3 | Trivedi | [Atharvaveda 18.1.45](https://www.xn--j2b3a4c.com/atharvaveda/18/1/0/45) |
+| 10.15.4 | Dayananda | [Yajurveda 19.55](https://www.xn--j2b3a4c.com/yajurveda/19/55) |
+| 10.15.5 | Dayananda | [Yajurveda 19.57](https://www.xn--j2b3a4c.com/yajurveda/19/57) |
+| 10.15.6 | Dayananda | [Yajurveda 19.62](https://www.xn--j2b3a4c.com/yajurveda/19/62) |
+| 10.15.7 | Trivedi | [Atharvaveda 18.3.43](https://www.xn--j2b3a4c.com/atharvaveda/18/3/0/43) |
+| 10.15.13 | Dayananda | [Yajurveda 19.67](https://www.xn--j2b3a4c.com/yajurveda/19/67) |
+| 10.16.12 | Dayananda | [Yajurveda 19.70](https://www.xn--j2b3a4c.com/yajurveda/19/70) |
+| 10.17.5 | Trivedi | [Atharvaveda 7.9.2](https://www.xn--j2b3a4c.com/atharvaveda/7/9/0/2) |
+| 10.18.4 | Dayananda | [Yajurveda 35.15](https://www.xn--j2b3a4c.com/yajurveda/35/15) |
+| 10.23.4 | Trivedi | [Atharvaveda 20.73.5](https://www.xn--j2b3a4c.com/atharvaveda/20/73/0/5) |
+| 10.29.1 | Trivedi | [Atharvaveda 20.76.1](https://www.xn--j2b3a4c.com/atharvaveda/20/76/0/1) |
+| 10.29.3 | Trivedi | [Atharvaveda 20.76.3](https://www.xn--j2b3a4c.com/atharvaveda/20/76/0/3) |
+| 10.29.6 | Trivedi | [Atharvaveda 20.76.6](https://www.xn--j2b3a4c.com/atharvaveda/20/76/0/6) |
+| 10.29.8 | Trivedi | [Atharvaveda 20.76.8](https://www.xn--j2b3a4c.com/atharvaveda/20/76/0/8) |
+| 10.35.13 | Dayananda | [Yajurveda 18.31](https://www.xn--j2b3a4c.com/yajurveda/18/31) |
+| 10.42.8 | Trivedi | [Atharvaveda 20.89.8](https://www.xn--j2b3a4c.com/atharvaveda/20/89/0/8) |
+| 10.42.11 | Trivedi | [Atharvaveda 20.94.11](https://www.xn--j2b3a4c.com/atharvaveda/20/94/0/11) |
+| 10.43.1 | Trivedi | [Atharvaveda 20.17.1](https://www.xn--j2b3a4c.com/atharvaveda/20/17/0/1) |
+| 10.43.2 | Trivedi | [Atharvaveda 20.17.2](https://www.xn--j2b3a4c.com/atharvaveda/20/17/0/2) |
+| 10.43.4 | Trivedi | [Atharvaveda 20.17.4](https://www.xn--j2b3a4c.com/atharvaveda/20/17/0/4) |
+| 10.43.7 | Trivedi | [Atharvaveda 20.17.7](https://www.xn--j2b3a4c.com/atharvaveda/20/17/0/7) |
+| 10.43.8 | Trivedi | [Atharvaveda 20.17.8](https://www.xn--j2b3a4c.com/atharvaveda/20/17/0/8) |
+| 10.43.9 | Trivedi | [Atharvaveda 20.17.9](https://www.xn--j2b3a4c.com/atharvaveda/20/17/0/9) |
+| 10.43.11 | Trivedi | [Atharvaveda 20.94.11](https://www.xn--j2b3a4c.com/atharvaveda/20/94/0/11) |
+| 10.44.2 | Trivedi | [Atharvaveda 20.94.2](https://www.xn--j2b3a4c.com/atharvaveda/20/94/0/2) |
+| 10.44.6 | Trivedi | [Atharvaveda 20.94.6](https://www.xn--j2b3a4c.com/atharvaveda/20/94/0/6) |
+| 10.44.7 | Trivedi | [Atharvaveda 20.94.7](https://www.xn--j2b3a4c.com/atharvaveda/20/94/0/7) |
+| 10.44.9 | Trivedi | [Atharvaveda 20.94.9](https://www.xn--j2b3a4c.com/atharvaveda/20/94/0/9) |
+| 10.44.11 | Trivedi | [Atharvaveda 20.94.11](https://www.xn--j2b3a4c.com/atharvaveda/20/94/0/11) |
+| 10.45.5 | Dayananda | [Yajurveda 12.22](https://www.xn--j2b3a4c.com/yajurveda/12/22) |
+| 10.45.6 | Dayananda | [Yajurveda 12.23](https://www.xn--j2b3a4c.com/yajurveda/12/23) |
+| 10.45.12 | Dayananda | [Yajurveda 12.29](https://www.xn--j2b3a4c.com/yajurveda/12/29) |
+| 10.46.7 | Dayananda | [Yajurveda 33.1](https://www.xn--j2b3a4c.com/yajurveda/33/1) |
+| 10.50.1 | Dayananda | [Yajurveda 33.23](https://www.xn--j2b3a4c.com/yajurveda/33/23) |
+| 10.55.5 | Jvalaprasada | [Sāmaveda, Pūrvārcika 325](https://archive.org/details/in.ernet.dli.2015.405436/page/n233/mode/1up) |
+| 10.57.5 | Dayananda | [Yajurveda 3.55](https://www.xn--j2b3a4c.com/yajurveda/3/55) |
+| 10.67.4 | Trivedi | [Atharvaveda 20.91.4](https://www.xn--j2b3a4c.com/atharvaveda/20/91/0/4) |
+| 10.67.6 | Trivedi | [Atharvaveda 20.91.6](https://www.xn--j2b3a4c.com/atharvaveda/20/91/0/6) |
+| 10.68.5 | Trivedi | [Atharvaveda 20.16.5](https://www.xn--j2b3a4c.com/atharvaveda/20/16/0/5) |
+| 10.68.7 | Trivedi | [Atharvaveda 20.16.7](https://www.xn--j2b3a4c.com/atharvaveda/20/16/0/7) |
+| 10.73.9 | Jvalaprasada | [Sāmaveda, Pūrvārcika 331](https://archive.org/details/in.ernet.dli.2015.405436/page/n237/mode/1up) |
+| 10.81.5 | Dayananda | [Yajurveda 17.21](https://www.xn--j2b3a4c.com/yajurveda/17/21) |
+| 10.82.2 | Dayananda | [Yajurveda 17.26](https://www.xn--j2b3a4c.com/yajurveda/17/26) |
+| 10.82.3 | Dayananda | [Yajurveda 17.27](https://www.xn--j2b3a4c.com/yajurveda/17/27) |
+| 10.82.4 | Dayananda | [Yajurveda 17.28](https://www.xn--j2b3a4c.com/yajurveda/17/28) |
+| 10.85.4 | Trivedi | [Atharvaveda 14.1.5](https://www.xn--j2b3a4c.com/atharvaveda/14/1/0/5) |
+| 10.85.41 | Trivedi | [Atharvaveda 14.2.4](https://www.xn--j2b3a4c.com/atharvaveda/14/2/0/4) |
+| 10.86.4 | Trivedi | [Atharvaveda 20.126.4](https://www.xn--j2b3a4c.com/atharvaveda/20/126/0/4) |
+| 10.86.7 | Trivedi | [Atharvaveda 20.126.7](https://www.xn--j2b3a4c.com/atharvaveda/20/126/0/7) |
+| 10.86.10 | Trivedi | [Atharvaveda 20.126.10](https://www.xn--j2b3a4c.com/atharvaveda/20/126/0/10) |
+| 10.86.12 | Trivedi | [Atharvaveda 20.126.12](https://www.xn--j2b3a4c.com/atharvaveda/20/126/0/12) |
+| 10.86.14 | Trivedi | [Atharvaveda 20.126.14](https://www.xn--j2b3a4c.com/atharvaveda/20/126/0/14) |
+| 10.86.22 | Trivedi | [Atharvaveda 20.126.22](https://www.xn--j2b3a4c.com/atharvaveda/20/126/0/22) |
+| 10.87.22 | Dayananda | [Yajurveda 11.26](https://www.xn--j2b3a4c.com/yajurveda/11/26) |
+| 10.91.15 | Dayananda | [Yajurveda 20.79](https://www.xn--j2b3a4c.com/yajurveda/20/79) |
+| 10.96.2 | Trivedi | [Atharvaveda 20.30.2](https://www.xn--j2b3a4c.com/atharvaveda/20/30/0/2) |
+| 10.96.7 | Trivedi | [Atharvaveda 20.31.2](https://www.xn--j2b3a4c.com/atharvaveda/20/31/0/2) |
+| 10.96.9 | Trivedi | [Atharvaveda 20.31.4](https://www.xn--j2b3a4c.com/atharvaveda/20/31/0/4) |
+| 10.96.10 | Trivedi | [Atharvaveda 20.31.5](https://www.xn--j2b3a4c.com/atharvaveda/20/31/0/5) |
+| 10.96.13 | Trivedi | [Atharvaveda 20.32.3](https://www.xn--j2b3a4c.com/atharvaveda/20/32/0/3) |
+| 10.97.1 | Dayananda | [Yajurveda 12.75](https://www.xn--j2b3a4c.com/yajurveda/12/75) |
+| 10.97.2 | Dayananda | [Yajurveda 12.76](https://www.xn--j2b3a4c.com/yajurveda/12/76) |
+| 10.97.3 | Dayananda | [Yajurveda 12.77](https://www.xn--j2b3a4c.com/yajurveda/12/77) |
+| 10.97.6 | Dayananda | [Yajurveda 12.80](https://www.xn--j2b3a4c.com/yajurveda/12/80) |
+| 10.97.14 | Dayananda | [Yajurveda 12.88](https://www.xn--j2b3a4c.com/yajurveda/12/88) |
+| 10.97.15 | Dayananda | [Yajurveda 12.89](https://www.xn--j2b3a4c.com/yajurveda/12/89) |
+| 10.97.19 | Dayananda | [Yajurveda 12.93](https://www.xn--j2b3a4c.com/yajurveda/12/93) |
+| 10.97.21 | Dayananda | [Yajurveda 12.94](https://www.xn--j2b3a4c.com/yajurveda/12/94) |
+| 10.97.23 | Dayananda | [Yajurveda 12.101](https://www.xn--j2b3a4c.com/yajurveda/12/101) |
+| 10.103.1 | Dayananda | [Yajurveda 17.33](https://www.xn--j2b3a4c.com/yajurveda/17/33) |
+| 10.103.5 | Dayananda | [Yajurveda 17.37](https://www.xn--j2b3a4c.com/yajurveda/17/37) |
+| 10.103.8 | Dayananda | [Yajurveda 17.40](https://www.xn--j2b3a4c.com/yajurveda/17/40) |
+| 10.103.11 | Dayananda | [Yajurveda 17.43](https://www.xn--j2b3a4c.com/yajurveda/17/43) |
+| 10.103.13 | Dayananda | [Yajurveda 17.46](https://www.xn--j2b3a4c.com/yajurveda/17/46) |
+| 10.104.4 | Trivedi | [Atharvaveda 20.33.3](https://www.xn--j2b3a4c.com/atharvaveda/20/33/0/3) |
+| 10.109.2 | Trivedi | [Atharvaveda 5.17.2](https://www.xn--j2b3a4c.com/atharvaveda/5/17/0/2) |
+| 10.110.2 | Dayananda | [Yajurveda 29.26](https://www.xn--j2b3a4c.com/yajurveda/29/26) |
+| 10.110.3 | Dayananda | [Yajurveda 29.28](https://www.xn--j2b3a4c.com/yajurveda/29/28) |
+| 10.110.11 | Dayananda | [Yajurveda 29.36](https://www.xn--j2b3a4c.com/yajurveda/29/36) |
+| 10.120.1 | Dayananda | [Yajurveda 33.80](https://www.xn--j2b3a4c.com/yajurveda/33/80) |
+| 10.123.6 | Trivedi | [Atharvaveda 18.3.66](https://www.xn--j2b3a4c.com/atharvaveda/18/3/0/66) |
+| 10.125.1 | Trivedi | [Atharvaveda 4.30.1](https://www.xn--j2b3a4c.com/atharvaveda/4/30/0/1) |
+| 10.125.6 | Trivedi | [Atharvaveda 4.30.5](https://www.xn--j2b3a4c.com/atharvaveda/4/30/0/5) |
+| 10.128.1 | Trivedi | [Atharvaveda 5.3.1](https://www.xn--j2b3a4c.com/atharvaveda/5/3/0/1) |
+| 10.128.9 | Dayananda | [Yajurveda 34.46](https://www.xn--j2b3a4c.com/yajurveda/34/46) |
+| 10.129.2 | Sapre | [Gītārahasya, p. 252](https://hi.wikisource.org/w/index.php?oldid=414568) |
+| 10.129.3 | Sapre | [Gītārahasya, p. 253](https://hi.wikisource.org/w/index.php?oldid=414700) |
+| 10.129.4 | Sapre | [Gītārahasya, p. 253](https://hi.wikisource.org/w/index.php?oldid=414700) |
+| 10.129.5 | Sapre | [Gītārahasya, p. 254](https://hi.wikisource.org/w/index.php?oldid=414715) |
+| 10.129.6 | Sapre | [Gītārahasya, p. 254](https://hi.wikisource.org/w/index.php?oldid=414715) |
+| 10.130.7 | Dayananda | [Yajurveda 34.49](https://www.xn--j2b3a4c.com/yajurveda/34/49) |
+| 10.131.6 | Dayananda | [Rigveda 6.47.12](https://www.xn--j2b3a4c.com/rigveda/6/47/12) |
+| 10.131.7 | Dayananda | [Rigveda 6.47.13](https://www.xn--j2b3a4c.com/rigveda/6/47/13) |
+| 10.133.3 | Trivedi | [Atharvaveda 20.95.4](https://www.xn--j2b3a4c.com/atharvaveda/20/95/0/4) |
+| 10.134.1 | Jvalaprasada | [Sāmaveda, Pūrvārcika 379](https://archive.org/details/in.ernet.dli.2015.405436/page/n266/mode/1up) |
+| 10.139.1 | Dayananda | [Yajurveda 17.58](https://www.xn--j2b3a4c.com/yajurveda/17/58) |
+| 10.140.3 | Dayananda | [Yajurveda 12.108](https://www.xn--j2b3a4c.com/yajurveda/12/108) |
+| 10.140.6 | Dayananda | [Yajurveda 12.111](https://www.xn--j2b3a4c.com/yajurveda/12/111) |
+| 10.152.4 | Dayananda | [Yajurveda 18.70](https://www.xn--j2b3a4c.com/yajurveda/18/70) |
+| 10.153.5 | Trivedi | [Atharvaveda 20.93.8](https://www.xn--j2b3a4c.com/atharvaveda/20/93/0/8) |
+| 10.154.1 | Trivedi | [Atharvaveda 18.2.14](https://www.xn--j2b3a4c.com/atharvaveda/18/2/0/14) |
+| 10.154.2 | Trivedi | [Atharvaveda 18.2.16](https://www.xn--j2b3a4c.com/atharvaveda/18/2/0/16) |
+| 10.154.3 | Trivedi | [Atharvaveda 18.2.17](https://www.xn--j2b3a4c.com/atharvaveda/18/2/0/17) |
+| 10.154.5 | Trivedi | [Atharvaveda 18.2.18](https://www.xn--j2b3a4c.com/atharvaveda/18/2/0/18) |
+| 10.155.5 | Dayananda | [Yajurveda 35.18](https://www.xn--j2b3a4c.com/yajurveda/35/18) |
+| 10.161.2 | Trivedi | [Atharvaveda 3.11.2](https://www.xn--j2b3a4c.com/atharvaveda/3/11/0/2) |
+| 10.162.1 | Trivedi | [Atharvaveda 20.96.11](https://www.xn--j2b3a4c.com/atharvaveda/20/96/0/11) |
+| 10.162.4 | Trivedi | [Atharvaveda 20.96.14](https://www.xn--j2b3a4c.com/atharvaveda/20/96/0/14) |
+| 10.165.1 | Trivedi | [Atharvaveda 6.27.1](https://www.xn--j2b3a4c.com/atharvaveda/6/27/0/1) |
+| 10.172.1 | Jvalaprasada | [Sāmaveda, Pūrvārcika 443](https://archive.org/details/in.ernet.dli.2015.405436/page/n303/mode/1up) |
+| 10.173.5 | Trivedi | [Atharvaveda 6.88.2](https://www.xn--j2b3a4c.com/atharvaveda/6/88/0/2) |
+| 10.179.2 | Trivedi | [Atharvaveda 7.72.2](https://www.xn--j2b3a4c.com/atharvaveda/7/72/0/2) |
+| 10.180.2 | Dayananda | [Yajurveda 18.71](https://www.xn--j2b3a4c.com/yajurveda/18/71) |
+| 10.181.1 | Jvalaprasada | [Sāmaveda, Pūrvārcika 599](https://archive.org/details/in.ernet.dli.2015.405436/page/n396/mode/1up) |
+| 10.189.3 | Dayananda | [Yajurveda 3.8](https://www.xn--j2b3a4c.com/yajurveda/3/8) |
+| 10.191.1 | Trivedi | [Atharvaveda 6.63.4](https://www.xn--j2b3a4c.com/atharvaveda/6/63/0/4) |
+| 10.191.4 | Trivedi | [Atharvaveda 6.64.3](https://www.xn--j2b3a4c.com/atharvaveda/6/64/0/3) |
 
 ## Regenerating IAST
 
