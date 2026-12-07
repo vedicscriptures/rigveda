@@ -86,9 +86,29 @@ def import_part(title, revision_id, numbers):
         }
 
 
+def preserve_readings(book, previous):
+    mantras = {(hymn["number"], mantra["number"]): mantra
+               for hymn in book["suktas"] for mantra in hymn["mantras"]}
+    for hymn in previous["suktas"]:
+        for old in hymn["mantras"]:
+            address = hymn["number"], old["number"]
+            current = mantras.get(address)
+            if current is None or current["text"] != old["text"]:
+                if "translations" in old:
+                    raise ValueError(f"Review translations for {book['number']}.{address[0]}.{address[1]}")
+                continue
+            for field in ("iast", "translations"):
+                if field in old:
+                    current[field] = old[field]
+
+
 if __name__ == "__main__":
     books = [book for part in PARTS for book in import_part(*part)]
     OUTPUT.mkdir(exist_ok=True)
+    for book in books:
+        path = OUTPUT / f"{book['number']:02d}.json"
+        if path.exists():
+            preserve_readings(book, json.loads(path.read_text(encoding="utf-8")))
     for book in books:
         path = OUTPUT / f"{book['number']:02d}.json"
         path.write_text(json.dumps(book, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
