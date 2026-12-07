@@ -2,7 +2,7 @@
 
 # Rigveda API
 
-The [Rigveda API](https://vedicscriptures.github.io/rigveda/) serves the Sanskrit Wikisource Saṃhitā transcription in accented Devanagari. This edition contains 10 mandalas, 1,028 suktas and 10,552 numbered mantras. All 4,368 mantras in mandalas 1–5 include Hindi and English translations.
+The [Rigveda API](https://vedicscriptures.github.io/rigveda/) serves the Sanskrit Wikisource Saṃhitā transcription in accented Devanagari. This edition contains 10 mandalas, 1,028 suktas and 10,552 numbered mantras. All 10,552 mantras include English. Hindi is available for 8,597 mantras. See the [coverage and sources for mandalas 6–10](#translation-sources-for-mandalas-610) for the remaining gaps.
 
 [Reader & API reference](https://vedicscriptures.github.io/docs/rigveda/) · [JSON index](https://vedicscriptures.github.io/rigveda/) · [Playground](https://vedicscriptures.github.io/?resource=rigveda/1/1/1#playground) · [Kaggle download](https://www.kaggle.com/datasets/ptprashanttripathi/rigveda-api-database)
 
@@ -517,6 +517,951 @@ All 2,362 mantras in these four mandalas have Hindi and English translations. Ea
 | [5.85](https://vedicscriptures.github.io/rigveda/5/85/) | 8 | [574–580](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal5Final.pdf#page=574) | [570–571](https://commons.wikimedia.org/wiki/File:The_Hymns_of_the_Rigveda_Vol_1.djvu?page=570) | [Hindi](https://www.xn--j2b3a4c.com/rigveda/5/85/1) · [English](https://en.wikisource.org/w/index.php?oldid=14397379) |
 | [5.86](https://vedicscriptures.github.io/rigveda/5/86/) | 6 | [581–585](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal5Final.pdf#page=581) | [571–572](https://commons.wikimedia.org/wiki/File:The_Hymns_of_the_Rigveda_Vol_1.djvu?page=571) | [Hindi](https://www.xn--j2b3a4c.com/rigveda/5/86/1) · [English](https://en.wikisource.org/w/index.php?oldid=14397380) |
 | [5.87](https://vedicscriptures.github.io/rigveda/5/87/) | 9 | [586–593](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal5Final.pdf#page=586) | [572–573](https://commons.wikimedia.org/wiki/File:The_Hymns_of_the_Rigveda_Vol_1.djvu?page=572) | [Hindi](https://www.xn--j2b3a4c.com/rigveda/5/87/1) · [English](https://en.wikisource.org/w/index.php?oldid=14397381) |
+
+## Translation sources for mandalas 6–10
+
+All 6,184 mantras in these five mandalas have an English translation. For 4,229 there is also a Hindi interpretation from a published historical commentary. When we could not establish a redistributable published Hindi gloss for the mantra, the API omits `translations.hi`. Individual mantra endpoints and their parent suktas use the same fields. [Try the opening of the Nāsadīya hymn](https://vedicscriptures.github.io/?resource=rigveda/10/129/1#playground) · [Read the complete hymn](https://vedicscriptures.github.io/docs/rigveda/10/129/)
+
+| Mandala | Suktas | English | Hindi | Awaiting a Hindi source |
+| --- | ---: | ---: | ---: | ---: |
+| 6 | 75 | 765 | 765 | 0 |
+| 7 | 104 | 841 | 841 | 0 |
+| 8 | 103 | 1,716 | 1,284 | 432 |
+| 9 | 114 | 1,108 | 1,108 | 0 |
+| 10 | 191 | 1,754 | 231 | 1,523 |
+
+**Hindi editions.** Swami Dayananda Saraswati’s *Ṛgvedabhāṣyam* provides the Hindi word glosses for mandala 6 and through 7.61.2. Pandit Aryamuni’s continuation provides the remaining 325 mantras of mandala 7, 576 in mandala 8, and all 1,108 in mandala 9. The six historical volumes of Aryamuni’s commentary appeared in Varanasi in Vikram Saṃvat 1974–1980. The text of 9.7.2 was transcribed from printed p. 59. [Dayananda, mandala 6](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf) · [Dayananda, mandala 7](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf) · [Historical bibliography](https://vishvasa.github.io/vedAH/meta/shAkhA/articles/agarvAla-vishAlaH/) · [Aryamuni, p. 59](https://archive.org/details/bRon_rigveda-bhashyam-by-arya-muni-vol-3-1973-benaras-chandra-prabha-yantralay/page/n124/mode/1up)
+
+Pandit Shivshankar Sharma Kavyatirtha’s published *Ṛgvedabhāṣya* supplies another 647 mantras in mandala 8. In part of the online transcription the Hindi commentary is attached three mantras later than the Sanskrit it explains. The table links to the actual location of the Hindi text, and the API places it with its Sanskrit mantra. The gloss for 8.74.14 follows printed p. 282. [Ajmer printing, 1930](https://archive.org/details/yzDH_rigved-bhashya-by-pt.-pravar-shivshankar-sharma-1930-ajmeir-vedic-yantralay/page/n2/mode/1up) · [Printed p. 282](https://archive.org/details/yzDH_rigved-bhashya-by-pt.-pravar-shivshankar-sharma-1930-ajmeir-vedic-yantralay/page/n285/mode/1up)
+
+Dayananda also quotes and explains individual mantras in his separately published *Ṛgvedādibhāṣyabhūmikā*. This supplies 37 Hindi passages beyond his running Rigveda commentary. Another 255 mantras repeat the Sanskrit of a passage with a published Hindi interpretation in Dayananda’s Rigveda or Yajurveda commentary, or Kshemkarandas Trivedi’s Atharvaveda commentary. Matches were made on the full Sanskrit verse, disregarding accents, punctuation and spacing. The source addresses below distinguish these interpretations from commentary written at the Rigveda address. Source verse numbers follow the cited edition. In 10.81.1–3 the Bhūmikā edition quotes Dayananda’s Yajurveda commentary. At 10.90.1, 5 and 11 and 10.189.1 it comments on a parallel reading with minor wording differences. At 10.129.2 it explains only the opening words, so this edition leaves the complete Hindi translation open. [Bhūmikā, creation chapter](https://sa.wikisource.org/w/index.php?oldid=313822) · [Trivedi’s edition and scans](https://github.com/vedicscriptures/atharvaveda#source-and-license)
+
+**English editions.** Ralph T. H. Griffith’s *The Hymns of the Rigveda*, second edition (Benares, 1896–97), is the principal English edition. API hymns 8.49–59 correspond to the eleven Vālakhilya hymns printed separately. API hymns 8.60–103 correspond to Griffith’s regular hymns 49–92. In his appendix Griffith quotes H. H. Wilson’s translation of 10.106.5–8 and also gives the translations for hymns 10.162, 10.163 and 10.184. At 10.61.5–9 and 10.86.16–17 the English follows H. H. Wilson, *Rig-Veda-Sanhita*, vol. VI. Griffith also quotes Wilson’s rendering of 10.61.9 in his appendix. Hymn 10.34 and mantra 10.86.14 follow Griffith’s historical text. Lines are joined within each API mantra. Verse boundaries and transcription errors were checked against the printed editions. [Griffith, vol. I](https://archive.org/details/in.ernet.dli.2015.104118) · [Griffith, vol. II and appendix](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) · [Wilson, 10.61](https://ignca.gov.in/eBooks/RigVeda_Samhita_Vol_06.pdf#page=110) · [Wilson, 10.86](https://ignca.gov.in/eBooks/RigVeda_Samhita_Vol_06.pdf#page=163)
+
+**Reuse and attribution.** These historical printed commentaries and translations are in the public domain. The Hindi edition links identify the published wording transcribed on Ved Portal. Credit English Wikisource contributors for the Griffith transcription and Sanskrit Wikisource contributors for the Bhūmikā transcription. This dataset, including its transcription corrections and arrangement, is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The tables list the mantra numbers covered by each Hindi source within a sukta. Each linked name opens its first cited passage in that sukta. The final table identifies the individual Bhūmikā citations and parallel editions.
+
+<details><summary>Mandala 6 · sources by sukta</summary>
+
+| Sukta | Hindi source and mantra numbers | Awaiting Hindi | English hymn |
+| --- | --- | --- | --- |
+| 6.1 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=2) 1–13 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397384) |
+| 6.2 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=13) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397395) |
+| 6.3 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=22) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397406) |
+| 6.4 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=29) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397418) |
+| 6.5 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=36) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397429) |
+| 6.6 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=42) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397440) |
+| 6.7 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=48) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397451) |
+| 6.8 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=54) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397458) |
+| 6.9 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=60) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397459) |
+| 6.10 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=67) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397385) |
+| 6.11 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=73) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397386) |
+| 6.12 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=78) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397387) |
+| 6.13 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=84) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397388) |
+| 6.14 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=89) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397389) |
+| 6.15 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=94) 1–19 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397390) |
+| 6.16 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=110) 1–48 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397391) |
+| 6.17 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=137) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397392) |
+| 6.18 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=149) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397393) |
+| 6.19 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=161) 1–13 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397394) |
+| 6.20 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=172) 1–13 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397396) |
+| 6.21 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=183) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397397) |
+| 6.22 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=193) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397398) |
+| 6.23 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=202) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397399) |
+| 6.24 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=210) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397400) |
+| 6.25 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=218) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397401) |
+| 6.26 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=226) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397402) |
+| 6.27 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=233) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397403) |
+| 6.28 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=240) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397404) |
+| 6.29 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=247) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397405) |
+| 6.30 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=253) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397408) |
+| 6.31 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=258) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397409) |
+| 6.32 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=263) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397410) |
+| 6.33 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=268) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397411) |
+| 6.34 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=273) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397412) |
+| 6.35 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=278) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397413) |
+| 6.36 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=283) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397414) |
+| 6.37 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=288) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397415) |
+| 6.38 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=293) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397416) |
+| 6.39 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=298) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397417) |
+| 6.40 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=303) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397419) |
+| 6.41 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=308) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397420) |
+| 6.42 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=313) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397421) |
+| 6.43 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=316) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397422) |
+| 6.44 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=319) 1–24 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397423) |
+| 6.45 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=339) 1–33 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397424) |
+| 6.46 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=359) 1–14 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397425) |
+| 6.47 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=370) 1–31 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397426) |
+| 6.48 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=396) 1–22 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397427) |
+| 6.49 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=413) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397428) |
+| 6.50 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=426) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397430) |
+| 6.51 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=439) 1–16 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397431) |
+| 6.52 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=452) 1–17 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397432) |
+| 6.53 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=465) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397433) |
+| 6.54 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=471) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397434) |
+| 6.55 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=477) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397435) |
+| 6.56 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=481) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397436) |
+| 6.57 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=485) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397437) |
+| 6.58 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=489) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397438) |
+| 6.59 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=493) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397439) |
+| 6.60 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=501) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397441) |
+| 6.61 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=511) 1–14 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397442) |
+| 6.62 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=521) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397443) |
+| 6.63 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=530) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397444) |
+| 6.64 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=539) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397445) |
+| 6.65 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=545) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397446) |
+| 6.66 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=551) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397447) |
+| 6.67 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=561) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397448) |
+| 6.68 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=571) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397449) |
+| 6.69 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=581) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397450) |
+| 6.70 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=588) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397452) |
+| 6.71 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=594) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397453) |
+| 6.72 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=600) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397454) |
+| 6.73 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=605) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397455) |
+| 6.74 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=608) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397456) |
+| 6.75 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedaMandal6Final.pdf#page=612) 1–19 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397457) |
+
+</details>
+
+<details><summary>Mandala 7 · sources by sukta</summary>
+
+| Sukta | Hindi source and mantra numbers | Awaiting Hindi | English hymn |
+| --- | --- | --- | --- |
+| 7.1 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=2) 1–25 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397460) |
+| 7.2 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=21) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397477) |
+| 7.3 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=30) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397488) |
+| 7.4 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=38) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397500) |
+| 7.5 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=46) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397512) |
+| 7.6 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=54) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397524) |
+| 7.7 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=60) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397535) |
+| 7.8 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=66) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397546) |
+| 7.9 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=72) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397558) |
+| 7.10 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=77) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397461) |
+| 7.11 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=82) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397468) |
+| 7.12 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=86) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397469) |
+| 7.13 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=89) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397470) |
+| 7.14 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=92) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397471) |
+| 7.15 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=95) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397472) |
+| 7.16 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=104) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397473) |
+| 7.17 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=113) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397474) |
+| 7.18 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=117) 1–25 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397475) |
+| 7.19 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=138) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397476) |
+| 7.20 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=147) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397478) |
+| 7.21 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=156) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397479) |
+| 7.22 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=164) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397480) |
+| 7.23 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=171) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397481) |
+| 7.24 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=177) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397482) |
+| 7.25 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=182) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397483) |
+| 7.26 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=187) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397484) |
+| 7.27 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=192) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397485) |
+| 7.28 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=197) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397486) |
+| 7.29 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=201) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397487) |
+| 7.30 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=206) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397489) |
+| 7.31 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=211) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397490) |
+| 7.32 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=218) 1–27 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397492) |
+| 7.33 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=237) 1–14 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397493) |
+| 7.34 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=248) 1–25 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397494) |
+| 7.35 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=263) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397495) |
+| 7.36 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=276) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397496) |
+| 7.37 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=284) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397497) |
+| 7.38 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=291) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397498) |
+| 7.39 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=298) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397499) |
+| 7.40 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=304) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397501) |
+| 7.41 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=310) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397503) |
+| 7.42 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=316) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397504) |
+| 7.43 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=321) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397505) |
+| 7.44 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=325) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397506) |
+| 7.45 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=329) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397507) |
+| 7.46 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=333) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397508) |
+| 7.47 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=337) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397509) |
+| 7.48 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=341) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397510) |
+| 7.49 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=345) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397511) |
+| 7.50 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=349) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397513) |
+| 7.51 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=353) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397514) |
+| 7.52 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=356) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397515) |
+| 7.53 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=359) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397516) |
+| 7.54 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=362) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397517) |
+| 7.55 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=365) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397518) |
+| 7.56 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=371) 1–25 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397519) |
+| 7.57 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=388) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397521) |
+| 7.58 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=394) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397522) |
+| 7.59 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=399) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397523) |
+| 7.60 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=408) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397525) |
+| 7.61 | [Dayananda](https://archive.org/download/RigvedBhashyaRishiDayanand/RigvedMandal7Final.pdf#page=418) 1–2 · [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/61/3) 3–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397526) |
+| 7.62 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/62/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397527) |
+| 7.63 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/63/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397528) |
+| 7.64 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/64/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397529) |
+| 7.65 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/65/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397530) |
+| 7.66 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/66/1) 1–19 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397531) |
+| 7.67 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/67/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397532) |
+| 7.68 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/68/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397533) |
+| 7.69 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/69/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397534) |
+| 7.70 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/70/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397536) |
+| 7.71 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/71/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397537) |
+| 7.72 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/72/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397538) |
+| 7.73 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/73/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397539) |
+| 7.74 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/74/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397540) |
+| 7.75 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/75/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397541) |
+| 7.76 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/76/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397542) |
+| 7.77 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/77/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397543) |
+| 7.78 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/78/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397544) |
+| 7.79 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/79/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397545) |
+| 7.80 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/80/1) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397547) |
+| 7.81 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/81/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397548) |
+| 7.82 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/82/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397549) |
+| 7.83 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/83/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397550) |
+| 7.84 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/84/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397551) |
+| 7.85 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/85/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397552) |
+| 7.86 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/86/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397553) |
+| 7.87 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/87/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397554) |
+| 7.88 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/88/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397555) |
+| 7.89 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/89/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397557) |
+| 7.90 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/90/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397559) |
+| 7.91 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/91/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397560) |
+| 7.92 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/92/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397561) |
+| 7.93 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/93/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397562) |
+| 7.94 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/94/1) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397563) |
+| 7.95 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/95/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397564) |
+| 7.96 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/96/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397565) |
+| 7.97 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/97/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397566) |
+| 7.98 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/98/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397567) |
+| 7.99 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/99/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397568) |
+| 7.100 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/100/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397462) |
+| 7.101 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/101/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397464) |
+| 7.102 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/102/1) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397465) |
+| 7.103 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/103/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397466) |
+| 7.104 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/7/104/1) 1–25 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397467) |
+
+</details>
+
+<details><summary>Mandala 8 · sources by sukta</summary>
+
+| Sukta | Hindi source and mantra numbers | Awaiting Hindi | English hymn |
+| --- | --- | --- | --- |
+| 8.1 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/1/1) 1–34 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397569) |
+| 8.2 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/2/1) 1–42 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397585) |
+| 8.3 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/3/1) 1–24 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397597) |
+| 8.4 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/4/1) 1–21 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397608) |
+| 8.5 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/5/1) 1–39 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397620) |
+| 8.6 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/6/1) 1–48 | — | [English](https://en.wikisource.org/w/index.php?oldid=14526331) |
+| 8.7 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/7/1) 1–36 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397645) |
+| 8.8 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/8/1) 1–23 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397656) |
+| 8.9 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/9/1) 1–21 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397667) |
+| 8.10 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/10/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397570) |
+| 8.11 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/11/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397575) |
+| 8.12 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/12/1) 1–33 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397576) |
+| 8.13 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/13/1) 1–33 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397578) |
+| 8.14 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/14/1) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397579) |
+| 8.15 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/15/1) 1–13 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397580) |
+| 8.16 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/16/1) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397581) |
+| 8.17 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/17/1) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=15865877) |
+| 8.18 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/18/1) 1–22 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397583) |
+| 8.19 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/19/1) 1–37 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397584) |
+| 8.20 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/20/1) 1–26 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397586) |
+| 8.21 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/21/1) 1–18 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397587) |
+| 8.22 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/22/1) 1–18 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397588) |
+| 8.23 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/8/23/1) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397589) |
+| 8.24 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/24/1) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397590) |
+| 8.25 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/25/1) 1–24 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397591) |
+| 8.26 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/26/1) 1–25 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397592) |
+| 8.27 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/27/1) 1–22 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397593) |
+| 8.28 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/28/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397594) |
+| 8.29 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/29/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397595) |
+| 8.30 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397598) |
+| 8.31 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/31/2) 2–18 | 1 | [English](https://en.wikisource.org/w/index.php?oldid=14397599) |
+| 8.32 | — | 1–30 | [English](https://en.wikisource.org/w/index.php?oldid=14397600) |
+| 8.33 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/52/1) 1–3, 7 | 4–6, 8–19 | [English](https://en.wikisource.org/w/index.php?oldid=14397601) |
+| 8.34 | — | 1–18 | [English](https://en.wikisource.org/w/index.php?oldid=14397602) |
+| 8.35 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/35/1) 1–24 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397603) |
+| 8.36 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397604) |
+| 8.37 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397605) |
+| 8.38 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/38/4) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397606) |
+| 8.39 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/39/4) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397607) |
+| 8.40 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397609) |
+| 8.41 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/41/4) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397610) |
+| 8.42 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/42/4) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397611) |
+| 8.43 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/43/4) 1–33 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397612) |
+| 8.44 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/44/4) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397613) |
+| 8.45 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/45/4) 1–42 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397614) |
+| 8.46 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/46/4) 1–26 | 27–33 | [English](https://en.wikisource.org/w/index.php?oldid=14913340) |
+| 8.47 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/47/4) 1–18 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397617) |
+| 8.48 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/48/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397618) |
+| 8.49 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/51/1) 1–2 | 3–10 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08093.htm) |
+| 8.50 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/51/3) 1 | 2–10 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08094.htm) |
+| 8.51 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/34) 7, 10 | 1–6, 8–9 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08095.htm) |
+| 8.52 | — | 1–10 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08096.htm) |
+| 8.53 | — | 1–8 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08097.htm) |
+| 8.54 | — | 1–8 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08098.htm) |
+| 8.55 | — | 1–5 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08099.htm) |
+| 8.56 | — | 1–5 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08100.htm) |
+| 8.57 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/143/9) 3 | 1–2, 4 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08101.htm) |
+| 8.58 | — | 1–3 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08102.htm) |
+| 8.59 | — | 1–7 | [English](https://archive.sacred-texts.com/hin/rigveda/rv08103.htm) |
+| 8.60 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/60/4) 1–20 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397619) |
+| 8.61 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/61/4) 1–18 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397622) |
+| 8.62 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/62/4) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397623) |
+| 8.63 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/63/4) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397624) |
+| 8.64 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/64/4) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397626) |
+| 8.65 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/65/5) 2–12 | 1 | [English](https://en.wikisource.org/w/index.php?oldid=14397627) |
+| 8.66 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/66/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397628) |
+| 8.67 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/67/4) 1–21 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397629) |
+| 8.68 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/68/4) 1–19 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397631) |
+| 8.69 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/69/4) 1–9 · [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/92/8) 11, 14–15, 18 | 10, 12–13, 16–17 | [English](https://en.wikisource.org/w/index.php?oldid=16182721) |
+| 8.70 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/70/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397633) |
+| 8.71 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/71/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397635) |
+| 8.72 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/72/4) 1–3 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/19) 12 | 4–11, 13–18 | [English](https://en.wikisource.org/w/index.php?oldid=14397636) |
+| 8.73 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/73/4) 1–18 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397637) |
+| 8.74 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/74/4) 1–15 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397638) |
+| 8.75 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/75/4) 1–16 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397639) |
+| 8.76 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/76/4) 1–11 | 12 | [English](https://en.wikisource.org/w/index.php?oldid=14397640) |
+| 8.77 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/77/4) 1–3, 5–11 | 4 | [English](https://en.wikisource.org/w/index.php?oldid=14397641) |
+| 8.78 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/78/4) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397642) |
+| 8.79 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/79/4) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397643) |
+| 8.80 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/80/4) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397644) |
+| 8.81 | [Shivshankar](https://www.xn--j2b3a4c.com/rigveda/8/81/4) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397646) |
+| 8.82 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397647) |
+| 8.83 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397648) |
+| 8.84 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397649) |
+| 8.85 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397650) |
+| 8.86 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397651) |
+| 8.87 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397652) |
+| 8.88 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/49/4) 1–2 | 3–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397653) |
+| 8.89 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/20/30) 1–3 | 4–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397654) |
+| 8.90 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/104/3) 1 | 2–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397655) |
+| 8.91 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397657) |
+| 8.92 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/110/2) 20–21, 28, 30 | 1–19, 22–27, 29, 31–33 | [English](https://en.wikisource.org/w/index.php?oldid=14397658) |
+| 8.93 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/7/1) 1–5, 7–8, 19 | 6, 9–18, 20–34 | [English](https://en.wikisource.org/w/index.php?oldid=14631067) |
+| 8.94 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397660) |
+| 8.95 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397661) |
+| 8.96 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/7) 13–15, 17 | 1–12, 16, 18–21 | [English](https://en.wikisource.org/w/index.php?oldid=14397662) |
+| 8.97 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/55/2) 1–2, 10–13 | 3–9, 14–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397663) |
+| 8.98 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/62/5) 1–2, 4–12 | 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397664) |
+| 8.99 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/58/1) 3–7 | 1–2, 8 | [English](https://en.wikisource.org/w/index.php?oldid=14397665) |
+| 8.100 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397666) |
+| 8.101 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/85) 9, 12 | 1–8, 10–11, 13–16 | [English](https://en.wikisource.org/w/index.php?oldid=14397668) |
+| 8.102 | — | 1–22 | [English](https://en.wikisource.org/w/index.php?oldid=14397669) |
+| 8.103 | — | 1–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397670) |
+
+</details>
+
+<details><summary>Mandala 9 · sources by sukta</summary>
+
+| Sukta | Hindi source and mantra numbers | Awaiting Hindi | English hymn |
+| --- | --- | --- | --- |
+| 9.1 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/1/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397678) |
+| 9.2 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/2/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397704) |
+| 9.3 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/3/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397716) |
+| 9.4 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/4/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397728) |
+| 9.5 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/5/1) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397739) |
+| 9.6 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/6/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397751) |
+| 9.7 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/7/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397762) |
+| 9.8 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/8/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397773) |
+| 9.9 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/9/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397784) |
+| 9.10 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/10/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397679) |
+| 9.11 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/11/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397690) |
+| 9.12 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/12/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397696) |
+| 9.13 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/13/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397697) |
+| 9.14 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/14/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397698) |
+| 9.15 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/15/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397699) |
+| 9.16 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/16/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397700) |
+| 9.17 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/17/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397701) |
+| 9.18 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/18/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397702) |
+| 9.19 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/19/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397703) |
+| 9.20 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/20/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397705) |
+| 9.21 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/21/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397706) |
+| 9.22 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/22/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397707) |
+| 9.23 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/23/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397709) |
+| 9.24 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/24/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397710) |
+| 9.25 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/25/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397711) |
+| 9.26 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/26/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397712) |
+| 9.27 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/27/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397713) |
+| 9.28 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/28/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397714) |
+| 9.29 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/29/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397715) |
+| 9.30 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/30/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397717) |
+| 9.31 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/31/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397718) |
+| 9.32 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/32/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397719) |
+| 9.33 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/33/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397720) |
+| 9.34 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/34/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397721) |
+| 9.35 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/35/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397723) |
+| 9.36 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/36/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397724) |
+| 9.37 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/37/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397725) |
+| 9.38 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/38/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397726) |
+| 9.39 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/39/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397727) |
+| 9.40 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/40/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397729) |
+| 9.41 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/41/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397730) |
+| 9.42 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/42/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397731) |
+| 9.43 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/43/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397732) |
+| 9.44 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/44/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397733) |
+| 9.45 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/45/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397734) |
+| 9.46 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/46/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397735) |
+| 9.47 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/47/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397736) |
+| 9.48 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/48/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397737) |
+| 9.49 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/49/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397738) |
+| 9.50 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/50/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397740) |
+| 9.51 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/51/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397741) |
+| 9.52 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/52/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397743) |
+| 9.53 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/53/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397744) |
+| 9.54 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/54/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397745) |
+| 9.55 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/55/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397746) |
+| 9.56 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/56/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397747) |
+| 9.57 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/57/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397748) |
+| 9.58 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/58/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397749) |
+| 9.59 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/59/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397750) |
+| 9.60 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/60/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397752) |
+| 9.61 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/61/1) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397753) |
+| 9.62 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/62/1) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397754) |
+| 9.63 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/63/1) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397755) |
+| 9.64 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/64/1) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397756) |
+| 9.65 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/65/1) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397757) |
+| 9.66 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/66/1) 1–30 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397758) |
+| 9.67 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/67/1) 1–32 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397759) |
+| 9.68 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/68/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397760) |
+| 9.69 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/69/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397761) |
+| 9.70 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/70/1) 1–10 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397763) |
+| 9.71 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/71/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397764) |
+| 9.72 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/72/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397765) |
+| 9.73 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/73/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397766) |
+| 9.74 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/74/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397767) |
+| 9.75 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/75/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397768) |
+| 9.76 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/76/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397769) |
+| 9.77 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/77/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397770) |
+| 9.78 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/78/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397771) |
+| 9.79 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/79/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397772) |
+| 9.80 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/80/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397774) |
+| 9.81 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/81/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397775) |
+| 9.82 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/82/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397776) |
+| 9.83 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/83/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397777) |
+| 9.84 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/84/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397778) |
+| 9.85 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/85/1) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397779) |
+| 9.86 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/86/1) 1–48 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397780) |
+| 9.87 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/87/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397781) |
+| 9.88 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/88/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397782) |
+| 9.89 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/89/1) 1–7 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397783) |
+| 9.90 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/90/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397785) |
+| 9.91 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/91/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397786) |
+| 9.92 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/92/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397787) |
+| 9.93 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/93/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397788) |
+| 9.94 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/94/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397789) |
+| 9.95 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/95/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397790) |
+| 9.96 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/96/1) 1–24 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397791) |
+| 9.97 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/97/1) 1–58 | — | [English](https://en.wikisource.org/w/index.php?oldid=15397295) |
+| 9.98 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/98/1) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397793) |
+| 9.99 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/99/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397794) |
+| 9.100 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/100/1) 1–9 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397680) |
+| 9.101 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/101/1) 1–16 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397681) |
+| 9.102 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/102/1) 1–8 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397682) |
+| 9.103 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/103/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397683) |
+| 9.104 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/104/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397684) |
+| 9.105 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/105/1) 1–6 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397685) |
+| 9.106 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/106/1) 1–14 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397686) |
+| 9.107 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/107/1) 1–26 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397687) |
+| 9.108 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/108/1) 1–16 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397688) |
+| 9.109 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/109/1) 1–22 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397689) |
+| 9.110 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/110/1) 1–12 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397691) |
+| 9.111 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/111/1) 1–3 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397692) |
+| 9.112 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/112/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397693) |
+| 9.113 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/113/1) 1–11 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397694) |
+| 9.114 | [Aryamuni](https://www.xn--j2b3a4c.com/rigveda/9/114/1) 1–4 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397695) |
+
+</details>
+
+<details><summary>Mandala 10 · sources by sukta</summary>
+
+| Sukta | Hindi source and mantra numbers | Awaiting Hindi | English hymn |
+| --- | --- | --- | --- |
+| 10.1 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396922) |
+| 10.2 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397025) |
+| 10.3 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397037) |
+| 10.4 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397048) |
+| 10.5 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397059) |
+| 10.6 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397071) |
+| 10.7 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397082) |
+| 10.8 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397093) |
+| 10.9 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/5/1) 1–5, 7–9 | 6 | [English](https://en.wikisource.org/w/index.php?oldid=14397106) |
+| 10.10 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/5) 5–6, 8 | 1–4, 7, 9–14 | [English](https://en.wikisource.org/w/index.php?oldid=14396923) |
+| 10.11 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/23) 6, 8–9 | 1–5, 7 | [English](https://en.wikisource.org/w/index.php?oldid=14396934) |
+| 10.12 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/30) 2, 7, 9 | 1, 3–6, 8 | [English](https://en.wikisource.org/w/index.php?oldid=14396945) |
+| 10.13 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313798) 1 | 2–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396956) |
+| 10.14 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/58) 6, 9 | 1–5, 7–8, 10–16 | [English](https://en.wikisource.org/w/index.php?oldid=14396967) |
+| 10.15 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/19/68) 2 | 1, 3–14 | [English](https://en.wikisource.org/w/index.php?oldid=14396978) |
+| 10.16 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/3/55) 6 | 1–5, 7–14 | [English](https://en.wikisource.org/w/index.php?oldid=14396990) |
+| 10.17 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/2/54) 3, 6 | 1–2, 4–5, 7–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397001) |
+| 10.18 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) 8 | 1–7, 9–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397012) |
+| 10.19 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397023) |
+| 10.20 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14397027) |
+| 10.21 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397028) |
+| 10.22 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397029) |
+| 10.23 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/73/4) 3, 5 | 1–2, 4, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397030) |
+| 10.24 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397031) |
+| 10.25 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397032) |
+| 10.26 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397033) |
+| 10.27 | — | 1–24 | [English](https://en.wikisource.org/w/index.php?oldid=14397034) |
+| 10.28 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397035) |
+| 10.29 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/76/2) 2, 4–5, 7 | 1, 3, 6, 8 | [English](https://en.wikisource.org/w/index.php?oldid=14397036) |
+| 10.30 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397038) |
+| 10.31 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397039) |
+| 10.32 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397040) |
+| 10.33 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397041) |
+| 10.34 | — | 1–14 | [English](https://archive.sacred-texts.com/hin/rigveda/rv10034.htm) |
+| 10.35 | — | 1–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397043) |
+| 10.36 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/17) 12 | 1–11, 13–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397044) |
+| 10.37 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/4/35) 1 | 2–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397045) |
+| 10.38 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397046) |
+| 10.39 | — | 1–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397047) |
+| 10.40 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) 2 | 1, 3–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397049) |
+| 10.41 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397050) |
+| 10.42 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/1) 1–4, 6–7, 10 | 5, 8–9, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397051) |
+| 10.43 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/17/5) 5–6, 10 | 1–4, 7–9, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397052) |
+| 10.44 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/94/1) 1, 3, 5, 8, 10 | 2, 4, 6–7, 9, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397053) |
+| 10.45 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/18) 1–3, 9, 11 | 4–8, 10, 12 | [English](https://en.wikisource.org/w/index.php?oldid=14397054) |
+| 10.46 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14397055) |
+| 10.47 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397056) |
+| 10.48 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397057) |
+| 10.49 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397058) |
+| 10.50 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397060) |
+| 10.51 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14430057) |
+| 10.52 | [Parallel](https://vedicscriptures.github.io/rigveda/3/9/9) 6 | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397062) |
+| 10.53 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397063) |
+| 10.54 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397064) |
+| 10.55 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397065) |
+| 10.56 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397067) |
+| 10.57 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/56) 6 | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397068) |
+| 10.58 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397069) |
+| 10.59 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313803) 6–7 | 1–5, 8–10 | [English](https://en.wikisource.org/w/index.php?oldid=14397070) |
+| 10.60 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/13/6) 12 | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397072) |
+| 10.61 | — | 1–27 | [English](https://en.wikisource.org/w/index.php?oldid=14397073) |
+| 10.62 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313799) 1 | 2–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397074) |
+| 10.63 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/21/6) 10 | 1–9, 11–17 | [English](https://en.wikisource.org/w/index.php?oldid=14397075) |
+| 10.64 | — | 1–17 | [English](https://en.wikisource.org/w/index.php?oldid=14397076) |
+| 10.65 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313821) 6 | 1–5, 7–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397077) |
+| 10.66 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397078) |
+| 10.67 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/1) 1–3, 5, 7–10, 12 | 4, 6, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14397079) |
+| 10.68 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/1) 1, 6, 8–12 | 2–5, 7 | [English](https://en.wikisource.org/w/index.php?oldid=14397080) |
+| 10.69 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397081) |
+| 10.70 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397083) |
+| 10.71 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313810) 4–5 | 1–3, 6–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397084) |
+| 10.72 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397085) |
+| 10.73 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/64) 1 | 2–11 | [English](https://en.wikisource.org/w/index.php?oldid=14397086) |
+| 10.74 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397087) |
+| 10.75 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14397088) |
+| 10.76 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397089) |
+| 10.77 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397090) |
+| 10.78 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14397091) |
+| 10.79 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397092) |
+| 10.80 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397094) |
+| 10.81 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=201524) 1–3 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/20) 4, 7 | 5–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397095) |
+| 10.82 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/30) 6–7 | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397096) |
+| 10.83 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/32/3) 3 | 1–2, 4–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397098) |
+| 10.84 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/31/2) 2, 5 | 1, 3–4, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=14397099) |
+| 10.85 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/1) 1–2, 7–9, 12, 16, 25, 28, 39 · [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313804) 36, 40, 42, 45 | 3–6, 10–11, 13–15, 17–24, 26–27, 29–35, 37–38, 41, 43–44, 46–47 | [English](https://en.wikisource.org/w/index.php?oldid=14397100) |
+| 10.86 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/1) 1–3, 5–6, 8–9, 11, 15–16, 18–21, 23 | 4, 7, 10, 12–14, 17, 22 | [English](https://en.wikisource.org/w/index.php?oldid=14397101) |
+| 10.87 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/1) 1, 9–10, 13, 16 | 2–8, 11–12, 14–15, 17–25 | [English](https://en.wikisource.org/w/index.php?oldid=14397103) |
+| 10.88 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313803) 15 | 1–14, 16–19 | [English](https://en.wikisource.org/w/index.php?oldid=14397104) |
+| 10.89 | [Parallel](https://vedicscriptures.github.io/rigveda/3/30/22) 18 | 1–17 | [English](https://en.wikisource.org/w/index.php?oldid=14397105) |
+| 10.90 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) 1–2, 4–12, 14–16 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/31/3) 3, 13 | — | [English](https://en.wikisource.org/w/index.php?oldid=14397107) |
+| 10.91 | [Parallel](https://vedicscriptures.github.io/rigveda/2/1/2) 10, 14 | 1–9, 11–13, 15 | [English](https://en.wikisource.org/w/index.php?oldid=14397108) |
+| 10.92 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397109) |
+| 10.93 | — | 1–15 | [English](https://en.wikisource.org/w/index.php?oldid=14397110) |
+| 10.94 | — | 1–14 | [English](https://en.wikisource.org/w/index.php?oldid=14397111) |
+| 10.95 | — | 1–18 | [English](https://en.wikisource.org/w/index.php?oldid=14397112) |
+| 10.96 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/30/1) 1, 3–6, 8, 11–12 | 2, 7, 9–10, 13 | [English](https://en.wikisource.org/w/index.php?oldid=14397113) |
+| 10.97 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/78) 4–5, 8, 11–13, 17 | 1–3, 6–7, 9–10, 14–16, 18–23 | [English](https://en.wikisource.org/w/index.php?oldid=14397114) |
+| 10.98 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397115) |
+| 10.99 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14397116) |
+| 10.100 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14396924) |
+| 10.101 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313798) 3 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/67) 4, 12 | 1–2, 5–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396925) |
+| 10.102 | — | 1–12 | [English](https://en.wikisource.org/w/index.php?oldid=14396926) |
+| 10.103 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/17/34) 2–3, 6, 9, 12 | 1, 4–5, 7–8, 10–11, 13 | [English](https://en.wikisource.org/w/index.php?oldid=14396927) |
+| 10.104 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/33/1) 2–3, 11 | 1, 4–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396928) |
+| 10.105 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396929) |
+| 10.106 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396930) |
+| 10.107 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396931) |
+| 10.108 | — | 1–11 | [English](https://en.wikisource.org/w/index.php?oldid=14396932) |
+| 10.109 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/17/5) 5 | 1–4, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=15040191) |
+| 10.110 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/1) 1, 4–7, 9–10 | 2–3, 8, 11 | [English](https://en.wikisource.org/w/index.php?oldid=14396935) |
+| 10.111 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396936) |
+| 10.112 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396937) |
+| 10.113 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396938) |
+| 10.114 | — | 1–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396939) |
+| 10.115 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396940) |
+| 10.116 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396941) |
+| 10.117 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396942) |
+| 10.118 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396943) |
+| 10.119 | — | 1–13 | [English](https://en.wikisource.org/w/index.php?oldid=14396944) |
+| 10.120 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/107/5) 2, 5 | 1, 3–4, 6–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396946) |
+| 10.121 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) 1 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/25/13) 2–4, 8 | 5–7, 9–10 | [English](https://en.wikisource.org/w/index.php?oldid=14396947) |
+| 10.122 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396948) |
+| 10.123 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396949) |
+| 10.124 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396950) |
+| 10.125 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396951) |
+| 10.126 | [Parallel](https://vedicscriptures.github.io/rigveda/4/12/6) 8 | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396952) |
+| 10.127 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396953) |
+| 10.128 | — | 1–9 | [English](https://en.wikisource.org/w/index.php?oldid=14396954) |
+| 10.129 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) 1, 7 | 2–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396955) |
+| 10.130 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313797) 3 | 1–2, 4–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396957) |
+| 10.131 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/125/2) 2–5 | 1, 6–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396958) |
+| 10.132 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396959) |
+| 10.133 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/95/2) 1–2 | 3–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396960) |
+| 10.134 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396961) |
+| 10.135 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396962) |
+| 10.136 | — | 1–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396963) |
+| 10.137 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/13/1) 1 | 2–7 | [English](https://en.wikisource.org/w/index.php?oldid=14396964) |
+| 10.138 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396965) |
+| 10.139 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396966) |
+| 10.140 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/12/106) 1–2, 4–5 | 3, 6 | [English](https://en.wikisource.org/w/index.php?oldid=14396968) |
+| 10.141 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/3/20/7) 5 | 1–4, 6 | [English](https://en.wikisource.org/w/index.php?oldid=14396969) |
+| 10.142 | — | 1–8 | [English](https://en.wikisource.org/w/index.php?oldid=14396970) |
+| 10.143 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396971) |
+| 10.144 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396972) |
+| 10.145 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396973) |
+| 10.146 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396974) |
+| 10.147 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396975) |
+| 10.148 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396976) |
+| 10.149 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396977) |
+| 10.150 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396979) |
+| 10.151 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396980) |
+| 10.152 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/21/3) 3 | 1–2, 4–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396981) |
+| 10.153 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/93/4) 1–4 | 5 | [English](https://en.wikisource.org/w/index.php?oldid=14396982) |
+| 10.154 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396983) |
+| 10.155 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/1) 4 | 1–3, 5 | [English](https://en.wikisource.org/w/index.php?oldid=14396984) |
+| 10.156 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396985) |
+| 10.157 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396986) |
+| 10.158 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396987) |
+| 10.159 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14396989) |
+| 10.160 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/1) 1–5 | — | [English](https://en.wikisource.org/w/index.php?oldid=14396991) |
+| 10.161 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396992) |
+| 10.162 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/12) 2–3, 5–6 | 1, 4 | [English](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) |
+| 10.163 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/2/33/1) 1–2 | 3–6 | [English](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) |
+| 10.164 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396995) |
+| 10.165 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14781653) |
+| 10.166 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14396997) |
+| 10.167 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14396998) |
+| 10.168 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14396999) |
+| 10.169 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397000) |
+| 10.170 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/33/30) 1 | 2–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397002) |
+| 10.171 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397003) |
+| 10.172 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397004) |
+| 10.173 | — | 1–6 | [English](https://en.wikisource.org/w/index.php?oldid=14397005) |
+| 10.174 | — | 1–5 | [English](https://en.wikisource.org/w/index.php?oldid=14397006) |
+| 10.175 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397007) |
+| 10.176 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14397008) |
+| 10.177 | [Parallel](https://vedicscriptures.github.io/rigveda/1/164/31) 3 | 1–2 | [English](https://en.wikisource.org/w/index.php?oldid=14397009) |
+| 10.178 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397010) |
+| 10.179 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397011) |
+| 10.180 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/84/2) 3 | 1–2 | [English](https://en.wikisource.org/w/index.php?oldid=14397013) |
+| 10.181 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397014) |
+| 10.182 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397015) |
+| 10.183 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397016) |
+| 10.184 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/25/5) 1 | 2–3 | [English](https://archive.org/details/in.ernet.dli.2015.104119/page/n617/mode/1up) |
+| 10.185 | [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/31) 1–2 | 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397018) |
+| 10.186 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397019) |
+| 10.187 | [Parallel](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/34/1) 1–2, 4–5 | 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397020) |
+| 10.188 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397021) |
+| 10.189 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313821) 1 · [Parallel](https://www.xn--j2b3a4c.com/yajurveda/3/7) 2 | 3 | [English](https://en.wikisource.org/w/index.php?oldid=14397022) |
+| 10.190 | — | 1–3 | [English](https://en.wikisource.org/w/index.php?oldid=14397024) |
+| 10.191 | — | 1–4 | [English](https://en.wikisource.org/w/index.php?oldid=14395948) |
+
+</details>
+
+<details><summary>Individual Bhūmikā citations and parallel passages</summary>
+
+| Rigveda mantra | Published Hindi source |
+| --- | --- |
+| 8.33.1 | [atharvaveda/shaunaka/20/52/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/52/1/) |
+| 8.33.2 | [atharvaveda/shaunaka/20/52/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/52/2/) |
+| 8.33.3 | [atharvaveda/shaunaka/20/57/16](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/57/16/) |
+| 8.33.7 | [atharvaveda/shaunaka/20/53/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/53/1/) |
+| 8.49.1 | [atharvaveda/shaunaka/20/51/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/51/1/) |
+| 8.49.2 | [atharvaveda/shaunaka/20/51/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/51/2/) |
+| 8.50.1 | [atharvaveda/shaunaka/20/51/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/51/3/) |
+| 8.51.7 | [yajurveda/3/34](https://www.xn--j2b3a4c.com/yajurveda/3/34/) |
+| 8.51.10 | [atharvaveda/shaunaka/20/119/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/119/2/) |
+| 8.57.3 | [atharvaveda/shaunaka/20/143/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/143/9/) |
+| 8.69.11 | [atharvaveda/shaunaka/20/92/8](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/92/8/) |
+| 8.69.14 | [atharvaveda/shaunaka/20/92/11](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/92/11/) |
+| 8.69.15 | [atharvaveda/shaunaka/20/92/12](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/92/12/) |
+| 8.69.18 | [atharvaveda/shaunaka/20/92/15](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/92/15/) |
+| 8.72.12 | [yajurveda/33/19](https://www.xn--j2b3a4c.com/yajurveda/33/19/) |
+| 8.88.1 | [atharvaveda/shaunaka/20/49/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/49/4/) |
+| 8.88.2 | [atharvaveda/shaunaka/20/9/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/9/2/) |
+| 8.89.1 | [yajurveda/20/30](https://www.xn--j2b3a4c.com/yajurveda/20/30/) |
+| 8.89.2 | [yajurveda/33/95](https://www.xn--j2b3a4c.com/yajurveda/33/95/) |
+| 8.89.3 | [yajurveda/33/96](https://www.xn--j2b3a4c.com/yajurveda/33/96/) |
+| 8.90.1 | [atharvaveda/shaunaka/20/104/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/104/3/) |
+| 8.92.20 | [atharvaveda/shaunaka/20/110/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/110/2/) |
+| 8.92.21 | [atharvaveda/shaunaka/20/110/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/110/3/) |
+| 8.92.28 | [atharvaveda/shaunaka/20/60/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/60/1/) |
+| 8.92.30 | [atharvaveda/shaunaka/20/60/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/60/3/) |
+| 8.93.1 | [atharvaveda/shaunaka/20/7/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/7/1/) |
+| 8.93.2 | [atharvaveda/shaunaka/20/7/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/7/2/) |
+| 8.93.3 | [atharvaveda/shaunaka/20/7/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/7/3/) |
+| 8.93.4 | [atharvaveda/shaunaka/20/112/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/112/1/) |
+| 8.93.5 | [atharvaveda/shaunaka/20/112/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/112/2/) |
+| 8.93.7 | [atharvaveda/shaunaka/20/47/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/47/1/) |
+| 8.93.8 | [atharvaveda/shaunaka/20/47/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/47/2/) |
+| 8.93.19 | [yajurveda/36/7](https://www.xn--j2b3a4c.com/yajurveda/36/7/) |
+| 8.96.13 | [atharvaveda/shaunaka/20/137/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/7/) |
+| 8.96.14 | [atharvaveda/shaunaka/20/137/8](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/8/) |
+| 8.96.15 | [atharvaveda/shaunaka/20/137/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/9/) |
+| 8.96.17 | [atharvaveda/shaunaka/20/137/11](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/11/) |
+| 8.97.1 | [atharvaveda/shaunaka/20/55/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/55/2/) |
+| 8.97.2 | [atharvaveda/shaunaka/20/55/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/55/3/) |
+| 8.97.10 | [atharvaveda/shaunaka/20/54/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/54/1/) |
+| 8.97.11 | [atharvaveda/shaunaka/20/54/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/54/2/) |
+| 8.97.12 | [atharvaveda/shaunaka/20/54/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/54/3/) |
+| 8.97.13 | [atharvaveda/shaunaka/20/55/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/55/1/) |
+| 8.98.1 | [atharvaveda/shaunaka/20/62/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/62/5/) |
+| 8.98.2 | [atharvaveda/shaunaka/20/62/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/62/6/) |
+| 8.98.4 | [atharvaveda/shaunaka/20/64/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/64/1/) |
+| 8.98.5 | [atharvaveda/shaunaka/20/64/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/64/2/) |
+| 8.98.6 | [atharvaveda/shaunaka/20/64/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/64/3/) |
+| 8.98.7 | [atharvaveda/shaunaka/20/100/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/100/1/) |
+| 8.98.8 | [atharvaveda/shaunaka/20/100/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/100/2/) |
+| 8.98.9 | [atharvaveda/shaunaka/20/100/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/100/3/) |
+| 8.98.10 | [atharvaveda/shaunaka/20/108/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/108/1/) |
+| 8.98.11 | [atharvaveda/shaunaka/20/108/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/108/2/) |
+| 8.98.12 | [atharvaveda/shaunaka/20/108/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/108/3/) |
+| 8.99.3 | [atharvaveda/shaunaka/20/58/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/58/1/) |
+| 8.99.4 | [atharvaveda/shaunaka/20/58/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/58/2/) |
+| 8.99.5 | [atharvaveda/shaunaka/20/105/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/105/1/) |
+| 8.99.6 | [atharvaveda/shaunaka/20/105/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/105/2/) |
+| 8.99.7 | [atharvaveda/shaunaka/20/105/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/105/3/) |
+| 8.101.9 | [yajurveda/33/85](https://www.xn--j2b3a4c.com/yajurveda/33/85/) |
+| 8.101.12 | [atharvaveda/shaunaka/20/58/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/58/4/) |
+| 10.9.1 | [atharvaveda/shaunaka/1/5/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/5/1/) |
+| 10.9.2 | [atharvaveda/shaunaka/1/5/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/5/2/) |
+| 10.9.3 | [atharvaveda/shaunaka/1/5/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/5/3/) |
+| 10.9.4 | [atharvaveda/shaunaka/1/6/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/6/1/) |
+| 10.9.5 | [atharvaveda/shaunaka/1/5/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/5/4/) |
+| 10.9.7 | [rigveda/1/23/21](https://vedicscriptures.github.io/rigveda/1/23/21/) |
+| 10.9.8 | [rigveda/1/23/22](https://vedicscriptures.github.io/rigveda/1/23/22/) |
+| 10.9.9 | [rigveda/1/23/23](https://vedicscriptures.github.io/rigveda/1/23/23/) |
+| 10.10.5 | [atharvaveda/shaunaka/18/1/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/5/) |
+| 10.10.6 | [atharvaveda/shaunaka/18/1/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/7/) |
+| 10.10.8 | [atharvaveda/shaunaka/18/1/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/9/) |
+| 10.11.6 | [atharvaveda/shaunaka/18/1/23](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/23/) |
+| 10.11.8 | [atharvaveda/shaunaka/18/1/26](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/26/) |
+| 10.11.9 | [atharvaveda/shaunaka/18/1/25](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/25/) |
+| 10.12.2 | [atharvaveda/shaunaka/18/1/30](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/30/) |
+| 10.12.7 | [atharvaveda/shaunaka/18/1/35](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/35/) |
+| 10.12.9 | [atharvaveda/shaunaka/18/1/25](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/25/) |
+| 10.13.1 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313798) |
+| 10.14.6 | [atharvaveda/shaunaka/18/1/58](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/58/) |
+| 10.14.9 | [atharvaveda/shaunaka/18/1/55](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/1/55/) |
+| 10.15.2 | [yajurveda/19/68](https://www.xn--j2b3a4c.com/yajurveda/19/68/) |
+| 10.16.6 | [atharvaveda/shaunaka/18/3/55](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/3/55/) |
+| 10.17.3 | [atharvaveda/shaunaka/18/2/54](https://vedicscriptures.github.io/atharvaveda/shaunaka/18/2/54/) |
+| 10.17.6 | [atharvaveda/shaunaka/7/9/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/9/1/) |
+| 10.18.8 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) |
+| 10.23.3 | [atharvaveda/shaunaka/20/73/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/73/4/) |
+| 10.23.5 | [atharvaveda/shaunaka/20/73/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/73/6/) |
+| 10.29.2 | [atharvaveda/shaunaka/20/76/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/76/2/) |
+| 10.29.4 | [atharvaveda/shaunaka/20/76/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/76/4/) |
+| 10.29.5 | [atharvaveda/shaunaka/20/76/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/76/5/) |
+| 10.29.7 | [atharvaveda/shaunaka/20/76/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/76/7/) |
+| 10.36.12 | [yajurveda/33/17](https://www.xn--j2b3a4c.com/yajurveda/33/17/) |
+| 10.37.1 | [yajurveda/4/35](https://www.xn--j2b3a4c.com/yajurveda/4/35/) |
+| 10.40.2 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) |
+| 10.42.1 | [atharvaveda/shaunaka/20/89/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/1/) |
+| 10.42.2 | [atharvaveda/shaunaka/20/89/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/2/) |
+| 10.42.3 | [atharvaveda/shaunaka/20/89/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/3/) |
+| 10.42.4 | [atharvaveda/shaunaka/20/89/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/4/) |
+| 10.42.6 | [atharvaveda/shaunaka/20/89/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/6/) |
+| 10.42.7 | [atharvaveda/shaunaka/20/89/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/89/7/) |
+| 10.42.10 | [atharvaveda/shaunaka/20/17/10](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/17/10/) |
+| 10.43.5 | [atharvaveda/shaunaka/20/17/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/17/5/) |
+| 10.43.6 | [atharvaveda/shaunaka/20/17/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/17/6/) |
+| 10.43.10 | [atharvaveda/shaunaka/20/17/10](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/17/10/) |
+| 10.44.1 | [atharvaveda/shaunaka/20/94/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/94/1/) |
+| 10.44.3 | [atharvaveda/shaunaka/20/94/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/94/3/) |
+| 10.44.5 | [atharvaveda/shaunaka/20/94/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/94/5/) |
+| 10.44.8 | [atharvaveda/shaunaka/20/94/8](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/94/8/) |
+| 10.44.10 | [atharvaveda/shaunaka/20/17/10](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/17/10/) |
+| 10.45.1 | [yajurveda/12/18](https://www.xn--j2b3a4c.com/yajurveda/12/18/) |
+| 10.45.2 | [yajurveda/12/19](https://www.xn--j2b3a4c.com/yajurveda/12/19/) |
+| 10.45.3 | [yajurveda/12/20](https://www.xn--j2b3a4c.com/yajurveda/12/20/) |
+| 10.45.9 | [yajurveda/12/26](https://www.xn--j2b3a4c.com/yajurveda/12/26/) |
+| 10.45.11 | [yajurveda/12/28](https://www.xn--j2b3a4c.com/yajurveda/12/28/) |
+| 10.52.6 | [rigveda/3/9/9](https://vedicscriptures.github.io/rigveda/3/9/9/) |
+| 10.57.6 | [yajurveda/3/56](https://www.xn--j2b3a4c.com/yajurveda/3/56/) |
+| 10.59.6 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313803) |
+| 10.59.7 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313803) |
+| 10.60.12 | [atharvaveda/shaunaka/4/13/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/13/6/) |
+| 10.62.1 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313799) |
+| 10.63.10 | [yajurveda/21/6](https://www.xn--j2b3a4c.com/yajurveda/21/6/) |
+| 10.65.6 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313821) |
+| 10.67.1 | [atharvaveda/shaunaka/20/91/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/1/) |
+| 10.67.2 | [atharvaveda/shaunaka/20/91/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/2/) |
+| 10.67.3 | [atharvaveda/shaunaka/20/91/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/3/) |
+| 10.67.5 | [atharvaveda/shaunaka/20/91/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/5/) |
+| 10.67.7 | [atharvaveda/shaunaka/20/91/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/7/) |
+| 10.67.8 | [atharvaveda/shaunaka/20/91/8](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/8/) |
+| 10.67.9 | [atharvaveda/shaunaka/20/91/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/9/) |
+| 10.67.10 | [atharvaveda/shaunaka/20/91/10](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/10/) |
+| 10.67.12 | [atharvaveda/shaunaka/20/91/12](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/91/12/) |
+| 10.68.1 | [atharvaveda/shaunaka/20/16/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/1/) |
+| 10.68.6 | [atharvaveda/shaunaka/20/16/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/6/) |
+| 10.68.8 | [atharvaveda/shaunaka/20/16/8](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/8/) |
+| 10.68.9 | [atharvaveda/shaunaka/20/16/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/9/) |
+| 10.68.10 | [atharvaveda/shaunaka/20/16/10](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/10/) |
+| 10.68.11 | [atharvaveda/shaunaka/20/16/11](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/11/) |
+| 10.68.12 | [atharvaveda/shaunaka/20/16/12](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/16/12/) |
+| 10.71.4 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313810) |
+| 10.71.5 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313810) |
+| 10.73.1 | [yajurveda/33/64](https://www.xn--j2b3a4c.com/yajurveda/33/64/) |
+| 10.81.1 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=201524) |
+| 10.81.2 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=201524) |
+| 10.81.3 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=201524) |
+| 10.81.4 | [yajurveda/17/20](https://www.xn--j2b3a4c.com/yajurveda/17/20/) |
+| 10.81.7 | [yajurveda/17/23](https://www.xn--j2b3a4c.com/yajurveda/17/23/) |
+| 10.82.6 | [yajurveda/17/30](https://www.xn--j2b3a4c.com/yajurveda/17/30/) |
+| 10.82.7 | [yajurveda/17/31](https://www.xn--j2b3a4c.com/yajurveda/17/31/) |
+| 10.83.3 | [atharvaveda/shaunaka/4/32/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/32/3/) |
+| 10.84.2 | [atharvaveda/shaunaka/4/31/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/31/2/) |
+| 10.84.5 | [atharvaveda/shaunaka/4/31/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/31/5/) |
+| 10.85.1 | [atharvaveda/shaunaka/14/1/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/1/) |
+| 10.85.2 | [atharvaveda/shaunaka/14/1/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/2/) |
+| 10.85.7 | [atharvaveda/shaunaka/14/1/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/6/) |
+| 10.85.8 | [atharvaveda/shaunaka/14/1/8](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/8/) |
+| 10.85.9 | [atharvaveda/shaunaka/14/1/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/9/) |
+| 10.85.12 | [atharvaveda/shaunaka/14/1/12](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/12/) |
+| 10.85.16 | [atharvaveda/shaunaka/14/1/16](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/16/) |
+| 10.85.25 | [atharvaveda/shaunaka/14/1/18](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/18/) |
+| 10.85.28 | [atharvaveda/shaunaka/14/1/26](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/26/) |
+| 10.85.36 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313804) |
+| 10.85.39 | [atharvaveda/shaunaka/14/2/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/2/2/) |
+| 10.85.40 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) |
+| 10.85.42 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313804) |
+| 10.85.45 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313805) |
+| 10.86.1 | [atharvaveda/shaunaka/20/126/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/1/) |
+| 10.86.2 | [atharvaveda/shaunaka/20/126/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/2/) |
+| 10.86.3 | [atharvaveda/shaunaka/20/126/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/3/) |
+| 10.86.5 | [atharvaveda/shaunaka/20/126/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/5/) |
+| 10.86.6 | [atharvaveda/shaunaka/20/126/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/6/) |
+| 10.86.8 | [atharvaveda/shaunaka/20/126/8](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/8/) |
+| 10.86.9 | [atharvaveda/shaunaka/20/126/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/9/) |
+| 10.86.11 | [atharvaveda/shaunaka/20/126/11](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/11/) |
+| 10.86.15 | [atharvaveda/shaunaka/20/126/15](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/15/) |
+| 10.86.16 | [atharvaveda/shaunaka/20/126/16](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/16/) |
+| 10.86.18 | [atharvaveda/shaunaka/20/126/18](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/18/) |
+| 10.86.19 | [atharvaveda/shaunaka/20/126/19](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/19/) |
+| 10.86.20 | [atharvaveda/shaunaka/20/126/20](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/20/) |
+| 10.86.21 | [atharvaveda/shaunaka/20/126/21](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/21/) |
+| 10.86.23 | [atharvaveda/shaunaka/20/126/23](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/126/23/) |
+| 10.87.1 | [atharvaveda/shaunaka/8/3/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/1/) |
+| 10.87.9 | [atharvaveda/shaunaka/8/3/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/9/) |
+| 10.87.10 | [atharvaveda/shaunaka/8/3/10](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/10/) |
+| 10.87.13 | [atharvaveda/shaunaka/8/3/12](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/12/) |
+| 10.87.16 | [atharvaveda/shaunaka/8/3/15](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/15/) |
+| 10.88.15 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313803) |
+| 10.89.18 | [rigveda/3/30/22](https://vedicscriptures.github.io/rigveda/3/30/22/) |
+| 10.90.1 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.2 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.3 | [yajurveda/31/3](https://www.xn--j2b3a4c.com/yajurveda/31/3/) |
+| 10.90.4 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.5 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.6 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.7 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.8 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.9 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=201522) |
+| 10.90.10 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.11 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.12 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.13 | [atharvaveda/shaunaka/19/6/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/19/6/7/) |
+| 10.90.14 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.15 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.90.16 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.91.10 | [rigveda/2/1/2](https://vedicscriptures.github.io/rigveda/2/1/2/) |
+| 10.91.14 | [yajurveda/20/78](https://www.xn--j2b3a4c.com/yajurveda/20/78/) |
+| 10.96.1 | [atharvaveda/shaunaka/20/30/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/30/1/) |
+| 10.96.3 | [atharvaveda/shaunaka/20/30/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/30/3/) |
+| 10.96.4 | [atharvaveda/shaunaka/20/30/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/30/4/) |
+| 10.96.5 | [atharvaveda/shaunaka/20/30/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/30/5/) |
+| 10.96.6 | [atharvaveda/shaunaka/20/31/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/31/1/) |
+| 10.96.8 | [atharvaveda/shaunaka/20/31/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/31/3/) |
+| 10.96.11 | [atharvaveda/shaunaka/20/32/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/32/1/) |
+| 10.96.12 | [atharvaveda/shaunaka/20/32/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/32/2/) |
+| 10.97.4 | [yajurveda/12/78](https://www.xn--j2b3a4c.com/yajurveda/12/78/) |
+| 10.97.5 | [yajurveda/12/79](https://www.xn--j2b3a4c.com/yajurveda/12/79/) |
+| 10.97.8 | [yajurveda/12/82](https://www.xn--j2b3a4c.com/yajurveda/12/82/) |
+| 10.97.11 | [yajurveda/12/85](https://www.xn--j2b3a4c.com/yajurveda/12/85/) |
+| 10.97.12 | [yajurveda/12/86](https://www.xn--j2b3a4c.com/yajurveda/12/86/) |
+| 10.97.13 | [yajurveda/12/87](https://www.xn--j2b3a4c.com/yajurveda/12/87/) |
+| 10.97.17 | [yajurveda/12/91](https://www.xn--j2b3a4c.com/yajurveda/12/91/) |
+| 10.101.3 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313798) |
+| 10.101.4 | [yajurveda/12/67](https://www.xn--j2b3a4c.com/yajurveda/12/67/) |
+| 10.101.12 | [atharvaveda/shaunaka/20/137/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/2/) |
+| 10.103.2 | [yajurveda/17/34](https://www.xn--j2b3a4c.com/yajurveda/17/34/) |
+| 10.103.3 | [atharvaveda/shaunaka/19/13/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/19/13/4/) |
+| 10.103.6 | [yajurveda/17/38](https://www.xn--j2b3a4c.com/yajurveda/17/38/) |
+| 10.103.9 | [yajurveda/17/41](https://www.xn--j2b3a4c.com/yajurveda/17/41/) |
+| 10.103.12 | [yajurveda/17/44](https://www.xn--j2b3a4c.com/yajurveda/17/44/) |
+| 10.104.2 | [atharvaveda/shaunaka/20/33/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/33/1/) |
+| 10.104.3 | [atharvaveda/shaunaka/20/25/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/25/7/) |
+| 10.104.11 | [rigveda/3/30/22](https://vedicscriptures.github.io/rigveda/3/30/22/) |
+| 10.109.5 | [atharvaveda/shaunaka/5/17/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/17/5/) |
+| 10.110.1 | [atharvaveda/shaunaka/5/12/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/1/) |
+| 10.110.4 | [atharvaveda/shaunaka/5/12/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/4/) |
+| 10.110.5 | [atharvaveda/shaunaka/5/12/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/5/) |
+| 10.110.6 | [atharvaveda/shaunaka/5/12/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/6/) |
+| 10.110.7 | [atharvaveda/shaunaka/5/12/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/7/) |
+| 10.110.9 | [atharvaveda/shaunaka/5/12/9](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/9/) |
+| 10.110.10 | [atharvaveda/shaunaka/5/12/10](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/12/10/) |
+| 10.120.2 | [atharvaveda/shaunaka/20/107/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/107/5/) |
+| 10.120.5 | [atharvaveda/shaunaka/5/2/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/2/5/) |
+| 10.121.1 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.121.2 | [yajurveda/25/13](https://www.xn--j2b3a4c.com/yajurveda/25/13/) |
+| 10.121.3 | [yajurveda/23/3](https://www.xn--j2b3a4c.com/yajurveda/23/3/) |
+| 10.121.4 | [yajurveda/25/12](https://www.xn--j2b3a4c.com/yajurveda/25/12/) |
+| 10.121.8 | [yajurveda/27/26](https://www.xn--j2b3a4c.com/yajurveda/27/26/) |
+| 10.126.8 | [rigveda/4/12/6](https://vedicscriptures.github.io/rigveda/4/12/6/) |
+| 10.129.1 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.129.7 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313822) |
+| 10.130.3 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313797) |
+| 10.131.2 | [atharvaveda/shaunaka/20/125/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/125/2/) |
+| 10.131.3 | [atharvaveda/shaunaka/20/125/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/125/3/) |
+| 10.131.4 | [atharvaveda/shaunaka/20/125/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/125/4/) |
+| 10.131.5 | [atharvaveda/shaunaka/20/125/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/125/5/) |
+| 10.133.1 | [atharvaveda/shaunaka/20/95/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/95/2/) |
+| 10.133.2 | [atharvaveda/shaunaka/20/95/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/95/3/) |
+| 10.137.1 | [atharvaveda/shaunaka/4/13/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/4/13/1/) |
+| 10.140.1 | [yajurveda/12/106](https://www.xn--j2b3a4c.com/yajurveda/12/106/) |
+| 10.140.2 | [yajurveda/12/107](https://www.xn--j2b3a4c.com/yajurveda/12/107/) |
+| 10.140.4 | [yajurveda/12/109](https://www.xn--j2b3a4c.com/yajurveda/12/109/) |
+| 10.140.5 | [yajurveda/12/110](https://www.xn--j2b3a4c.com/yajurveda/12/110/) |
+| 10.141.5 | [atharvaveda/shaunaka/3/20/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/3/20/7/) |
+| 10.152.3 | [atharvaveda/shaunaka/1/21/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/1/21/3/) |
+| 10.153.1 | [atharvaveda/shaunaka/20/93/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/93/4/) |
+| 10.153.2 | [atharvaveda/shaunaka/20/93/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/93/5/) |
+| 10.153.3 | [atharvaveda/shaunaka/20/93/6](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/93/6/) |
+| 10.153.4 | [atharvaveda/shaunaka/20/93/7](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/93/7/) |
+| 10.155.4 | [atharvaveda/shaunaka/20/137/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/137/1/) |
+| 10.160.1 | [atharvaveda/shaunaka/20/96/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/1/) |
+| 10.160.2 | [atharvaveda/shaunaka/20/96/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/2/) |
+| 10.160.3 | [atharvaveda/shaunaka/20/96/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/3/) |
+| 10.160.4 | [atharvaveda/shaunaka/20/96/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/4/) |
+| 10.160.5 | [atharvaveda/shaunaka/20/96/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/5/) |
+| 10.162.2 | [atharvaveda/shaunaka/20/96/12](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/12/) |
+| 10.162.3 | [atharvaveda/shaunaka/20/96/13](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/13/) |
+| 10.162.5 | [atharvaveda/shaunaka/20/96/15](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/15/) |
+| 10.162.6 | [atharvaveda/shaunaka/20/96/16](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/16/) |
+| 10.163.1 | [atharvaveda/shaunaka/2/33/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/2/33/1/) |
+| 10.163.2 | [atharvaveda/shaunaka/20/96/18](https://vedicscriptures.github.io/atharvaveda/shaunaka/20/96/18/) |
+| 10.170.1 | [yajurveda/33/30](https://www.xn--j2b3a4c.com/yajurveda/33/30/) |
+| 10.177.3 | [rigveda/1/164/31](https://vedicscriptures.github.io/rigveda/1/164/31/) |
+| 10.180.3 | [atharvaveda/shaunaka/7/84/2](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/84/2/) |
+| 10.184.1 | [atharvaveda/shaunaka/5/25/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/5/25/5/) |
+| 10.185.1 | [yajurveda/3/31](https://www.xn--j2b3a4c.com/yajurveda/3/31/) |
+| 10.185.2 | [yajurveda/3/32](https://www.xn--j2b3a4c.com/yajurveda/3/32/) |
+| 10.187.1 | [atharvaveda/shaunaka/6/34/1](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/34/1/) |
+| 10.187.2 | [atharvaveda/shaunaka/6/34/3](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/34/3/) |
+| 10.187.4 | [atharvaveda/shaunaka/6/34/4](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/34/4/) |
+| 10.187.5 | [atharvaveda/shaunaka/6/34/5](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/34/5/) |
+| 10.189.1 | [Bhūmikā](https://sa.wikisource.org/w/index.php?oldid=313821) |
+| 10.189.2 | [yajurveda/3/7](https://www.xn--j2b3a4c.com/yajurveda/3/7/) |
+
+</details>
 
 ## Regenerating IAST
 
