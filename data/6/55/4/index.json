@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 55,
+        "mantra": 4
+    },
     "number": 4,
     "text": "पू॒षणं॒ न्व१॒॑जाश्व॒मुप॑ स्तोषाम वा॒जिन॑म् ।\nस्वसु॒र्यो जा॒र उ॒च्यते॑ ॥",
     "iast": "pū̱ṣaṇa̱ṃ nva1̱̭jāśva̱mupa̭ stoṣāma vā̱jina̭m |\nsvasu̱ryo jā̱ra u̱cyatḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 187,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स्वादो॑ पितो॒ मधो॑ पितो व॒यं त्वा॑ ववृमहे ।\nअ॒स्माक॑मवि॒ता भ॑व ॥",
     "iast": "svādo̭ pito̱ madho̭ pito va̱yaṃ tvā̭ vavṛmahe |\na̱smāka̭mavi̱tā bha̭va ||",

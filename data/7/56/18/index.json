@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 56,
+        "mantra": 18
+    },
     "number": 18,
     "text": "आ वो॒ होता॑ जोहवीति स॒त्तः स॒त्राचीं॑ रा॒तिं म॑रुतो गृणा॒नः ।\nय ईव॑तो वृषणो॒ अस्ति॑ गो॒पाः सो अद्व॑यावी हवते व उ॒क्थैः ॥",
     "iast": "ā vo̱ hotā̭ johavīti sa̱ttaḥ sa̱trācī̭ṃ rā̱tiṃ ma̭ruto gṛṇā̱naḥ |\nya īva̭to vṛṣaṇo̱ asti̭ go̱pāḥ so adva̭yāvī havate va u̱kthaiḥ ||",

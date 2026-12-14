@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 34,
+        "mantra": 12
+    },
     "number": 12,
     "text": "आ नो॑ अश्विना त्रि॒वृता॒ रथे॑ना॒र्वाञ्चं॑ र॒यिं व॑हतं सु॒वीर॑म् ।\nशृ॒ण्वन्ता॑ वा॒मव॑से जोहवीमि वृ॒धे च॑ नो भवतं॒ वाज॑सातौ ॥",
     "iast": "ā no̭ aśvinā tri̱vṛtā̱ rathḙnā̱rvāñca̭ṃ ra̱yiṃ va̭hataṃ su̱vīra̭m |\nśṛ̱ṇvantā̭ vā̱mava̭se johavīmi vṛ̱dhe ca̭ no bhavata̱ṃ vāja̭sātau ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यद॒द्य कच्च॑ वृत्रहन्नु॒दगा॑ अ॒भि सू॑र्य ।\nसर्वं॒ तदि॑न्द्र ते॒ वशे॑ ॥",
     "iast": "yada̱dya kacca̭ vṛtrahannu̱dagā̭ a̱bhi sṷ̄rya |\nsarva̱ṃ tadi̭ndra te̱ vaśḙ ||",

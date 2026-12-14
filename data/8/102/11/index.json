@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 11
+    },
     "number": 11,
     "text": "शी॒रं पा॑व॒कशो॑चिषं॒ ज्येष्ठो॒ यो दमे॒ष्वा ।\nदी॒दाय॑ दीर्घ॒श्रुत्त॑मः ॥",
     "iast": "śī̱raṃ pā̭va̱kaśo̭ciṣa̱ṃ jyeṣṭho̱ yo dame̱ṣvā |\ndī̱dāya̭ dīrgha̱śrutta̭maḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 75,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अथा॑ ते अङ्गिरस्त॒माग्ने॑ वेधस्तम प्रि॒यम् ।\nवो॒चेम॒ ब्रह्म॑ सान॒सि ॥",
     "iast": "athā̭ te aṅgirasta̱māgnḙ vedhastama pri̱yam |\nvo̱cema̱ brahma̭ sāna̱si ||",

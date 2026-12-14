@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 19
+    },
     "number": 19,
     "text": "दश॑ ते क॒लशा॑नां॒ हिर॑ण्यानामधीमहि ।\nभू॒रि॒दा अ॑सि वृत्रहन् ॥",
     "iast": "daśa̭ te ka̱laśā̭nā̱ṃ hira̭ṇyānāmadhīmahi |\nbhū̱ri̱dā a̭si vṛtrahan ||",

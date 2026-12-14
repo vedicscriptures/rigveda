@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 23
+    },
     "number": 23,
     "text": "तं त्वा॑ व॒यं ह॑वामहे शृ॒ण्वन्तं॑ जा॒तवे॑दसम् ।\nअग्ने॒ घ्नन्त॒मप॒ द्विष॑ः ॥",
     "iast": "taṃ tvā̭ va̱yaṃ ha̭vāmahe śṛ̱ṇvanta̭ṃ jā̱tavḙdasam |\nagne̱ ghnanta̱mapa̱ dviṣa̭ḥ ||",

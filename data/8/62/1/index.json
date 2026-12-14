@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 62,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्रो अ॑स्मा॒ उप॑स्तुतिं॒ भर॑ता॒ यज्जुजो॑षति ।\nउ॒क्थैरिन्द्र॑स्य॒ माहि॑नं॒ वयो॑ वर्धन्ति सो॒मिनो॑ भ॒द्रा इन्द्र॑स्य रा॒तय॑ः ॥",
     "iast": "pro a̭smā̱ upa̭stuti̱ṃ bhara̭tā̱ yajjujo̭ṣati |\nu̱kthairindra̭sya̱ māhi̭na̱ṃ vayo̭ vardhanti so̱mino̭ bha̱drā indra̭sya rā̱taya̭ḥ ||",

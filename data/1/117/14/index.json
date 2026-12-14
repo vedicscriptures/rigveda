@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 117,
+        "mantra": 14
+    },
     "number": 14,
     "text": "यु॒वं तुग्रा॑य पू॒र्व्येभि॒रेवै॑ः पुनर्म॒न्याव॑भवतं युवाना ।\nयु॒वं भु॒ज्युमर्ण॑सो॒ निः स॑मु॒द्राद्विभि॑रूहथुरृ॒ज्रेभि॒रश्वै॑ः ॥",
     "iast": "yu̱vaṃ tugrā̭ya pū̱rvyebhi̱revai̭ḥ punarma̱nyāva̭bhavataṃ yuvānā |\nyu̱vaṃ bhu̱jyumarṇa̭so̱ niḥ sa̭mu̱drādvibhi̭rūhathurṛ̱jrebhi̱raśvai̭ḥ ||",

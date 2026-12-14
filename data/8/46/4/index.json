@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 4
+    },
     "number": 4,
     "text": "सु॒नी॒थो घा॒ स मर्त्यो॒ यं म॒रुतो॒ यम॑र्य॒मा ।\nमि॒त्रः पान्त्य॒द्रुह॑ः ॥",
     "iast": "su̱nī̱tho ghā̱ sa martyo̱ yaṃ ma̱ruto̱ yama̭rya̱mā |\nmi̱traḥ pāntya̱druha̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 129,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒स्माकं॑ व॒ इन्द्र॑मुश्मसी॒ष्टये॒ सखा॑यं वि॒श्वायुं॑ प्रा॒सहं॒ युजं॒ वाजे॑षु प्रा॒सहं॒ युज॑म् ।\nअ॒स्माकं॒ ब्रह्मो॒तयेऽवा॑ पृ॒त्सुषु॒ कासु॑ चित् ।\nन॒हि त्वा॒ शत्रु॒ः स्तर॑ते स्तृ॒णोषि॒ यं विश्वं॒ शत्रुं॑ स्तृ॒णोषि॒ यम् ॥",
     "iast": "a̱smāka̭ṃ va̱ indra̭muśmasī̱ṣṭaye̱ sakhā̭yaṃ vi̱śvāyṷṃ prā̱saha̱ṃ yuja̱ṃ vājḙṣu prā̱saha̱ṃ yuja̭m |\na̱smāka̱ṃ brahmo̱taye'vā̭ pṛ̱tsuṣu̱ kāsṷ cit |\nna̱hi tvā̱ śatru̱ḥ stara̭te stṛ̱ṇoṣi̱ yaṃ viśva̱ṃ śatrṷṃ stṛ̱ṇoṣi̱ yam ||",

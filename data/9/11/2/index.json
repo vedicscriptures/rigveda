@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 11,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒भि ते॒ मधु॑ना॒ पयोऽथ॑र्वाणो अशिश्रयुः ।\nदे॒वं दे॒वाय॑ देव॒यु ॥",
     "iast": "a̱bhi te̱ madhṷnā̱ payo'tha̭rvāṇo aśiśrayuḥ |\nde̱vaṃ de̱vāya̭ deva̱yu ||",

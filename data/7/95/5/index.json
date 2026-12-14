@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 95,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इ॒मा जुह्वा॑ना यु॒ष्मदा नमो॑भि॒ः प्रति॒ स्तोमं॑ सरस्वति जुषस्व ।\nतव॒ शर्म॑न्प्रि॒यत॑मे॒ दधा॑ना॒ उप॑ स्थेयाम शर॒णं न वृ॒क्षम् ॥",
     "iast": "i̱mā juhvā̭nā yu̱ṣmadā namo̭bhi̱ḥ prati̱ stoma̭ṃ sarasvati juṣasva |\ntava̱ śarma̭npri̱yata̭me̱ dadhā̭nā̱ upa̭ stheyāma śara̱ṇaṃ na vṛ̱kṣam ||",

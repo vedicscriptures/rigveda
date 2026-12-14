@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 52,
+        "mantra": 14
+    },
     "number": 14,
     "text": "विश्वे॑ दे॒वा मम॑ शृण्वन्तु य॒ज्ञिया॑ उ॒भे रोद॑सी अ॒पां नपा॑च्च॒ मन्म॑ ।\nमा वो॒ वचां॑सि परि॒चक्ष्या॑णि वोचं सु॒म्नेष्विद्वो॒ अन्त॑मा मदेम ॥",
     "iast": "viśvḙ de̱vā mama̭ śṛṇvantu ya̱jñiyā̭ u̱bhe roda̭sī a̱pāṃ napā̭cca̱ manma̭ |\nmā vo̱ vacā̭ṃsi pari̱cakṣyā̭ṇi vocaṃ su̱mneṣvidvo̱ anta̭mā madema ||",

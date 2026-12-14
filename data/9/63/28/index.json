@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 28
+    },
     "number": 28,
     "text": "पु॒ना॒नः सो॑म॒ धार॒येन्दो॒ विश्वा॒ अप॒ स्रिध॑ः ।\nज॒हि रक्षां॑सि सुक्रतो ॥",
     "iast": "pu̱nā̱naḥ so̭ma̱ dhāra̱yendo̱ viśvā̱ apa̱ sridha̭ḥ |\nja̱hi rakṣā̭ṃsi sukrato ||",

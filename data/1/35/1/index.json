@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 35,
+        "mantra": 1
+    },
     "number": 1,
     "text": "ह्वया॑म्य॒ग्निं प्र॑थ॒मं स्व॒स्तये॒ ह्वया॑मि मि॒त्रावरु॑णावि॒हाव॑से ।\nह्वया॑मि॒ रात्रीं॒ जग॑तो नि॒वेश॑नीं॒ ह्वया॑मि दे॒वं स॑वि॒तार॑मू॒तये॑ ॥",
     "iast": "hvayā̭mya̱gniṃ pra̭tha̱maṃ sva̱staye̱ hvayā̭mi mi̱trāvarṷṇāvi̱hāva̭se |\nhvayā̭mi̱ rātrī̱ṃ jaga̭to ni̱veśa̭nī̱ṃ hvayā̭mi de̱vaṃ sa̭vi̱tāra̭mū̱tayḙ ||",

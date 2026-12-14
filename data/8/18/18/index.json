@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 18,
+        "mantra": 18
+    },
     "number": 18,
     "text": "तु॒चे तना॑य॒ तत्सु नो॒ द्राघी॑य॒ आयु॑र्जी॒वसे॑ ।\nआदि॑त्यासः सुमहसः कृ॒णोत॑न ॥",
     "iast": "tu̱ce tanā̭ya̱ tatsu no̱ drāghī̭ya̱ āyṷrjī̱vasḙ |\nādi̭tyāsaḥ sumahasaḥ kṛ̱ṇota̭na ||",

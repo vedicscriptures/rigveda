@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 27,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पृ॒थु॒पाजा॒ अम॑र्त्यो घृ॒तनि॑र्णि॒क्स्वा॑हुतः ।\nअ॒ग्निर्य॒ज्ञस्य॑ हव्य॒वाट् ॥",
     "iast": "pṛ̱thu̱pājā̱ ama̭rtyo ghṛ̱tani̭rṇi̱ksvā̭hutaḥ |\na̱gnirya̱jñasya̭ havya̱vāṭ ||",

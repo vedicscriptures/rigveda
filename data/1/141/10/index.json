@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 141,
+        "mantra": 10
+    },
     "number": 10,
     "text": "त्वम॑ग्ने शशमा॒नाय॑ सुन्व॒ते रत्नं॑ यविष्ठ दे॒वता॑तिमिन्वसि ।\nतं त्वा॒ नु नव्यं॑ सहसो युवन्व॒यं भगं॒ न का॒रे म॑हिरत्न धीमहि ॥",
     "iast": "tvama̭gne śaśamā̱nāya̭ sunva̱te ratna̭ṃ yaviṣṭha de̱vatā̭timinvasi |\ntaṃ tvā̱ nu navya̭ṃ sahaso yuvanva̱yaṃ bhaga̱ṃ na kā̱re ma̭hiratna dhīmahi ||",

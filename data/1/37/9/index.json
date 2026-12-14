@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 37,
+        "mantra": 9
+    },
     "number": 9,
     "text": "स्थि॒रं हि जान॑मेषां॒ वयो॑ मा॒तुर्निरे॑तवे ।\nयत्सी॒मनु॑ द्वि॒ता शव॑ः ॥",
     "iast": "sthi̱raṃ hi jāna̭meṣā̱ṃ vayo̭ mā̱turnirḙtave |\nyatsī̱manṷ dvi̱tā śava̭ḥ ||",

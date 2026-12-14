@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 54,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒यं सूर्य॑ इवोप॒दृग॒यं सरां॑सि धावति ।\nस॒प्त प्र॒वत॒ आ दिव॑म् ॥",
     "iast": "a̱yaṃ sūrya̭ ivopa̱dṛga̱yaṃ sarā̭ṃsi dhāvati |\nsa̱pta pra̱vata̱ ā diva̭m ||",

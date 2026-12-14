@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 17
+    },
     "number": 17,
     "text": "ए॒तं मे॒ स्तोम॑मूर्म्ये दा॒र्भ्याय॒ परा॑ वह ।\nगिरो॑ देवि र॒थीरि॑व ॥",
     "iast": "e̱taṃ me̱ stoma̭mūrmye dā̱rbhyāya̱ parā̭ vaha |\ngiro̭ devi ra̱thīri̭va ||",

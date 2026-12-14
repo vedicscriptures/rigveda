@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 68,
+        "mantra": 5
+    },
     "number": 5,
     "text": "सं दक्षे॑ण॒ मन॑सा जायते क॒विरृ॒तस्य॒ गर्भो॒ निहि॑तो य॒मा प॒रः ।\nयूना॑ ह॒ सन्ता॑ प्रथ॒मं वि ज॑ज्ञतु॒र्गुहा॑ हि॒तं जनि॑म॒ नेम॒मुद्य॑तम् ॥",
     "iast": "saṃ dakṣḙṇa̱ mana̭sā jāyate ka̱virṛ̱tasya̱ garbho̱ nihi̭to ya̱mā pa̱raḥ |\nyūnā̭ ha̱ santā̭ pratha̱maṃ vi ja̭jñatu̱rguhā̭ hi̱taṃ jani̭ma̱ nema̱mudya̭tam ||",

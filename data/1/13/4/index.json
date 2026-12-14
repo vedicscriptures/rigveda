@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 13,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अग्ने॑ सु॒खत॑मे॒ रथे॑ दे॒वाँ ई॑ळि॒त आ व॑ह ।\nअसि॒ होता॒ मनु॑र्हितः ॥",
     "iast": "agnḙ su̱khata̭me̱ rathḙ de̱vām̐ ī̭ḻi̱ta ā va̭ha |\nasi̱ hotā̱ manṷrhitaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 153,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उ॒त वां॑ वि॒क्षु मद्या॒स्वन्धो॒ गाव॒ आप॑श्च पीपयन्त दे॒वीः ।\nउ॒तो नो॑ अ॒स्य पू॒र्व्यः पति॒र्दन्वी॒तं पा॒तं पय॑स उ॒स्रिया॑याः ॥",
     "iast": "u̱ta vā̭ṃ vi̱kṣu madyā̱svandho̱ gāva̱ āpa̭śca pīpayanta de̱vīḥ |\nu̱to no̭ a̱sya pū̱rvyaḥ pati̱rdanvī̱taṃ pā̱taṃ paya̭sa u̱sriyā̭yāḥ ||",

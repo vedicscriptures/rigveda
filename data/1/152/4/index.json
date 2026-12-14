@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 152,
+        "mantra": 4
+    },
     "number": 4,
     "text": "प्र॒यन्त॒मित्परि॑ जा॒रं क॒नीनां॒ पश्या॑मसि॒ नोप॑नि॒पद्य॑मानम् ।\nअन॑वपृग्णा॒ वित॑ता॒ वसा॑नं प्रि॒यं मि॒त्रस्य॒ वरु॑णस्य॒ धाम॑ ॥",
     "iast": "pra̱yanta̱mitpari̭ jā̱raṃ ka̱nīnā̱ṃ paśyā̭masi̱ nopa̭ni̱padya̭mānam |\nana̭vapṛgṇā̱ vita̭tā̱ vasā̭naṃ pri̱yaṃ mi̱trasya̱ varṷṇasya̱ dhāma̭ ||",

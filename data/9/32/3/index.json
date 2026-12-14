@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 32,
+        "mantra": 3
+    },
     "number": 3,
     "text": "आदीं॑ हं॒सो यथा॑ ग॒णं विश्व॑स्यावीवशन्म॒तिम् ।\nअत्यो॒ न गोभि॑रज्यते ॥",
     "iast": "ādī̭ṃ ha̱ṃso yathā̭ ga̱ṇaṃ viśva̭syāvīvaśanma̱tim |\natyo̱ na gobhi̭rajyate ||",

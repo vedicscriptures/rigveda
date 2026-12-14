@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 28,
+        "mantra": 8
+    },
     "number": 8,
     "text": "उपे॒दमु॑प॒पर्च॑नमा॒सु गोषूप॑ पृच्यताम् ।\nउप॑ ऋष॒भस्य॒ रेत॒स्युपे॑न्द्र॒ तव॑ वी॒र्ये॑ ॥",
     "iast": "upe̱damṷpa̱parca̭namā̱su goṣūpa̭ pṛcyatām |\nupa̭ ṛṣa̱bhasya̱ reta̱syupḙndra̱ tava̭ vī̱ryḙ ||",

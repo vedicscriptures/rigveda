@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 57,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आ रु॑द्रास॒ इन्द्र॑वन्तः स॒जोष॑सो॒ हिर॑ण्यरथाः सुवि॒ताय॑ गन्तन ।\nइ॒यं वो॑ अ॒स्मत्प्रति॑ हर्यते म॒तिस्तृ॒ष्णजे॒ न दि॒व उत्सा॑ उद॒न्यवे॑ ॥",
     "iast": "ā rṷdrāsa̱ indra̭vantaḥ sa̱joṣa̭so̱ hira̭ṇyarathāḥ suvi̱tāya̭ gantana |\ni̱yaṃ vo̭ a̱smatprati̭ haryate ma̱tistṛ̱ṣṇaje̱ na di̱va utsā̭ uda̱nyavḙ ||",

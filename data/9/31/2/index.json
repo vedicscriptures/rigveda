@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 31,
+        "mantra": 2
+    },
     "number": 2,
     "text": "दि॒वस्पृ॑थि॒व्या अधि॒ भवे॑न्दो द्युम्न॒वर्ध॑नः ।\nभवा॒ वाजा॑नां॒ पति॑ः ॥",
     "iast": "di̱vaspṛ̭thi̱vyā adhi̱ bhavḙndo dyumna̱vardha̭naḥ |\nbhavā̱ vājā̭nā̱ṃ pati̭ḥ ||",

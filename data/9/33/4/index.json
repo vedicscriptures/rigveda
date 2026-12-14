@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 33,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ति॒स्रो वाच॒ उदी॑रते॒ गावो॑ मिमन्ति धे॒नव॑ः ।\nहरि॑रेति॒ कनि॑क्रदत् ॥",
     "iast": "ti̱sro vāca̱ udī̭rate̱ gāvo̭ mimanti dhe̱nava̭ḥ |\nhari̭reti̱ kani̭kradat ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 53,
+        "mantra": 18
+    },
     "number": 18,
     "text": "बलं॑ धेहि त॒नूषु॑ नो॒ बल॑मिन्द्रान॒ळुत्सु॑ नः ।\nबलं॑ तो॒काय॒ तन॑याय जी॒वसे॒ त्वं हि ब॑ल॒दा असि॑ ॥",
     "iast": "bala̭ṃ dhehi ta̱nūṣṷ no̱ bala̭mindrāna̱ḻutsṷ naḥ |\nbala̭ṃ to̱kāya̱ tana̭yāya jī̱vase̱ tvaṃ hi ba̭la̱dā asi̭ ||",

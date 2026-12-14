@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 20
+    },
     "number": 20,
     "text": "अगो॑रुधाय ग॒विषे॑ द्यु॒क्षाय॒ दस्म्यं॒ वच॑ः ।\nघृ॒तात्स्वादी॑यो॒ मधु॑नश्च वोचत ॥",
     "iast": "ago̭rudhāya ga̱viṣḙ dyu̱kṣāya̱ dasmya̱ṃ vaca̭ḥ |\nghṛ̱tātsvādī̭yo̱ madhṷnaśca vocata ||",

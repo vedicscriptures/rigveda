@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 5,
+        "mantra": 10
+    },
     "number": 10,
     "text": "यत्र॒ वेत्थ॑ वनस्पते दे॒वानां॒ गुह्या॒ नामा॑नि ।\nतत्र॑ ह॒व्यानि॑ गामय ॥",
     "iast": "yatra̱ vettha̭ vanaspate de̱vānā̱ṃ guhyā̱ nāmā̭ni |\ntatra̭ ha̱vyāni̭ gāmaya ||",

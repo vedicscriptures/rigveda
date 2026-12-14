@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 57,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उत्पू॒षणं॑ युवामहे॒ऽभीशूँ॑रिव॒ सार॑थिः ।\nम॒ह्या इन्द्रं॑ स्व॒स्तये॑ ॥",
     "iast": "utpū̱ṣaṇa̭ṃ yuvāmahe̱'bhīśṷ̄m̐riva̱ sāra̭thiḥ |\nma̱hyā indra̭ṃ sva̱stayḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 45
+    },
     "number": 45,
     "text": "सोम॑ः सु॒तो धार॒यात्यो॒ न हित्वा॒ सिन्धु॒र्न नि॒म्नम॒भि वा॒ज्य॑क्षाः ।\nआ योनिं॒ वन्य॑मसदत्पुना॒नः समिन्दु॒र्गोभि॑रसर॒त्सम॒द्भिः ॥",
     "iast": "soma̭ḥ su̱to dhāra̱yātyo̱ na hitvā̱ sindhu̱rna ni̱mnama̱bhi vā̱jya̭kṣāḥ |\nā yoni̱ṃ vanya̭masadatpunā̱naḥ samindu̱rgobhi̭rasara̱tsama̱dbhiḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 13
+    },
     "number": 13,
     "text": "सोमो॑ जिगाति गातु॒विद्दे॒वाना॑मेति निष्कृ॒तम् ।\nऋ॒तस्य॒ योनि॑मा॒सद॑म् ॥",
     "iast": "somo̭ jigāti gātu̱vidde̱vānā̭meti niṣkṛ̱tam |\nṛ̱tasya̱ yoni̭mā̱sada̭m ||",

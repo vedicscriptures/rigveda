@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 70,
+        "mantra": 9
+    },
     "number": 9,
     "text": "गोषु॒ प्रश॑स्तिं॒ वने॑षु धिषे॒ भर॑न्त॒ विश्वे॑ ब॒लिं स्व॑र्णः ॥",
     "iast": "goṣu̱ praśa̭sti̱ṃ vanḙṣu dhiṣe̱ bhara̭nta̱ viśvḙ ba̱liṃ sva̭rṇaḥ ||",

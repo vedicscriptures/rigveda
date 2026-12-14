@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 22
+    },
     "number": 22,
     "text": "यस्मि॑न्वृ॒क्षे म॒ध्वद॑ः सुप॒र्णा नि॑वि॒शन्ते॒ सुव॑ते॒ चाधि॒ विश्वे॑ ।\nतस्येदा॑हु॒ः पिप्प॑लं स्वा॒द्वग्रे॒ तन्नोन्न॑श॒द्यः पि॒तरं॒ न वेद॑ ॥",
     "iast": "yasmi̭nvṛ̱kṣe ma̱dhvada̭ḥ supa̱rṇā ni̭vi̱śante̱ suva̭te̱ cādhi̱ viśvḙ |\ntasyedā̭hu̱ḥ pippa̭laṃ svā̱dvagre̱ tannonna̭śa̱dyaḥ pi̱tara̱ṃ na veda̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 65,
+        "mantra": 10
+    },
     "number": 10,
     "text": "दा॒ता मे॒ पृष॑तीनां॒ राजा॑ हिरण्य॒वीना॑म् ।\nमा दे॑वा म॒घवा॑ रिषत् ॥",
     "iast": "dā̱tā me̱ pṛṣa̭tīnā̱ṃ rājā̭ hiraṇya̱vīnā̭m |\nmā dḙvā ma̱ghavā̭ riṣat ||",

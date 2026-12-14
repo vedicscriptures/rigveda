@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 35
+    },
     "number": 35,
     "text": "आ॒शस॑नं वि॒शस॑न॒मथो॑ अधिवि॒कर्त॑नम् ।\nसू॒र्याया॑ः पश्य रू॒पाणि॒ तानि॑ ब्र॒ह्मा तु शु॑न्धति ॥",
     "iast": "ā̱śasa̭naṃ vi̱śasa̭na̱matho̭ adhivi̱karta̭nam |\nsū̱ryāyā̭ḥ paśya rū̱pāṇi̱ tāni̭ bra̱hmā tu śṷndhati ||",

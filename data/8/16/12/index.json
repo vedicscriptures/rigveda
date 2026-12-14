@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 16,
+        "mantra": 12
+    },
     "number": 12,
     "text": "स त्वं न॑ इन्द्र॒ वाजे॑भिर्दश॒स्या च॑ गातु॒या च॑ ।\nअच्छा॑ च नः सु॒म्नं ने॑षि ॥",
     "iast": "sa tvaṃ na̭ indra̱ vājḙbhirdaśa̱syā ca̭ gātu̱yā ca̭ |\nacchā̭ ca naḥ su̱mnaṃ nḙṣi ||",

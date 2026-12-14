@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वया॑ ह स्विद्यु॒जा व॒यं चोदि॑ष्ठेन यविष्ठ्य ।\nअ॒भि ष्मो॒ वाज॑सातये ॥",
     "iast": "tvayā̭ ha svidyu̱jā va̱yaṃ codi̭ṣṭhena yaviṣṭhya |\na̱bhi ṣmo̱ vāja̭sātaye ||",

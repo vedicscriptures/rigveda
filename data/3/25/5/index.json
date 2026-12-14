@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 25,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अग्ने॑ अ॒पां समि॑ध्यसे दुरो॒णे नित्य॑ः सूनो सहसो जातवेदः ।\nस॒धस्था॑नि म॒हय॑मान ऊ॒ती ॥",
     "iast": "agnḙ a̱pāṃ sami̭dhyase duro̱ṇe nitya̭ḥ sūno sahaso jātavedaḥ |\nsa̱dhasthā̭ni ma̱haya̭māna ū̱tī ||",

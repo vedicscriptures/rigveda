@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 71,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उदु॒ ष्य दे॒वः स॑वि॒ता दमू॑ना॒ हिर॑ण्यपाणिः प्रतिदो॒षम॑स्थात् ।\nअयो॑हनुर्यज॒तो म॒न्द्रजि॑ह्व॒ आ दा॒शुषे॑ सुवति॒ भूरि॑ वा॒मम् ॥",
     "iast": "udu̱ ṣya de̱vaḥ sa̭vi̱tā damṷ̄nā̱ hira̭ṇyapāṇiḥ pratido̱ṣama̭sthāt |\nayo̭hanuryaja̱to ma̱ndraji̭hva̱ ā dā̱śuṣḙ suvati̱ bhūri̭ vā̱mam ||",

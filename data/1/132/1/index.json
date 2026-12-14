@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 132,
+        "mantra": 1
+    },
     "number": 1,
     "text": "त्वया॑ व॒यं म॑घव॒न्पूर्व्ये॒ धन॒ इन्द्र॑त्वोताः सासह्याम पृतन्य॒तो व॑नु॒याम॑ वनुष्य॒तः ।\nनेदि॑ष्ठे अ॒स्मिन्नह॒न्यधि॑ वोचा॒ नु सु॑न्व॒ते ।\nअ॒स्मिन्य॒ज्ञे वि च॑येमा॒ भरे॑ कृ॒तं वा॑ज॒यन्तो॒ भरे॑ कृ॒तम् ॥",
     "iast": "tvayā̭ va̱yaṃ ma̭ghava̱npūrvye̱ dhana̱ indra̭tvotāḥ sāsahyāma pṛtanya̱to va̭nu̱yāma̭ vanuṣya̱taḥ |\nnedi̭ṣṭhe a̱sminnaha̱nyadhi̭ vocā̱ nu sṷnva̱te |\na̱sminya̱jñe vi ca̭yemā̱ bharḙ kṛ̱taṃ vā̭ja̱yanto̱ bharḙ kṛ̱tam ||",

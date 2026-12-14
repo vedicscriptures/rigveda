@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तमिन्द्रं॒ दान॑मीमहे शवसा॒नमभी॑र्वम् ।\nईशा॑नं रा॒य ई॑महे ॥",
     "iast": "tamindra̱ṃ dāna̭mīmahe śavasā̱namabhī̭rvam |\nīśā̭naṃ rā̱ya ī̭mahe ||",

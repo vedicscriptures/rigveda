@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 16,
+        "mantra": 7
+    },
     "number": 7,
     "text": "इन्द्रो॑ ब्र॒ह्मेन्द्र॒ ऋषि॒रिन्द्र॑ः पु॒रू पु॑रुहू॒तः ।\nम॒हान्म॒हीभि॒ः शची॑भिः ॥",
     "iast": "indro̭ bra̱hmendra̱ ṛṣi̱rindra̭ḥ pu̱rū pṷruhū̱taḥ |\nma̱hānma̱hībhi̱ḥ śacī̭bhiḥ ||",

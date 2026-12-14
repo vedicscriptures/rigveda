@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 187,
+        "mantra": 10
+    },
     "number": 10,
     "text": "क॒र॒म्भ ओ॑षधे भव॒ पीवो॑ वृ॒क्क उ॑दार॒थिः ।\nवाता॑पे॒ पीव॒ इद्भ॑व ॥",
     "iast": "ka̱ra̱mbha o̭ṣadhe bhava̱ pīvo̭ vṛ̱kka ṷdāra̱thiḥ |\nvātā̭pe̱ pīva̱ idbha̭va ||",

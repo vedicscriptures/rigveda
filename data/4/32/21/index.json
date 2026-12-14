@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 21
+    },
     "number": 21,
     "text": "भू॒रि॒दा ह्यसि॑ श्रु॒तः पु॑रु॒त्रा शू॑र वृत्रहन् ।\nआ नो॑ भजस्व॒ राध॑सि ॥",
     "iast": "bhū̱ri̱dā hyasi̭ śru̱taḥ pṷru̱trā śṷ̄ra vṛtrahan |\nā no̭ bhajasva̱ rādha̭si ||",

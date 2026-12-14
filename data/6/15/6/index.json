@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 15,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒ग्निम॑ग्निं वः स॒मिधा॑ दुवस्यत प्रि॒यम्प्रि॑यं वो॒ अति॑थिं गृणी॒षणि॑ ।\nउप॑ वो गी॒र्भिर॒मृतं॑ विवासत दे॒वो दे॒वेषु॒ वन॑ते॒ हि वार्यं॑ दे॒वो दे॒वेषु॒ वन॑ते॒ हि नो॒ दुव॑ः ॥",
     "iast": "a̱gnima̭gniṃ vaḥ sa̱midhā̭ duvasyata pri̱yampri̭yaṃ vo̱ ati̭thiṃ gṛṇī̱ṣaṇi̭ |\nupa̭ vo gī̱rbhira̱mṛta̭ṃ vivāsata de̱vo de̱veṣu̱ vana̭te̱ hi vārya̭ṃ de̱vo de̱veṣu̱ vana̭te̱ hi no̱ duva̭ḥ ||",

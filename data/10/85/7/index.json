@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 7
+    },
     "number": 7,
     "text": "चित्ति॑रा उप॒बर्ह॑णं॒ चक्षु॑रा अ॒भ्यञ्ज॑नम् ।\nद्यौर्भूमि॒ः कोश॑ आसी॒द्यदया॑त्सू॒र्या पति॑म् ॥",
     "iast": "citti̭rā upa̱barha̭ṇa̱ṃ cakṣṷrā a̱bhyañja̭nam |\ndyaurbhūmi̱ḥ kośa̭ āsī̱dyadayā̭tsū̱ryā pati̭m ||",

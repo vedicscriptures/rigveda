@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 63,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यत्पाञ्च॑जन्यया वि॒शेन्द्रे॒ घोषा॒ असृ॑क्षत ।\nअस्तृ॑णाद्ब॒र्हणा॑ वि॒पो॒३॒॑ऽर्यो मान॑स्य॒ स क्षय॑ः ॥",
     "iast": "yatpāñca̭janyayā vi̱śendre̱ ghoṣā̱ asṛ̭kṣata |\nastṛ̭ṇādba̱rhaṇā̭ vi̱po̱3̱̭'ryo māna̭sya̱ sa kṣaya̭ḥ ||",

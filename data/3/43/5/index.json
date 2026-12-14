@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 43,
+        "mantra": 5
+    },
     "number": 5,
     "text": "कु॒विन्मा॑ गो॒पां कर॑से॒ जन॑स्य कु॒विद्राजा॑नं मघवन्नृजीषिन् ।\nकु॒विन्म॒ ऋषिं॑ पपि॒वांसं॑ सु॒तस्य॑ कु॒विन्मे॒ वस्वो॑ अ॒मृत॑स्य॒ शिक्षा॑ः ॥",
     "iast": "ku̱vinmā̭ go̱pāṃ kara̭se̱ jana̭sya ku̱vidrājā̭naṃ maghavannṛjīṣin |\nku̱vinma̱ ṛṣi̭ṃ papi̱vāṃsa̭ṃ su̱tasya̭ ku̱vinme̱ vasvo̭ a̱mṛta̭sya̱ śikṣā̭ḥ ||",

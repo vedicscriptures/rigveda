@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 44,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र ण॑ इन्दो म॒हे तन॑ ऊ॒र्मिं न बिभ्र॑दर्षसि ।\nअ॒भि दे॒वाँ अ॒यास्य॑ः ॥",
     "iast": "pra ṇa̭ indo ma̱he tana̭ ū̱rmiṃ na bibhra̭darṣasi |\na̱bhi de̱vām̐ a̱yāsya̭ḥ ||",

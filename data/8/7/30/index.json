@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 30
+    },
     "number": 30,
     "text": "क॒दा ग॑च्छाथ मरुत इ॒त्था विप्रं॒ हव॑मानम् ।\nमा॒र्डी॒केभि॒र्नाध॑मानम् ॥",
     "iast": "ka̱dā ga̭cchātha maruta i̱tthā vipra̱ṃ hava̭mānam |\nmā̱rḍī̱kebhi̱rnādha̭mānam ||",

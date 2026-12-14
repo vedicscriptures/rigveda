@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 31
+    },
     "number": 31,
     "text": "वृषा॒यमि॑न्द्र ते॒ रथ॑ उ॒तो ते॒ वृष॑णा॒ हरी॑ ।\nवृषा॒ त्वं श॑तक्रतो॒ वृषा॒ हव॑ः ॥",
     "iast": "vṛṣā̱yami̭ndra te̱ ratha̭ u̱to te̱ vṛṣa̭ṇā̱ harī̭ |\nvṛṣā̱ tvaṃ śa̭takrato̱ vṛṣā̱ hava̭ḥ ||",

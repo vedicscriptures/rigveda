@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 18
+    },
     "number": 18,
     "text": "यच्छु॑श्रू॒या इ॒मं हवं॑ दु॒र्मर्षं॑ चक्रिया उ॒त ।\nभवे॑रा॒पिर्नो॒ अन्त॑मः ॥",
     "iast": "yacchṷśrū̱yā i̱maṃ hava̭ṃ du̱rmarṣa̭ṃ cakriyā u̱ta |\nbhavḙrā̱pirno̱ anta̭maḥ ||",

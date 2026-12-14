@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ताभ्यां॒ विश्व॑स्य राजसि॒ ये प॑वमान॒ धाम॑नी ।\nप्र॒ती॒ची सो॑म त॒स्थतु॑ः ॥",
     "iast": "tābhyā̱ṃ viśva̭sya rājasi̱ ye pa̭vamāna̱ dhāma̭nī |\npra̱tī̱cī so̭ma ta̱sthatṷḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 177,
+        "mantra": 2
+    },
     "number": 2,
     "text": "प॒तं॒गो वाचं॒ मन॑सा बिभर्ति॒ तां ग॑न्ध॒र्वो॑ऽवद॒द्गर्भे॑ अ॒न्तः ।\nतां द्योत॑मानां स्व॒र्यं॑ मनी॒षामृ॒तस्य॑ प॒दे क॒वयो॒ नि पा॑न्ति ॥",
     "iast": "pa̱ta̱ṃgo vāca̱ṃ mana̭sā bibharti̱ tāṃ ga̭ndha̱rvo̭'vada̱dgarbhḙ a̱ntaḥ |\ntāṃ dyota̭mānāṃ sva̱rya̭ṃ manī̱ṣāmṛ̱tasya̭ pa̱de ka̱vayo̱ ni pā̭nti ||",

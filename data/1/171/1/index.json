@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 171,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्रति॑ व ए॒ना नम॑सा॒हमे॑मि सू॒क्तेन॑ भिक्षे सुम॒तिं तु॒राणा॑म् ।\nर॒रा॒णता॑ मरुतो वे॒द्याभि॒र्नि हेळो॑ ध॒त्त वि मु॑चध्व॒मश्वा॑न् ॥",
     "iast": "prati̭ va e̱nā nama̭sā̱hamḙmi sū̱ktena̭ bhikṣe suma̱tiṃ tu̱rāṇā̭m |\nra̱rā̱ṇatā̭ maruto ve̱dyābhi̱rni heḻo̭ dha̱tta vi mṷcadhva̱maśvā̭n ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 44
+    },
     "number": 44,
     "text": "इन्द्र॒मिद्विम॑हीनां॒ मेधे॑ वृणीत॒ मर्त्य॑ः ।\nइन्द्रं॑ सनि॒ष्युरू॒तये॑ ॥",
     "iast": "indra̱midvima̭hīnā̱ṃ medhḙ vṛṇīta̱ martya̭ḥ |\nindra̭ṃ sani̱ṣyurū̱tayḙ ||",

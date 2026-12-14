@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 4,
+        "mantra": 5
+    },
     "number": 5,
     "text": "त्वं सूर्ये॑ न॒ आ भ॑ज॒ तव॒ क्रत्वा॒ तवो॒तिभि॑ः ।\nअथा॑ नो॒ वस्य॑सस्कृधि ॥",
     "iast": "tvaṃ sūryḙ na̱ ā bha̭ja̱ tava̱ kratvā̱ tavo̱tibhi̭ḥ |\nathā̭ no̱ vasya̭saskṛdhi ||",

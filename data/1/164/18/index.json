@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 18
+    },
     "number": 18,
     "text": "अ॒वः परे॑ण पि॒तरं॒ यो अ॑स्यानु॒वेद॑ प॒र ए॒नाव॑रेण ।\nक॒वी॒यमा॑न॒ः क इ॒ह प्र वो॑चद्दे॒वं मन॒ः कुतो॒ अधि॒ प्रजा॑तम् ॥",
     "iast": "a̱vaḥ parḙṇa pi̱tara̱ṃ yo a̭syānu̱veda̭ pa̱ra e̱nāva̭reṇa |\nka̱vī̱yamā̭na̱ḥ ka i̱ha pra vo̭cadde̱vaṃ mana̱ḥ kuto̱ adhi̱ prajā̭tam ||",

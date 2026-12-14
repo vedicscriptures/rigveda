@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 22
+    },
     "number": 22,
     "text": "पव॑स्व देवायु॒षगिन्द्रं॑ गच्छतु ते॒ मद॑ः ।\nवा॒युमा रो॑ह॒ धर्म॑णा ॥",
     "iast": "pava̭sva devāyu̱ṣagindra̭ṃ gacchatu te̱ mada̭ḥ |\nvā̱yumā ro̭ha̱ dharma̭ṇā ||",

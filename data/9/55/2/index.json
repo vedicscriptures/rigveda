@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 55,
+        "mantra": 2
+    },
     "number": 2,
     "text": "इन्दो॒ यथा॒ तव॒ स्तवो॒ यथा॑ ते जा॒तमन्ध॑सः ।\nनि ब॒र्हिषि॑ प्रि॒ये स॑दः ॥",
     "iast": "indo̱ yathā̱ tava̱ stavo̱ yathā̭ te jā̱tamandha̭saḥ |\nni ba̱rhiṣi̭ pri̱ye sa̭daḥ ||",

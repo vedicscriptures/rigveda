@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 20,
+        "mantra": 26
+    },
     "number": 26,
     "text": "विश्वं॒ पश्य॑न्तो बिभृथा त॒नूष्वा तेना॑ नो॒ अधि॑ वोचत ।\nक्ष॒मा रपो॑ मरुत॒ आतु॑रस्य न॒ इष्क॑र्ता॒ विह्रु॑तं॒ पुन॑ः ॥",
     "iast": "viśva̱ṃ paśya̭nto bibhṛthā ta̱nūṣvā tenā̭ no̱ adhi̭ vocata |\nkṣa̱mā rapo̭ maruta̱ ātṷrasya na̱ iṣka̭rtā̱ vihrṷta̱ṃ puna̭ḥ ||",

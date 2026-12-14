@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 13,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अर्च॑न्तस्त्वा हवाम॒हेऽर्च॑न्त॒ः समि॑धीमहि ।\nअग्ने॒ अर्च॑न्त ऊ॒तये॑ ॥",
     "iast": "arca̭ntastvā havāma̱he'rca̭nta̱ḥ sami̭dhīmahi |\nagne̱ arca̭nta ū̱tayḙ ||",

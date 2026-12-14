@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 68,
+        "mantra": 4
+    },
     "number": 4,
     "text": "भज॑न्त॒ विश्वे॑ देव॒त्वं नाम॑ ऋ॒तं सप॑न्तो अ॒मृत॒मेवै॑ः ॥",
     "iast": "bhaja̭nta̱ viśvḙ deva̱tvaṃ nāma̭ ṛ̱taṃ sapa̭nto a̱mṛta̱mevai̭ḥ ||",

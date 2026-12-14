@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 18,
+        "mantra": 8
+    },
     "number": 8,
     "text": "उ॒त त्या दैव्या॑ भि॒षजा॒ शं न॑ः करतो अ॒श्विना॑ ।\nयु॒यु॒याता॑मि॒तो रपो॒ अप॒ स्रिध॑ः ॥",
     "iast": "u̱ta tyā daivyā̭ bhi̱ṣajā̱ śaṃ na̭ḥ karato a̱śvinā̭ |\nyu̱yu̱yātā̭mi̱to rapo̱ apa̱ sridha̭ḥ ||",

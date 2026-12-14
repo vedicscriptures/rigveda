@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 41,
+        "mantra": 3
+    },
     "number": 3,
     "text": "शु॒क्रस्या॒द्य गवा॑शिर॒ इन्द्र॑वायू नि॒युत्व॑तः ।\nआ या॑तं॒ पिब॑तं नरा ॥",
     "iast": "śu̱krasyā̱dya gavā̭śira̱ indra̭vāyū ni̱yutva̭taḥ |\nā yā̭ta̱ṃ piba̭taṃ narā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 44,
+        "mantra": 11
+    },
     "number": 11,
     "text": "मा जस्व॑ने वृषभ नो ररीथा॒ मा ते॑ रे॒वत॑ः स॒ख्ये रि॑षाम ।\nपू॒र्वीष्ट॑ इन्द्र नि॒ष्षिधो॒ जने॑षु ज॒ह्यसु॑ष्वी॒न्प्र वृ॒हापृ॑णतः ॥",
     "iast": "mā jasva̭ne vṛṣabha no rarīthā̱ mā tḙ re̱vata̭ḥ sa̱khye ri̭ṣāma |\npū̱rvīṣṭa̭ indra ni̱ṣṣidho̱ janḙṣu ja̱hyasṷṣvī̱npra vṛ̱hāpṛ̭ṇataḥ ||",

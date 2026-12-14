@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 54,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पू॒षा गा अन्वे॑तु नः पू॒षा र॑क्ष॒त्वर्व॑तः ।\nपू॒षा वाजं॑ सनोतु नः ॥",
     "iast": "pū̱ṣā gā anvḙtu naḥ pū̱ṣā ra̭kṣa̱tvarva̭taḥ |\npū̱ṣā vāja̭ṃ sanotu naḥ ||",

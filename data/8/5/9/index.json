@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उ॒त नो॒ गोम॑ती॒रिष॑ उ॒त सा॒तीर॑हर्विदा ।\nवि प॒थः सा॒तये॑ सितम् ॥",
     "iast": "u̱ta no̱ goma̭tī̱riṣa̭ u̱ta sā̱tīra̭harvidā |\nvi pa̱thaḥ sā̱tayḙ sitam ||",

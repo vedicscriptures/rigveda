@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 175,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वं हि शूर॒ः सनि॑ता चो॒दयो॒ मनु॑षो॒ रथ॑म् ।\nस॒हावा॒न्दस्यु॑मव्र॒तमोष॒ः पात्रं॒ न शो॒चिषा॑ ॥",
     "iast": "tvaṃ hi śūra̱ḥ sani̭tā co̱dayo̱ manṷṣo̱ ratha̭m |\nsa̱hāvā̱ndasyṷmavra̱tamoṣa̱ḥ pātra̱ṃ na śo̱ciṣā̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 1,
+        "mantra": 18
+    },
     "number": 18,
     "text": "इ॒मो अ॑ग्ने वी॒तत॑मानि ह॒व्याज॑स्रो वक्षि दे॒वता॑ति॒मच्छ॑ ।\nप्रति॑ न ईं सुर॒भीणि॑ व्यन्तु ॥",
     "iast": "i̱mo a̭gne vī̱tata̭māni ha̱vyāja̭sro vakṣi de̱vatā̭ti̱maccha̭ |\nprati̭ na īṃ sura̱bhīṇi̭ vyantu ||",

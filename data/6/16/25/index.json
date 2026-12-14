@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 25
+    },
     "number": 25,
     "text": "वस्वी॑ ते अग्ने॒ संदृ॑ष्टिरिषय॒ते मर्त्या॑य ।\nऊर्जो॑ नपाद॒मृत॑स्य ॥",
     "iast": "vasvī̭ te agne̱ saṃdṛ̭ṣṭiriṣaya̱te martyā̭ya |\nūrjo̭ napāda̱mṛta̭sya ||",

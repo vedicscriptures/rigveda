@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 12
+    },
     "number": 12,
     "text": "दे॒वं नर॑ः सवि॒तारं॒ विप्रा॑ य॒ज्ञैः सु॑वृ॒क्तिभि॑ः ।\nन॒म॒स्यन्ति॑ धि॒येषि॒ताः ॥",
     "iast": "de̱vaṃ nara̭ḥ savi̱tāra̱ṃ viprā̭ ya̱jñaiḥ sṷvṛ̱ktibhi̭ḥ |\nna̱ma̱syanti̭ dhi̱yeṣi̱tāḥ ||",

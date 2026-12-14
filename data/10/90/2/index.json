@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 90,
+        "mantra": 2
+    },
     "number": 2,
     "text": "पुरु॑ष ए॒वेदं सर्वं॒ यद्भू॒तं यच्च॒ भव्य॑म् ।\nउ॒तामृ॑त॒त्वस्येशा॑नो॒ यदन्ने॑नाति॒रोह॑ति ॥",
     "iast": "purṷṣa e̱vedaṃ sarva̱ṃ yadbhū̱taṃ yacca̱ bhavya̭m |\nu̱tāmṛ̭ta̱tvasyeśā̭no̱ yadannḙnāti̱roha̭ti ||",

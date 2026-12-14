@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 22,
+        "mantra": 11
+    },
     "number": 11,
     "text": "म॒क्षू ता त॑ इन्द्र दा॒नाप्न॑स आक्षा॒णे शू॑र वज्रिवः ।\nयद्ध॒ शुष्ण॑स्य द॒म्भयो॑ जा॒तं विश्वं॑ स॒याव॑भिः ॥",
     "iast": "ma̱kṣū tā ta̭ indra dā̱nāpna̭sa ākṣā̱ṇe śṷ̄ra vajrivaḥ |\nyaddha̱ śuṣṇa̭sya da̱mbhayo̭ jā̱taṃ viśva̭ṃ sa̱yāva̭bhiḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 29
+    },
     "number": 29,
     "text": "ए॒ष सोमो॒ अधि॑ त्व॒चि गवां॑ क्रीळ॒त्यद्रि॑भिः ।\nइन्द्रं॒ मदा॑य॒ जोहु॑वत् ॥",
     "iast": "e̱ṣa somo̱ adhi̭ tva̱ci gavā̭ṃ krīḻa̱tyadri̭bhiḥ |\nindra̱ṃ madā̭ya̱ johṷvat ||",

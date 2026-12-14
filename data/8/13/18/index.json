@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 18
+    },
     "number": 18,
     "text": "त्रिक॑द्रुकेषु॒ चेत॑नं दे॒वासो॑ य॒ज्ञम॑त्नत ।\nतमिद्व॑र्धन्तु नो॒ गिर॑ः स॒दावृ॑धम् ॥",
     "iast": "trika̭drukeṣu̱ ceta̭naṃ de̱vāso̭ ya̱jñama̭tnata |\ntamidva̭rdhantu no̱ gira̭ḥ sa̱dāvṛ̭dham ||",

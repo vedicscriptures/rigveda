@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 43,
+        "mantra": 2
+    },
     "number": 2,
     "text": "को मृ॑ळाति कत॒म आग॑मिष्ठो दे॒वाना॑मु कत॒मः शम्भ॑विष्ठः ।\nरथं॒ कमा॑हुर्द्र॒वद॑श्वमा॒शुं यं सूर्य॑स्य दुहि॒तावृ॑णीत ॥",
     "iast": "ko mṛ̭ḻāti kata̱ma āga̭miṣṭho de̱vānā̭mu kata̱maḥ śambha̭viṣṭhaḥ |\nratha̱ṃ kamā̭hurdra̱vada̭śvamā̱śuṃ yaṃ sūrya̭sya duhi̱tāvṛ̭ṇīta ||",

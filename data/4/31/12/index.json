@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 31,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अ॒स्माँ अ॑विड्ढि वि॒श्वहेन्द्र॑ रा॒या परी॑णसा ।\nअ॒स्मान्विश्वा॑भिरू॒तिभि॑ः ॥",
     "iast": "a̱smām̐ a̭viḍḍhi vi̱śvahendra̭ rā̱yā parī̭ṇasā |\na̱smānviśvā̭bhirū̱tibhi̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 37,
+        "mantra": 4
+    },
     "number": 4,
     "text": "पु॒रु॒ष्टु॒तस्य॒ धाम॑भिः श॒तेन॑ महयामसि ।\nइन्द्र॑स्य चर्षणी॒धृत॑ः ॥",
     "iast": "pu̱ru̱ṣṭu̱tasya̱ dhāma̭bhiḥ śa̱tena̭ mahayāmasi |\nindra̭sya carṣaṇī̱dhṛta̭ḥ ||",

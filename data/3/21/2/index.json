@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 21,
+        "mantra": 2
+    },
     "number": 2,
     "text": "घृ॒तव॑न्तः पावक ते स्तो॒काः श्चो॑तन्ति॒ मेद॑सः ।\nस्वध॑र्मन्दे॒ववी॑तये॒ श्रेष्ठं॑ नो धेहि॒ वार्य॑म् ॥",
     "iast": "ghṛ̱tava̭ntaḥ pāvaka te sto̱kāḥ śco̭tanti̱ meda̭saḥ |\nsvadha̭rmande̱vavī̭taye̱ śreṣṭha̭ṃ no dhehi̱ vārya̭m ||",

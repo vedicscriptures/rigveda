@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 33,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अपो॒ ह्ये॑षा॒मजु॑षन्त दे॒वा अ॒भि क्रत्वा॒ मन॑सा॒ दीध्या॑नाः ।\nवाजो॑ दे॒वाना॑मभवत्सु॒कर्मेन्द्र॑स्य ऋभु॒क्षा वरु॑णस्य॒ विभ्वा॑ ॥",
     "iast": "apo̱ hyḙṣā̱majṷṣanta de̱vā a̱bhi kratvā̱ mana̭sā̱ dīdhyā̭nāḥ |\nvājo̭ de̱vānā̭mabhavatsu̱karmendra̭sya ṛbhu̱kṣā varṷṇasya̱ vibhvā̭ ||",

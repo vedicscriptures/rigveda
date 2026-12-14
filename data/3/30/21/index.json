@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 30,
+        "mantra": 21
+    },
     "number": 21,
     "text": "आ नो॑ गो॒त्रा द॑र्दृहि गोपते॒ गाः सम॒स्मभ्यं॑ स॒नयो॑ यन्तु॒ वाजा॑ः ।\nदि॒वक्षा॑ असि वृषभ स॒त्यशु॑ष्मो॒ऽस्मभ्यं॒ सु म॑घवन्बोधि गो॒दाः ॥",
     "iast": "ā no̭ go̱trā da̭rdṛhi gopate̱ gāḥ sama̱smabhya̭ṃ sa̱nayo̭ yantu̱ vājā̭ḥ |\ndi̱vakṣā̭ asi vṛṣabha sa̱tyaśṷṣmo̱'smabhya̱ṃ su ma̭ghavanbodhi go̱dāḥ ||",

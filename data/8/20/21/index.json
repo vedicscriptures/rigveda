@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 20,
+        "mantra": 21
+    },
     "number": 21,
     "text": "गाव॑श्चिद्घा समन्यवः सजा॒त्ये॑न मरुत॒ः सब॑न्धवः ।\nरि॒ह॒ते क॒कुभो॑ मि॒थः ॥",
     "iast": "gāva̭ścidghā samanyavaḥ sajā̱tyḙna maruta̱ḥ saba̭ndhavaḥ |\nri̱ha̱te ka̱kubho̭ mi̱thaḥ ||",

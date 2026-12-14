@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 22
+    },
     "number": 22,
     "text": "तद्वो॑ गाय सु॒ते सचा॑ पुरुहू॒ताय॒ सत्व॑ने ।\nशं यद्गवे॒ न शा॒किने॑ ॥",
     "iast": "tadvo̭ gāya su̱te sacā̭ puruhū̱tāya̱ satva̭ne |\nśaṃ yadgave̱ na śā̱kinḙ ||",

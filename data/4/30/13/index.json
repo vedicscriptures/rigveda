@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 13
+    },
     "number": 13,
     "text": "उ॒त शुष्ण॑स्य धृष्णु॒या प्र मृ॑क्षो अ॒भि वेद॑नम् ।\nपुरो॒ यद॑स्य सम्पि॒णक् ॥",
     "iast": "u̱ta śuṣṇa̭sya dhṛṣṇu̱yā pra mṛ̭kṣo a̱bhi veda̭nam |\npuro̱ yada̭sya sampi̱ṇak ||",

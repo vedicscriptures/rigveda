@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 35
+    },
     "number": 35,
     "text": "इष॒मूर्जं॑ पवमाना॒भ्य॑र्षसि श्ये॒नो न वंसु॑ क॒लशे॑षु सीदसि ।\nइन्द्रा॑य॒ मद्वा॒ मद्यो॒ मद॑ः सु॒तो दि॒वो वि॑ष्ट॒म्भ उ॑प॒मो वि॑चक्ष॒णः ॥",
     "iast": "iṣa̱mūrja̭ṃ pavamānā̱bhya̭rṣasi śye̱no na vaṃsṷ ka̱laśḙṣu sīdasi |\nindrā̭ya̱ madvā̱ madyo̱ mada̭ḥ su̱to di̱vo vi̭ṣṭa̱mbha ṷpa̱mo vi̭cakṣa̱ṇaḥ ||",

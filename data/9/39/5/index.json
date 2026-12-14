@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 39,
+        "mantra": 5
+    },
     "number": 5,
     "text": "आ॒विवा॑सन्परा॒वतो॒ अथो॑ अर्वा॒वत॑ः सु॒तः ।\nइन्द्रा॑य सिच्यते॒ मधु॑ ॥",
     "iast": "ā̱vivā̭sanparā̱vato̱ atho̭ arvā̱vata̭ḥ su̱taḥ |\nindrā̭ya sicyate̱ madhṷ ||",

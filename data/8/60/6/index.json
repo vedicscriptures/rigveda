@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 60,
+        "mantra": 6
+    },
     "number": 6,
     "text": "शोचा॑ शोचिष्ठ दीदि॒हि वि॒शे मयो॒ रास्व॑ स्तो॒त्रे म॒हाँ अ॑सि ।\nदे॒वानां॒ शर्म॒न्मम॑ सन्तु सू॒रय॑ः शत्रू॒षाह॑ः स्व॒ग्नय॑ः ॥",
     "iast": "śocā̭ śociṣṭha dīdi̱hi vi̱śe mayo̱ rāsva̭ sto̱tre ma̱hām̐ a̭si |\nde̱vānā̱ṃ śarma̱nmama̭ santu sū̱raya̭ḥ śatrū̱ṣāha̭ḥ sva̱gnaya̭ḥ ||",

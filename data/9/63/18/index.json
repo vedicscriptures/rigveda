@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 18
+    },
     "number": 18,
     "text": "आ प॑वस्व॒ हिर॑ण्यव॒दश्वा॑वत्सोम वी॒रव॑त् ।\nवाजं॒ गोम॑न्त॒मा भ॑र ॥",
     "iast": "ā pa̭vasva̱ hira̭ṇyava̱daśvā̭vatsoma vī̱rava̭t |\nvāja̱ṃ goma̭nta̱mā bha̭ra ||",

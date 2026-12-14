@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 20,
+        "mantra": 8
+    },
     "number": 8,
     "text": "गोभि॑र्वा॒णो अ॑ज्यते॒ सोभ॑रीणां॒ रथे॒ कोशे॑ हिर॒ण्यये॑ ।\nगोब॑न्धवः सुजा॒तास॑ इ॒षे भु॒जे म॒हान्तो॑ न॒ः स्पर॑से॒ नु ॥",
     "iast": "gobhi̭rvā̱ṇo a̭jyate̱ sobha̭rīṇā̱ṃ rathe̱ kośḙ hira̱ṇyayḙ |\ngoba̭ndhavaḥ sujā̱tāsa̭ i̱ṣe bhu̱je ma̱hānto̭ na̱ḥ spara̭se̱ nu ||",

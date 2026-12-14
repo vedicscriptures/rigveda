@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 17
+    },
     "number": 17,
     "text": "पव॑मानस्य ते॒ रसो॒ मदो॑ राजन्नदुच्छु॒नः ।\nवि वार॒मव्य॑मर्षति ॥",
     "iast": "pava̭mānasya te̱ raso̱ mado̭ rājannaducchu̱naḥ |\nvi vāra̱mavya̭marṣati ||",

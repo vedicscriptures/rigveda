@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 186,
+        "mantra": 10
+    },
     "number": 10,
     "text": "प्रो अ॒श्विना॒वव॑से कृणुध्वं॒ प्र पू॒षणं॒ स्वत॑वसो॒ हि सन्ति॑ ।\nअ॒द्वे॒षो विष्णु॒र्वात॑ ऋभु॒क्षा अच्छा॑ सु॒म्नाय॑ ववृतीय दे॒वान् ॥",
     "iast": "pro a̱śvinā̱vava̭se kṛṇudhva̱ṃ pra pū̱ṣaṇa̱ṃ svata̭vaso̱ hi santi̭ |\na̱dve̱ṣo viṣṇu̱rvāta̭ ṛbhu̱kṣā acchā̭ su̱mnāya̭ vavṛtīya de̱vān ||",

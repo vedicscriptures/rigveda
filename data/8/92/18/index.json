@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 18
+    },
     "number": 18,
     "text": "वि॒द्मा हि यस्ते॑ अद्रिव॒स्त्वाद॑त्तः सत्य सोमपाः ।\nविश्वा॑सु दस्म कृ॒ष्टिषु॑ ॥",
     "iast": "vi̱dmā hi yastḙ adriva̱stvāda̭ttaḥ satya somapāḥ |\nviśvā̭su dasma kṛ̱ṣṭiṣṷ ||",

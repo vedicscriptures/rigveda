@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 145,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तमित्पृ॑च्छन्ति॒ न सि॒मो वि पृ॑च्छति॒ स्वेने॑व॒ धीरो॒ मन॑सा॒ यदग्र॑भीत् ।\nन मृ॑ष्यते प्रथ॒मं नाप॑रं॒ वचो॒ऽस्य क्रत्वा॑ सचते॒ अप्र॑दृपितः ॥",
     "iast": "tamitpṛ̭cchanti̱ na si̱mo vi pṛ̭cchati̱ svenḙva̱ dhīro̱ mana̭sā̱ yadagra̭bhīt |\nna mṛ̭ṣyate pratha̱maṃ nāpa̭ra̱ṃ vaco̱'sya kratvā̭ sacate̱ apra̭dṛpitaḥ ||",

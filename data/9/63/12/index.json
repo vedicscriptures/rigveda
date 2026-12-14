@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अ॒भ्य॑र्ष सह॒स्रिणं॑ र॒यिं गोम॑न्तम॒श्विन॑म् ।\nअ॒भि वाज॑मु॒त श्रव॑ः ॥",
     "iast": "a̱bhya̭rṣa saha̱sriṇa̭ṃ ra̱yiṃ goma̭ntama̱śvina̭m |\na̱bhi vāja̭mu̱ta śrava̭ḥ ||",

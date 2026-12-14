@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 47,
+        "mantra": 4
+    },
     "number": 4,
     "text": "च॒त्वार॑ ईं बिभ्रति क्षेम॒यन्तो॒ दश॒ गर्भं॑ च॒रसे॑ धापयन्ते ।\nत्रि॒धात॑वः पर॒मा अ॑स्य॒ गावो॑ दि॒वश्च॑रन्ति॒ परि॑ स॒द्यो अन्ता॑न् ॥",
     "iast": "ca̱tvāra̭ īṃ bibhrati kṣema̱yanto̱ daśa̱ garbha̭ṃ ca̱rasḙ dhāpayante |\ntri̱dhāta̭vaḥ para̱mā a̭sya̱ gāvo̭ di̱vaśca̭ranti̱ pari̭ sa̱dyo antā̭n ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 21
+    },
     "number": 21,
     "text": "यदि॑ मे स॒ख्यमा॒वर॑ इ॒मस्य॑ पा॒ह्यन्ध॑सः ।\nयेन॒ विश्वा॒ अति॒ द्विषो॒ अता॑रिम ॥",
     "iast": "yadi̭ me sa̱khyamā̱vara̭ i̱masya̭ pā̱hyandha̭saḥ |\nyena̱ viśvā̱ ati̱ dviṣo̱ atā̭rima ||",

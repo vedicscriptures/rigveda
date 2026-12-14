@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 19,
+        "mantra": 2
+    },
     "number": 2,
     "text": "जु॒हु॒रे वि चि॒तय॒न्तोऽनि॑मिषं नृ॒म्णं पा॑न्ति ।\nआ दृ॒ळ्हां पुरं॑ विविशुः ॥",
     "iast": "ju̱hu̱re vi ci̱taya̱nto'ni̭miṣaṃ nṛ̱mṇaṃ pā̭nti |\nā dṛ̱ḻhāṃ pura̭ṃ viviśuḥ ||",

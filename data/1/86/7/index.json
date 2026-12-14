@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 86,
+        "mantra": 7
+    },
     "number": 7,
     "text": "सु॒भग॒ः स प्र॑यज्यवो॒ मरु॑तो अस्तु॒ मर्त्य॑ः ।\nयस्य॒ प्रयां॑सि॒ पर्ष॑थ ॥",
     "iast": "su̱bhaga̱ḥ sa pra̭yajyavo̱ marṷto astu̱ martya̭ḥ |\nyasya̱ prayā̭ṃsi̱ parṣa̭tha ||",

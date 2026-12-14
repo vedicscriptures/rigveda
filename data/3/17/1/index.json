@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 17,
+        "mantra": 1
+    },
     "number": 1,
     "text": "स॒मि॒ध्यमा॑नः प्रथ॒मानु॒ धर्मा॒ सम॒क्तुभि॑रज्यते वि॒श्ववा॑रः ।\nशो॒चिष्के॑शो घृ॒तनि॑र्णिक्पाव॒कः सु॑य॒ज्ञो अ॒ग्निर्य॒जथा॑य दे॒वान् ॥",
     "iast": "sa̱mi̱dhyamā̭naḥ pratha̱mānu̱ dharmā̱ sama̱ktubhi̭rajyate vi̱śvavā̭raḥ |\nśo̱ciṣkḙśo ghṛ̱tani̭rṇikpāva̱kaḥ sṷya̱jño a̱gnirya̱jathā̭ya de̱vān ||",

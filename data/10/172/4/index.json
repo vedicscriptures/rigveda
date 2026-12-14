@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 172,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उ॒षा अप॒ स्वसु॒स्तम॒ः सं व॑र्तयति वर्त॒निं सु॑जा॒तता॑ ॥",
     "iast": "u̱ṣā apa̱ svasu̱stama̱ḥ saṃ va̭rtayati varta̱niṃ sṷjā̱tatā̭ ||",

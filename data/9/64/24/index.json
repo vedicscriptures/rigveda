@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 24
+    },
     "number": 24,
     "text": "रसं॑ ते मि॒त्रो अ॑र्य॒मा पिब॑न्ति॒ वरु॑णः कवे ।\nपव॑मानस्य म॒रुत॑ः ॥",
     "iast": "rasa̭ṃ te mi̱tro a̭rya̱mā piba̭nti̱ varṷṇaḥ kave |\npava̭mānasya ma̱ruta̭ḥ ||",

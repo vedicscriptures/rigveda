@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 66,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ते स्या॑म देव वरुण॒ ते मि॑त्र सू॒रिभि॑ः स॒ह ।\nइषं॒ स्व॑श्च धीमहि ॥",
     "iast": "te syā̭ma deva varuṇa̱ te mi̭tra sū̱ribhi̭ḥ sa̱ha |\niṣa̱ṃ sva̭śca dhīmahi ||",

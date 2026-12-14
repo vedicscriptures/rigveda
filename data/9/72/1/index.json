@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 72,
+        "mantra": 1
+    },
     "number": 1,
     "text": "हरिं॑ मृजन्त्यरु॒षो न यु॑ज्यते॒ सं धे॒नुभि॑ः क॒लशे॒ सोमो॑ अज्यते ।\nउद्वाच॑मी॒रय॑ति हि॒न्वते॑ म॒ती पु॑रुष्टु॒तस्य॒ कति॑ चित्परि॒प्रिय॑ः ॥",
     "iast": "hari̭ṃ mṛjantyaru̱ṣo na yṷjyate̱ saṃ dhe̱nubhi̭ḥ ka̱laśe̱ somo̭ ajyate |\nudvāca̭mī̱raya̭ti hi̱nvatḙ ma̱tī pṷruṣṭu̱tasya̱ kati̭ citpari̱priya̭ḥ ||",

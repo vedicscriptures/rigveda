@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 24
+    },
     "number": 24,
     "text": "वसु॒र्वसु॑पति॒र्हि क॒मस्य॑ग्ने वि॒भाव॑सुः ।\nस्याम॑ ते सुम॒तावपि॑ ॥",
     "iast": "vasu̱rvasṷpati̱rhi ka̱masya̭gne vi̱bhāva̭suḥ |\nsyāma̭ te suma̱tāvapi̭ ||",

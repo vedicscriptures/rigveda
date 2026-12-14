@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 29
+    },
     "number": 29,
     "text": "अ॒प॒घ्नन्सो॑म र॒क्षसो॒ऽभ्य॑र्ष॒ कनि॑क्रदत् ।\nद्यु॒मन्तं॒ शुष्म॑मुत्त॒मम् ॥",
     "iast": "a̱pa̱ghnanso̭ma ra̱kṣaso̱'bhya̭rṣa̱ kani̭kradat |\ndyu̱manta̱ṃ śuṣma̭mutta̱mam ||",

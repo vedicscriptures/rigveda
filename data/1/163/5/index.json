@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 163,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इ॒मा ते॑ वाजिन्नव॒मार्ज॑नानी॒मा श॒फानां॑ सनि॒तुर्नि॒धाना॑ ।\nअत्रा॑ ते भ॒द्रा र॑श॒ना अ॑पश्यमृ॒तस्य॒ या अ॑भि॒रक्ष॑न्ति गो॒पाः ॥",
     "iast": "i̱mā tḙ vājinnava̱mārja̭nānī̱mā śa̱phānā̭ṃ sani̱turni̱dhānā̭ |\natrā̭ te bha̱drā ra̭śa̱nā a̭paśyamṛ̱tasya̱ yā a̭bhi̱rakṣa̭nti go̱pāḥ ||",

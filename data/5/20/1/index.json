@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 20,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यम॑ग्ने वाजसातम॒ त्वं चि॒न्मन्य॑से र॒यिम् ।\nतं नो॑ गी॒र्भिः श्र॒वाय्यं॑ देव॒त्रा प॑नया॒ युज॑म् ॥",
     "iast": "yama̭gne vājasātama̱ tvaṃ ci̱nmanya̭se ra̱yim |\ntaṃ no̭ gī̱rbhiḥ śra̱vāyya̭ṃ deva̱trā pa̭nayā̱ yuja̭m ||",

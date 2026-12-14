@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 96,
+        "mantra": 23
+    },
     "number": 23,
     "text": "अ॒प॒घ्नन्ने॑षि पवमान॒ शत्रू॑न्प्रि॒यां न जा॒रो अ॒भिगी॑त॒ इन्दु॑ः ।\nसीद॒न्वने॑षु शकु॒नो न पत्वा॒ सोम॑ः पुना॒नः क॒लशे॑षु॒ सत्ता॑ ॥",
     "iast": "a̱pa̱ghnannḙṣi pavamāna̱ śatrṷ̄npri̱yāṃ na jā̱ro a̱bhigī̭ta̱ indṷḥ |\nsīda̱nvanḙṣu śaku̱no na patvā̱ soma̭ḥ punā̱naḥ ka̱laśḙṣu̱ sattā̭ ||",

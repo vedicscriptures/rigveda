@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 27,
+        "mantra": 13
+    },
     "number": 13,
     "text": "ई॒ळेन्यो॑ नम॒स्य॑स्ति॒रस्तमां॑सि दर्श॒तः ।\nसम॒ग्निरि॑ध्यते॒ वृषा॑ ॥",
     "iast": "ī̱ḻenyo̭ nama̱sya̭sti̱rastamā̭ṃsi darśa̱taḥ |\nsama̱gniri̭dhyate̱ vṛṣā̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 9
+    },
     "number": 9,
     "text": "यो विश्वा॒भि वि॒पश्य॑ति॒ भुव॑ना॒ सं च॒ पश्य॑ति ।\nस न॑ः पू॒षावि॒ता भु॑वत् ॥",
     "iast": "yo viśvā̱bhi vi̱paśya̭ti̱ bhuva̭nā̱ saṃ ca̱ paśya̭ti |\nsa na̭ḥ pū̱ṣāvi̱tā bhṷvat ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 34,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒भीमृ॒तस्य॑ वि॒ष्टपं॑ दुह॒ते पृश्नि॑मातरः ।\nचारु॑ प्रि॒यत॑मं ह॒विः ॥",
     "iast": "a̱bhīmṛ̱tasya̭ vi̱ṣṭapa̭ṃ duha̱te pṛśni̭mātaraḥ |\ncārṷ pri̱yata̭maṃ ha̱viḥ ||",

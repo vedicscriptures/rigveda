@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 58,
+        "mantra": 1
+    },
     "number": 1,
     "text": "तर॒त्स म॒न्दी धा॑वति॒ धारा॑ सु॒तस्यान्ध॑सः ।\nतर॒त्स म॒न्दी धा॑वति ॥",
     "iast": "tara̱tsa ma̱ndī dhā̭vati̱ dhārā̭ su̱tasyāndha̭saḥ |\ntara̱tsa ma̱ndī dhā̭vati ||",

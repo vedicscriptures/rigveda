@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 44,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स्त॒वि॒ष्यामि॒ त्वाम॒हं विश्व॑स्यामृत भोजन ।\nअग्ने॑ त्रा॒तार॑म॒मृतं॑ मियेध्य॒ यजि॑ष्ठं हव्यवाहन ॥",
     "iast": "sta̱vi̱ṣyāmi̱ tvāma̱haṃ viśva̭syāmṛta bhojana |\nagnḙ trā̱tāra̭ma̱mṛta̭ṃ miyedhya̱ yaji̭ṣṭhaṃ havyavāhana ||",

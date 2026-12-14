@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 138,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यस्य॑ ते पूषन्स॒ख्ये वि॑प॒न्यव॒ः क्रत्वा॑ चि॒त्सन्तोऽव॑सा बुभुज्रि॒र इति॒ क्रत्वा॑ बुभुज्रि॒रे ।\nतामनु॑ त्वा॒ नवी॑यसीं नि॒युतं॑ रा॒य ई॑महे ।\nअहे॑ळमान उरुशंस॒ सरी॑ भव॒ वाजे॑वाजे॒ सरी॑ भव ॥",
     "iast": "yasya̭ te pūṣansa̱khye vi̭pa̱nyava̱ḥ kratvā̭ ci̱tsanto'va̭sā bubhujri̱ra iti̱ kratvā̭ bubhujri̱re |\ntāmanṷ tvā̱ navī̭yasīṃ ni̱yuta̭ṃ rā̱ya ī̭mahe |\nahḙḻamāna uruśaṃsa̱ sarī̭ bhava̱ vājḙvāje̱ sarī̭ bhava ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 9,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तस्मा॒ अरं॑ गमाम वो॒ यस्य॒ क्षया॑य॒ जिन्व॑थ ।\nआपो॑ ज॒नय॑था च नः ॥",
     "iast": "tasmā̱ ara̭ṃ gamāma vo̱ yasya̱ kṣayā̭ya̱ jinva̭tha |\nāpo̭ ja̱naya̭thā ca naḥ ||",

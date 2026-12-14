@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तेषां॒ हि चि॒त्रमु॒क्थ्यं१॒॑ वरू॑थ॒मस्ति॑ दा॒शुषे॑ ।\nआ॒दि॒त्याना॑मरं॒कृते॑ ॥",
     "iast": "teṣā̱ṃ hi ci̱tramu̱kthyaṃ1̱̭ varṷ̄tha̱masti̭ dā̱śuṣḙ |\nā̱di̱tyānā̭mara̱ṃkṛtḙ ||",

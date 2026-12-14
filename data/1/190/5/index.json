@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 190,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ये त्वा॑ देवोस्रि॒कं मन्य॑मानाः पा॒पा भ॒द्रमु॑प॒जीव॑न्ति प॒ज्राः ।\nन दू॒ढ्ये॒३॒॑ अनु॑ ददासि वा॒मं बृह॑स्पते॒ चय॑स॒ इत्पिया॑रुम् ॥",
     "iast": "ye tvā̭ devosri̱kaṃ manya̭mānāḥ pā̱pā bha̱dramṷpa̱jīva̭nti pa̱jrāḥ |\nna dū̱ḍhye̱3̱̭ anṷ dadāsi vā̱maṃ bṛha̭spate̱ caya̭sa̱ itpiyā̭rum ||",

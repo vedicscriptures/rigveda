@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 117,
+        "mantra": 8
+    },
     "number": 8,
     "text": "यु॒वं श्यावा॑य॒ रुश॑तीमदत्तं म॒हः क्षो॒णस्या॑श्विना॒ कण्वा॑य ।\nप्र॒वाच्यं॒ तद्वृ॑षणा कृ॒तं वां॒ यन्ना॑र्ष॒दाय॒ श्रवो॑ अ॒ध्यध॑त्तम् ॥",
     "iast": "yu̱vaṃ śyāvā̭ya̱ ruśa̭tīmadattaṃ ma̱haḥ kṣo̱ṇasyā̭śvinā̱ kaṇvā̭ya |\npra̱vācya̱ṃ tadvṛ̭ṣaṇā kṛ̱taṃ vā̱ṃ yannā̭rṣa̱dāya̱ śravo̭ a̱dhyadha̭ttam ||",

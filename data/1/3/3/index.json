@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 3,
+        "mantra": 3
+    },
     "number": 3,
     "text": "दस्रा॑ यु॒वाक॑वः सु॒ता नास॑त्या वृ॒क्तब॑र्हिषः ।\nआ या॑तं रुद्रवर्तनी ॥",
     "iast": "dasrā̭ yu̱vāka̭vaḥ su̱tā nāsa̭tyā vṛ̱ktaba̭rhiṣaḥ |\nā yā̭taṃ rudravartanī ||",

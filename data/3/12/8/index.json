@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 12,
+        "mantra": 8
+    },
     "number": 8,
     "text": "इन्द्रा॑ग्नी तवि॒षाणि॑ वां स॒धस्था॑नि॒ प्रयां॑सि च ।\nयु॒वोर॒प्तूर्यं॑ हि॒तम् ॥",
     "iast": "indrā̭gnī tavi̱ṣāṇi̭ vāṃ sa̱dhasthā̭ni̱ prayā̭ṃsi ca |\nyu̱vora̱ptūrya̭ṃ hi̱tam ||",

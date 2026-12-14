@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अपो॒ षु ण॑ इ॒यं शरु॒रादि॑त्या॒ अप॑ दुर्म॒तिः ।\nअ॒स्मदे॒त्वज॑घ्नुषी ॥",
     "iast": "apo̱ ṣu ṇa̭ i̱yaṃ śaru̱rādi̭tyā̱ apa̭ durma̱tiḥ |\na̱smade̱tvaja̭ghnuṣī ||",

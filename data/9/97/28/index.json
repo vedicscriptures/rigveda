@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 28
+    },
     "number": 28,
     "text": "अश्वो॒ नो क्र॑दो॒ वृष॑भिर्युजा॒नः सिं॒हो न भी॒मो मन॑सो॒ जवी॑यान् ।\nअ॒र्वा॒चीनै॑ः प॒थिभि॒र्ये रजि॑ष्ठा॒ आ प॑वस्व सौमन॒सं न॑ इन्दो ॥",
     "iast": "aśvo̱ no kra̭do̱ vṛṣa̭bhiryujā̱naḥ si̱ṃho na bhī̱mo mana̭so̱ javī̭yān |\na̱rvā̱cīnai̭ḥ pa̱thibhi̱rye raji̭ṣṭhā̱ ā pa̭vasva saumana̱saṃ na̭ indo ||",

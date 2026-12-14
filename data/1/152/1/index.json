@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 152,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यु॒वं वस्त्रा॑णि पीव॒सा व॑साथे यु॒वोरच्छि॑द्रा॒ मन्त॑वो ह॒ सर्गा॑ः ।\nअवा॑तिरत॒मनृ॑तानि॒ विश्व॑ ऋ॒तेन॑ मित्रावरुणा सचेथे ॥",
     "iast": "yu̱vaṃ vastrā̭ṇi pīva̱sā va̭sāthe yu̱voracchi̭drā̱ manta̭vo ha̱ sargā̭ḥ |\navā̭tirata̱manṛ̭tāni̱ viśva̭ ṛ̱tena̭ mitrāvaruṇā sacethe ||",

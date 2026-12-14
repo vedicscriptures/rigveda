@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 29,
+        "mantra": 5
+    },
     "number": 5,
     "text": "रक्षा॒ सु नो॒ अर॑रुषः स्व॒नात्स॑मस्य॒ कस्य॑ चित् ।\nनि॒दो यत्र॑ मुमु॒च्महे॑ ॥",
     "iast": "rakṣā̱ su no̱ ara̭ruṣaḥ sva̱nātsa̭masya̱ kasya̭ cit |\nni̱do yatra̭ mumu̱cmahḙ ||",

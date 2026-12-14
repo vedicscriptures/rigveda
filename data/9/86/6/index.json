@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उ॒भ॒यत॒ः पव॑मानस्य र॒श्मयो॑ ध्रु॒वस्य॑ स॒तः परि॑ यन्ति के॒तव॑ः ।\nयदी॑ प॒वित्रे॒ अधि॑ मृ॒ज्यते॒ हरि॒ः सत्ता॒ नि योना॑ क॒लशे॑षु सीदति ॥",
     "iast": "u̱bha̱yata̱ḥ pava̭mānasya ra̱śmayo̭ dhru̱vasya̭ sa̱taḥ pari̭ yanti ke̱tava̭ḥ |\nyadī̭ pa̱vitre̱ adhi̭ mṛ̱jyate̱ hari̱ḥ sattā̱ ni yonā̭ ka̱laśḙṣu sīdati ||",

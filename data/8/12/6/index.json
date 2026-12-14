@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यो नो॑ दे॒वः प॑रा॒वत॑ः सखित्व॒नाय॑ माम॒हे ।\nदि॒वो न वृ॒ष्टिं प्र॒थय॑न्व॒वक्षि॑थ ॥",
     "iast": "yo no̭ de̱vaḥ pa̭rā̱vata̭ḥ sakhitva̱nāya̭ māma̱he |\ndi̱vo na vṛ̱ṣṭiṃ pra̱thaya̭nva̱vakṣi̭tha ||",

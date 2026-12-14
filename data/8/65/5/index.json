@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 65,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इन्द्र॑ गृणी॒ष उ॑ स्तु॒षे म॒हाँ उ॒ग्र ई॑शान॒कृत् ।\nएहि॑ नः सु॒तं पिब॑ ॥",
     "iast": "indra̭ gṛṇī̱ṣa ṷ stu̱ṣe ma̱hām̐ u̱gra ī̭śāna̱kṛt |\nehi̭ naḥ su̱taṃ piba̭ ||",

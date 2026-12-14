@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 43
+    },
     "number": 43,
     "text": "आ न॑ः प्र॒जां ज॑नयतु प्र॒जाप॑तिराजर॒साय॒ सम॑नक्त्वर्य॒मा ।\nअदु॑र्मङ्गलीः पतिलो॒कमा वि॑श॒ शं नो॑ भव द्वि॒पदे॒ शं चतु॑ष्पदे ॥",
     "iast": "ā na̭ḥ pra̱jāṃ ja̭nayatu pra̱jāpa̭tirājara̱sāya̱ sama̭naktvarya̱mā |\nadṷrmaṅgalīḥ patilo̱kamā vi̭śa̱ śaṃ no̭ bhava dvi̱pade̱ śaṃ catṷṣpade ||",

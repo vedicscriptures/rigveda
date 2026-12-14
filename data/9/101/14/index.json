@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 101,
+        "mantra": 14
+    },
     "number": 14,
     "text": "आ जा॒मिरत्के॑ अव्यत भु॒जे न पु॒त्र ओ॒ण्यो॑ः ।\nसर॑ज्जा॒रो न योष॑णां व॒रो न योनि॑मा॒सद॑म् ॥",
     "iast": "ā jā̱miratkḙ avyata bhu̱je na pu̱tra o̱ṇyo̭ḥ |\nsara̭jjā̱ro na yoṣa̭ṇāṃ va̱ro na yoni̭mā̱sada̭m ||",

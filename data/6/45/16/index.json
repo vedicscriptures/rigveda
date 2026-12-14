@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 16
+    },
     "number": 16,
     "text": "य एक॒ इत्तमु॑ ष्टुहि कृष्टी॒नां विच॑र्षणिः ।\nपति॑र्ज॒ज्ञे वृष॑क्रतुः ॥",
     "iast": "ya eka̱ ittamṷ ṣṭuhi kṛṣṭī̱nāṃ vica̭rṣaṇiḥ |\npati̭rja̱jñe vṛṣa̭kratuḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 16,
+        "mantra": 7
+    },
     "number": 7,
     "text": "दि॒वो न सानु॑ पि॒प्युषी॒ धारा॑ सु॒तस्य॑ वे॒धस॑ः ।\nवृथा॑ प॒वित्रे॑ अर्षति ॥",
     "iast": "di̱vo na sānṷ pi̱pyuṣī̱ dhārā̭ su̱tasya̭ ve̱dhasa̭ḥ |\nvṛthā̭ pa̱vitrḙ arṣati ||",

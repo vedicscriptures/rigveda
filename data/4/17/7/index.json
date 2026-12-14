@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 17,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्वमध॑ प्रथ॒मं जाय॑मा॒नोऽमे॒ विश्वा॑ अधिथा इन्द्र कृ॒ष्टीः ।\nत्वं प्रति॑ प्र॒वत॑ आ॒शया॑न॒महिं॒ वज्रे॑ण मघव॒न्वि वृ॑श्चः ॥",
     "iast": "tvamadha̭ pratha̱maṃ jāya̭mā̱no'me̱ viśvā̭ adhithā indra kṛ̱ṣṭīḥ |\ntvaṃ prati̭ pra̱vata̭ ā̱śayā̭na̱mahi̱ṃ vajrḙṇa maghava̱nvi vṛ̭ścaḥ ||",

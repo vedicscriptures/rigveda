@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 91,
+        "mantra": 7
+    },
     "number": 7,
     "text": "खे रथ॑स्य॒ खेऽन॑स॒ः खे यु॒गस्य॑ शतक्रतो ।\nअ॒पा॒लामि॑न्द्र॒ त्रिष्पू॒त्व्यकृ॑णो॒ः सूर्य॑त्वचम् ॥",
     "iast": "khe ratha̭sya̱ khe'na̭sa̱ḥ khe yu̱gasya̭ śatakrato |\na̱pā̱lāmi̭ndra̱ triṣpū̱tvyakṛ̭ṇo̱ḥ sūrya̭tvacam ||",

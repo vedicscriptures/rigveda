@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 6,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अ॒न॒व॒द्यैर॒भिद्यु॑भिर्म॒खः सह॑स्वदर्चति ।\nग॒णैरिन्द्र॑स्य॒ काम्यै॑ः ॥",
     "iast": "a̱na̱va̱dyaira̱bhidyṷbhirma̱khaḥ saha̭svadarcati |\nga̱ṇairindra̭sya̱ kāmyai̭ḥ ||",

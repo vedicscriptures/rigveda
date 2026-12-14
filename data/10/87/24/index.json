@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 87,
+        "mantra": 24
+    },
     "number": 24,
     "text": "प्रत्य॑ग्ने मिथु॒ना द॑ह यातु॒धाना॑ किमी॒दिना॑ ।\nसं त्वा॑ शिशामि जागृ॒ह्यद॑ब्धं विप्र॒ मन्म॑भिः ॥",
     "iast": "pratya̭gne mithu̱nā da̭ha yātu̱dhānā̭ kimī̱dinā̭ |\nsaṃ tvā̭ śiśāmi jāgṛ̱hyada̭bdhaṃ vipra̱ manma̭bhiḥ ||",

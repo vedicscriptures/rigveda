@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 17
+    },
     "number": 17,
     "text": "तमी॑ मृजन्त्या॒यवो॒ हरिं॑ न॒दीषु॑ वा॒जिन॑म् ।\nइन्दु॒मिन्द्रा॑य मत्स॒रम् ॥",
     "iast": "tamī̭ mṛjantyā̱yavo̱ hari̭ṃ na̱dīṣṷ vā̱jina̭m |\nindu̱mindrā̭ya matsa̱ram ||",

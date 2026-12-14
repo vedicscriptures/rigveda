@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 18
+    },
     "number": 18,
     "text": "इ॒च्छन्ति॑ दे॒वाः सु॒न्वन्तं॒ न स्वप्ना॑य स्पृहयन्ति ।\nयन्ति॑ प्र॒माद॒मत॑न्द्राः ॥",
     "iast": "i̱cchanti̭ de̱vāḥ su̱nvanta̱ṃ na svapnā̭ya spṛhayanti |\nyanti̭ pra̱māda̱mata̭ndrāḥ ||",

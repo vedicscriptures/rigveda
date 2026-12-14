@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 29,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अध॒ क्रत्वा॑ मघव॒न्तुभ्यं॑ दे॒वा अनु॒ विश्वे॑ अददुः सोम॒पेय॑म् ।\nयत्सूर्य॑स्य ह॒रित॒ः पत॑न्तीः पु॒रः स॒तीरुप॑रा॒ एत॑शे॒ कः ॥",
     "iast": "adha̱ kratvā̭ maghava̱ntubhya̭ṃ de̱vā anu̱ viśvḙ adaduḥ soma̱peya̭m |\nyatsūrya̭sya ha̱rita̱ḥ pata̭ntīḥ pu̱raḥ sa̱tīrupa̭rā̱ eta̭śe̱ kaḥ ||",

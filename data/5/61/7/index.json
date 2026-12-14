@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 7
+    },
     "number": 7,
     "text": "वि या जा॒नाति॒ जसु॑रिं॒ वि तृष्य॑न्तं॒ वि का॒मिन॑म् ।\nदे॒व॒त्रा कृ॑णु॒ते मन॑ः ॥",
     "iast": "vi yā jā̱nāti̱ jasṷri̱ṃ vi tṛṣya̭nta̱ṃ vi kā̱mina̭m |\nde̱va̱trā kṛ̭ṇu̱te mana̭ḥ ||",

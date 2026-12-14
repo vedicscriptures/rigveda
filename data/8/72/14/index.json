@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 72,
+        "mantra": 14
+    },
     "number": 14,
     "text": "ते जा॑नत॒ स्वमो॒क्यं१॒॑ सं व॒त्सासो॒ न मा॒तृभि॑ः ।\nमि॒थो न॑सन्त जा॒मिभि॑ः ॥",
     "iast": "te jā̭nata̱ svamo̱kyaṃ1̱̭ saṃ va̱tsāso̱ na mā̱tṛbhi̭ḥ |\nmi̱tho na̭santa jā̱mibhi̭ḥ ||",

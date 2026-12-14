@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 33,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ए॒ना व॒यं पय॑सा॒ पिन्व॑माना॒ अनु॒ योनिं॑ दे॒वकृ॑तं॒ चर॑न्तीः ।\nन वर्त॑वे प्रस॒वः सर्ग॑तक्तः किं॒युर्विप्रो॑ न॒द्यो॑ जोहवीति ॥",
     "iast": "e̱nā va̱yaṃ paya̭sā̱ pinva̭mānā̱ anu̱ yoni̭ṃ de̱vakṛ̭ta̱ṃ cara̭ntīḥ |\nna varta̭ve prasa̱vaḥ sarga̭taktaḥ ki̱ṃyurvipro̭ na̱dyo̭ johavīti ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 46,
+        "mantra": 5
+    },
     "number": 5,
     "text": "आ॒दा॒रो वां॑ मती॒नां नास॑त्या मतवचसा ।\nपा॒तं सोम॑स्य धृष्णु॒या ॥",
     "iast": "ā̱dā̱ro vā̭ṃ matī̱nāṃ nāsa̭tyā matavacasā |\npā̱taṃ soma̭sya dhṛṣṇu̱yā ||",

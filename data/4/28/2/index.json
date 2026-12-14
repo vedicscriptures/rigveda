@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 28,
+        "mantra": 2
+    },
     "number": 2,
     "text": "त्वा यु॒जा नि खि॑द॒त्सूर्य॒स्येन्द्र॑श्च॒क्रं सह॑सा स॒द्य इ॑न्दो ।\nअधि॒ ष्णुना॑ बृह॒ता वर्त॑मानं म॒हो द्रु॒हो अप॑ वि॒श्वायु॑ धायि ॥",
     "iast": "tvā yu̱jā ni khi̭da̱tsūrya̱syendra̭śca̱kraṃ saha̭sā sa̱dya i̭ndo |\nadhi̱ ṣṇunā̭ bṛha̱tā varta̭mānaṃ ma̱ho dru̱ho apa̭ vi̱śvāyṷ dhāyi ||",

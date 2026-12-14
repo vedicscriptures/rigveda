@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 182,
+        "mantra": 3
+    },
     "number": 3,
     "text": "किमत्र॑ दस्रा कृणुथ॒ः किमा॑साथे॒ जनो॒ यः कश्चि॒दह॑विर्मही॒यते॑ ।\nअति॑ क्रमिष्टं जु॒रतं॑ प॒णेरसुं॒ ज्योति॒र्विप्रा॑य कृणुतं वच॒स्यवे॑ ॥",
     "iast": "kimatra̭ dasrā kṛṇutha̱ḥ kimā̭sāthe̱ jano̱ yaḥ kaści̱daha̭virmahī̱yatḙ |\nati̭ kramiṣṭaṃ ju̱rata̭ṃ pa̱ṇerasu̱ṃ jyoti̱rviprā̭ya kṛṇutaṃ vaca̱syavḙ ||",

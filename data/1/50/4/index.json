@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 50,
+        "mantra": 4
+    },
     "number": 4,
     "text": "त॒रणि॑र्वि॒श्वद॑र्शतो ज्योति॒ष्कृद॑सि सूर्य ।\nविश्व॒मा भा॑सि रोच॒नम् ॥",
     "iast": "ta̱raṇi̭rvi̱śvada̭rśato jyoti̱ṣkṛda̭si sūrya |\nviśva̱mā bhā̭si roca̱nam ||",

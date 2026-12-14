@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 17
+    },
     "number": 17,
     "text": "सू॒र्यायै॑ दे॒वेभ्यो॑ मि॒त्राय॒ वरु॑णाय च ।\nये भू॒तस्य॒ प्रचे॑तस इ॒दं तेभ्यो॑ऽकरं॒ नम॑ः ॥",
     "iast": "sū̱ryāyai̭ de̱vebhyo̭ mi̱trāya̱ varṷṇāya ca |\nye bhū̱tasya̱ pracḙtasa i̱daṃ tebhyo̭'kara̱ṃ nama̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒भि त्वा॒ गोत॑मा गि॒रानू॑षत॒ प्र दा॒वने॑ ।\nइन्द्र॒ वाजा॑य॒ घृष्व॑ये ॥",
     "iast": "a̱bhi tvā̱ gota̭mā gi̱rānṷ̄ṣata̱ pra dā̱vanḙ |\nindra̱ vājā̭ya̱ ghṛṣva̭ye ||",

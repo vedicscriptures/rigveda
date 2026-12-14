@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 14,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तम॑ध्व॒रेष्वी॑ळते दे॒वं मर्ता॒ अम॑र्त्यम् ।\nयजि॑ष्ठं॒ मानु॑षे॒ जने॑ ॥",
     "iast": "tama̭dhva̱reṣvī̭ḻate de̱vaṃ martā̱ ama̭rtyam |\nyaji̭ṣṭha̱ṃ mānṷṣe̱ janḙ ||",

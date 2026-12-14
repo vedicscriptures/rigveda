@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 43,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यस्य॒ त्यच्छम्ब॑रं॒ मदे॒ दिवो॑दासाय र॒न्धय॑ः ।\nअ॒यं स सोम॑ इन्द्र ते सु॒तः पिब॑ ॥",
     "iast": "yasya̱ tyacchamba̭ra̱ṃ made̱ divo̭dāsāya ra̱ndhaya̭ḥ |\na̱yaṃ sa soma̭ indra te su̱taḥ piba̭ ||",

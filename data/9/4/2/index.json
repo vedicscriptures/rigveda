@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 4,
+        "mantra": 2
+    },
     "number": 2,
     "text": "सना॒ ज्योति॒ः सना॒ स्व१॒॑र्विश्वा॑ च सोम॒ सौभ॑गा ।\nअथा॑ नो॒ वस्य॑सस्कृधि ॥",
     "iast": "sanā̱ jyoti̱ḥ sanā̱ sva1̱̭rviśvā̭ ca soma̱ saubha̭gā |\nathā̭ no̱ vasya̭saskṛdhi ||",

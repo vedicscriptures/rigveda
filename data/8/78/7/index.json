@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 78,
+        "mantra": 7
+    },
     "number": 7,
     "text": "क्रत्व॒ इत्पू॒र्णमु॒दरं॑ तु॒रस्या॑स्ति विध॒तः ।\nवृ॒त्र॒घ्नः सो॑म॒पाव्न॑ः ॥",
     "iast": "kratva̱ itpū̱rṇamu̱dara̭ṃ tu̱rasyā̭sti vidha̱taḥ |\nvṛ̱tra̱ghnaḥ so̭ma̱pāvna̭ḥ ||",

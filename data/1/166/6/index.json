@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 166,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यू॒यं न॑ उग्रा मरुतः सुचे॒तुनारि॑ष्टग्रामाः सुम॒तिं पि॑पर्तन ।\nयत्रा॑ वो दि॒द्युद्रद॑ति॒ क्रिवि॑र्दती रि॒णाति॑ प॒श्वः सुधि॑तेव ब॒र्हणा॑ ॥",
     "iast": "yū̱yaṃ na̭ ugrā marutaḥ suce̱tunāri̭ṣṭagrāmāḥ suma̱tiṃ pi̭partana |\nyatrā̭ vo di̱dyudrada̭ti̱ krivi̭rdatī ri̱ṇāti̭ pa̱śvaḥ sudhi̭teva ba̱rhaṇā̭ ||",

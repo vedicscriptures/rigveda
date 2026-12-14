@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 2
+    },
     "number": 2,
     "text": "पु॒रु॒हू॒तं पु॑रुष्टु॒तं गा॑था॒न्यं१॒॑ सन॑श्रुतम् ।\nइन्द्र॒ इति॑ ब्रवीतन ॥",
     "iast": "pu̱ru̱hū̱taṃ pṷruṣṭu̱taṃ gā̭thā̱nyaṃ1̱̭ sana̭śrutam |\nindra̱ iti̭ bravītana ||",

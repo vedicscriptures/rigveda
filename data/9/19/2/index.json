@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 19,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यु॒वं हि स्थः स्व॑र्पती॒ इन्द्र॑श्च सोम॒ गोप॑ती ।\nई॒शा॒ना पि॑प्यतं॒ धिय॑ः ॥",
     "iast": "yu̱vaṃ hi sthaḥ sva̭rpatī̱ indra̭śca soma̱ gopa̭tī |\nī̱śā̱nā pi̭pyata̱ṃ dhiya̭ḥ ||",

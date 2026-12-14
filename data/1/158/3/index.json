@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 158,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यु॒क्तो ह॒ यद्वां॑ तौ॒ग्र्याय॑ पे॒रुर्वि मध्ये॒ अर्ण॑सो॒ धायि॑ प॒ज्रः ।\nउप॑ वा॒मव॑ः शर॒णं ग॑मेयं॒ शूरो॒ नाज्म॑ प॒तय॑द्भि॒रेवै॑ः ॥",
     "iast": "yu̱kto ha̱ yadvā̭ṃ tau̱gryāya̭ pe̱rurvi madhye̱ arṇa̭so̱ dhāyi̭ pa̱jraḥ |\nupa̭ vā̱mava̭ḥ śara̱ṇaṃ ga̭meya̱ṃ śūro̱ nājma̭ pa̱taya̭dbhi̱revai̭ḥ ||",

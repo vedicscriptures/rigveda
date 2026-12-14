@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 49,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒यं वां॒ परि॑ षिच्यते॒ सोम॑ इन्द्राबृहस्पती ।\nचारु॒र्मदा॑य पी॒तये॑ ॥",
     "iast": "a̱yaṃ vā̱ṃ pari̭ ṣicyate̱ soma̭ indrābṛhaspatī |\ncāru̱rmadā̭ya pī̱tayḙ ||",

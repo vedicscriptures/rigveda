@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 19,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒भि त्वा॑ पू॒र्वपी॑तये सृ॒जामि॑ सो॒म्यं मधु॑ ।\nम॒रुद्भि॑रग्न॒ आ ग॑हि ॥",
     "iast": "a̱bhi tvā̭ pū̱rvapī̭taye sṛ̱jāmi̭ so̱myaṃ madhṷ |\nma̱rudbhi̭ragna̱ ā ga̭hi ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 25,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अ॒यमेक॑ इ॒त्था पु॒रूरु च॑ष्टे॒ वि वि॒श्पति॑ः ।\nतस्य॑ व्र॒तान्यनु॑ वश्चरामसि ॥",
     "iast": "a̱yameka̭ i̱tthā pu̱rūru ca̭ṣṭe̱ vi vi̱śpati̭ḥ |\ntasya̭ vra̱tānyanṷ vaścarāmasi ||",

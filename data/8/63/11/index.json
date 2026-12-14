@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 63,
+        "mantra": 11
+    },
     "number": 11,
     "text": "बळृ॒त्विया॑य॒ धाम्न॒ ऋक्व॑भिः शूर नोनुमः ।\nजेषा॑मेन्द्र॒ त्वया॑ यु॒जा ॥",
     "iast": "baḻṛ̱tviyā̭ya̱ dhāmna̱ ṛkva̭bhiḥ śūra nonumaḥ |\njeṣā̭mendra̱ tvayā̭ yu̱jā ||",

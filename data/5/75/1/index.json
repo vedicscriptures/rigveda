@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 75,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्रति॑ प्रि॒यत॑मं॒ रथं॒ वृष॑णं वसु॒वाह॑नम् ।\nस्तो॒ता वा॑मश्विना॒वृषि॒ः स्तोमे॑न॒ प्रति॑ भूषति॒ माध्वी॒ मम॑ श्रुतं॒ हव॑म् ॥",
     "iast": "prati̭ pri̱yata̭ma̱ṃ ratha̱ṃ vṛṣa̭ṇaṃ vasu̱vāha̭nam |\nsto̱tā vā̭maśvinā̱vṛṣi̱ḥ stomḙna̱ prati̭ bhūṣati̱ mādhvī̱ mama̭ śruta̱ṃ hava̭m ||",

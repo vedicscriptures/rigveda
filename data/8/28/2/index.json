@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 28,
+        "mantra": 2
+    },
     "number": 2,
     "text": "वरु॑णो मि॒त्रो अ॑र्य॒मा स्मद्रा॑तिषाचो अ॒ग्नय॑ः ।\nपत्नी॑वन्तो॒ वष॑ट्कृताः ॥",
     "iast": "varṷṇo mi̱tro a̭rya̱mā smadrā̭tiṣāco a̱gnaya̭ḥ |\npatnī̭vanto̱ vaṣa̭ṭkṛtāḥ ||",

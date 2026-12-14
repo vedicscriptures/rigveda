@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 23,
+        "mantra": 17
+    },
     "number": 17,
     "text": "उ॒शना॑ का॒व्यस्त्वा॒ नि होता॑रमसादयत् ।\nआ॒य॒जिं त्वा॒ मन॑वे जा॒तवे॑दसम् ॥",
     "iast": "u̱śanā̭ kā̱vyastvā̱ ni hotā̭ramasādayat |\nā̱ya̱jiṃ tvā̱ mana̭ve jā̱tavḙdasam ||",

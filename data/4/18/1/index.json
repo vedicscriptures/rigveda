@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 18,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒यं पन्था॒ अनु॑वित्तः पुरा॒णो यतो॑ दे॒वा उ॒दजा॑यन्त॒ विश्वे॑ ।\nअत॑श्चि॒दा ज॑निषीष्ट॒ प्रवृ॑द्धो॒ मा मा॒तर॑ममु॒या पत्त॑वे कः ॥",
     "iast": "a̱yaṃ panthā̱ anṷvittaḥ purā̱ṇo yato̭ de̱vā u̱dajā̭yanta̱ viśvḙ |\nata̭ści̱dā ja̭niṣīṣṭa̱ pravṛ̭ddho̱ mā mā̱tara̭mamu̱yā patta̭ve kaḥ ||",

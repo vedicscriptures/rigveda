@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 46,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यदि॑न्द्र॒ सर्गे॒ अर्व॑तश्चो॒दया॑से महाध॒ने ।\nअ॒स॒म॒ने अध्व॑नि वृजि॒ने प॒थि श्ये॒नाँ इ॑व श्रवस्य॒तः ॥",
     "iast": "yadi̭ndra̱ sarge̱ arva̭taśco̱dayā̭se mahādha̱ne |\na̱sa̱ma̱ne adhva̭ni vṛji̱ne pa̱thi śye̱nām̐ i̭va śravasya̱taḥ ||",

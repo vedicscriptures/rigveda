@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 32,
+        "mantra": 23
+    },
     "number": 23,
     "text": "न त्वावाँ॑ अ॒न्यो दि॒व्यो न पार्थि॑वो॒ न जा॒तो न ज॑निष्यते ।\nअ॒श्वा॒यन्तो॑ मघवन्निन्द्र वा॒जिनो॑ ग॒व्यन्त॑स्त्वा हवामहे ॥",
     "iast": "na tvāvā̭m̐ a̱nyo di̱vyo na pārthi̭vo̱ na jā̱to na ja̭niṣyate |\na̱śvā̱yanto̭ maghavannindra vā̱jino̭ ga̱vyanta̭stvā havāmahe ||",

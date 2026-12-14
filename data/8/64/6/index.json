@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 64,
+        "mantra": 6
+    },
     "number": 6,
     "text": "व॒यमु॑ त्वा॒ दिवा॑ सु॒ते व॒यं नक्तं॑ हवामहे ।\nअ॒स्माकं॒ काम॒मा पृ॑ण ॥",
     "iast": "va̱yamṷ tvā̱ divā̭ su̱te va̱yaṃ nakta̭ṃ havāmahe |\na̱smāka̱ṃ kāma̱mā pṛ̭ṇa ||",

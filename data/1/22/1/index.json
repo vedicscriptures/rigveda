@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्रा॒त॒र्युजा॒ वि बो॑धया॒श्विना॒वेह ग॑च्छताम् ।\nअ॒स्य सोम॑स्य पी॒तये॑ ॥",
     "iast": "prā̱ta̱ryujā̱ vi bo̭dhayā̱śvinā̱veha ga̭cchatām |\na̱sya soma̭sya pī̱tayḙ ||",

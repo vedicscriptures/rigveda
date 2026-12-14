@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 105,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अ॒सौ यः पन्था॑ आदि॒त्यो दि॒वि प्र॒वाच्यं॑ कृ॒तः ।\nन स दे॑वा अति॒क्रमे॒ तं म॑र्तासो॒ न प॑श्यथ वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥",
     "iast": "a̱sau yaḥ panthā̭ ādi̱tyo di̱vi pra̱vācya̭ṃ kṛ̱taḥ |\nna sa dḙvā ati̱krame̱ taṃ ma̭rtāso̱ na pa̭śyatha vi̱ttaṃ mḙ a̱sya ro̭dasī ||",

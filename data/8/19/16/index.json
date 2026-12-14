@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 16
+    },
     "number": 16,
     "text": "येन॒ चष्टे॒ वरु॑णो मि॒त्रो अ॑र्य॒मा येन॒ नास॑त्या॒ भग॑ः ।\nव॒यं तत्ते॒ शव॑सा गातु॒वित्त॑मा॒ इन्द्र॑त्वोता विधेमहि ॥",
     "iast": "yena̱ caṣṭe̱ varṷṇo mi̱tro a̭rya̱mā yena̱ nāsa̭tyā̱ bhaga̭ḥ |\nva̱yaṃ tatte̱ śava̭sā gātu̱vitta̭mā̱ indra̭tvotā vidhemahi ||",

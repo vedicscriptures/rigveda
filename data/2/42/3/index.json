@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 42,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अव॑ क्रन्द दक्षिण॒तो गृ॒हाणां॑ सुम॒ङ्गलो॑ भद्रवा॒दी श॑कुन्ते ।\nमा न॑ः स्ते॒न ई॑शत॒ माघशं॑सो बृ॒हद्व॑देम वि॒दथे॑ सु॒वीरा॑ः ॥",
     "iast": "ava̭ kranda dakṣiṇa̱to gṛ̱hāṇā̭ṃ suma̱ṅgalo̭ bhadravā̱dī śa̭kunte |\nmā na̭ḥ ste̱na ī̭śata̱ māghaśa̭ṃso bṛ̱hadva̭dema vi̱dathḙ su̱vīrā̭ḥ ||",

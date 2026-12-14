@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 17
+    },
     "number": 17,
     "text": "उदु॑ स्वा॒नेभि॑रीरत॒ उद्रथै॒रुदु॑ वा॒युभि॑ः ।\nउत्स्तोमै॒ः पृश्नि॑मातरः ॥",
     "iast": "udṷ svā̱nebhi̭rīrata̱ udrathai̱rudṷ vā̱yubhi̭ḥ |\nutstomai̱ḥ pṛśni̭mātaraḥ ||",

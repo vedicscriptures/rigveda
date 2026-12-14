@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 29
+    },
     "number": 29,
     "text": "श॒तं धारा॑ दे॒वजा॑ता असृग्रन्स॒हस्र॑मेनाः क॒वयो॑ मृजन्ति ।\nइन्दो॑ स॒नित्रं॑ दि॒व आ प॑वस्व पुरए॒तासि॑ मह॒तो धन॑स्य ॥",
     "iast": "śa̱taṃ dhārā̭ de̱vajā̭tā asṛgransa̱hasra̭menāḥ ka̱vayo̭ mṛjanti |\nindo̭ sa̱nitra̭ṃ di̱va ā pa̭vasva purae̱tāsi̭ maha̱to dhana̭sya ||",

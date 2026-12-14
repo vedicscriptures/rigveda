@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 24
+    },
     "number": 24,
     "text": "यो ह॒व्यान्यैर॑यता॒ मनु॑र्हितो दे॒व आ॒सा सु॑ग॒न्धिना॑ ।\nविवा॑सते॒ वार्या॑णि स्वध्व॒रो होता॑ दे॒वो अम॑र्त्यः ॥",
     "iast": "yo ha̱vyānyaira̭yatā̱ manṷrhito de̱va ā̱sā sṷga̱ndhinā̭ |\nvivā̭sate̱ vāryā̭ṇi svadhva̱ro hotā̭ de̱vo ama̭rtyaḥ ||",

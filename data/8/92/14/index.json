@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 14
+    },
     "number": 14,
     "text": "त्वे सु पु॑त्र शव॒सोऽवृ॑त्र॒न्काम॑कातयः ।\nन त्वामि॒न्द्राति॑ रिच्यते ॥",
     "iast": "tve su pṷtra śava̱so'vṛ̭tra̱nkāma̭kātayaḥ |\nna tvāmi̱ndrāti̭ ricyate ||",

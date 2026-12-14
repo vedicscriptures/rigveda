@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 100,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒यम॑स्मि जरित॒ः पश्य॑ मे॒ह विश्वा॑ जा॒तान्य॒भ्य॑स्मि म॒ह्ना ।\nऋ॒तस्य॑ मा प्र॒दिशो॑ वर्धयन्त्यादर्दि॒रो भुव॑ना दर्दरीमि ॥",
     "iast": "a̱yama̭smi jarita̱ḥ paśya̭ me̱ha viśvā̭ jā̱tānya̱bhya̭smi ma̱hnā |\nṛ̱tasya̭ mā pra̱diśo̭ vardhayantyādardi̱ro bhuva̭nā dardarīmi ||",

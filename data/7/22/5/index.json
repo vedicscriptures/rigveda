@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 22,
+        "mantra": 5
+    },
     "number": 5,
     "text": "न ते॒ गिरो॒ अपि॑ मृष्ये तु॒रस्य॒ न सु॑ष्टु॒तिम॑सु॒र्य॑स्य वि॒द्वान् ।\nसदा॑ ते॒ नाम॑ स्वयशो विवक्मि ॥",
     "iast": "na te̱ giro̱ api̭ mṛṣye tu̱rasya̱ na sṷṣṭu̱tima̭su̱rya̭sya vi̱dvān |\nsadā̭ te̱ nāma̭ svayaśo vivakmi ||",

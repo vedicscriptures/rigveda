@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 97,
+        "mantra": 12
+    },
     "number": 12,
     "text": "यस्यौ॑षधीः प्र॒सर्प॒थाङ्ग॑मङ्गं॒ परु॑ष्परुः ।\nततो॒ यक्ष्मं॒ वि बा॑धध्व उ॒ग्रो म॑ध्यम॒शीरि॑व ॥",
     "iast": "yasyaṷṣadhīḥ pra̱sarpa̱thāṅga̭maṅga̱ṃ parṷṣparuḥ |\ntato̱ yakṣma̱ṃ vi bā̭dhadhva u̱gro ma̭dhyama̱śīri̭va ||",

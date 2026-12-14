@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 15
+    },
     "number": 15,
     "text": "यदया॑तं शुभस्पती वरे॒यं सू॒र्यामुप॑ ।\nक्वैकं॑ च॒क्रं वा॑मासी॒त्क्व॑ दे॒ष्ट्राय॑ तस्थथुः ॥",
     "iast": "yadayā̭taṃ śubhaspatī vare̱yaṃ sū̱ryāmupa̭ |\nkvaika̭ṃ ca̱kraṃ vā̭māsī̱tkva̭ de̱ṣṭrāya̭ tasthathuḥ ||",

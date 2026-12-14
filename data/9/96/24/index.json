@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 96,
+        "mantra": 24
+    },
     "number": 24,
     "text": "आ ते॒ रुच॒ः पव॑मानस्य सोम॒ योषे॑व यन्ति सु॒दुघा॑ः सुधा॒राः ।\nहरि॒रानी॑तः पुरु॒वारो॑ अ॒प्स्वचि॑क्रदत्क॒लशे॑ देवयू॒नाम् ॥",
     "iast": "ā te̱ ruca̱ḥ pava̭mānasya soma̱ yoṣḙva yanti su̱dughā̭ḥ sudhā̱rāḥ |\nhari̱rānī̭taḥ puru̱vāro̭ a̱psvaci̭kradatka̱laśḙ devayū̱nām ||",

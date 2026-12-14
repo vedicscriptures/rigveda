@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 31,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र व॒ इन्द्रा॑य॒ माद॑नं॒ हर्य॑श्वाय गायत ।\nसखा॑यः सोम॒पाव्ने॑ ॥",
     "iast": "pra va̱ indrā̭ya̱ māda̭na̱ṃ harya̭śvāya gāyata |\nsakhā̭yaḥ soma̱pāvnḙ ||",

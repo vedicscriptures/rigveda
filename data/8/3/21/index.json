@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 3,
+        "mantra": 21
+    },
     "number": 21,
     "text": "यं मे॒ दुरिन्द्रो॑ म॒रुत॒ः पाक॑स्थामा॒ कौर॑याणः ।\nविश्वे॑षां॒ त्मना॒ शोभि॑ष्ठ॒मुपे॑व दि॒वि धाव॑मानम् ॥",
     "iast": "yaṃ me̱ durindro̭ ma̱ruta̱ḥ pāka̭sthāmā̱ kaura̭yāṇaḥ |\nviśvḙṣā̱ṃ tmanā̱ śobhi̭ṣṭha̱mupḙva di̱vi dhāva̭mānam ||",

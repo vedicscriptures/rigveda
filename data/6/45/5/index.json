@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 5
+    },
     "number": 5,
     "text": "त्वमेक॑स्य वृत्रहन्नवि॒ता द्वयो॑रसि ।\nउ॒तेदृशे॒ यथा॑ व॒यम् ॥",
     "iast": "tvameka̭sya vṛtrahannavi̱tā dvayo̭rasi |\nu̱tedṛśe̱ yathā̭ va̱yam ||",

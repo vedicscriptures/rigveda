@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 165,
+        "mantra": 12
+    },
     "number": 12,
     "text": "ए॒वेदे॒ते प्रति॑ मा॒ रोच॑माना॒ अने॑द्य॒ः श्रव॒ एषो॒ दधा॑नाः ।\nसं॒चक्ष्या॑ मरुतश्च॒न्द्रव॑र्णा॒ अच्छा॑न्त मे छ॒दया॑था च नू॒नम् ॥",
     "iast": "e̱vede̱te prati̭ mā̱ roca̭mānā̱ anḙdya̱ḥ śrava̱ eṣo̱ dadhā̭nāḥ |\nsa̱ṃcakṣyā̭ marutaśca̱ndrava̭rṇā̱ acchā̭nta me cha̱dayā̭thā ca nū̱nam ||",

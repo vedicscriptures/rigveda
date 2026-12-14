@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 17,
+        "mantra": 15
+    },
     "number": 15,
     "text": "पृदा॑कुसानुर्यज॒तो ग॒वेष॑ण॒ एक॒ः सन्न॒भि भूय॑सः ।\nभूर्णि॒मश्वं॑ नयत्तु॒जा पु॒रो गृ॒भेन्द्रं॒ सोम॑स्य पी॒तये॑ ॥",
     "iast": "pṛdā̭kusānuryaja̱to ga̱veṣa̭ṇa̱ eka̱ḥ sanna̱bhi bhūya̭saḥ |\nbhūrṇi̱maśva̭ṃ nayattu̱jā pu̱ro gṛ̱bhendra̱ṃ soma̭sya pī̱tayḙ ||",

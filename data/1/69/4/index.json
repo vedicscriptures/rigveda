@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 69,
+        "mantra": 4
+    },
     "number": 4,
     "text": "जने॒ न शेव॑ आ॒हूर्य॒ः सन्मध्ये॒ निष॑त्तो र॒ण्वो दु॑रो॒णे ॥",
     "iast": "jane̱ na śeva̭ ā̱hūrya̱ḥ sanmadhye̱ niṣa̭tto ra̱ṇvo dṷro̱ṇe ||",

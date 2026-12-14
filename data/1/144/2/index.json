@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 144,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒भीमृ॒तस्य॑ दो॒हना॑ अनूषत॒ योनौ॑ दे॒वस्य॒ सद॑ने॒ परी॑वृताः ।\nअ॒पामु॒पस्थे॒ विभृ॑तो॒ यदाव॑स॒दध॑ स्व॒धा अ॑धय॒द्याभि॒रीय॑ते ॥",
     "iast": "a̱bhīmṛ̱tasya̭ do̱hanā̭ anūṣata̱ yonaṷ de̱vasya̱ sada̭ne̱ parī̭vṛtāḥ |\na̱pāmu̱pasthe̱ vibhṛ̭to̱ yadāva̭sa̱dadha̭ sva̱dhā a̭dhaya̱dyābhi̱rīya̭te ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 28,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उच्छि॒ष्टं च॒म्वो॑र्भर॒ सोमं॑ प॒वित्र॒ आ सृ॑ज ।\nनि धे॑हि॒ गोरधि॑ त्व॒चि ॥",
     "iast": "ucchi̱ṣṭaṃ ca̱mvo̭rbhara̱ soma̭ṃ pa̱vitra̱ ā sṛ̭ja |\nni dhḙhi̱ goradhi̭ tva̱ci ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 73,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उप॒ त्या वह्नी॑ गमतो॒ विशं॑ नो रक्षो॒हणा॒ सम्भृ॑ता वी॒ळुपा॑णी ।\nसमन्धां॑स्यग्मत मत्स॒राणि॒ मा नो॑ मर्धिष्ट॒मा ग॑तं शि॒वेन॑ ॥",
     "iast": "upa̱ tyā vahnī̭ gamato̱ viśa̭ṃ no rakṣo̱haṇā̱ sambhṛ̭tā vī̱ḻupā̭ṇī |\nsamandhā̭ṃsyagmata matsa̱rāṇi̱ mā no̭ mardhiṣṭa̱mā ga̭taṃ śi̱vena̭ ||",

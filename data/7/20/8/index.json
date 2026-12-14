@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 20,
+        "mantra": 8
+    },
     "number": 8,
     "text": "यस्त॑ इन्द्र प्रि॒यो जनो॒ ददा॑श॒दस॑न्निरे॒के अ॑द्रिव॒ः सखा॑ ते ।\nव॒यं ते॑ अ॒स्यां सु॑म॒तौ चनि॑ष्ठा॒ः स्याम॒ वरू॑थे॒ अघ्न॑तो॒ नृपी॑तौ ॥",
     "iast": "yasta̭ indra pri̱yo jano̱ dadā̭śa̱dasa̭nnire̱ke a̭driva̱ḥ sakhā̭ te |\nva̱yaṃ tḙ a̱syāṃ sṷma̱tau cani̭ṣṭhā̱ḥ syāma̱ varṷ̄the̱ aghna̭to̱ nṛpī̭tau ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 30,
+        "mantra": 19
+    },
     "number": 19,
     "text": "आ नो॑ भर॒ भग॑मिन्द्र द्यु॒मन्तं॒ नि ते॑ दे॒ष्णस्य॑ धीमहि प्ररे॒के ।\nऊ॒र्व इ॑व पप्रथे॒ कामो॑ अ॒स्मे तमा पृ॑ण वसुपते॒ वसू॑नाम् ॥",
     "iast": "ā no̭ bhara̱ bhaga̭mindra dyu̱manta̱ṃ ni tḙ de̱ṣṇasya̭ dhīmahi prare̱ke |\nū̱rva i̭va paprathe̱ kāmo̭ a̱sme tamā pṛ̭ṇa vasupate̱ vasṷ̄nām ||",

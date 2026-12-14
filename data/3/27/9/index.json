@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 27,
+        "mantra": 9
+    },
     "number": 9,
     "text": "धि॒या च॑क्रे॒ वरे॑ण्यो भू॒तानां॒ गर्भ॒मा द॑धे ।\nदक्ष॑स्य पि॒तरं॒ तना॑ ॥",
     "iast": "dhi̱yā ca̭kre̱ varḙṇyo bhū̱tānā̱ṃ garbha̱mā da̭dhe |\ndakṣa̭sya pi̱tara̱ṃ tanā̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 93,
+        "mantra": 1
+    },
     "number": 1,
     "text": "सा॒क॒मुक्षो॑ मर्जयन्त॒ स्वसा॑रो॒ दश॒ धीर॑स्य धी॒तयो॒ धनु॑त्रीः ।\nहरि॒ः पर्य॑द्रव॒ज्जाः सूर्य॑स्य॒ द्रोणं॑ ननक्षे॒ अत्यो॒ न वा॒जी ॥",
     "iast": "sā̱ka̱mukṣo̭ marjayanta̱ svasā̭ro̱ daśa̱ dhīra̭sya dhī̱tayo̱ dhanṷtrīḥ |\nhari̱ḥ parya̭drava̱jjāḥ sūrya̭sya̱ droṇa̭ṃ nanakṣe̱ atyo̱ na vā̱jī ||",

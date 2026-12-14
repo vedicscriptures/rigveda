@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अ॒या चि॒त्तो वि॒पानया॒ हरि॑ः पवस्व॒ धार॑या ।\nयुजं॒ वाजे॑षु चोदय ॥",
     "iast": "a̱yā ci̱tto vi̱pānayā̱ hari̭ḥ pavasva̱ dhāra̭yā |\nyuja̱ṃ vājḙṣu codaya ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 67,
+        "mantra": 7
+    },
     "number": 7,
     "text": "य ईं॑ चि॒केत॒ गुहा॒ भव॑न्त॒मा यः स॒साद॒ धारा॑मृ॒तस्य॑ ॥",
     "iast": "ya ī̭ṃ ci̱keta̱ guhā̱ bhava̭nta̱mā yaḥ sa̱sāda̱ dhārā̭mṛ̱tasya̭ ||",

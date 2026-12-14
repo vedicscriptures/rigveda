@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 105,
+        "mantra": 14
+    },
     "number": 14,
     "text": "स॒त्तो होता॑ मनु॒ष्वदा दे॒वाँ अच्छा॑ वि॒दुष्ट॑रः ।\nअ॒ग्निर्ह॒व्या सु॑षूदति दे॒वो दे॒वेषु॒ मेधि॑रो वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥",
     "iast": "sa̱tto hotā̭ manu̱ṣvadā de̱vām̐ acchā̭ vi̱duṣṭa̭raḥ |\na̱gnirha̱vyā sṷṣūdati de̱vo de̱veṣu̱ medhi̭ro vi̱ttaṃ mḙ a̱sya ro̭dasī ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 92,
+        "mantra": 6
+    },
     "number": 6,
     "text": "परि॒ सद्मे॑व पशु॒मान्ति॒ होता॒ राजा॒ न स॒त्यः समि॑तीरिया॒नः ।\nसोम॑ः पुना॒नः क॒लशाँ॑ अयासी॒त्सीद॑न्मृ॒गो न म॑हि॒षो वने॑षु ॥",
     "iast": "pari̱ sadmḙva paśu̱mānti̱ hotā̱ rājā̱ na sa̱tyaḥ sami̭tīriyā̱naḥ |\nsoma̭ḥ punā̱naḥ ka̱laśā̭m̐ ayāsī̱tsīda̭nmṛ̱go na ma̭hi̱ṣo vanḙṣu ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 3,
+        "mantra": 3
+    },
     "number": 3,
     "text": "उद्यस्य॑ ते॒ नव॑जातस्य॒ वृष्णोऽग्ने॒ चर॑न्त्य॒जरा॑ इधा॒नाः ।\nअच्छा॒ द्याम॑रु॒षो धू॒म ए॑ति॒ सं दू॒तो अ॑ग्न॒ ईय॑से॒ हि दे॒वान् ॥",
     "iast": "udyasya̭ te̱ nava̭jātasya̱ vṛṣṇo'gne̱ cara̭ntya̱jarā̭ idhā̱nāḥ |\nacchā̱ dyāma̭ru̱ṣo dhū̱ma ḙti̱ saṃ dū̱to a̭gna̱ īya̭se̱ hi de̱vān ||",

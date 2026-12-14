@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 29
+    },
     "number": 29,
     "text": "अस्य॑ ते स॒ख्ये व॒यं तवे॑न्दो द्यु॒म्न उ॑त्त॒मे ।\nसा॒स॒ह्याम॑ पृतन्य॒तः ॥",
     "iast": "asya̭ te sa̱khye va̱yaṃ tavḙndo dyu̱mna ṷtta̱me |\nsā̱sa̱hyāma̭ pṛtanya̱taḥ ||",

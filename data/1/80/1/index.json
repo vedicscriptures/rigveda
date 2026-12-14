@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 80,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इ॒त्था हि सोम॒ इन्मदे॑ ब्र॒ह्मा च॒कार॒ वर्ध॑नम् ।\nशवि॑ष्ठ वज्रि॒न्नोज॑सा पृथि॒व्या निः श॑शा॒ अहि॒मर्च॒न्ननु॑ स्व॒राज्य॑म् ॥",
     "iast": "i̱tthā hi soma̱ inmadḙ bra̱hmā ca̱kāra̱ vardha̭nam |\nśavi̭ṣṭha vajri̱nnoja̭sā pṛthi̱vyā niḥ śa̭śā̱ ahi̱marca̱nnanṷ sva̱rājya̭m ||",

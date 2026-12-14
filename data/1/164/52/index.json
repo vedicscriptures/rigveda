@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 52
+    },
     "number": 52,
     "text": "दि॒व्यं सु॑प॒र्णं वा॑य॒सं बृ॒हन्त॑म॒पां गर्भं॑ दर्श॒तमोष॑धीनाम् ।\nअ॒भी॒प॒तो वृ॒ष्टिभि॑स्त॒र्पय॑न्तं॒ सर॑स्वन्त॒मव॑से जोहवीमि ॥",
     "iast": "di̱vyaṃ sṷpa̱rṇaṃ vā̭ya̱saṃ bṛ̱hanta̭ma̱pāṃ garbha̭ṃ darśa̱tamoṣa̭dhīnām |\na̱bhī̱pa̱to vṛ̱ṣṭibhi̭sta̱rpaya̭nta̱ṃ sara̭svanta̱mava̭se johavīmi ||",

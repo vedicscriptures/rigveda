@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 105,
+        "mantra": 6
+    },
     "number": 6,
     "text": "कद्व॑ ऋ॒तस्य॑ धर्ण॒सि कद्वरु॑णस्य॒ चक्ष॑णम् ।\nकद॑र्य॒म्णो म॒हस्प॒थाति॑ क्रामेम दू॒ढ्यो॑ वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥",
     "iast": "kadva̭ ṛ̱tasya̭ dharṇa̱si kadvarṷṇasya̱ cakṣa̭ṇam |\nkada̭rya̱mṇo ma̱haspa̱thāti̭ krāmema dū̱ḍhyo̭ vi̱ttaṃ mḙ a̱sya ro̭dasī ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अ॒स्य पि॑बतमश्विना यु॒वं मद॑स्य॒ चारु॑णः ।\nमध्वो॑ रा॒तस्य॑ धिष्ण्या ॥",
     "iast": "a̱sya pi̭batamaśvinā yu̱vaṃ mada̭sya̱ cārṷṇaḥ |\nmadhvo̭ rā̱tasya̭ dhiṣṇyā ||",

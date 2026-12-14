@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 80,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यो न॒ः शश्व॑त्पु॒रावि॒थामृ॑ध्रो॒ वाज॑सातये ।\nस त्वं न॑ इन्द्र मृळय ॥",
     "iast": "yo na̱ḥ śaśva̭tpu̱rāvi̱thāmṛ̭dhro̱ vāja̭sātaye |\nsa tvaṃ na̭ indra mṛḻaya ||",

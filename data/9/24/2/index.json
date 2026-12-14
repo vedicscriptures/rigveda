@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 24,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒भि गावो॑ अधन्विषु॒रापो॒ न प्र॒वता॑ य॒तीः ।\nपु॒ना॒ना इन्द्र॑माशत ॥",
     "iast": "a̱bhi gāvo̭ adhanviṣu̱rāpo̱ na pra̱vatā̭ ya̱tīḥ |\npu̱nā̱nā indra̭māśata ||",

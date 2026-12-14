@@ -1,4 +1,8 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5
+    },
     "number": 5,
     "sukta_count": 87,
     "mantra_count": 727

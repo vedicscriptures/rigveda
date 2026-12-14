@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 75,
+        "mantra": 9
+    },
     "number": 9,
     "text": "मा न॑ः समस्य दू॒ढ्य१॒॑ः परि॑द्वेषसो अंह॒तिः ।\nऊ॒र्मिर्न नाव॒मा व॑धीत् ॥",
     "iast": "mā na̭ḥ samasya dū̱ḍhya1̱̭ḥ pari̭dveṣaso aṃha̱tiḥ |\nū̱rmirna nāva̱mā va̭dhīt ||",

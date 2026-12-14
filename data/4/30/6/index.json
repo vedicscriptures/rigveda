@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यत्रो॒त मर्त्या॑य॒ कमरि॑णा इन्द्र॒ सूर्य॑म् ।\nप्राव॒ः शची॑भि॒रेत॑शम् ॥",
     "iast": "yatro̱ta martyā̭ya̱ kamari̭ṇā indra̱ sūrya̭m |\nprāva̱ḥ śacī̭bhi̱reta̭śam ||",

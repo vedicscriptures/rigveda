@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 185,
+        "mantra": 2
+    },
     "number": 2,
     "text": "न॒हि तेषा॑म॒मा च॒न नाध्व॑सु वार॒णेषु॑ ।\nईशे॑ रि॒पुर॒घशं॑सः ॥",
     "iast": "na̱hi teṣā̭ma̱mā ca̱na nādhva̭su vāra̱ṇeṣṷ |\nīśḙ ri̱pura̱ghaśa̭ṃsaḥ ||",

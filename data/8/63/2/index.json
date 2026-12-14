@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 63,
+        "mantra": 2
+    },
     "number": 2,
     "text": "दि॒वो मानं॒ नोत्स॑द॒न्सोम॑पृष्ठासो॒ अद्र॑यः ।\nउ॒क्था ब्रह्म॑ च॒ शंस्या॑ ॥",
     "iast": "di̱vo māna̱ṃ notsa̭da̱nsoma̭pṛṣṭhāso̱ adra̭yaḥ |\nu̱kthā brahma̭ ca̱ śaṃsyā̭ ||",

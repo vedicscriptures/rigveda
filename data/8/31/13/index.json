@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 31,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यथा॑ नो मि॒त्रो अ॑र्य॒मा वरु॑ण॒ः सन्ति॑ गो॒पाः ।\nसु॒गा ऋ॒तस्य॒ पन्था॑ः ॥",
     "iast": "yathā̭ no mi̱tro a̭rya̱mā varṷṇa̱ḥ santi̭ go̱pāḥ |\nsu̱gā ṛ̱tasya̱ panthā̭ḥ ||",

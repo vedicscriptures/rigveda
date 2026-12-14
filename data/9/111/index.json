@@ -1,3 +1,8 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 111
+    },
     "number": 111
 }

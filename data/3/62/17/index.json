@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 17
+    },
     "number": 17,
     "text": "उ॒रु॒शंसा॑ नमो॒वृधा॑ म॒ह्ना दक्ष॑स्य राजथः ।\nद्राघि॑ष्ठाभिः शुचिव्रता ॥",
     "iast": "u̱ru̱śaṃsā̭ namo̱vṛdhā̭ ma̱hnā dakṣa̭sya rājathaḥ |\ndrāghi̭ṣṭhābhiḥ śucivratā ||",

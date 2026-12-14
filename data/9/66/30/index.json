@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 30
+    },
     "number": 30,
     "text": "यस्य॑ ते द्यु॒म्नव॒त्पय॒ः पव॑मा॒नाभृ॑तं दि॒वः ।\nतेन॑ नो मृळ जी॒वसे॑ ॥",
     "iast": "yasya̭ te dyu̱mnava̱tpaya̱ḥ pava̭mā̱nābhṛ̭taṃ di̱vaḥ |\ntena̭ no mṛḻa jī̱vasḙ ||",

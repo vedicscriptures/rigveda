@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 55,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यद॑र्जुन सारमेय द॒तः पि॑शङ्ग॒ यच्छ॑से ।\nवी॑व भ्राजन्त ऋ॒ष्टय॒ उप॒ स्रक्वे॑षु॒ बप्स॑तो॒ नि षु स्व॑प ॥",
     "iast": "yada̭rjuna sārameya da̱taḥ pi̭śaṅga̱ yaccha̭se |\nvī̭va bhrājanta ṛ̱ṣṭaya̱ upa̱ srakvḙṣu̱ bapsa̭to̱ ni ṣu sva̭pa ||",

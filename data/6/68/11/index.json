@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 68,
+        "mantra": 11
+    },
     "number": 11,
     "text": "इन्द्रा॑वरुणा॒ मधु॑मत्तमस्य॒ वृष्ण॒ः सोम॑स्य वृष॒णा वृ॑षेथाम् ।\nइ॒दं वा॒मन्ध॒ः परि॑षिक्तम॒स्मे आ॒सद्या॒स्मिन्ब॒र्हिषि॑ मादयेथाम् ॥",
     "iast": "indrā̭varuṇā̱ madhṷmattamasya̱ vṛṣṇa̱ḥ soma̭sya vṛṣa̱ṇā vṛ̭ṣethām |\ni̱daṃ vā̱mandha̱ḥ pari̭ṣiktama̱sme ā̱sadyā̱sminba̱rhiṣi̭ mādayethām ||",

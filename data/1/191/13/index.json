@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 191,
+        "mantra": 13
+    },
     "number": 13,
     "text": "न॒वा॒नां न॑वती॒नां वि॒षस्य॒ रोपु॑षीणाम् ।\nसर्वा॑सामग्रभं॒ नामा॒रे अ॑स्य॒ योज॑नं हरि॒ष्ठा मधु॑ त्वा मधु॒ला च॑कार ॥",
     "iast": "na̱vā̱nāṃ na̭vatī̱nāṃ vi̱ṣasya̱ ropṷṣīṇām |\nsarvā̭sāmagrabha̱ṃ nāmā̱re a̭sya̱ yoja̭naṃ hari̱ṣṭhā madhṷ tvā madhu̱lā ca̭kāra ||",

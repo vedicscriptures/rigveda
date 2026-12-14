@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 8,
+        "mantra": 17
+    },
     "number": 17,
     "text": "आ नो॑ गन्तं रिशादसे॒मं स्तोमं॑ पुरुभुजा ।\nकृ॒तं न॑ः सु॒श्रियो॑ नरे॒मा दा॑तम॒भिष्ट॑ये ॥",
     "iast": "ā no̭ gantaṃ riśādase̱maṃ stoma̭ṃ purubhujā |\nkṛ̱taṃ na̭ḥ su̱śriyo̭ nare̱mā dā̭tama̱bhiṣṭa̭ye ||",

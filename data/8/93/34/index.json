@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 34
+    },
     "number": 34,
     "text": "इन्द्र॑ इ॒षे द॑दातु न ऋभु॒क्षण॑मृ॒भुं र॒यिम् ।\nवा॒जी द॑दातु वा॒जिन॑म् ॥",
     "iast": "indra̭ i̱ṣe da̭dātu na ṛbhu̱kṣaṇa̭mṛ̱bhuṃ ra̱yim |\nvā̱jī da̭dātu vā̱jina̭m ||",

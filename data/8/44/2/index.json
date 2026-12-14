@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अग्ने॒ स्तोमं॑ जुषस्व मे॒ वर्ध॑स्वा॒नेन॒ मन्म॑ना ।\nप्रति॑ सू॒क्तानि॑ हर्य नः ॥",
     "iast": "agne̱ stoma̭ṃ juṣasva me̱ vardha̭svā̱nena̱ manma̭nā |\nprati̭ sū̱ktāni̭ harya naḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 37,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स दे॒वः क॒विने॑षि॒तो॒३॒॑ऽभि द्रोणा॑नि धावति ।\nइन्दु॒रिन्द्रा॑य मं॒हना॑ ॥",
     "iast": "sa de̱vaḥ ka̱vinḙṣi̱to̱3̱̭'bhi droṇā̭ni dhāvati |\nindu̱rindrā̭ya ma̱ṃhanā̭ ||",

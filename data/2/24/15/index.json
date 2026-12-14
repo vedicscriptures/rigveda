@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 24,
+        "mantra": 15
+    },
     "number": 15,
     "text": "ब्रह्म॑णस्पते सु॒यम॑स्य वि॒श्वहा॑ रा॒यः स्या॑म र॒थ्यो॒३॒॑ वय॑स्वतः ।\nवी॒रेषु॑ वी॒राँ उप॑ पृङ्धि न॒स्त्वं यदीशा॑नो॒ ब्रह्म॑णा॒ वेषि॑ मे॒ हव॑म् ॥",
     "iast": "brahma̭ṇaspate su̱yama̭sya vi̱śvahā̭ rā̱yaḥ syā̭ma ra̱thyo̱3̱̭ vaya̭svataḥ |\nvī̱reṣṷ vī̱rām̐ upa̭ pṛṅdhi na̱stvaṃ yadīśā̭no̱ brahma̭ṇā̱ veṣi̭ me̱ hava̭m ||",

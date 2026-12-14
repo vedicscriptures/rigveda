@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 30,
+        "mantra": 4
+    },
     "number": 4,
     "text": "व॒यं ते त॑ इन्द्र॒ ये च॑ देव॒ स्तव॑न्त शूर॒ दद॑तो म॒घानि॑ ।\nयच्छा॑ सू॒रिभ्य॑ उप॒मं वरू॑थं स्वा॒भुवो॑ जर॒णाम॑श्नवन्त ॥",
     "iast": "va̱yaṃ te ta̭ indra̱ ye ca̭ deva̱ stava̭nta śūra̱ dada̭to ma̱ghāni̭ |\nyacchā̭ sū̱ribhya̭ upa̱maṃ varṷ̄thaṃ svā̱bhuvo̭ jara̱ṇāma̭śnavanta ||",

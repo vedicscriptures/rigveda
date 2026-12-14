@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 165,
+        "mantra": 15
+    },
     "number": 15,
     "text": "ए॒ष व॒ः स्तोमो॑ मरुत इ॒यं गीर्मा॑न्दा॒र्यस्य॑ मा॒न्यस्य॑ का॒रोः ।\nएषा या॑सीष्ट त॒न्वे॑ व॒यां वि॒द्यामे॒षं वृ॒जनं॑ जी॒रदा॑नुम् ॥",
     "iast": "e̱ṣa va̱ḥ stomo̭ maruta i̱yaṃ gīrmā̭ndā̱ryasya̭ mā̱nyasya̭ kā̱roḥ |\neṣā yā̭sīṣṭa ta̱nvḙ va̱yāṃ vi̱dyāme̱ṣaṃ vṛ̱jana̭ṃ jī̱radā̭num ||",

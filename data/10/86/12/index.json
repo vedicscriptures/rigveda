@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 86,
+        "mantra": 12
+    },
     "number": 12,
     "text": "नाहमि॑न्द्राणि रारण॒ सख्यु॑र्वृ॒षाक॑पेरृ॒ते ।\nयस्ये॒दमप्यं॑ ह॒विः प्रि॒यं दे॒वेषु॒ गच्छ॑ति॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥",
     "iast": "nāhami̭ndrāṇi rāraṇa̱ sakhyṷrvṛ̱ṣāka̭perṛ̱te |\nyasye̱damapya̭ṃ ha̱viḥ pri̱yaṃ de̱veṣu̱ gaccha̭ti̱ viśva̭smā̱dindra̱ utta̭raḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 21
+    },
     "number": 21,
     "text": "यस्यामि॑तानि वी॒र्या॒३॒॑ न राध॒ः पर्ये॑तवे ।\nज्योति॒र्न विश्व॑म॒भ्यस्ति॒ दक्षि॑णा ॥",
     "iast": "yasyāmi̭tāni vī̱ryā̱3̱̭ na rādha̱ḥ paryḙtave |\njyoti̱rna viśva̭ma̱bhyasti̱ dakṣi̭ṇā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 51,
+        "mantra": 3
+    },
     "number": 3,
     "text": "विप्रे॑भिर्विप्र सन्त्य प्रात॒र्याव॑भि॒रा ग॑हि ।\nदे॒वेभि॒ः सोम॑पीतये ॥",
     "iast": "viprḙbhirvipra santya prāta̱ryāva̭bhi̱rā ga̭hi |\nde̱vebhi̱ḥ soma̭pītaye ||",

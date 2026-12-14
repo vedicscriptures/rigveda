@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 11,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यज॑स्व होतरिषि॒तो यजी॑या॒नग्ने॒ बाधो॑ म॒रुतां॒ न प्रयु॑क्ति ।\nआ नो॑ मि॒त्रावरु॑णा॒ नास॑त्या॒ द्यावा॑ हो॒त्राय॑ पृथि॒वी व॑वृत्याः ॥",
     "iast": "yaja̭sva hotariṣi̱to yajī̭yā̱nagne̱ bādho̭ ma̱rutā̱ṃ na prayṷkti |\nā no̭ mi̱trāvarṷṇā̱ nāsa̭tyā̱ dyāvā̭ ho̱trāya̭ pṛthi̱vī va̭vṛtyāḥ ||",

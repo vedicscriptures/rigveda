@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 41
+    },
     "number": 41,
     "text": "सोमो॑ ददद्गन्ध॒र्वाय॑ गन्ध॒र्वो द॑दद॒ग्नये॑ ।\nर॒यिं च॑ पु॒त्राँश्चा॑दाद॒ग्निर्मह्य॒मथो॑ इ॒माम् ॥",
     "iast": "somo̭ dadadgandha̱rvāya̭ gandha̱rvo da̭dada̱gnayḙ |\nra̱yiṃ ca̭ pu̱trām̐ścā̭dāda̱gnirmahya̱matho̭ i̱mām ||",

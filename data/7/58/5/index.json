@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 58,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ताँ आ रु॒द्रस्य॑ मी॒ळ्हुषो॑ विवासे कु॒विन्नंस॑न्ते म॒रुत॒ः पुन॑र्नः ।\nयत्स॒स्वर्ता॑ जिहीळि॒रे यदा॒विरव॒ तदेन॑ ईमहे तु॒राणा॑म् ॥",
     "iast": "tām̐ ā ru̱drasya̭ mī̱ḻhuṣo̭ vivāse ku̱vinnaṃsa̭nte ma̱ruta̱ḥ puna̭rnaḥ |\nyatsa̱svartā̭ jihīḻi̱re yadā̱virava̱ tadena̭ īmahe tu̱rāṇā̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 23,
+        "mantra": 14
+    },
     "number": 14,
     "text": "तेजि॑ष्ठया तप॒नी र॒क्षस॑स्तप॒ ये त्वा॑ नि॒दे द॑धि॒रे दृ॒ष्टवी॑र्यम् ।\nआ॒विस्तत्कृ॑ष्व॒ यदस॑त्त उ॒क्थ्यं१॒॑ बृह॑स्पते॒ वि प॑रि॒रापो॑ अर्दय ॥",
     "iast": "teji̭ṣṭhayā tapa̱nī ra̱kṣasa̭stapa̱ ye tvā̭ ni̱de da̭dhi̱re dṛ̱ṣṭavī̭ryam |\nā̱vistatkṛ̭ṣva̱ yadasa̭tta u̱kthyaṃ1̱̭ bṛha̭spate̱ vi pa̭ri̱rāpo̭ ardaya ||",

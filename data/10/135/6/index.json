@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 135,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यथाभ॑वदनु॒देयी॒ ततो॒ अग्र॑मजायत ।\nपु॒रस्ता॑द्बु॒ध्न आत॑तः प॒श्चान्नि॒रय॑णं कृ॒तम् ॥",
     "iast": "yathābha̭vadanu̱deyī̱ tato̱ agra̭majāyata |\npu̱rastā̭dbu̱dhna āta̭taḥ pa̱ścānni̱raya̭ṇaṃ kṛ̱tam ||",

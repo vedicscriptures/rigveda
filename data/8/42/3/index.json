@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 42,
+        "mantra": 3
+    },
     "number": 3,
     "text": "इ॒मां धियं॒ शिक्ष॑माणस्य देव॒ क्रतुं॒ दक्षं॑ वरुण॒ सं शि॑शाधि ।\nययाति॒ विश्वा॑ दुरि॒ता तरे॑म सु॒तर्मा॑ण॒मधि॒ नावं॑ रुहेम ॥",
     "iast": "i̱māṃ dhiya̱ṃ śikṣa̭māṇasya deva̱ kratu̱ṃ dakṣa̭ṃ varuṇa̱ saṃ śi̭śādhi |\nyayāti̱ viśvā̭ duri̱tā tarḙma su̱tarmā̭ṇa̱madhi̱ nāva̭ṃ ruhema ||",

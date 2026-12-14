@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 110,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अजी॑जनो॒ हि प॑वमान॒ सूर्यं॑ वि॒धारे॒ शक्म॑ना॒ पय॑ः ।\nगोजी॑रया॒ रंह॑माण॒ः पुरं॑ध्या ॥",
     "iast": "ajī̭jano̱ hi pa̭vamāna̱ sūrya̭ṃ vi̱dhāre̱ śakma̭nā̱ paya̭ḥ |\ngojī̭rayā̱ raṃha̭māṇa̱ḥ pura̭ṃdhyā ||",

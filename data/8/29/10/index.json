@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 29,
+        "mantra": 10
+    },
     "number": 10,
     "text": "अर्च॑न्त॒ एके॒ महि॒ साम॑ मन्वत॒ तेन॒ सूर्य॑मरोचयन् ॥",
     "iast": "arca̭nta̱ eke̱ mahi̱ sāma̭ manvata̱ tena̱ sūrya̭marocayan ||",

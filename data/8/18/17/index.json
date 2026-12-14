@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 18,
+        "mantra": 17
+    },
     "number": 17,
     "text": "ते नो॑ भ॒द्रेण॒ शर्म॑णा यु॒ष्माकं॑ ना॒वा व॑सवः ।\nअति॒ विश्वा॑नि दुरि॒ता पि॑पर्तन ॥",
     "iast": "te no̭ bha̱dreṇa̱ śarma̭ṇā yu̱ṣmāka̭ṃ nā̱vā va̭savaḥ |\nati̱ viśvā̭ni duri̱tā pi̭partana ||",

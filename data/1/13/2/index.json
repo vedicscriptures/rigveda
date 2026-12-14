@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 13,
+        "mantra": 2
+    },
     "number": 2,
     "text": "मधु॑मन्तं तनूनपाद्य॒ज्ञं दे॒वेषु॑ नः कवे ।\nअ॒द्या कृ॑णुहि वी॒तये॑ ॥",
     "iast": "madhṷmantaṃ tanūnapādya̱jñaṃ de̱veṣṷ naḥ kave |\na̱dyā kṛ̭ṇuhi vī̱tayḙ ||",

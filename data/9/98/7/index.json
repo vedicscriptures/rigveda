@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 98,
+        "mantra": 7
+    },
     "number": 7,
     "text": "परि॒ त्यं ह॑र्य॒तं हरिं॑ ब॒भ्रुं पु॑नन्ति॒ वारे॑ण ।\nयो दे॒वान्विश्वाँ॒ इत्परि॒ मदे॑न स॒ह गच्छ॑ति ॥",
     "iast": "pari̱ tyaṃ ha̭rya̱taṃ hari̭ṃ ba̱bhruṃ pṷnanti̱ vārḙṇa |\nyo de̱vānviśvā̱m̐ itpari̱ madḙna sa̱ha gaccha̭ti ||",

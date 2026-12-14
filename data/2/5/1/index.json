@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 5,
+        "mantra": 1
+    },
     "number": 1,
     "text": "होता॑जनिष्ट॒ चेत॑नः पि॒ता पि॒तृभ्य॑ ऊ॒तये॑ ।\nप्र॒यक्ष॒ञ्जेन्यं॒ वसु॑ श॒केम॑ वा॒जिनो॒ यम॑म् ॥",
     "iast": "hotā̭janiṣṭa̱ ceta̭naḥ pi̱tā pi̱tṛbhya̭ ū̱tayḙ |\npra̱yakṣa̱ñjenya̱ṃ vasṷ śa̱kema̭ vā̱jino̱ yama̭m ||",

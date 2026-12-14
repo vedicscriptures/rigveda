@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 44,
+        "mantra": 23
+    },
     "number": 23,
     "text": "अ॒यम॑कृणोदु॒षस॑ः सु॒पत्नी॑र॒यं सूर्ये॑ अदधा॒ज्ज्योति॑र॒न्तः ।\nअ॒यं त्रि॒धातु॑ दि॒वि रो॑च॒नेषु॑ त्रि॒तेषु॑ विन्दद॒मृतं॒ निगू॑ळ्हम् ॥",
     "iast": "a̱yama̭kṛṇodu̱ṣasa̭ḥ su̱patnī̭ra̱yaṃ sūryḙ adadhā̱jjyoti̭ra̱ntaḥ |\na̱yaṃ tri̱dhātṷ di̱vi ro̭ca̱neṣṷ tri̱teṣṷ vindada̱mṛta̱ṃ nigṷ̄ḻham ||",

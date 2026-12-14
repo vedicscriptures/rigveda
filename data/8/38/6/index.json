@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 38,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इ॒मां गा॑य॒त्रव॑र्तनिं जु॒षेथां॑ सुष्टु॒तिं मम॑ ।\nइन्द्रा॑ग्नी॒ आ ग॑तं नरा ॥",
     "iast": "i̱māṃ gā̭ya̱trava̭rtaniṃ ju̱ṣethā̭ṃ suṣṭu̱tiṃ mama̭ |\nindrā̭gnī̱ ā ga̭taṃ narā ||",

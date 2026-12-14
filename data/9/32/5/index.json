@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 32,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒भि गावो॑ अनूषत॒ योषा॑ जा॒रमि॑व प्रि॒यम् ।\nअग॑न्ना॒जिं यथा॑ हि॒तम् ॥",
     "iast": "a̱bhi gāvo̭ anūṣata̱ yoṣā̭ jā̱rami̭va pri̱yam |\naga̭nnā̱jiṃ yathā̭ hi̱tam ||",

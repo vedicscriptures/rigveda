@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 67,
+        "mantra": 9
+    },
     "number": 9,
     "text": "प्र यद्वां॑ मित्रावरुणा स्पू॒र्धन्प्रि॒या धाम॑ यु॒वधि॑ता मि॒नन्ति॑ ।\nन ये दे॒वास॒ ओह॑सा॒ न मर्ता॒ अय॑ज्ञसाचो॒ अप्यो॒ न पु॒त्राः ॥",
     "iast": "pra yadvā̭ṃ mitrāvaruṇā spū̱rdhanpri̱yā dhāma̭ yu̱vadhi̭tā mi̱nanti̭ |\nna ye de̱vāsa̱ oha̭sā̱ na martā̱ aya̭jñasāco̱ apyo̱ na pu̱trāḥ ||",

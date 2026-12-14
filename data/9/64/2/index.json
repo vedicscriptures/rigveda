@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 2
+    },
     "number": 2,
     "text": "वृष्ण॑स्ते॒ वृष्ण्यं॒ शवो॒ वृषा॒ वनं॒ वृषा॒ मद॑ः ।\nस॒त्यं वृ॑ष॒न्वृषेद॑सि ॥",
     "iast": "vṛṣṇa̭ste̱ vṛṣṇya̱ṃ śavo̱ vṛṣā̱ vana̱ṃ vṛṣā̱ mada̭ḥ |\nsa̱tyaṃ vṛ̭ṣa̱nvṛṣeda̭si ||",

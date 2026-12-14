@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 6,
+        "mantra": 7
+    },
     "number": 7,
     "text": "दे॒वो दे॒वाय॒ धार॒येन्द्रा॑य पवते सु॒तः ।\nपयो॒ यद॑स्य पी॒पय॑त् ॥",
     "iast": "de̱vo de̱vāya̱ dhāra̱yendrā̭ya pavate su̱taḥ |\npayo̱ yada̭sya pī̱paya̭t ||",

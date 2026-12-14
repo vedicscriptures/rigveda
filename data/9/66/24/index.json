@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 24
+    },
     "number": 24,
     "text": "पव॑मान ऋ॒तं बृ॒हच्छु॒क्रं ज्योति॑रजीजनत् ।\nकृ॒ष्णा तमां॑सि॒ जङ्घ॑नत् ॥",
     "iast": "pava̭māna ṛ̱taṃ bṛ̱hacchu̱kraṃ jyoti̭rajījanat |\nkṛ̱ṣṇā tamā̭ṃsi̱ jaṅgha̭nat ||",

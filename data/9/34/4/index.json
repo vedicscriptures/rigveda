@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 34,
+        "mantra": 4
+    },
     "number": 4,
     "text": "भुव॑त्त्रि॒तस्य॒ मर्ज्यो॒ भुव॒दिन्द्रा॑य मत्स॒रः ।\nसं रू॒पैर॑ज्यते॒ हरि॑ः ॥",
     "iast": "bhuva̭ttri̱tasya̱ marjyo̱ bhuva̱dindrā̭ya matsa̱raḥ |\nsaṃ rū̱paira̭jyate̱ hari̭ḥ ||",

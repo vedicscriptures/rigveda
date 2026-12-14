@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 10,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यद्वा॑ य॒ज्ञं मन॑वे सम्मिमि॒क्षथु॑रे॒वेत्का॒ण्वस्य॑ बोधतम् ।\nबृह॒स्पतिं॒ विश्वा॑न्दे॒वाँ अ॒हं हु॑व॒ इन्द्रा॒विष्णू॑ अ॒श्विना॑वाशु॒हेष॑सा ॥",
     "iast": "yadvā̭ ya̱jñaṃ mana̭ve sammimi̱kṣathṷre̱vetkā̱ṇvasya̭ bodhatam |\nbṛha̱spati̱ṃ viśvā̭nde̱vām̐ a̱haṃ hṷva̱ indrā̱viṣṇṷ̄ a̱śvinā̭vāśu̱heṣa̭sā ||",

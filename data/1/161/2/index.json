@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 161,
+        "mantra": 2
+    },
     "number": 2,
     "text": "एकं॑ चम॒सं च॒तुर॑ः कृणोतन॒ तद्वो॑ दे॒वा अ॑ब्रुव॒न्तद्व॒ आग॑मम् ।\nसौध॑न्वना॒ यद्ये॒वा क॑रि॒ष्यथ॑ सा॒कं दे॒वैर्य॒ज्ञिया॑सो भविष्यथ ॥",
     "iast": "eka̭ṃ cama̱saṃ ca̱tura̭ḥ kṛṇotana̱ tadvo̭ de̱vā a̭bruva̱ntadva̱ āga̭mam |\nsaudha̭nvanā̱ yadye̱vā ka̭ri̱ṣyatha̭ sā̱kaṃ de̱vairya̱jñiyā̭so bhaviṣyatha ||",

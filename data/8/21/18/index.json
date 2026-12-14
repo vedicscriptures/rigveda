@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 21,
+        "mantra": 18
+    },
     "number": 18,
     "text": "चित्र॒ इद्राजा॑ राज॒का इद॑न्य॒के य॒के सर॑स्वती॒मनु॑ ।\nप॒र्जन्य॑ इव त॒तन॒द्धि वृ॒ष्ट्या स॒हस्र॑म॒युता॒ दद॑त् ॥",
     "iast": "citra̱ idrājā̭ rāja̱kā ida̭nya̱ke ya̱ke sara̭svatī̱manṷ |\npa̱rjanya̭ iva ta̱tana̱ddhi vṛ̱ṣṭyā sa̱hasra̭ma̱yutā̱ dada̭t ||",

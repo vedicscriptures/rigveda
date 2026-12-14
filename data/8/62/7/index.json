@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 62,
+        "mantra": 7
+    },
     "number": 7,
     "text": "विश्वे॑ त इन्द्र वी॒र्यं॑ दे॒वा अनु॒ क्रतुं॑ ददुः ।\nभुवो॒ विश्व॑स्य॒ गोप॑तिः पुरुष्टुत भ॒द्रा इन्द्र॑स्य रा॒तय॑ः ॥",
     "iast": "viśvḙ ta indra vī̱rya̭ṃ de̱vā anu̱ kratṷṃ daduḥ |\nbhuvo̱ viśva̭sya̱ gopa̭tiḥ puruṣṭuta bha̱drā indra̭sya rā̱taya̭ḥ ||",

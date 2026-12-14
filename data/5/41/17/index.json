@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 41,
+        "mantra": 17
+    },
     "number": 17,
     "text": "इति॑ चि॒न्नु प्र॒जायै॑ पशु॒मत्यै॒ देवा॑सो॒ वन॑ते॒ मर्त्यो॑ व॒ आ दे॑वासो वनते॒ मर्त्यो॑ वः ।\nअत्रा॑ शि॒वां त॒न्वो॑ धा॒सिम॒स्या ज॒रां चि॑न्मे॒ निरृ॑तिर्जग्रसीत ॥",
     "iast": "iti̭ ci̱nnu pra̱jāyai̭ paśu̱matyai̱ devā̭so̱ vana̭te̱ martyo̭ va̱ ā dḙvāso vanate̱ martyo̭ vaḥ |\natrā̭ śi̱vāṃ ta̱nvo̭ dhā̱sima̱syā ja̱rāṃ ci̭nme̱ nirṛ̭tirjagrasīta ||",

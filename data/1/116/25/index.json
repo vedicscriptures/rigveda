@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 116,
+        "mantra": 25
+    },
     "number": 25,
     "text": "प्र वां॒ दंसां॑स्यश्विनाववोचम॒स्य पति॑ः स्यां सु॒गव॑ः सु॒वीर॑ः ।\nउ॒त पश्य॑न्नश्नु॒वन्दी॒र्घमायु॒रस्त॑मि॒वेज्ज॑रि॒माणं॑ जगम्याम् ॥",
     "iast": "pra vā̱ṃ daṃsā̭ṃsyaśvināvavocama̱sya pati̭ḥ syāṃ su̱gava̭ḥ su̱vīra̭ḥ |\nu̱ta paśya̭nnaśnu̱vandī̱rghamāyu̱rasta̭mi̱vejja̭ri̱māṇa̭ṃ jagamyām ||",

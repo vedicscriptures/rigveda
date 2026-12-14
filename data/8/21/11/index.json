@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 21,
+        "mantra": 11
+    },
     "number": 11,
     "text": "त्वया॑ ह स्विद्यु॒जा व॒यं प्रति॑ श्व॒सन्तं॑ वृषभ ब्रुवीमहि ।\nसं॒स्थे जन॑स्य॒ गोम॑तः ॥",
     "iast": "tvayā̭ ha svidyu̱jā va̱yaṃ prati̭ śva̱santa̭ṃ vṛṣabha bruvīmahi |\nsa̱ṃsthe jana̭sya̱ goma̭taḥ ||",

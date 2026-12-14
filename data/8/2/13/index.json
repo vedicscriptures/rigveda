@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 13
+    },
     "number": 13,
     "text": "रे॒वाँ इद्रे॒वत॑ः स्तो॒ता स्यात्त्वाव॑तो म॒घोन॑ः ।\nप्रेदु॑ हरिवः श्रु॒तस्य॑ ॥",
     "iast": "re̱vām̐ idre̱vata̭ḥ sto̱tā syāttvāva̭to ma̱ghona̭ḥ |\npredṷ harivaḥ śru̱tasya̭ ||",

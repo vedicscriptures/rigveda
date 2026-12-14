@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 20
+    },
     "number": 20,
     "text": "अ॒ञ्जन्त्ये॑नं॒ मध्वो॒ रसे॒नेन्द्रा॑य॒ वृष्ण॒ इन्दुं॒ मदा॑य ॥",
     "iast": "a̱ñjantyḙna̱ṃ madhvo̱ rase̱nendrā̭ya̱ vṛṣṇa̱ indu̱ṃ madā̭ya ||",

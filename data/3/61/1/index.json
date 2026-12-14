@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 61,
+        "mantra": 1
+    },
     "number": 1,
     "text": "उषो॒ वाजे॑न वाजिनि॒ प्रचे॑ता॒ः स्तोमं॑ जुषस्व गृण॒तो म॑घोनि ।\nपु॒रा॒णी दे॑वि युव॒तिः पुरं॑धि॒रनु॑ व्र॒तं च॑रसि विश्ववारे ॥",
     "iast": "uṣo̱ vājḙna vājini̱ pracḙtā̱ḥ stoma̭ṃ juṣasva gṛṇa̱to ma̭ghoni |\npu̱rā̱ṇī dḙvi yuva̱tiḥ pura̭ṃdhi̱ranṷ vra̱taṃ ca̭rasi viśvavāre ||",

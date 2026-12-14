@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 49,
+        "mantra": 4
+    },
     "number": 4,
     "text": "तन्नो॑ अन॒र्वा स॑वि॒ता वरू॑थं॒ तत्सिन्ध॑व इ॒षय॑न्तो॒ अनु॑ ग्मन् ।\nउप॒ यद्वोचे॑ अध्व॒रस्य॒ होता॑ रा॒यः स्या॑म॒ पत॑यो॒ वाज॑रत्नाः ॥",
     "iast": "tanno̭ ana̱rvā sa̭vi̱tā varṷ̄tha̱ṃ tatsindha̭va i̱ṣaya̭nto̱ anṷ gman |\nupa̱ yadvocḙ adhva̱rasya̱ hotā̭ rā̱yaḥ syā̭ma̱ pata̭yo̱ vāja̭ratnāḥ ||",

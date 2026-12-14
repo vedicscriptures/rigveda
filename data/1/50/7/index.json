@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 50,
+        "mantra": 7
+    },
     "number": 7,
     "text": "वि द्यामे॑षि॒ रज॑स्पृ॒थ्वहा॒ मिमा॑नो अ॒क्तुभि॑ः ।\nपश्य॒ञ्जन्मा॑नि सूर्य ॥",
     "iast": "vi dyāmḙṣi̱ raja̭spṛ̱thvahā̱ mimā̭no a̱ktubhi̭ḥ |\npaśya̱ñjanmā̭ni sūrya ||",

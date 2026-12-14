@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 23
+    },
     "number": 23,
     "text": "यत्ते॑ प॒वित्र॑म॒र्चिष्यग्ने॒ वित॑तम॒न्तरा ।\nब्रह्म॒ तेन॑ पुनीहि नः ॥",
     "iast": "yattḙ pa̱vitra̭ma̱rciṣyagne̱ vita̭tama̱ntarā |\nbrahma̱ tena̭ punīhi naḥ ||",

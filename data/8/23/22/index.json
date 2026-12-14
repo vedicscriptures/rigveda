@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 23,
+        "mantra": 22
+    },
     "number": 22,
     "text": "प्र॒थ॒मं जा॒तवे॑दसम॒ग्निं य॒ज्ञेषु॑ पू॒र्व्यम् ।\nप्रति॒ स्रुगे॑ति॒ नम॑सा ह॒विष्म॑ती ॥",
     "iast": "pra̱tha̱maṃ jā̱tavḙdasama̱gniṃ ya̱jñeṣṷ pū̱rvyam |\nprati̱ srugḙti̱ nama̭sā ha̱viṣma̭tī ||",

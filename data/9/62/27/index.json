@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 27
+    },
     "number": 27,
     "text": "तुभ्ये॒मा भुव॑ना कवे महि॒म्ने सो॑म तस्थिरे ।\nतुभ्य॑मर्षन्ति॒ सिन्ध॑वः ॥",
     "iast": "tubhye̱mā bhuva̭nā kave mahi̱mne so̭ma tasthire |\ntubhya̭marṣanti̱ sindha̭vaḥ ||",

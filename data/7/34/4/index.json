@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 4
+    },
     "number": 4,
     "text": "आ धू॒र्ष्व॑स्मै॒ दधा॒ताश्वा॒निन्द्रो॒ न व॒ज्री हिर॑ण्यबाहुः ॥",
     "iast": "ā dhū̱rṣva̭smai̱ dadhā̱tāśvā̱nindro̱ na va̱jrī hira̭ṇyabāhuḥ ||",

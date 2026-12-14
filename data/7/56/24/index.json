@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 56,
+        "mantra": 24
+    },
     "number": 24,
     "text": "अ॒स्मे वी॒रो म॑रुतः शु॒ष्म्य॑स्तु॒ जना॑नां॒ यो असु॑रो विध॒र्ता ।\nअ॒पो येन॑ सुक्षि॒तये॒ तरे॒माध॒ स्वमोको॑ अ॒भि व॑ः स्याम ॥",
     "iast": "a̱sme vī̱ro ma̭rutaḥ śu̱ṣmya̭stu̱ janā̭nā̱ṃ yo asṷro vidha̱rtā |\na̱po yena̭ sukṣi̱taye̱ tare̱mādha̱ svamoko̭ a̱bhi va̭ḥ syāma ||",

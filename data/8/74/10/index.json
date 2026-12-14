@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 74,
+        "mantra": 10
+    },
     "number": 10,
     "text": "अश्व॒मिद्गां र॑थ॒प्रां त्वे॒षमिन्द्रं॒ न सत्प॑तिम् ।\nयस्य॒ श्रवां॑सि॒ तूर्व॑थ॒ पन्य॑म्पन्यं च कृ॒ष्टय॑ः ॥",
     "iast": "aśva̱midgāṃ ra̭tha̱prāṃ tve̱ṣamindra̱ṃ na satpa̭tim |\nyasya̱ śravā̭ṃsi̱ tūrva̭tha̱ panya̭mpanyaṃ ca kṛ̱ṣṭaya̭ḥ ||",

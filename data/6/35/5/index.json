@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 35,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तमा नू॒नं वृ॒जन॑म॒न्यथा॑ चि॒च्छूरो॒ यच्छ॑क्र॒ वि दुरो॑ गृणी॒षे ।\nमा निर॑रं शुक्र॒दुघ॑स्य धे॒नोरा॑ङ्गिर॒सान्ब्रह्म॑णा विप्र जिन्व ॥",
     "iast": "tamā nū̱naṃ vṛ̱jana̭ma̱nyathā̭ ci̱cchūro̱ yaccha̭kra̱ vi duro̭ gṛṇī̱ṣe |\nmā nira̭raṃ śukra̱dugha̭sya dhe̱norā̭ṅgira̱sānbrahma̭ṇā vipra jinva ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 18,
+        "mantra": 11
+    },
     "number": 11,
     "text": "उ॒त मा॒ता म॑हि॒षमन्व॑वेनद॒मी त्वा॑ जहति पुत्र दे॒वाः ।\nअथा॑ब्रवीद्वृ॒त्रमिन्द्रो॑ हनि॒ष्यन्सखे॑ विष्णो वित॒रं वि क्र॑मस्व ॥",
     "iast": "u̱ta mā̱tā ma̭hi̱ṣamanva̭venada̱mī tvā̭ jahati putra de̱vāḥ |\nathā̭bravīdvṛ̱tramindro̭ hani̱ṣyansakhḙ viṣṇo vita̱raṃ vi kra̭masva ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 15
+    },
     "number": 15,
     "text": "स॒जूर्दे॒वेभि॑र॒पां नपा॑तं॒ सखा॑यं कृध्वं शि॒वो नो॑ अस्तु ॥",
     "iast": "sa̱jūrde̱vebhi̭ra̱pāṃ napā̭ta̱ṃ sakhā̭yaṃ kṛdhvaṃ śi̱vo no̭ astu ||",

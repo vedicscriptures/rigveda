@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 49,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सोम॑मिन्द्राबृहस्पती॒ पिब॑तं दा॒शुषो॑ गृ॒हे ।\nमा॒दये॑थां॒ तदो॑कसा ॥",
     "iast": "soma̭mindrābṛhaspatī̱ piba̭taṃ dā̱śuṣo̭ gṛ̱he |\nmā̱dayḙthā̱ṃ tado̭kasā ||",

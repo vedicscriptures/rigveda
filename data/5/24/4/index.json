@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 24,
+        "mantra": 4
+    },
     "number": 4,
     "text": "तं त्वा॑ शोचिष्ठ दीदिवः सु॒म्नाय॑ नू॒नमी॑महे॒ सखि॑भ्यः ॥",
     "iast": "taṃ tvā̭ śociṣṭha dīdivaḥ su̱mnāya̭ nū̱namī̭mahe̱ sakhi̭bhyaḥ ||",

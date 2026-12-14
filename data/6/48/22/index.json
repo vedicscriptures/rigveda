@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 48,
+        "mantra": 22
+    },
     "number": 22,
     "text": "स॒कृद्ध॒ द्यौर॑जायत स॒कृद्भूमि॑रजायत ।\nपृश्न्या॑ दु॒ग्धं स॒कृत्पय॒स्तद॒न्यो नानु॑ जायते ॥",
     "iast": "sa̱kṛddha̱ dyaura̭jāyata sa̱kṛdbhūmi̭rajāyata |\npṛśnyā̭ du̱gdhaṃ sa̱kṛtpaya̱stada̱nyo nānṷ jāyate ||",

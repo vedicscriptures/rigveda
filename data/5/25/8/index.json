@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 25,
+        "mantra": 8
+    },
     "number": 8,
     "text": "तव॑ द्यु॒मन्तो॑ अ॒र्चयो॒ ग्रावे॑वोच्यते बृ॒हत् ।\nउ॒तो ते॑ तन्य॒तुर्य॑था स्वा॒नो अ॑र्त॒ त्मना॑ दि॒वः ॥",
     "iast": "tava̭ dyu̱manto̭ a̱rcayo̱ grāvḙvocyate bṛ̱hat |\nu̱to tḙ tanya̱turya̭thā svā̱no a̭rta̱ tmanā̭ di̱vaḥ ||",

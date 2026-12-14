@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 16,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्र त्वा॒ नमो॑भि॒रिन्द॑व॒ इन्द्र॒ सोमा॑ असृक्षत ।\nम॒हे भरा॑य का॒रिण॑ः ॥",
     "iast": "pra tvā̱ namo̭bhi̱rinda̭va̱ indra̱ somā̭ asṛkṣata |\nma̱he bharā̭ya kā̱riṇa̭ḥ ||",

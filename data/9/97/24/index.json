@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 24
+    },
     "number": 24,
     "text": "प॒वित्रे॑भि॒ः पव॑मानो नृ॒चक्षा॒ राजा॑ दे॒वाना॑मु॒त मर्त्या॑नाम् ।\nद्वि॒ता भु॑वद्रयि॒पती॑ रयी॒णामृ॒तं भ॑र॒त्सुभृ॑तं॒ चार्विन्दु॑ः ॥",
     "iast": "pa̱vitrḙbhi̱ḥ pava̭māno nṛ̱cakṣā̱ rājā̭ de̱vānā̭mu̱ta martyā̭nām |\ndvi̱tā bhṷvadrayi̱patī̭ rayī̱ṇāmṛ̱taṃ bha̭ra̱tsubhṛ̭ta̱ṃ cārvindṷḥ ||",

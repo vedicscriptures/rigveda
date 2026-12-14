@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 8,
+        "mantra": 6
+    },
     "number": 6,
     "text": "पु॒ना॒नः क॒लशे॒ष्वा वस्त्रा॑ण्यरु॒षो हरि॑ः ।\nपरि॒ गव्या॑न्यव्यत ॥",
     "iast": "pu̱nā̱naḥ ka̱laśe̱ṣvā vastrā̭ṇyaru̱ṣo hari̭ḥ |\npari̱ gavyā̭nyavyata ||",

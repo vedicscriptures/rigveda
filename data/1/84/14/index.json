@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 14
+    },
     "number": 14,
     "text": "इ॒च्छन्नश्व॑स्य॒ यच्छिर॒ः पर्व॑ते॒ष्वप॑श्रितम् ।\nतद्वि॑दच्छर्य॒णाव॑ति ॥",
     "iast": "i̱cchannaśva̭sya̱ yacchira̱ḥ parva̭te̱ṣvapa̭śritam |\ntadvi̭daccharya̱ṇāva̭ti ||",

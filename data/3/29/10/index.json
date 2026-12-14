@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 29,
+        "mantra": 10
+    },
     "number": 10,
     "text": "अ॒यं ते॒ योनि॑रृ॒त्वियो॒ यतो॑ जा॒तो अरो॑चथाः ।\nतं जा॒नन्न॑ग्न॒ आ सी॒दाथा॑ नो वर्धया॒ गिर॑ः ॥",
     "iast": "a̱yaṃ te̱ yoni̭rṛ̱tviyo̱ yato̭ jā̱to aro̭cathāḥ |\ntaṃ jā̱nanna̭gna̱ ā sī̱dāthā̭ no vardhayā̱ gira̭ḥ ||",

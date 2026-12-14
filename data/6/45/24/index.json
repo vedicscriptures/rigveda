@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 24
+    },
     "number": 24,
     "text": "कु॒वित्स॑स्य॒ प्र हि व्र॒जं गोम॑न्तं दस्यु॒हा गम॑त् ।\nशची॑भि॒रप॑ नो वरत् ॥",
     "iast": "ku̱vitsa̭sya̱ pra hi vra̱jaṃ goma̭ntaṃ dasyu̱hā gama̭t |\nśacī̭bhi̱rapa̭ no varat ||",

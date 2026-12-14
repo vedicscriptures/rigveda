@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 28
+    },
     "number": 28,
     "text": "तवे॒माः प्र॒जा दि॒व्यस्य॒ रेत॑स॒स्त्वं विश्व॑स्य॒ भुव॑नस्य राजसि ।\nअथे॒दं विश्वं॑ पवमान ते॒ वशे॒ त्वमि॑न्दो प्रथ॒मो धा॑म॒धा अ॑सि ॥",
     "iast": "tave̱māḥ pra̱jā di̱vyasya̱ reta̭sa̱stvaṃ viśva̭sya̱ bhuva̭nasya rājasi |\nathe̱daṃ viśva̭ṃ pavamāna te̱ vaśe̱ tvami̭ndo pratha̱mo dhā̭ma̱dhā a̭si ||",

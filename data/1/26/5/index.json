@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 26,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पूर्व्य॑ होतर॒स्य नो॒ मन्द॑स्व स॒ख्यस्य॑ च ।\nइ॒मा उ॒ षु श्रु॑धी॒ गिर॑ः ॥",
     "iast": "pūrvya̭ hotara̱sya no̱ manda̭sva sa̱khyasya̭ ca |\ni̱mā u̱ ṣu śrṷdhī̱ gira̭ḥ ||",

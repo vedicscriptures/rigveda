@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 21,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ता म॒हान्ता॒ सद॒स्पती॒ इन्द्रा॑ग्नी॒ रक्ष॑ उब्जतम् ।\nअप्र॑जाः सन्त्व॒त्रिण॑ः ॥",
     "iast": "tā ma̱hāntā̱ sada̱spatī̱ indrā̭gnī̱ rakṣa̭ ubjatam |\napra̭jāḥ santva̱triṇa̭ḥ ||",

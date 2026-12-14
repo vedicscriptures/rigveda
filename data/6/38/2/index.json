@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 38,
+        "mantra": 2
+    },
     "number": 2,
     "text": "दू॒राच्चि॒दा व॑सतो अस्य॒ कर्णा॒ घोषा॒दिन्द्र॑स्य तन्यति ब्रुवा॒णः ।\nएयमे॑नं दे॒वहू॑तिर्ववृत्यान्म॒द्र्य१॒॑गिन्द्र॑मि॒यमृ॒च्यमा॑ना ॥",
     "iast": "dū̱rācci̱dā va̭sato asya̱ karṇā̱ ghoṣā̱dindra̭sya tanyati bruvā̱ṇaḥ |\neyamḙnaṃ de̱vahṷ̄tirvavṛtyānma̱drya1̱̭gindra̭mi̱yamṛ̱cyamā̭nā ||",

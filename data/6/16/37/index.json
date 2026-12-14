@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 37
+    },
     "number": 37,
     "text": "उप॑ त्वा र॒ण्वसं॑दृशं॒ प्रय॑स्वन्तः सहस्कृत ।\nअग्ने॑ ससृ॒ज्महे॒ गिर॑ः ॥",
     "iast": "upa̭ tvā ra̱ṇvasa̭ṃdṛśa̱ṃ praya̭svantaḥ sahaskṛta |\nagnḙ sasṛ̱jmahe̱ gira̭ḥ ||",

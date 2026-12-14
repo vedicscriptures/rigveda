@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 9,
+        "mantra": 2
+    },
     "number": 2,
     "text": "त्वं दू॒तस्त्वमु॑ नः पर॒स्पास्त्वं वस्य॒ आ वृ॑षभ प्रणे॒ता ।\nअग्ने॑ तो॒कस्य॑ न॒स्तने॑ त॒नूना॒मप्र॑युच्छ॒न्दीद्य॑द्बोधि गो॒पाः ॥",
     "iast": "tvaṃ dū̱tastvamṷ naḥ para̱spāstvaṃ vasya̱ ā vṛ̭ṣabha praṇe̱tā |\nagnḙ to̱kasya̭ na̱stanḙ ta̱nūnā̱mapra̭yuccha̱ndīdya̭dbodhi go̱pāḥ ||",

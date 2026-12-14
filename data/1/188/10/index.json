@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 188,
+        "mantra": 10
+    },
     "number": 10,
     "text": "उप॒ त्मन्या॑ वनस्पते॒ पाथो॑ दे॒वेभ्य॑ः सृज ।\nअ॒ग्निर्ह॒व्यानि॑ सिष्वदत् ॥",
     "iast": "upa̱ tmanyā̭ vanaspate̱ pātho̭ de̱vebhya̭ḥ sṛja |\na̱gnirha̱vyāni̭ siṣvadat ||",

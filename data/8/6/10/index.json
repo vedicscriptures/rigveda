@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 10
+    },
     "number": 10,
     "text": "अ॒हमिद्धि पि॒तुष्परि॑ मे॒धामृ॒तस्य॑ ज॒ग्रभ॑ ।\nअ॒हं सूर्य॑ इवाजनि ॥",
     "iast": "a̱hamiddhi pi̱tuṣpari̭ me̱dhāmṛ̱tasya̭ ja̱grabha̭ |\na̱haṃ sūrya̭ ivājani ||",

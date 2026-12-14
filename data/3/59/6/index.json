@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 59,
+        "mantra": 6
+    },
     "number": 6,
     "text": "मि॒त्रस्य॑ चर्षणी॒धृतोऽवो॑ दे॒वस्य॑ सान॒सि ।\nद्यु॒म्नं चि॒त्रश्र॑वस्तमम् ॥",
     "iast": "mi̱trasya̭ carṣaṇī̱dhṛto'vo̭ de̱vasya̭ sāna̱si |\ndyu̱mnaṃ ci̱traśra̭vastamam ||",

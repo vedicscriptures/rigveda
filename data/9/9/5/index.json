@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 9,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ता अ॒भि सन्त॒मस्तृ॑तं म॒हे युवा॑न॒मा द॑धुः ।\nइन्दु॑मिन्द्र॒ तव॑ व्र॒ते ॥",
     "iast": "tā a̱bhi santa̱mastṛ̭taṃ ma̱he yuvā̭na̱mā da̭dhuḥ |\nindṷmindra̱ tava̭ vra̱te ||",

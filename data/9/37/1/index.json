@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 37,
+        "mantra": 1
+    },
     "number": 1,
     "text": "स सु॒तः पी॒तये॒ वृषा॒ सोम॑ः प॒वित्रे॑ अर्षति ।\nवि॒घ्नन्रक्षां॑सि देव॒युः ॥",
     "iast": "sa su̱taḥ pī̱taye̱ vṛṣā̱ soma̭ḥ pa̱vitrḙ arṣati |\nvi̱ghnanrakṣā̭ṃsi deva̱yuḥ ||",

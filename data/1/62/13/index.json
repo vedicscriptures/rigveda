@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 62,
+        "mantra": 13
+    },
     "number": 13,
     "text": "स॒ना॒य॒ते गोत॑म इन्द्र॒ नव्य॒मत॑क्ष॒द्ब्रह्म॑ हरि॒योज॑नाय ।\nसु॒नी॒थाय॑ नः शवसान नो॒धाः प्रा॒तर्म॒क्षू धि॒याव॑सुर्जगम्यात् ॥",
     "iast": "sa̱nā̱ya̱te gota̭ma indra̱ navya̱mata̭kṣa̱dbrahma̭ hari̱yoja̭nāya |\nsu̱nī̱thāya̭ naḥ śavasāna no̱dhāḥ prā̱tarma̱kṣū dhi̱yāva̭surjagamyāt ||",

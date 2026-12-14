@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 65,
+        "mantra": 7
+    },
     "number": 7,
     "text": "जा॒मिः सिन्धू॑नां॒ भ्राते॑व॒ स्वस्रा॒मिभ्या॒न्न राजा॒ वना॑न्यत्ति ॥",
     "iast": "jā̱miḥ sindhṷ̄nā̱ṃ bhrātḙva̱ svasrā̱mibhyā̱nna rājā̱ vanā̭nyatti ||",

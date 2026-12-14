@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 30
+    },
     "number": 30,
     "text": "अ॒स्माक॑मिन्द्र भूतु ते॒ स्तोमो॒ वाहि॑ष्ठो॒ अन्त॑मः ।\nअ॒स्मान्रा॒ये म॒हे हि॑नु ॥",
     "iast": "a̱smāka̭mindra bhūtu te̱ stomo̱ vāhi̭ṣṭho̱ anta̭maḥ |\na̱smānrā̱ye ma̱he hi̭nu ||",

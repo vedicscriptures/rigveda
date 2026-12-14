@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 15,
+        "mantra": 6
+    },
     "number": 6,
     "text": "प्र पी॑पय वृषभ॒ जिन्व॒ वाजा॒नग्ने॒ त्वं रोद॑सी नः सु॒दोघे॑ ।\nदे॒वेभि॑र्देव सु॒रुचा॑ रुचा॒नो मा नो॒ मर्त॑स्य दुर्म॒तिः परि॑ ष्ठात् ॥",
     "iast": "pra pī̭paya vṛṣabha̱ jinva̱ vājā̱nagne̱ tvaṃ roda̭sī naḥ su̱doghḙ |\nde̱vebhi̭rdeva su̱rucā̭ rucā̱no mā no̱ marta̭sya durma̱tiḥ pari̭ ṣṭhāt ||",

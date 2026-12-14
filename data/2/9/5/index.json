@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 9,
+        "mantra": 5
+    },
     "number": 5,
     "text": "उ॒भयं॑ ते॒ न क्षी॑यते वस॒व्यं॑ दि॒वेदि॑वे॒ जाय॑मानस्य दस्म ।\nकृ॒धि क्षु॒मन्तं॑ जरि॒तार॑मग्ने कृ॒धि पतिं॑ स्वप॒त्यस्य॑ रा॒यः ॥",
     "iast": "u̱bhaya̭ṃ te̱ na kṣī̭yate vasa̱vya̭ṃ di̱vedi̭ve̱ jāya̭mānasya dasma |\nkṛ̱dhi kṣu̱manta̭ṃ jari̱tāra̭magne kṛ̱dhi pati̭ṃ svapa̱tyasya̭ rā̱yaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 18,
+        "mantra": 9
+    },
     "number": 9,
     "text": "मम॑च्च॒न ते॑ मघव॒न्व्यं॑सो निविवि॒ध्वाँ अप॒ हनू॑ ज॒घान॑ ।\nअधा॒ निवि॑द्ध॒ उत्त॑रो बभू॒वाञ्छिरो॑ दा॒सस्य॒ सं पि॑णग्व॒धेन॑ ॥",
     "iast": "mama̭cca̱na tḙ maghava̱nvya̭ṃso nivivi̱dhvām̐ apa̱ hanṷ̄ ja̱ghāna̭ |\nadhā̱ nivi̭ddha̱ utta̭ro babhū̱vāñchiro̭ dā̱sasya̱ saṃ pi̭ṇagva̱dhena̭ ||",

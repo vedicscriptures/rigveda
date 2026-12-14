@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 74,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यं जना॑सो ह॒विष्म॑न्तो मि॒त्रं न स॒र्पिरा॑सुतिम् ।\nप्र॒शंस॑न्ति॒ प्रश॑स्तिभिः ॥",
     "iast": "yaṃ janā̭so ha̱viṣma̭nto mi̱traṃ na sa̱rpirā̭sutim |\npra̱śaṃsa̭nti̱ praśa̭stibhiḥ ||",

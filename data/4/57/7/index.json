@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 57,
+        "mantra": 7
+    },
     "number": 7,
     "text": "इन्द्र॒ः सीतां॒ नि गृ॑ह्णातु॒ तां पू॒षानु॑ यच्छतु ।\nसा न॒ः पय॑स्वती दुहा॒मुत्त॑रामुत्तरां॒ समा॑म् ॥",
     "iast": "indra̱ḥ sītā̱ṃ ni gṛ̭hṇātu̱ tāṃ pū̱ṣānṷ yacchatu |\nsā na̱ḥ paya̭svatī duhā̱mutta̭rāmuttarā̱ṃ samā̭m ||",

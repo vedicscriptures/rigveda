@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 76,
+        "mantra": 2
+    },
     "number": 2,
     "text": "शूरो॒ न ध॑त्त॒ आयु॑धा॒ गभ॑स्त्यो॒ः स्व१॒॑ः सिषा॑सन्रथि॒रो गवि॑ष्टिषु ।\nइन्द्र॑स्य॒ शुष्म॑मी॒रय॑न्नप॒स्युभि॒रिन्दु॑र्हिन्वा॒नो अ॑ज्यते मनी॒षिभि॑ः ॥",
     "iast": "śūro̱ na dha̭tta̱ āyṷdhā̱ gabha̭styo̱ḥ sva1̱̭ḥ siṣā̭sanrathi̱ro gavi̭ṣṭiṣu |\nindra̭sya̱ śuṣma̭mī̱raya̭nnapa̱syubhi̱rindṷrhinvā̱no a̭jyate manī̱ṣibhi̭ḥ ||",

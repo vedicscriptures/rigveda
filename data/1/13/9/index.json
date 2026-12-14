@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 13,
+        "mantra": 9
+    },
     "number": 9,
     "text": "इळा॒ सर॑स्वती म॒ही ति॒स्रो दे॒वीर्म॑यो॒भुव॑ः ।\nब॒र्हिः सी॑दन्त्व॒स्रिध॑ः ॥",
     "iast": "iḻā̱ sara̭svatī ma̱hī ti̱sro de̱vīrma̭yo̱bhuva̭ḥ |\nba̱rhiḥ sī̭dantva̱sridha̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 7
+    },
     "number": 7,
     "text": "पव॑मानस्य विश्ववि॒त्प्र ते॒ सर्गा॑ असृक्षत ।\nसूर्य॑स्येव॒ न र॒श्मय॑ः ॥",
     "iast": "pava̭mānasya viśvavi̱tpra te̱ sargā̭ asṛkṣata |\nsūrya̭syeva̱ na ra̱śmaya̭ḥ ||",

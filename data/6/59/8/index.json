@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 59,
+        "mantra": 8
+    },
     "number": 8,
     "text": "इन्द्रा॑ग्नी॒ तप॑न्ति मा॒घा अ॒र्यो अरा॑तयः ।\nअप॒ द्वेषां॒स्या कृ॑तं युयु॒तं सूर्या॒दधि॑ ॥",
     "iast": "indrā̭gnī̱ tapa̭nti mā̱ghā a̱ryo arā̭tayaḥ |\napa̱ dveṣā̱ṃsyā kṛ̭taṃ yuyu̱taṃ sūryā̱dadhi̭ ||",

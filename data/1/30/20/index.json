@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 20
+    },
     "number": 20,
     "text": "कस्त॑ उषः कधप्रिये भु॒जे मर्तो॑ अमर्त्ये ।\nकं न॑क्षसे विभावरि ॥",
     "iast": "kasta̭ uṣaḥ kadhapriye bhu̱je marto̭ amartye |\nkaṃ na̭kṣase vibhāvari ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 117,
+        "mantra": 12
+    },
     "number": 12,
     "text": "कुह॒ यान्ता॑ सुष्टु॒तिं का॒व्यस्य॒ दिवो॑ नपाता वृषणा शयु॒त्रा ।\nहिर॑ण्यस्येव क॒लशं॒ निखा॑त॒मुदू॑पथुर्दश॒मे अ॑श्वि॒नाह॑न् ॥",
     "iast": "kuha̱ yāntā̭ suṣṭu̱tiṃ kā̱vyasya̱ divo̭ napātā vṛṣaṇā śayu̱trā |\nhira̭ṇyasyeva ka̱laśa̱ṃ nikhā̭ta̱mudṷ̄pathurdaśa̱me a̭śvi̱nāha̭n ||",

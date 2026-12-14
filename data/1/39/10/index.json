@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 39,
+        "mantra": 10
+    },
     "number": 10,
     "text": "असा॒म्योजो॑ बिभृथा सुदान॒वोऽसा॑मि धूतय॒ः शव॑ः ।\nऋ॒षि॒द्विषे॑ मरुतः परिम॒न्यव॒ इषुं॒ न सृ॑जत॒ द्विष॑म् ॥",
     "iast": "asā̱myojo̭ bibhṛthā sudāna̱vo'sā̭mi dhūtaya̱ḥ śava̭ḥ |\nṛ̱ṣi̱dviṣḙ marutaḥ parima̱nyava̱ iṣu̱ṃ na sṛ̭jata̱ dviṣa̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 28
+    },
     "number": 28,
     "text": "दवि॑द्युतत्या रु॒चा प॑रि॒ष्टोभ॑न्त्या कृ॒पा ।\nसोमा॑ः शु॒क्रा गवा॑शिरः ॥",
     "iast": "davi̭dyutatyā ru̱cā pa̭ri̱ṣṭobha̭ntyā kṛ̱pā |\nsomā̭ḥ śu̱krā gavā̭śiraḥ ||",

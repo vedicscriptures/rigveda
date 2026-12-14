@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 18,
+        "mantra": 20
+    },
     "number": 20,
     "text": "न त॑ इन्द्र सुम॒तयो॒ न राय॑ः सं॒चक्षे॒ पूर्वा॑ उ॒षसो॒ न नूत्ना॑ः ।\nदेव॑कं चिन्मान्यमा॒नं ज॑घ॒न्थाव॒ त्मना॑ बृह॒तः शम्ब॑रं भेत् ॥",
     "iast": "na ta̭ indra suma̱tayo̱ na rāya̭ḥ sa̱ṃcakṣe̱ pūrvā̭ u̱ṣaso̱ na nūtnā̭ḥ |\ndeva̭kaṃ cinmānyamā̱naṃ ja̭gha̱nthāva̱ tmanā̭ bṛha̱taḥ śamba̭raṃ bhet ||",

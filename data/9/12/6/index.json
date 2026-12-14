@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 12,
+        "mantra": 6
+    },
     "number": 6,
     "text": "प्र वाच॒मिन्दु॑रिष्यति समु॒द्रस्याधि॑ वि॒ष्टपि॑ ।\nजिन्व॒न्कोशं॑ मधु॒श्चुत॑म् ॥",
     "iast": "pra vāca̱mindṷriṣyati samu̱drasyādhi̭ vi̱ṣṭapi̭ |\njinva̱nkośa̭ṃ madhu̱ścuta̭m ||",

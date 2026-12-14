@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 22
+    },
     "number": 22,
     "text": "ए॒ते सोमा॑ असृक्षत गृणा॒नाः श्रव॑से म॒हे ।\nम॒दिन्त॑मस्य॒ धार॑या ॥",
     "iast": "e̱te somā̭ asṛkṣata gṛṇā̱nāḥ śrava̭se ma̱he |\nma̱dinta̭masya̱ dhāra̭yā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 95,
+        "mantra": 2
+    },
     "number": 2,
     "text": "दशे॒मं त्वष्टु॑र्जनयन्त॒ गर्भ॒मत॑न्द्रासो युव॒तयो॒ विभृ॑त्रम् ।\nति॒ग्मानी॑कं॒ स्वय॑शसं॒ जने॑षु वि॒रोच॑मानं॒ परि॑ षीं नयन्ति ॥",
     "iast": "daśe̱maṃ tvaṣṭṷrjanayanta̱ garbha̱mata̭ndrāso yuva̱tayo̱ vibhṛ̭tram |\nti̱gmānī̭ka̱ṃ svaya̭śasa̱ṃ janḙṣu vi̱roca̭māna̱ṃ pari̭ ṣīṃ nayanti ||",

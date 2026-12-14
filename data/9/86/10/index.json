@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 10
+    },
     "number": 10,
     "text": "ज्योति॑र्य॒ज्ञस्य॑ पवते॒ मधु॑ प्रि॒यं पि॒ता दे॒वानां॑ जनि॒ता वि॒भूव॑सुः ।\nदधा॑ति॒ रत्नं॑ स्व॒धयो॑रपी॒च्यं॑ म॒दिन्त॑मो मत्स॒र इ॑न्द्रि॒यो रस॑ः ॥",
     "iast": "jyoti̭rya̱jñasya̭ pavate̱ madhṷ pri̱yaṃ pi̱tā de̱vānā̭ṃ jani̱tā vi̱bhūva̭suḥ |\ndadhā̭ti̱ ratna̭ṃ sva̱dhayo̭rapī̱cya̭ṃ ma̱dinta̭mo matsa̱ra i̭ndri̱yo rasa̭ḥ ||",

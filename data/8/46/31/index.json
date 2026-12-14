@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 31
+    },
     "number": 31,
     "text": "अध॒ यच्चार॑थे ग॒णे श॒तमुष्ट्राँ॒ अचि॑क्रदत् ।\nअध॒ श्वित्ने॑षु विंश॒तिं श॒ता ॥",
     "iast": "adha̱ yaccāra̭the ga̱ṇe śa̱tamuṣṭrā̱m̐ aci̭kradat |\nadha̱ śvitnḙṣu viṃśa̱tiṃ śa̱tā ||",

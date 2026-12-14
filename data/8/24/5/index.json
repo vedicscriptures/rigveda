@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 5
+    },
     "number": 5,
     "text": "न ते॑ स॒व्यं न दक्षि॑णं॒ हस्तं॑ वरन्त आ॒मुर॑ः ।\nन प॑रि॒बाधो॑ हरिवो॒ गवि॑ष्टिषु ॥",
     "iast": "na tḙ sa̱vyaṃ na dakṣi̭ṇa̱ṃ hasta̭ṃ varanta ā̱mura̭ḥ |\nna pa̭ri̱bādho̭ harivo̱ gavi̭ṣṭiṣu ||",

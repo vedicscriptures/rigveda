@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 37,
+        "mantra": 9
+    },
     "number": 9,
     "text": "इ॒न्द्रि॒याणि॑ शतक्रतो॒ या ते॒ जने॑षु प॒ञ्चसु॑ ।\nइन्द्र॒ तानि॑ त॒ आ वृ॑णे ॥",
     "iast": "i̱ndri̱yāṇi̭ śatakrato̱ yā te̱ janḙṣu pa̱ñcasṷ |\nindra̱ tāni̭ ta̱ ā vṛ̭ṇe ||",

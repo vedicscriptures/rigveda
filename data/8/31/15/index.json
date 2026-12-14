@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 31,
+        "mantra": 15
+    },
     "number": 15,
     "text": "म॒क्षू दे॒वव॑तो॒ रथ॒ः शूरो॑ वा पृ॒त्सु कासु॑ चित् ।\nदे॒वानां॒ य इन्मनो॒ यज॑मान॒ इय॑क्षत्य॒भीदय॑ज्वनो भुवत् ॥",
     "iast": "ma̱kṣū de̱vava̭to̱ ratha̱ḥ śūro̭ vā pṛ̱tsu kāsṷ cit |\nde̱vānā̱ṃ ya inmano̱ yaja̭māna̱ iya̭kṣatya̱bhīdaya̭jvano bhuvat ||",

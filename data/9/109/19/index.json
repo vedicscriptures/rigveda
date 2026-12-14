@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 19
+    },
     "number": 19,
     "text": "अस॑र्जि वा॒जी ति॒रः प॒वित्र॒मिन्द्रा॑य॒ सोम॑ः स॒हस्र॑धारः ॥",
     "iast": "asa̭rji vā̱jī ti̱raḥ pa̱vitra̱mindrā̭ya̱ soma̭ḥ sa̱hasra̭dhāraḥ ||",

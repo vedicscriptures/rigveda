@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 47,
+        "mantra": 7
+    },
     "number": 7,
     "text": "इन्द्र॒ प्र ण॑ः पुरए॒तेव॑ पश्य॒ प्र नो॑ नय प्रत॒रं वस्यो॒ अच्छ॑ ।\nभवा॑ सुपा॒रो अ॑तिपार॒यो नो॒ भवा॒ सुनी॑तिरु॒त वा॒मनी॑तिः ॥",
     "iast": "indra̱ pra ṇa̭ḥ purae̱teva̭ paśya̱ pra no̭ naya prata̱raṃ vasyo̱ accha̭ |\nbhavā̭ supā̱ro a̭tipāra̱yo no̱ bhavā̱ sunī̭tiru̱ta vā̱manī̭tiḥ ||",

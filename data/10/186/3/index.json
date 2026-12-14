@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 186,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यद॒दो वा॑त ते गृ॒हे॒३॒॑ऽमृत॑स्य नि॒धिर्हि॒तः ।\nततो॑ नो देहि जी॒वसे॑ ॥",
     "iast": "yada̱do vā̭ta te gṛ̱he̱3̱̭'mṛta̭sya ni̱dhirhi̱taḥ |\ntato̭ no dehi jī̱vasḙ ||",

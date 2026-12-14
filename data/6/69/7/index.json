@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 69,
+        "mantra": 7
+    },
     "number": 7,
     "text": "इन्द्रा॑विष्णू॒ पिब॑तं॒ मध्वो॑ अ॒स्य सोम॑स्य दस्रा ज॒ठरं॑ पृणेथाम् ।\nआ वा॒मन्धां॑सि मदि॒राण्य॑ग्म॒न्नुप॒ ब्रह्मा॑णि शृणुतं॒ हवं॑ मे ॥",
     "iast": "indrā̭viṣṇū̱ piba̭ta̱ṃ madhvo̭ a̱sya soma̭sya dasrā ja̱ṭhara̭ṃ pṛṇethām |\nā vā̱mandhā̭ṃsi madi̱rāṇya̭gma̱nnupa̱ brahmā̭ṇi śṛṇuta̱ṃ hava̭ṃ me ||",

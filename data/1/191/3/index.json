@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 191,
+        "mantra": 3
+    },
     "number": 3,
     "text": "श॒रास॒ः कुश॑रासो द॒र्भास॑ः सै॒र्या उ॒त ।\nमौ॒ञ्जा अ॒दृष्टा॑ वैरि॒णाः सर्वे॑ सा॒कं न्य॑लिप्सत ॥",
     "iast": "śa̱rāsa̱ḥ kuśa̭rāso da̱rbhāsa̭ḥ sai̱ryā u̱ta |\nmau̱ñjā a̱dṛṣṭā̭ vairi̱ṇāḥ sarvḙ sā̱kaṃ nya̭lipsata ||",

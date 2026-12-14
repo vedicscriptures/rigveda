@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 20,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒यं दे॒वाय॒ जन्म॑ने॒ स्तोमो॒ विप्रे॑भिरास॒या ।\nअका॑रि रत्न॒धात॑मः ॥",
     "iast": "a̱yaṃ de̱vāya̱ janma̭ne̱ stomo̱ viprḙbhirāsa̱yā |\nakā̭ri ratna̱dhāta̭maḥ ||",

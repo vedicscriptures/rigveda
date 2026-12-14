@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 101,
+        "mantra": 13
+    },
     "number": 13,
     "text": "प्र सु॑न्वा॒नस्यान्ध॑सो॒ मर्तो॒ न वृ॑त॒ तद्वच॑ः ।\nअप॒ श्वान॑मरा॒धसं॑ ह॒ता म॒खं न भृग॑वः ॥",
     "iast": "pra sṷnvā̱nasyāndha̭so̱ marto̱ na vṛ̭ta̱ tadvaca̭ḥ |\napa̱ śvāna̭marā̱dhasa̭ṃ ha̱tā ma̱khaṃ na bhṛga̭vaḥ ||",

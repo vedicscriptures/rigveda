@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 187,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यद॒दो पि॑तो॒ अज॑गन्वि॒वस्व॒ पर्व॑तानाम् ।\nअत्रा॑ चिन्नो मधो पि॒तोऽरं॑ भ॒क्षाय॑ गम्याः ॥",
     "iast": "yada̱do pi̭to̱ aja̭ganvi̱vasva̱ parva̭tānām |\natrā̭ cinno madho pi̱to'ra̭ṃ bha̱kṣāya̭ gamyāḥ ||",

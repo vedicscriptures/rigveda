@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 41,
+        "mantra": 19
+    },
     "number": 19,
     "text": "अ॒भि न॒ इळा॑ यू॒थस्य॑ मा॒ता स्मन्न॒दीभि॑रु॒र्वशी॑ वा गृणातु ।\nउ॒र्वशी॑ वा बृहद्दि॒वा गृ॑णा॒नाभ्यू॑र्ण्वा॒ना प्र॑भृ॒थस्या॒योः ॥",
     "iast": "a̱bhi na̱ iḻā̭ yū̱thasya̭ mā̱tā smanna̱dībhi̭ru̱rvaśī̭ vā gṛṇātu |\nu̱rvaśī̭ vā bṛhaddi̱vā gṛ̭ṇā̱nābhyṷ̄rṇvā̱nā pra̭bhṛ̱thasyā̱yoḥ ||",

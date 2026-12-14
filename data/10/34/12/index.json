@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 34,
+        "mantra": 12
+    },
     "number": 12,
     "text": "यो व॑ः सेना॒नीर्म॑ह॒तो ग॒णस्य॒ राजा॒ व्रात॑स्य प्रथ॒मो ब॒भूव॑ ।\nतस्मै॑ कृणोमि॒ न धना॑ रुणध्मि॒ दशा॒हं प्राची॒स्तदृ॒तं व॑दामि ॥",
     "iast": "yo va̭ḥ senā̱nīrma̭ha̱to ga̱ṇasya̱ rājā̱ vrāta̭sya pratha̱mo ba̱bhūva̭ |\ntasmai̭ kṛṇomi̱ na dhanā̭ ruṇadhmi̱ daśā̱haṃ prācī̱stadṛ̱taṃ va̭dāmi ||",

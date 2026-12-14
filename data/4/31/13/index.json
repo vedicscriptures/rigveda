@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 31,
+        "mantra": 13
+    },
     "number": 13,
     "text": "अ॒स्मभ्यं॒ ताँ अपा॑ वृधि व्र॒जाँ अस्ते॑व॒ गोम॑तः ।\nनवा॑भिरिन्द्रो॒तिभि॑ः ॥",
     "iast": "a̱smabhya̱ṃ tām̐ apā̭ vṛdhi vra̱jām̐ astḙva̱ goma̭taḥ |\nnavā̭bhirindro̱tibhi̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 12
+    },
     "number": 12,
     "text": "ये त्वामि॑न्द्र॒ न तु॑ष्टु॒वुरृष॑यो॒ ये च॑ तुष्टु॒वुः ।\nममेद्व॑र्धस्व॒ सुष्टु॑तः ॥",
     "iast": "ye tvāmi̭ndra̱ na tṷṣṭu̱vurṛṣa̭yo̱ ye ca̭ tuṣṭu̱vuḥ |\nmamedva̭rdhasva̱ suṣṭṷtaḥ ||",

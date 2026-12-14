@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 41,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ता न॒ आ वो॑ळ्हमश्विना र॒यिं पि॒शङ्ग॑संदृशम् ।\nधिष्ण्या॑ वरिवो॒विद॑म् ॥",
     "iast": "tā na̱ ā vo̭ḻhamaśvinā ra̱yiṃ pi̱śaṅga̭saṃdṛśam |\ndhiṣṇyā̭ varivo̱vida̭m ||",

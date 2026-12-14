@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 158,
+        "mantra": 3
+    },
     "number": 3,
     "text": "चक्षु॑र्नो दे॒वः स॑वि॒ता चक्षु॑र्न उ॒त पर्व॑तः ।\nचक्षु॑र्धा॒ता द॑धातु नः ॥",
     "iast": "cakṣṷrno de̱vaḥ sa̭vi̱tā cakṣṷrna u̱ta parva̭taḥ |\ncakṣṷrdhā̱tā da̭dhātu naḥ ||",

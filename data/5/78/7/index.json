@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 78,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यथा॒ वात॑ः पुष्क॒रिणीं॑ समि॒ङ्गय॑ति स॒र्वत॑ः ।\nए॒वा ते॒ गर्भ॑ एजतु नि॒रैतु॒ दश॑मास्यः ॥",
     "iast": "yathā̱ vāta̭ḥ puṣka̱riṇī̭ṃ sami̱ṅgaya̭ti sa̱rvata̭ḥ |\ne̱vā te̱ garbha̭ ejatu ni̱raitu̱ daśa̭māsyaḥ ||",

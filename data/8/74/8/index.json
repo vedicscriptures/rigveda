@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 74,
+        "mantra": 8
+    },
     "number": 8,
     "text": "सा ते॑ अग्ने॒ शंत॑मा॒ चनि॑ष्ठा भवतु प्रि॒या ।\nतया॑ वर्धस्व॒ सुष्टु॑तः ॥",
     "iast": "sā tḙ agne̱ śaṃta̭mā̱ cani̭ṣṭhā bhavatu pri̱yā |\ntayā̭ vardhasva̱ suṣṭṷtaḥ ||",

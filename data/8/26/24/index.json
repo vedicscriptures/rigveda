@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 26,
+        "mantra": 24
+    },
     "number": 24,
     "text": "त्वां हि सु॒प्सर॑स्तमं नृ॒षद॑नेषु हू॒महे॑ ।\nग्रावा॑णं॒ नाश्व॑पृष्ठं मं॒हना॑ ॥",
     "iast": "tvāṃ hi su̱psara̭stamaṃ nṛ̱ṣada̭neṣu hū̱mahḙ |\ngrāvā̭ṇa̱ṃ nāśva̭pṛṣṭhaṃ ma̱ṃhanā̭ ||",

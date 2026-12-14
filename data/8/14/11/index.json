@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 14,
+        "mantra": 11
+    },
     "number": 11,
     "text": "त्वं हि स्तो॑म॒वर्ध॑न॒ इन्द्रास्यु॑क्थ॒वर्ध॑नः ।\nस्तो॒तॄ॒णामु॒त भ॑द्र॒कृत् ॥",
     "iast": "tvaṃ hi sto̭ma̱vardha̭na̱ indrāsyṷktha̱vardha̭naḥ |\nsto̱tṝ̱ṇāmu̱ta bha̭dra̱kṛt ||",

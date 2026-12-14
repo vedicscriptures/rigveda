@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 41,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मा वो॒ घ्नन्तं॒ मा शप॑न्तं॒ प्रति॑ वोचे देव॒यन्त॑म् ।\nसु॒म्नैरिद्व॒ आ वि॑वासे ॥",
     "iast": "mā vo̱ ghnanta̱ṃ mā śapa̭nta̱ṃ prati̭ voce deva̱yanta̭m |\nsu̱mnairidva̱ ā vi̭vāse ||",

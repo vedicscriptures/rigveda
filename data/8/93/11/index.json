@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 11
+    },
     "number": 11,
     "text": "यस्य॑ ते॒ नू चि॑दा॒दिशं॒ न मि॒नन्ति॑ स्व॒राज्य॑म् ।\nन दे॒वो नाध्रि॑गु॒र्जन॑ः ॥",
     "iast": "yasya̭ te̱ nū ci̭dā̱diśa̱ṃ na mi̱nanti̭ sva̱rājya̭m |\nna de̱vo nādhri̭gu̱rjana̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मा॒ता पि॒तर॑मृ॒त आ ब॑भाज धी॒त्यग्रे॒ मन॑सा॒ सं हि ज॒ग्मे ।\nसा बी॑भ॒त्सुर्गर्भ॑रसा॒ निवि॑द्धा॒ नम॑स्वन्त॒ इदु॑पवा॒कमी॑युः ॥",
     "iast": "mā̱tā pi̱tara̭mṛ̱ta ā ba̭bhāja dhī̱tyagre̱ mana̭sā̱ saṃ hi ja̱gme |\nsā bī̭bha̱tsurgarbha̭rasā̱ nivi̭ddhā̱ nama̭svanta̱ idṷpavā̱kamī̭yuḥ ||",

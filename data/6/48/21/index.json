@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 48,
+        "mantra": 21
+    },
     "number": 21,
     "text": "स॒द्यश्चि॒द्यस्य॑ चर्कृ॒तिः परि॒ द्यां दे॒वो नैति॒ सूर्य॑ः ।\nत्वे॒षं शवो॑ दधिरे॒ नाम॑ य॒ज्ञियं॑ म॒रुतो॑ वृत्र॒हं शवो॒ ज्येष्ठं॑ वृत्र॒हं शव॑ः ॥",
     "iast": "sa̱dyaści̱dyasya̭ carkṛ̱tiḥ pari̱ dyāṃ de̱vo naiti̱ sūrya̭ḥ |\ntve̱ṣaṃ śavo̭ dadhire̱ nāma̭ ya̱jñiya̭ṃ ma̱ruto̭ vṛtra̱haṃ śavo̱ jyeṣṭha̭ṃ vṛtra̱haṃ śava̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 174,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अजा॒ वृत॑ इन्द्र॒ शूर॑पत्नी॒र्द्यां च॒ येभि॑ः पुरुहूत नू॒नम् ।\nरक्षो॑ अ॒ग्निम॒शुषं॒ तूर्व॑याणं सिं॒हो न दमे॒ अपां॑सि॒ वस्तो॑ः ॥",
     "iast": "ajā̱ vṛta̭ indra̱ śūra̭patnī̱rdyāṃ ca̱ yebhi̭ḥ puruhūta nū̱nam |\nrakṣo̭ a̱gnima̱śuṣa̱ṃ tūrva̭yāṇaṃ si̱ṃho na dame̱ apā̭ṃsi̱ vasto̭ḥ ||",

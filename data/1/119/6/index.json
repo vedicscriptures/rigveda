@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 119,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यु॒वं रे॒भं परि॑षूतेरुरुष्यथो हि॒मेन॑ घ॒र्मं परि॑तप्त॒मत्र॑ये ।\nयु॒वं श॒योर॑व॒सं पि॑प्यथु॒र्गवि॒ प्र दी॒र्घेण॒ वन्द॑नस्ता॒र्यायु॑षा ॥",
     "iast": "yu̱vaṃ re̱bhaṃ pari̭ṣūteruruṣyatho hi̱mena̭ gha̱rmaṃ pari̭tapta̱matra̭ye |\nyu̱vaṃ śa̱yora̭va̱saṃ pi̭pyathu̱rgavi̱ pra dī̱rgheṇa̱ vanda̭nastā̱ryāyṷṣā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 55,
+        "mantra": 1
+    },
     "number": 1,
     "text": "भूरीदिन्द्र॑स्य वी॒र्यं१॒॑ व्यख्य॑म॒भ्याय॑ति ।\nराध॑स्ते दस्यवे वृक ॥",
     "iast": "bhūrīdindra̭sya vī̱ryaṃ1̱̭ vyakhya̭ma̱bhyāya̭ti |\nrādha̭ste dasyave vṛka ||",

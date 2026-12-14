@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 33,
+        "mantra": 12
+    },
     "number": 12,
     "text": "स प्र॑के॒त उ॒भय॑स्य प्रवि॒द्वान्स॒हस्र॑दान उ॒त वा॒ सदा॑नः ।\nय॒मेन॑ त॒तं प॑रि॒धिं व॑यि॒ष्यन्न॑प्स॒रस॒ः परि॑ जज्ञे॒ वसि॑ष्ठः ॥",
     "iast": "sa pra̭ke̱ta u̱bhaya̭sya pravi̱dvānsa̱hasra̭dāna u̱ta vā̱ sadā̭naḥ |\nya̱mena̭ ta̱taṃ pa̭ri̱dhiṃ va̭yi̱ṣyanna̭psa̱rasa̱ḥ pari̭ jajñe̱ vasi̭ṣṭhaḥ ||",

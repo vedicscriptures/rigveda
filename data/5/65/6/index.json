@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 65,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यु॒वं मि॑त्रे॒मं जनं॒ यत॑थ॒ः सं च॑ नयथः ।\nमा म॒घोन॒ः परि॑ ख्यतं॒ मो अ॒स्माक॒मृषी॑णां गोपी॒थे न॑ उरुष्यतम् ॥",
     "iast": "yu̱vaṃ mi̭tre̱maṃ jana̱ṃ yata̭tha̱ḥ saṃ ca̭ nayathaḥ |\nmā ma̱ghona̱ḥ pari̭ khyata̱ṃ mo a̱smāka̱mṛṣī̭ṇāṃ gopī̱the na̭ uruṣyatam ||",

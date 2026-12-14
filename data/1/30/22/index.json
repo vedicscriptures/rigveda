@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 22
+    },
     "number": 22,
     "text": "त्वं त्येभि॒रा ग॑हि॒ वाजे॑भिर्दुहितर्दिवः ।\nअ॒स्मे र॒यिं नि धा॑रय ॥",
     "iast": "tvaṃ tyebhi̱rā ga̭hi̱ vājḙbhirduhitardivaḥ |\na̱sme ra̱yiṃ ni dhā̭raya ||",

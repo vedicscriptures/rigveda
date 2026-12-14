@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 10,
+        "mantra": 8
+    },
     "number": 8,
     "text": "स न॑ः पावक दीदिहि द्यु॒मद॒स्मे सु॒वीर्य॑म् ।\nभवा॑ स्तो॒तृभ्यो॒ अन्त॑मः स्व॒स्तये॑ ॥",
     "iast": "sa na̭ḥ pāvaka dīdihi dyu̱mada̱sme su̱vīrya̭m |\nbhavā̭ sto̱tṛbhyo̱ anta̭maḥ sva̱stayḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 48,
+        "mantra": 3
+    },
     "number": 3,
     "text": "उ॒प॒स्थाय॑ मा॒तर॒मन्न॑मैट्ट ति॒ग्मम॑पश्यद॒भि सोम॒मूध॑ः ।\nप्र॒या॒वय॑न्नचर॒द्गृत्सो॑ अ॒न्यान्म॒हानि॑ चक्रे पुरु॒धप्र॑तीकः ॥",
     "iast": "u̱pa̱sthāya̭ mā̱tara̱manna̭maiṭṭa ti̱gmama̭paśyada̱bhi soma̱mūdha̭ḥ |\npra̱yā̱vaya̭nnacara̱dgṛtso̭ a̱nyānma̱hāni̭ cakre puru̱dhapra̭tīkaḥ ||",

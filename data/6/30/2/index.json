@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 30,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अधा॑ मन्ये बृ॒हद॑सु॒र्य॑मस्य॒ यानि॑ दा॒धार॒ नकि॒रा मि॑नाति ।\nदि॒वेदि॑वे॒ सूर्यो॑ दर्श॒तो भू॒द्वि सद्मा॑न्युर्वि॒या सु॒क्रतु॑र्धात् ॥",
     "iast": "adhā̭ manye bṛ̱hada̭su̱rya̭masya̱ yāni̭ dā̱dhāra̱ naki̱rā mi̭nāti |\ndi̱vedi̭ve̱ sūryo̭ darśa̱to bhū̱dvi sadmā̭nyurvi̱yā su̱kratṷrdhāt ||",

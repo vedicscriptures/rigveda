@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 16
+    },
     "number": 16,
     "text": "यत्सोम॑मिन्द्र॒ विष्ण॑वि॒ यद्वा॑ घ त्रि॒त आ॒प्त्ये ।\nयद्वा॑ म॒रुत्सु॒ मन्द॑से॒ समिन्दु॑भिः ॥",
     "iast": "yatsoma̭mindra̱ viṣṇa̭vi̱ yadvā̭ gha tri̱ta ā̱ptye |\nyadvā̭ ma̱rutsu̱ manda̭se̱ samindṷbhiḥ ||",

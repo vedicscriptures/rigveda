@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 100,
+        "mantra": 7
+    },
     "number": 7,
     "text": "वष॑ट् ते विष्णवा॒स आ कृ॑णोमि॒ तन्मे॑ जुषस्व शिपिविष्ट ह॒व्यम् ।\nवर्ध॑न्तु त्वा सुष्टु॒तयो॒ गिरो॑ मे यू॒यं पा॑त स्व॒स्तिभि॒ः सदा॑ नः ॥",
     "iast": "vaṣa̭ṭ te viṣṇavā̱sa ā kṛ̭ṇomi̱ tanmḙ juṣasva śipiviṣṭa ha̱vyam |\nvardha̭ntu tvā suṣṭu̱tayo̱ giro̭ me yū̱yaṃ pā̭ta sva̱stibhi̱ḥ sadā̭ naḥ ||",

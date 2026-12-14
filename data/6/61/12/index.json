@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 61,
+        "mantra": 12
+    },
     "number": 12,
     "text": "त्रि॒ष॒धस्था॑ स॒प्तधा॑तु॒ः पञ्च॑ जा॒ता व॒र्धय॑न्ती ।\nवाजे॑वाजे॒ हव्या॑ भूत् ॥",
     "iast": "tri̱ṣa̱dhasthā̭ sa̱ptadhā̭tu̱ḥ pañca̭ jā̱tā va̱rdhaya̭ntī |\nvājḙvāje̱ havyā̭ bhūt ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 35,
+        "mantra": 12
+    },
     "number": 12,
     "text": "शं न॑ः स॒त्यस्य॒ पत॑यो भवन्तु॒ शं नो॒ अर्व॑न्त॒ः शमु॑ सन्तु॒ गाव॑ः ।\nशं न॑ ऋ॒भव॑ः सु॒कृत॑ः सु॒हस्ता॒ः शं नो॑ भवन्तु पि॒तरो॒ हवे॑षु ॥",
     "iast": "śaṃ na̭ḥ sa̱tyasya̱ pata̭yo bhavantu̱ śaṃ no̱ arva̭nta̱ḥ śamṷ santu̱ gāva̭ḥ |\nśaṃ na̭ ṛ̱bhava̭ḥ su̱kṛta̭ḥ su̱hastā̱ḥ śaṃ no̭ bhavantu pi̱taro̱ havḙṣu ||",

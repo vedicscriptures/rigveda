@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 52,
+        "mantra": 16
+    },
     "number": 16,
     "text": "प्र ये मे॑ बन्ध्वे॒षे गां वोच॑न्त सू॒रय॒ः पृश्निं॑ वोचन्त मा॒तर॑म् ।\nअधा॑ पि॒तर॑मि॒ष्मिणं॑ रु॒द्रं वो॑चन्त॒ शिक्व॑सः ॥",
     "iast": "pra ye mḙ bandhve̱ṣe gāṃ voca̭nta sū̱raya̱ḥ pṛśni̭ṃ vocanta mā̱tara̭m |\nadhā̭ pi̱tara̭mi̱ṣmiṇa̭ṃ ru̱draṃ vo̭canta̱ śikva̭saḥ ||",

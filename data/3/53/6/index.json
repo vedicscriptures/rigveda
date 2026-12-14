@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 53,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अपा॒ः सोम॒मस्त॑मिन्द्र॒ प्र या॑हि कल्या॒णीर्जा॒या सु॒रणं॑ गृ॒हे ते॑ ।\nयत्रा॒ रथ॑स्य बृह॒तो नि॒धानं॑ वि॒मोच॑नं वा॒जिनो॒ दक्षि॑णावत् ॥",
     "iast": "apā̱ḥ soma̱masta̭mindra̱ pra yā̭hi kalyā̱ṇīrjā̱yā su̱raṇa̭ṃ gṛ̱he tḙ |\nyatrā̱ ratha̭sya bṛha̱to ni̱dhāna̭ṃ vi̱moca̭naṃ vā̱jino̱ dakṣi̭ṇāvat ||",

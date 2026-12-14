@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 69,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उ॒षो न जा॒रो वि॒भावो॒स्रः संज्ञा॑तरूप॒श्चिके॑तदस्मै ॥",
     "iast": "u̱ṣo na jā̱ro vi̱bhāvo̱sraḥ saṃjñā̭tarūpa̱ścikḙtadasmai ||",

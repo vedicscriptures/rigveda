@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 11,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒भि प्रयां॑सि॒ वाह॑सा दा॒श्वाँ अ॑श्नोति॒ मर्त्य॑ः ।\nक्षयं॑ पाव॒कशो॑चिषः ॥",
     "iast": "a̱bhi prayā̭ṃsi̱ vāha̭sā dā̱śvām̐ a̭śnoti̱ martya̭ḥ |\nkṣaya̭ṃ pāva̱kaśo̭ciṣaḥ ||",

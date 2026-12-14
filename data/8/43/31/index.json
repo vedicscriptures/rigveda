@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 31
+    },
     "number": 31,
     "text": "अ॒ग्निं म॒न्द्रं पु॑रुप्रि॒यं शी॒रं पा॑व॒कशो॑चिषम् ।\nहृ॒द्भिर्म॒न्द्रेभि॑रीमहे ॥",
     "iast": "a̱gniṃ ma̱ndraṃ pṷrupri̱yaṃ śī̱raṃ pā̭va̱kaśo̭ciṣam |\nhṛ̱dbhirma̱ndrebhi̭rīmahe ||",

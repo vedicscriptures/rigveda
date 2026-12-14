@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 17
+    },
     "number": 17,
     "text": "इ॒दं विष्णु॒र्वि च॑क्रमे त्रे॒धा नि द॑धे प॒दम् ।\nसमू॑ळ्हमस्य पांसु॒रे ॥",
     "iast": "i̱daṃ viṣṇu̱rvi ca̭krame tre̱dhā ni da̭dhe pa̱dam |\nsamṷ̄ḻhamasya pāṃsu̱re ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 11
+    },
     "number": 11,
     "text": "ऊ॒र्मिर्यस्ते॑ प॒वित्र॒ आ दे॑वा॒वीः प॒र्यक्ष॑रत् ।\nसीद॑न्नृ॒तस्य॒ योनि॒मा ॥",
     "iast": "ū̱rmiryastḙ pa̱vitra̱ ā dḙvā̱vīḥ pa̱ryakṣa̭rat |\nsīda̭nnṛ̱tasya̱ yoni̱mā ||",

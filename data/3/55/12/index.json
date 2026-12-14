@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 55,
+        "mantra": 12
+    },
     "number": 12,
     "text": "मा॒ता च॒ यत्र॑ दुहि॒ता च॑ धे॒नू स॑ब॒र्दुघे॑ धा॒पये॑ते समी॒ची ।\nऋ॒तस्य॒ ते सद॑सीळे अ॒न्तर्म॒हद्दे॒वाना॑मसुर॒त्वमेक॑म् ॥",
     "iast": "mā̱tā ca̱ yatra̭ duhi̱tā ca̭ dhe̱nū sa̭ba̱rdughḙ dhā̱payḙte samī̱cī |\nṛ̱tasya̱ te sada̭sīḻe a̱ntarma̱hadde̱vānā̭masura̱tvameka̭m ||",

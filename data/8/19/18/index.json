@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 18
+    },
     "number": 18,
     "text": "त इद्वेदिं॑ सुभग॒ त आहु॑तिं॒ ते सोतुं॑ चक्रिरे दि॒वि ।\nत इद्वाजे॑भिर्जिग्युर्म॒हद्धनं॒ ये त्वे कामं॑ न्येरि॒रे ॥",
     "iast": "ta idvedi̭ṃ subhaga̱ ta āhṷti̱ṃ te sotṷṃ cakrire di̱vi |\nta idvājḙbhirjigyurma̱haddhana̱ṃ ye tve kāma̭ṃ nyeri̱re ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 59,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒भि यो म॑हि॒ना दिवं॑ मि॒त्रो ब॒भूव॑ स॒प्रथा॑ः ।\nअ॒भि श्रवो॑भिः पृथि॒वीम् ॥",
     "iast": "a̱bhi yo ma̭hi̱nā diva̭ṃ mi̱tro ba̱bhūva̭ sa̱prathā̭ḥ |\na̱bhi śravo̭bhiḥ pṛthi̱vīm ||",

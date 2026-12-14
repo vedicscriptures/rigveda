@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 86,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अरं॑ दा॒सो न मी॒ळ्हुषे॑ कराण्य॒हं दे॒वाय॒ भूर्ण॒येऽना॑गाः ।\nअचे॑तयद॒चितो॑ दे॒वो अ॒र्यो गृत्सं॑ रा॒ये क॒वित॑रो जुनाति ॥",
     "iast": "ara̭ṃ dā̱so na mī̱ḻhuṣḙ karāṇya̱haṃ de̱vāya̱ bhūrṇa̱ye'nā̭gāḥ |\nacḙtayada̱cito̭ de̱vo a̱ryo gṛtsa̭ṃ rā̱ye ka̱vita̭ro junāti ||",

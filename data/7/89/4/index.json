@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 89,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒पां मध्ये॑ तस्थि॒वांसं॒ तृष्णा॑विदज्जरि॒तार॑म् ।\nमृ॒ळा सु॑क्षत्र मृ॒ळय॑ ॥",
     "iast": "a̱pāṃ madhyḙ tasthi̱vāṃsa̱ṃ tṛṣṇā̭vidajjari̱tāra̭m |\nmṛ̱ḻā sṷkṣatra mṛ̱ḻaya̭ ||",

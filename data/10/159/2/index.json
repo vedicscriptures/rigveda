@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 159,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒हं के॒तुर॒हं मू॒र्धाहमु॒ग्रा वि॒वाच॑नी ।\nममेदनु॒ क्रतुं॒ पति॑ः सेहा॒नाया॑ उ॒पाच॑रेत् ॥",
     "iast": "a̱haṃ ke̱tura̱haṃ mū̱rdhāhamu̱grā vi̱vāca̭nī |\nmamedanu̱ kratu̱ṃ pati̭ḥ sehā̱nāyā̭ u̱pāca̭ret ||",

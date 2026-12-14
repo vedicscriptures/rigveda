@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 149,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒भि द्वि॒जन्मा॒ त्री रो॑च॒नानि॒ विश्वा॒ रजां॑सि शुशुचा॒नो अ॑स्थात् ।\nहोता॒ यजि॑ष्ठो अ॒पां स॒धस्थे॑ ॥",
     "iast": "a̱bhi dvi̱janmā̱ trī ro̭ca̱nāni̱ viśvā̱ rajā̭ṃsi śuśucā̱no a̭sthāt |\nhotā̱ yaji̭ṣṭho a̱pāṃ sa̱dhasthḙ ||",

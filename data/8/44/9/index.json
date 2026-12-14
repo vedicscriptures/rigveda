@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 9
+    },
     "number": 9,
     "text": "स॒मि॒धा॒न उ॑ सन्त्य॒ शुक्र॑शोच इ॒हा व॑ह ।\nचि॒कि॒त्वान्दैव्यं॒ जन॑म् ॥",
     "iast": "sa̱mi̱dhā̱na ṷ santya̱ śukra̭śoca i̱hā va̭ha |\nci̱ki̱tvāndaivya̱ṃ jana̭m ||",

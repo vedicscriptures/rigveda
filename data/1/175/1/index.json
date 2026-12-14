@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 175,
+        "mantra": 1
+    },
     "number": 1,
     "text": "मत्स्यपा॑यि ते॒ मह॒ः पात्र॑स्येव हरिवो मत्स॒रो मद॑ः ।\nवृषा॑ ते॒ वृष्ण॒ इन्दु॑र्वा॒जी स॑हस्र॒सात॑मः ॥",
     "iast": "matsyapā̭yi te̱ maha̱ḥ pātra̭syeva harivo matsa̱ro mada̭ḥ |\nvṛṣā̭ te̱ vṛṣṇa̱ indṷrvā̱jī sa̭hasra̱sāta̭maḥ ||",

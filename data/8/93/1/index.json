@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 1
+    },
     "number": 1,
     "text": "उद्घेद॒भि श्रु॒ताम॑घं वृष॒भं नर्या॑पसम् ।\nअस्ता॑रमेषि सूर्य ॥",
     "iast": "udgheda̱bhi śru̱tāma̭ghaṃ vṛṣa̱bhaṃ naryā̭pasam |\nastā̭rameṣi sūrya ||",

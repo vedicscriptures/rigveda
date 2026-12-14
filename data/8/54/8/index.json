@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 54,
+        "mantra": 8
+    },
     "number": 8,
     "text": "व॒यं त॑ इन्द्र॒ स्तोमे॑भिर्विधेम॒ त्वम॒स्माकं॑ शतक्रतो ।\nमहि॑ स्थू॒रं श॑श॒यं राधो॒ अह्र॑यं॒ प्रस्क॑ण्वाय॒ नि तो॑शय ॥",
     "iast": "va̱yaṃ ta̭ indra̱ stomḙbhirvidhema̱ tvama̱smāka̭ṃ śatakrato |\nmahi̭ sthū̱raṃ śa̭śa̱yaṃ rādho̱ ahra̭ya̱ṃ praska̭ṇvāya̱ ni to̭śaya ||",

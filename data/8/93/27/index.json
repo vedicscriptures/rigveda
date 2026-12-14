@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 27
+    },
     "number": 27,
     "text": "आ ते॑ दधामीन्द्रि॒यमु॒क्था विश्वा॑ शतक्रतो ।\nस्तो॒तृभ्य॑ इन्द्र मृळय ॥",
     "iast": "ā tḙ dadhāmīndri̱yamu̱kthā viśvā̭ śatakrato |\nsto̱tṛbhya̭ indra mṛḻaya ||",

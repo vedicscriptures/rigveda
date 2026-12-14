@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ये सोमा॑सः परा॒वति॒ ये अ॑र्वा॒वति॑ सुन्वि॒रे ।\nसर्वाँ॒स्ताँ इ॑न्द्र गच्छसि ॥",
     "iast": "ye somā̭saḥ parā̱vati̱ ye a̭rvā̱vati̭ sunvi̱re |\nsarvā̱m̐stām̐ i̭ndra gacchasi ||",

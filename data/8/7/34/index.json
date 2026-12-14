@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 34
+    },
     "number": 34,
     "text": "गि॒रय॑श्चि॒न्नि जि॑हते॒ पर्शा॑नासो॒ मन्य॑मानाः ।\nपर्व॑ताश्चि॒न्नि ये॑मिरे ॥",
     "iast": "gi̱raya̭ści̱nni ji̭hate̱ parśā̭nāso̱ manya̭mānāḥ |\nparva̭tāści̱nni yḙmire ||",

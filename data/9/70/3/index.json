@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 70,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ते अ॑स्य सन्तु के॒तवोऽमृ॑त्य॒वोऽदा॑भ्यासो ज॒नुषी॑ उ॒भे अनु॑ ।\nयेभि॑र्नृ॒म्णा च॑ दे॒व्या॑ च पुन॒त आदिद्राजा॑नं म॒नना॑ अगृभ्णत ॥",
     "iast": "te a̭sya santu ke̱tavo'mṛ̭tya̱vo'dā̭bhyāso ja̱nuṣī̭ u̱bhe anṷ |\nyebhi̭rnṛ̱mṇā ca̭ de̱vyā̭ ca puna̱ta ādidrājā̭naṃ ma̱nanā̭ agṛbhṇata ||",

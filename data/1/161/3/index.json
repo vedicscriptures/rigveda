@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 161,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒ग्निं दू॒तं प्रति॒ यदब्र॑वीत॒नाश्व॒ः कर्त्वो॒ रथ॑ उ॒तेह कर्त्व॑ः ।\nधे॒नुः कर्त्वा॑ युव॒शा कर्त्वा॒ द्वा तानि॑ भ्रात॒रनु॑ वः कृ॒त्व्येम॑सि ॥",
     "iast": "a̱gniṃ dū̱taṃ prati̱ yadabra̭vīta̱nāśva̱ḥ kartvo̱ ratha̭ u̱teha kartva̭ḥ |\ndhe̱nuḥ kartvā̭ yuva̱śā kartvā̱ dvā tāni̭ bhrāta̱ranṷ vaḥ kṛ̱tvyema̭si ||",

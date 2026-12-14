@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 56,
+        "mantra": 19
+    },
     "number": 19,
     "text": "इ॒मे तु॒रं म॒रुतो॑ रामयन्ती॒मे सह॒ः सह॑स॒ आ न॑मन्ति ।\nइ॒मे शंसं॑ वनुष्य॒तो नि पा॑न्ति गु॒रु द्वेषो॒ अर॑रुषे दधन्ति ॥",
     "iast": "i̱me tu̱raṃ ma̱ruto̭ rāmayantī̱me saha̱ḥ saha̭sa̱ ā na̭manti |\ni̱me śaṃsa̭ṃ vanuṣya̱to ni pā̭nti gu̱ru dveṣo̱ ara̭ruṣe dadhanti ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 1
+    },
     "number": 1,
     "text": "असा॑वि॒ सोम॑ इन्द्र ते॒ शवि॑ष्ठ धृष्ण॒वा ग॑हि ।\nआ त्वा॑ पृणक्त्विन्द्रि॒यं रज॒ः सूर्यो॒ न र॒श्मिभि॑ः ॥",
     "iast": "asā̭vi̱ soma̭ indra te̱ śavi̭ṣṭha dhṛṣṇa̱vā ga̭hi |\nā tvā̭ pṛṇaktvindri̱yaṃ raja̱ḥ sūryo̱ na ra̱śmibhi̭ḥ ||",

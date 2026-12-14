@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 54,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अस॑मं क्ष॒त्रमस॑मा मनी॒षा प्र सो॑म॒पा अप॑सा सन्तु॒ नेमे॑ ।\nये त॑ इन्द्र द॒दुषो॑ व॒र्धय॑न्ति॒ महि॑ क्ष॒त्रं स्थवि॑रं॒ वृष्ण्यं॑ च ॥",
     "iast": "asa̭maṃ kṣa̱tramasa̭mā manī̱ṣā pra so̭ma̱pā apa̭sā santu̱ nemḙ |\nye ta̭ indra da̱duṣo̭ va̱rdhaya̭nti̱ mahi̭ kṣa̱traṃ sthavi̭ra̱ṃ vṛṣṇya̭ṃ ca ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 81,
+        "mantra": 3
+    },
     "number": 3,
     "text": "न॒हि त्वा॑ शूर दे॒वा न मर्ता॑सो॒ दित्स॑न्तम् ।\nभी॒मं न गां वा॒रय॑न्ते ॥",
     "iast": "na̱hi tvā̭ śūra de̱vā na martā̭so̱ ditsa̭ntam |\nbhī̱maṃ na gāṃ vā̱raya̭nte ||",

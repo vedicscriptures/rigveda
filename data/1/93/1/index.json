@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 93,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अग्नी॑षोमावि॒मं सु मे॑ शृणु॒तं वृ॑षणा॒ हव॑म् ।\nप्रति॑ सू॒क्तानि॑ हर्यतं॒ भव॑तं दा॒शुषे॒ मय॑ः ॥",
     "iast": "agnī̭ṣomāvi̱maṃ su mḙ śṛṇu̱taṃ vṛ̭ṣaṇā̱ hava̭m |\nprati̭ sū̱ktāni̭ haryata̱ṃ bhava̭taṃ dā̱śuṣe̱ maya̭ḥ ||",

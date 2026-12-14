@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 52,
+        "mantra": 8
+    },
     "number": 8,
     "text": "यो वो॑ देवा घृ॒तस्नु॑ना ह॒व्येन॑ प्रति॒भूष॑ति ।\nतं विश्व॒ उप॑ गच्छथ ॥",
     "iast": "yo vo̭ devā ghṛ̱tasnṷnā ha̱vyena̭ prati̱bhūṣa̭ti |\ntaṃ viśva̱ upa̭ gacchatha ||",

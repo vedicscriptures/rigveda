@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 77,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ए॒ता च्यौ॒त्नानि॑ ते कृ॒ता वर्षि॑ष्ठानि॒ परी॑णसा ।\nहृ॒दा वी॒ड्व॑धारयः ॥",
     "iast": "e̱tā cyau̱tnāni̭ te kṛ̱tā varṣi̭ṣṭhāni̱ parī̭ṇasā |\nhṛ̱dā vī̱ḍva̭dhārayaḥ ||",

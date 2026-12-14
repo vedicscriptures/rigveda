@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 4,
+        "mantra": 18
+    },
     "number": 18,
     "text": "परा॒ गावो॒ यव॑सं॒ कच्चि॑दाघृणे॒ नित्यं॒ रेक्णो॑ अमर्त्य ।\nअ॒स्माकं॑ पूषन्नवि॒ता शि॒वो भ॑व॒ मंहि॑ष्ठो॒ वाज॑सातये ॥",
     "iast": "parā̱ gāvo̱ yava̭sa̱ṃ kacci̭dāghṛṇe̱ nitya̱ṃ rekṇo̭ amartya |\na̱smāka̭ṃ pūṣannavi̱tā śi̱vo bha̭va̱ maṃhi̭ṣṭho̱ vāja̭sātaye ||",

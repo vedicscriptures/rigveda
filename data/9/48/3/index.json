@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 48,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अत॑स्त्वा र॒यिम॒भि राजा॑नं सुक्रतो दि॒वः ।\nसु॒प॒र्णो अ॑व्य॒थिर्भ॑रत् ॥",
     "iast": "ata̭stvā ra̱yima̱bhi rājā̭naṃ sukrato di̱vaḥ |\nsu̱pa̱rṇo a̭vya̱thirbha̭rat ||",

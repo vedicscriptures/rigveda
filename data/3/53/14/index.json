@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 53,
+        "mantra": 14
+    },
     "number": 14,
     "text": "किं ते॑ कृण्वन्ति॒ कीक॑टेषु॒ गावो॒ नाशिरं॑ दु॒ह्रे न त॑पन्ति घ॒र्मम् ।\nआ नो॑ भर॒ प्रम॑गन्दस्य॒ वेदो॑ नैचाशा॒खं म॑घवन्रन्धया नः ॥",
     "iast": "kiṃ tḙ kṛṇvanti̱ kīka̭ṭeṣu̱ gāvo̱ nāśira̭ṃ du̱hre na ta̭panti gha̱rmam |\nā no̭ bhara̱ prama̭gandasya̱ vedo̭ naicāśā̱khaṃ ma̭ghavanrandhayā naḥ ||",

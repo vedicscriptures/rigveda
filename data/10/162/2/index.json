@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 162,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यस्ते॒ गर्भ॒ममी॑वा दु॒र्णामा॒ योनि॑मा॒शये॑ ।\nअ॒ग्निष्टं ब्रह्म॑णा स॒ह निष्क्र॒व्याद॑मनीनशत् ॥",
     "iast": "yaste̱ garbha̱mamī̭vā du̱rṇāmā̱ yoni̭mā̱śayḙ |\na̱gniṣṭaṃ brahma̭ṇā sa̱ha niṣkra̱vyāda̭manīnaśat ||",

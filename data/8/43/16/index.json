@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अग्ने॒ भ्रात॒ः सह॑स्कृत॒ रोहि॑दश्व॒ शुचि॑व्रत ।\nइ॒मं स्तोमं॑ जुषस्व मे ॥",
     "iast": "agne̱ bhrāta̱ḥ saha̭skṛta̱ rohi̭daśva̱ śuci̭vrata |\ni̱maṃ stoma̭ṃ juṣasva me ||",

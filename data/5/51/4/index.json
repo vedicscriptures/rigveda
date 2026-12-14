@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 51,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒यं सोम॑श्च॒मू सु॒तोऽम॑त्रे॒ परि॑ षिच्यते ।\nप्रि॒य इन्द्रा॑य वा॒यवे॑ ॥",
     "iast": "a̱yaṃ soma̭śca̱mū su̱to'ma̭tre̱ pari̭ ṣicyate |\npri̱ya indrā̭ya vā̱yavḙ ||",

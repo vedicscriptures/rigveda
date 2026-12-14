@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 19
+    },
     "number": 19,
     "text": "अनु॒ द्वा ज॑हि॒ता न॑यो॒ऽन्धं श्रो॒णं च॑ वृत्रहन् ।\nन तत्ते॑ सु॒म्नमष्ट॑वे ॥",
     "iast": "anu̱ dvā ja̭hi̱tā na̭yo̱'ndhaṃ śro̱ṇaṃ ca̭ vṛtrahan |\nna tattḙ su̱mnamaṣṭa̭ve ||",

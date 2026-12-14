@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 33
+    },
     "number": 33,
     "text": "सु॒म॒ङ्ग॒लीरि॒यं व॒धूरि॒मां स॒मेत॒ पश्य॑त ।\nसौभा॑ग्यमस्यै द॒त्त्वायाथास्तं॒ वि परे॑तन ॥",
     "iast": "su̱ma̱ṅga̱līri̱yaṃ va̱dhūri̱māṃ sa̱meta̱ paśya̭ta |\nsaubhā̭gyamasyai da̱ttvāyāthāsta̱ṃ vi parḙtana ||",

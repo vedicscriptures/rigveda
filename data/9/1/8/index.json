@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 1,
+        "mantra": 8
+    },
     "number": 8,
     "text": "तमीं॑ हिन्वन्त्य॒ग्रुवो॒ धम॑न्ति बाकु॒रं दृति॑म् ।\nत्रि॒धातु॑ वार॒णं मधु॑ ॥",
     "iast": "tamī̭ṃ hinvantya̱gruvo̱ dhama̭nti bāku̱raṃ dṛti̭m |\ntri̱dhātṷ vāra̱ṇaṃ madhṷ ||",

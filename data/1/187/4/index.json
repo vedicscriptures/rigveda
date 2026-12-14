@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 187,
+        "mantra": 4
+    },
     "number": 4,
     "text": "तव॒ त्ये पि॑तो॒ रसा॒ रजां॒स्यनु॒ विष्ठि॑ताः ।\nदि॒वि वाता॑ इव श्रि॒ताः ॥",
     "iast": "tava̱ tye pi̭to̱ rasā̱ rajā̱ṃsyanu̱ viṣṭhi̭tāḥ |\ndi̱vi vātā̭ iva śri̱tāḥ ||",

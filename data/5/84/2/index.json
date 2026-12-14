@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 84,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स्तोमा॑सस्त्वा विचारिणि॒ प्रति॑ ष्टोभन्त्य॒क्तुभि॑ः ।\nप्र या वाजं॒ न हेष॑न्तं पे॒रुमस्य॑स्यर्जुनि ॥",
     "iast": "stomā̭sastvā vicāriṇi̱ prati̭ ṣṭobhantya̱ktubhi̭ḥ |\npra yā vāja̱ṃ na heṣa̭ntaṃ pe̱rumasya̭syarjuni ||",

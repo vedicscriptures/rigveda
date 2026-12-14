@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 186,
+        "mantra": 2
+    },
     "number": 2,
     "text": "उ॒त वा॑त पि॒तासि॑ न उ॒त भ्रातो॒त न॒ः सखा॑ ।\nस नो॑ जी॒वात॑वे कृधि ॥",
     "iast": "u̱ta vā̭ta pi̱tāsi̭ na u̱ta bhrāto̱ta na̱ḥ sakhā̭ |\nsa no̭ jī̱vāta̭ve kṛdhi ||",

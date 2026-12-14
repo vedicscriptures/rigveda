@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 29
+    },
     "number": 29,
     "text": "स्तुत॑श्च॒ यास्त्वा॒ वर्ध॑न्ति म॒हे राध॑से नृ॒म्णाय॑ ।\nइन्द्र॑ का॒रिणं॑ वृ॒धन्त॑ः ॥",
     "iast": "stuta̭śca̱ yāstvā̱ vardha̭nti ma̱he rādha̭se nṛ̱mṇāya̭ |\nindra̭ kā̱riṇa̭ṃ vṛ̱dhanta̭ḥ ||",

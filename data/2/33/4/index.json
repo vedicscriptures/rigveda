@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 33,
+        "mantra": 4
+    },
     "number": 4,
     "text": "मा त्वा॑ रुद्र चुक्रुधामा॒ नमो॑भि॒र्मा दुष्टु॑ती वृषभ॒ मा सहू॑ती ।\nउन्नो॑ वी॒राँ अ॑र्पय भेष॒जेभि॑र्भि॒षक्त॑मं त्वा भि॒षजां॑ शृणोमि ॥",
     "iast": "mā tvā̭ rudra cukrudhāmā̱ namo̭bhi̱rmā duṣṭṷtī vṛṣabha̱ mā sahṷ̄tī |\nunno̭ vī̱rām̐ a̭rpaya bheṣa̱jebhi̭rbhi̱ṣakta̭maṃ tvā bhi̱ṣajā̭ṃ śṛṇomi ||",

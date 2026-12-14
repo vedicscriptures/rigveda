@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 59,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वं सो॑म॒ पव॑मानो॒ विश्वा॑नि दुरि॒ता त॑र ।\nक॒विः सी॑द॒ नि ब॒र्हिषि॑ ॥",
     "iast": "tvaṃ so̭ma̱ pava̭māno̱ viśvā̭ni duri̱tā ta̭ra |\nka̱viḥ sī̭da̱ ni ba̱rhiṣi̭ ||",

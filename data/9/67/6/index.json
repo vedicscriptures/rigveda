@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आ न॑ इन्दो शत॒ग्विनं॑ र॒यिं गोम॑न्तम॒श्विन॑म् ।\nभरा॑ सोम सह॒स्रिण॑म् ॥",
     "iast": "ā na̭ indo śata̱gvina̭ṃ ra̱yiṃ goma̭ntama̱śvina̭m |\nbharā̭ soma saha̱sriṇa̭m ||",

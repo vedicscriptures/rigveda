@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 169,
+        "mantra": 4
+    },
     "number": 4,
     "text": "त्वं तू न॑ इन्द्र॒ तं र॒यिं दा॒ ओजि॑ष्ठया॒ दक्षि॑णयेव रा॒तिम् ।\nस्तुत॑श्च॒ यास्ते॑ च॒कन॑न्त वा॒योः स्तनं॒ न मध्व॑ः पीपयन्त॒ वाजै॑ः ॥",
     "iast": "tvaṃ tū na̭ indra̱ taṃ ra̱yiṃ dā̱ oji̭ṣṭhayā̱ dakṣi̭ṇayeva rā̱tim |\nstuta̭śca̱ yāstḙ ca̱kana̭nta vā̱yoḥ stana̱ṃ na madhva̭ḥ pīpayanta̱ vājai̭ḥ ||",

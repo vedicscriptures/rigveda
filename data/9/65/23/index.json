@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 23
+    },
     "number": 23,
     "text": "य आ॑र्जी॒केषु॒ कृत्व॑सु॒ ये मध्ये॑ प॒स्त्या॑नाम् ।\nये वा॒ जने॑षु प॒ञ्चसु॑ ॥",
     "iast": "ya ā̭rjī̱keṣu̱ kṛtva̭su̱ ye madhyḙ pa̱styā̭nām |\nye vā̱ janḙṣu pa̱ñcasṷ ||",

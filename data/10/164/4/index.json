@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 164,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यदि॑न्द्र ब्रह्मणस्पतेऽभिद्रो॒हं चरा॑मसि ।\nप्रचे॑ता न आङ्गिर॒सो द्वि॑ष॒तां पा॒त्वंह॑सः ॥",
     "iast": "yadi̭ndra brahmaṇaspate'bhidro̱haṃ carā̭masi |\npracḙtā na āṅgira̱so dvi̭ṣa̱tāṃ pā̱tvaṃha̭saḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 61,
+        "mantra": 18
+    },
     "number": 18,
     "text": "प्र॒भ॒ङ्गी शूरो॑ म॒घवा॑ तु॒वीम॑घ॒ः सम्मि॑श्लो वि॒र्या॑य॒ कम् ।\nउ॒भा ते॑ बा॒हू वृष॑णा शतक्रतो॒ नि या वज्रं॑ मिमि॒क्षतु॑ः ॥",
     "iast": "pra̱bha̱ṅgī śūro̭ ma̱ghavā̭ tu̱vīma̭gha̱ḥ sammi̭ślo vi̱ryā̭ya̱ kam |\nu̱bhā tḙ bā̱hū vṛṣa̭ṇā śatakrato̱ ni yā vajra̭ṃ mimi̱kṣatṷḥ ||",

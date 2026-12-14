@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 90,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मधु॑मान्नो॒ वन॒स्पति॒र्मधु॑माँ अस्तु॒ सूर्य॑ः ।\nमाध्वी॒र्गावो॑ भवन्तु नः ॥",
     "iast": "madhṷmānno̱ vana̱spati̱rmadhṷmām̐ astu̱ sūrya̭ḥ |\nmādhvī̱rgāvo̭ bhavantu naḥ ||",

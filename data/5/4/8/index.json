@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 4,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अ॒स्माक॑मग्ने अध्व॒रं जु॑षस्व॒ सह॑सः सूनो त्रिषधस्थ ह॒व्यम् ।\nव॒यं दे॒वेषु॑ सु॒कृत॑ः स्याम॒ शर्म॑णा नस्त्रि॒वरू॑थेन पाहि ॥",
     "iast": "a̱smāka̭magne adhva̱raṃ jṷṣasva̱ saha̭saḥ sūno triṣadhastha ha̱vyam |\nva̱yaṃ de̱veṣṷ su̱kṛta̭ḥ syāma̱ śarma̭ṇā nastri̱varṷ̄thena pāhi ||",

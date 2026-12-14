@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 54,
+        "mantra": 21
+    },
     "number": 21,
     "text": "सदा॑ सु॒गः पि॑तु॒माँ अ॑स्तु॒ पन्था॒ मध्वा॑ देवा॒ ओष॑धी॒ः सं पि॑पृक्त ।\nभगो॑ मे अग्ने स॒ख्ये न मृ॑ध्या॒ उद्रा॒यो अ॑श्यां॒ सद॑नं पुरु॒क्षोः ॥",
     "iast": "sadā̭ su̱gaḥ pi̭tu̱mām̐ a̭stu̱ panthā̱ madhvā̭ devā̱ oṣa̭dhī̱ḥ saṃ pi̭pṛkta |\nbhago̭ me agne sa̱khye na mṛ̭dhyā̱ udrā̱yo a̭śyā̱ṃ sada̭naṃ puru̱kṣoḥ ||",

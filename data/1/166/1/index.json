@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 166,
+        "mantra": 1
+    },
     "number": 1,
     "text": "तन्नु वो॑चाम रभ॒साय॒ जन्म॑ने॒ पूर्वं॑ महि॒त्वं वृ॑ष॒भस्य॑ के॒तवे॑ ।\nऐ॒धेव॒ याम॑न्मरुतस्तुविष्वणो यु॒धेव॑ शक्रास्तवि॒षाणि॑ कर्तन ॥",
     "iast": "tannu vo̭cāma rabha̱sāya̱ janma̭ne̱ pūrva̭ṃ mahi̱tvaṃ vṛ̭ṣa̱bhasya̭ ke̱tavḙ |\nai̱dheva̱ yāma̭nmarutastuviṣvaṇo yu̱dheva̭ śakrāstavi̱ṣāṇi̭ kartana ||",

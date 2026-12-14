@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 58,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ति॒रः पु॒रू चि॑दश्विना॒ रजां॑स्याङ्गू॒षो वां॑ मघवाना॒ जने॑षु ।\nएह या॑तं प॒थिभि॑र्देव॒यानै॒र्दस्रा॑वि॒मे वां॑ नि॒धयो॒ मधू॑नाम् ॥",
     "iast": "ti̱raḥ pu̱rū ci̭daśvinā̱ rajā̭ṃsyāṅgū̱ṣo vā̭ṃ maghavānā̱ janḙṣu |\neha yā̭taṃ pa̱thibhi̭rdeva̱yānai̱rdasrā̭vi̱me vā̭ṃ ni̱dhayo̱ madhṷ̄nām ||",

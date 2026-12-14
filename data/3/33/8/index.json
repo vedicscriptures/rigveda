@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 33,
+        "mantra": 8
+    },
     "number": 8,
     "text": "ए॒तद्वचो॑ जरित॒र्मापि॑ मृष्ठा॒ आ यत्ते॒ घोषा॒नुत्त॑रा यु॒गानि॑ ।\nउ॒क्थेषु॑ कारो॒ प्रति॑ नो जुषस्व॒ मा नो॒ नि क॑ः पुरुष॒त्रा नम॑स्ते ॥",
     "iast": "e̱tadvaco̭ jarita̱rmāpi̭ mṛṣṭhā̱ ā yatte̱ ghoṣā̱nutta̭rā yu̱gāni̭ |\nu̱ktheṣṷ kāro̱ prati̭ no juṣasva̱ mā no̱ ni ka̭ḥ puruṣa̱trā nama̭ste ||",

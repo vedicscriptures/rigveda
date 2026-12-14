@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 75,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अश्वि॑ना॒वेह ग॑च्छतं॒ नास॑त्या॒ मा वि वे॑नतम् ।\nति॒रश्चि॑दर्य॒या परि॑ व॒र्तिर्या॑तमदाभ्या॒ माध्वी॒ मम॑ श्रुतं॒ हव॑म् ॥",
     "iast": "aśvi̭nā̱veha ga̭cchata̱ṃ nāsa̭tyā̱ mā vi vḙnatam |\nti̱raści̭darya̱yā pari̭ va̱rtiryā̭tamadābhyā̱ mādhvī̱ mama̭ śruta̱ṃ hava̭m ||",

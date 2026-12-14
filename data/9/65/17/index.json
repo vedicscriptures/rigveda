@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 17
+    },
     "number": 17,
     "text": "आ न॑ इन्दो शत॒ग्विनं॒ गवां॒ पोषं॒ स्वश्व्य॑म् ।\nवहा॒ भग॑त्तिमू॒तये॑ ॥",
     "iast": "ā na̭ indo śata̱gvina̱ṃ gavā̱ṃ poṣa̱ṃ svaśvya̭m |\nvahā̱ bhaga̭ttimū̱tayḙ ||",

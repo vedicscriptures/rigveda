@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 30
+    },
     "number": 30,
     "text": "यत्त्वा॑ पृ॒च्छादी॑जा॒नः कु॑ह॒या कु॑हयाकृते ।\nए॒षो अप॑श्रितो व॒लो गो॑म॒तीमव॑ तिष्ठति ॥",
     "iast": "yattvā̭ pṛ̱cchādī̭jā̱naḥ kṷha̱yā kṷhayākṛte |\ne̱ṣo apa̭śrito va̱lo go̭ma̱tīmava̭ tiṣṭhati ||",

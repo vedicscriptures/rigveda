@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 55,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आजास॑ः पू॒षणं॒ रथे॑ निशृ॒म्भास्ते ज॑न॒श्रिय॑म् ।\nदे॒वं व॑हन्तु॒ बिभ्र॑तः ॥",
     "iast": "ājāsa̭ḥ pū̱ṣaṇa̱ṃ rathḙ niśṛ̱mbhāste ja̭na̱śriya̭m |\nde̱vaṃ va̭hantu̱ bibhra̭taḥ ||",

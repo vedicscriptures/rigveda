@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 34,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आ नो॒ ब्रह्मा॑णि मरुतः समन्यवो न॒रां न शंस॒ः सव॑नानि गन्तन ।\nअश्वा॑मिव पिप्यत धे॒नुमूध॑नि॒ कर्ता॒ धियं॑ जरि॒त्रे वाज॑पेशसम् ॥",
     "iast": "ā no̱ brahmā̭ṇi marutaḥ samanyavo na̱rāṃ na śaṃsa̱ḥ sava̭nāni gantana |\naśvā̭miva pipyata dhe̱numūdha̭ni̱ kartā̱ dhiya̭ṃ jari̱tre vāja̭peśasam ||",

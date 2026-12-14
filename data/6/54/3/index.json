@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 54,
+        "mantra": 3
+    },
     "number": 3,
     "text": "पू॒ष्णश्च॒क्रं न रि॑ष्यति॒ न कोशोऽव॑ पद्यते ।\nनो अ॑स्य व्यथते प॒विः ॥",
     "iast": "pū̱ṣṇaśca̱kraṃ na ri̭ṣyati̱ na kośo'va̭ padyate |\nno a̭sya vyathate pa̱viḥ ||",

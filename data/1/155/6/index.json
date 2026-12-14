@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 155,
+        "mantra": 6
+    },
     "number": 6,
     "text": "च॒तुर्भि॑ः सा॒कं न॑व॒तिं च॒ नाम॑भिश्च॒क्रं न वृ॒त्तं व्यतीँ॑रवीविपत् ।\nबृ॒हच्छ॑रीरो वि॒मिमा॑न॒ ऋक्व॑भि॒र्युवाकु॑मार॒ः प्रत्ये॑त्याह॒वम् ॥",
     "iast": "ca̱turbhi̭ḥ sā̱kaṃ na̭va̱tiṃ ca̱ nāma̭bhiśca̱kraṃ na vṛ̱ttaṃ vyatī̭m̐ravīvipat |\nbṛ̱haccha̭rīro vi̱mimā̭na̱ ṛkva̭bhi̱ryuvākṷmāra̱ḥ pratyḙtyāha̱vam ||",

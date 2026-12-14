@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 68,
+        "mantra": 13
+    },
     "number": 13,
     "text": "उ॒रुं नृभ्य॑ उ॒रुं गव॑ उ॒रुं रथा॑य॒ पन्था॑म् ।\nदे॒ववी॑तिं मनामहे ॥",
     "iast": "u̱ruṃ nṛbhya̭ u̱ruṃ gava̭ u̱ruṃ rathā̭ya̱ panthā̭m |\nde̱vavī̭tiṃ manāmahe ||",

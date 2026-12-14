@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 42,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तमि॑न्द्र॒ मद॒मा ग॑हि बर्हि॒ःष्ठां ग्राव॑भिः सु॒तम् ।\nकु॒विन्न्व॑स्य तृ॒प्णव॑ः ॥",
     "iast": "tami̭ndra̱ mada̱mā ga̭hi barhi̱ḥṣṭhāṃ grāva̭bhiḥ su̱tam |\nku̱vinnva̭sya tṛ̱pṇava̭ḥ ||",

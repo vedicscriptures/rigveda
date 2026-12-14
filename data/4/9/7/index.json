@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 9,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒स्माकं॑ जोष्यध्व॒रम॒स्माकं॑ य॒ज्ञम॑ङ्गिरः ।\nअ॒स्माकं॑ शृणुधी॒ हव॑म् ॥",
     "iast": "a̱smāka̭ṃ joṣyadhva̱rama̱smāka̭ṃ ya̱jñama̭ṅgiraḥ |\na̱smāka̭ṃ śṛṇudhī̱ hava̭m ||",

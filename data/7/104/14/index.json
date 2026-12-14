@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 104,
+        "mantra": 14
+    },
     "number": 14,
     "text": "यदि॑ वा॒हमनृ॑तदेव॒ आस॒ मोघं॑ वा दे॒वाँ अ॑प्यू॒हे अ॑ग्ने ।\nकिम॒स्मभ्यं॑ जातवेदो हृणीषे द्रोघ॒वाच॑स्ते निरृ॒थं स॑चन्ताम् ॥",
     "iast": "yadi̭ vā̱hamanṛ̭tadeva̱ āsa̱ mogha̭ṃ vā de̱vām̐ a̭pyū̱he a̭gne |\nkima̱smabhya̭ṃ jātavedo hṛṇīṣe drogha̱vāca̭ste nirṛ̱thaṃ sa̭cantām ||",

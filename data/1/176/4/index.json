@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 176,
+        "mantra": 4
+    },
     "number": 4,
     "text": "असु॑न्वन्तं समं जहि दू॒णाशं॒ यो न ते॒ मय॑ः ।\nअ॒स्मभ्य॑मस्य॒ वेद॑नं द॒द्धि सू॒रिश्चि॑दोहते ॥",
     "iast": "asṷnvantaṃ samaṃ jahi dū̱ṇāśa̱ṃ yo na te̱ maya̭ḥ |\na̱smabhya̭masya̱ veda̭naṃ da̱ddhi sū̱riści̭dohate ||",

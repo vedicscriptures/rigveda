@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 32
+    },
     "number": 32,
     "text": "श॒तं दा॒से ब॑ल्बू॒थे विप्र॒स्तरु॑क्ष॒ आ द॑दे ।\nते ते॑ वायवि॒मे जना॒ मद॒न्तीन्द्र॑गोपा॒ मद॑न्ति दे॒वगो॑पाः ॥",
     "iast": "śa̱taṃ dā̱se ba̭lbū̱the vipra̱starṷkṣa̱ ā da̭de |\nte tḙ vāyavi̱me janā̱ mada̱ntīndra̭gopā̱ mada̭nti de̱vago̭pāḥ ||",

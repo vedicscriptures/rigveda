@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 4,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒भ्य॑र्ष स्वायुध॒ सोम॑ द्वि॒बर्ह॑सं र॒यिम् ।\nअथा॑ नो॒ वस्य॑सस्कृधि ॥",
     "iast": "a̱bhya̭rṣa svāyudha̱ soma̭ dvi̱barha̭saṃ ra̱yim |\nathā̭ no̱ vasya̭saskṛdhi ||",

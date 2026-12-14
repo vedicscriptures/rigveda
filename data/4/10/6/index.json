@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 10,
+        "mantra": 6
+    },
     "number": 6,
     "text": "घृ॒तं न पू॒तं त॒नूर॑रे॒पाः शुचि॒ हिर॑ण्यम् ।\nतत्ते॑ रु॒क्मो न रो॑चत स्वधावः ॥",
     "iast": "ghṛ̱taṃ na pū̱taṃ ta̱nūra̭re̱pāḥ śuci̱ hira̭ṇyam |\ntattḙ ru̱kmo na ro̭cata svadhāvaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 9
+    },
     "number": 9,
     "text": "वेद॒ वात॑स्य वर्त॒निमु॒रोरृ॒ष्वस्य॑ बृह॒तः ।\nवेदा॒ ये अ॒ध्यास॑ते ॥",
     "iast": "veda̱ vāta̭sya varta̱nimu̱rorṛ̱ṣvasya̭ bṛha̱taḥ |\nvedā̱ ye a̱dhyāsa̭te ||",

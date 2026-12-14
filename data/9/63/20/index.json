@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 20
+    },
     "number": 20,
     "text": "क॒विं मृ॑जन्ति॒ मर्ज्यं॑ धी॒भिर्विप्रा॑ अव॒स्यव॑ः ।\nवृषा॒ कनि॑क्रदर्षति ॥",
     "iast": "ka̱viṃ mṛ̭janti̱ marjya̭ṃ dhī̱bhirviprā̭ ava̱syava̭ḥ |\nvṛṣā̱ kani̭kradarṣati ||",

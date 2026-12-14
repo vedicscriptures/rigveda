@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 40,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒भि द्यु॒म्नानि॑ व॒निन॒ इन्द्रं॑ सचन्ते॒ अक्षि॑ता ।\nपी॒त्वी सोम॑स्य वावृधे ॥",
     "iast": "a̱bhi dyu̱mnāni̭ va̱nina̱ indra̭ṃ sacante̱ akṣi̭tā |\npī̱tvī soma̭sya vāvṛdhe ||",

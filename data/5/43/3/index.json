@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 43,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अध्व॑र्यवश्चकृ॒वांसो॒ मधू॑नि॒ प्र वा॒यवे॑ भरत॒ चारु॑ शु॒क्रम् ।\nहोते॑व नः प्रथ॒मः पा॑ह्य॒स्य देव॒ मध्वो॑ ररि॒मा ते॒ मदा॑य ॥",
     "iast": "adhva̭ryavaścakṛ̱vāṃso̱ madhṷ̄ni̱ pra vā̱yavḙ bharata̱ cārṷ śu̱kram |\nhotḙva naḥ pratha̱maḥ pā̭hya̱sya deva̱ madhvo̭ rari̱mā te̱ madā̭ya ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 80,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यद्वृ॒त्रं तव॑ चा॒शनिं॒ वज्रे॑ण स॒मयो॑धयः ।\nअहि॑मिन्द्र॒ जिघां॑सतो दि॒वि ते॑ बद्बधे॒ शवोऽर्च॒न्ननु॑ स्व॒राज्य॑म् ॥",
     "iast": "yadvṛ̱traṃ tava̭ cā̱śani̱ṃ vajrḙṇa sa̱mayo̭dhayaḥ |\nahi̭mindra̱ jighā̭ṃsato di̱vi tḙ badbadhe̱ śavo'rca̱nnanṷ sva̱rājya̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 17,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अति॒ त्री सो॑म रोच॒ना रोह॒न्न भ्रा॑जसे॒ दिव॑म् ।\nइ॒ष्णन्सूर्यं॒ न चो॑दयः ॥",
     "iast": "ati̱ trī so̭ma roca̱nā roha̱nna bhrā̭jase̱ diva̭m |\ni̱ṣṇansūrya̱ṃ na co̭dayaḥ ||",

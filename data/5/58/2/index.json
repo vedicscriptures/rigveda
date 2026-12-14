@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 58,
+        "mantra": 2
+    },
     "number": 2,
     "text": "त्वे॒षं ग॒णं त॒वसं॒ खादि॑हस्तं॒ धुनि॑व्रतं मा॒यिनं॒ दाति॑वारम् ।\nम॒यो॒भुवो॒ ये अमि॑ता महि॒त्वा वन्द॑स्व विप्र तुवि॒राध॑सो॒ नॄन् ॥",
     "iast": "tve̱ṣaṃ ga̱ṇaṃ ta̱vasa̱ṃ khādi̭hasta̱ṃ dhuni̭vrataṃ mā̱yina̱ṃ dāti̭vāram |\nma̱yo̱bhuvo̱ ye ami̭tā mahi̱tvā vanda̭sva vipra tuvi̱rādha̭so̱ nṝn ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 127,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यजि॑ष्ठं त्वा॒ यज॑माना हुवेम॒ ज्येष्ठ॒मङ्गि॑रसां विप्र॒ मन्म॑भि॒र्विप्रे॑भिः शुक्र॒ मन्म॑भिः ।\nपरि॑ज्मानमिव॒ द्यां होता॑रं चर्षणी॒नाम् ।\nशो॒चिष्के॑शं॒ वृष॑णं॒ यमि॒मा विश॒ः प्राव॑न्तु जू॒तये॒ विश॑ः ॥",
     "iast": "yaji̭ṣṭhaṃ tvā̱ yaja̭mānā huvema̱ jyeṣṭha̱maṅgi̭rasāṃ vipra̱ manma̭bhi̱rviprḙbhiḥ śukra̱ manma̭bhiḥ |\npari̭jmānamiva̱ dyāṃ hotā̭raṃ carṣaṇī̱nām |\nśo̱ciṣkḙśa̱ṃ vṛṣa̭ṇa̱ṃ yami̱mā viśa̱ḥ prāva̭ntu jū̱taye̱ viśa̭ḥ ||",

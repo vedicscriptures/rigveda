@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 59,
+        "mantra": 7
+    },
     "number": 7,
     "text": "वयो॒ न ये श्रेणी॑ः प॒प्तुरोज॒सान्ता॑न्दि॒वो बृ॑ह॒तः सानु॑न॒स्परि॑ ।\nअश्वा॑स एषामु॒भये॒ यथा॑ वि॒दुः प्र पर्व॑तस्य नभ॒नूँर॑चुच्यवुः ॥",
     "iast": "vayo̱ na ye śreṇī̭ḥ pa̱pturoja̱sāntā̭ndi̱vo bṛ̭ha̱taḥ sānṷna̱spari̭ |\naśvā̭sa eṣāmu̱bhaye̱ yathā̭ vi̱duḥ pra parva̭tasya nabha̱nūm̐ra̭cucyavuḥ ||",

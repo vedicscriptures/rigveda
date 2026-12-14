@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 188,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र नू॒नं जा॒तवे॑दस॒मश्वं॑ हिनोत वा॒जिन॑म् ।\nइ॒दं नो॑ ब॒र्हिरा॒सदे॑ ॥",
     "iast": "pra nū̱naṃ jā̱tavḙdasa̱maśva̭ṃ hinota vā̱jina̭m |\ni̱daṃ no̭ ba̱rhirā̱sadḙ ||",

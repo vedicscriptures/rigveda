@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 12,
+        "mantra": 4
+    },
     "number": 4,
     "text": "के ते॑ अग्ने रि॒पवे॒ बन्ध॑नास॒ः के पा॒यव॑ः सनिषन्त द्यु॒मन्त॑ः ।\nके धा॒सिम॑ग्ने॒ अनृ॑तस्य पान्ति॒ क आस॑तो॒ वच॑सः सन्ति गो॒पाः ॥",
     "iast": "ke tḙ agne ri̱pave̱ bandha̭nāsa̱ḥ ke pā̱yava̭ḥ saniṣanta dyu̱manta̭ḥ |\nke dhā̱sima̭gne̱ anṛ̭tasya pānti̱ ka āsa̭to̱ vaca̭saḥ santi go̱pāḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 17,
+        "mantra": 2
+    },
     "number": 2,
     "text": "गन्ता॑रा॒ हि स्थोऽव॑से॒ हवं॒ विप्र॑स्य॒ माव॑तः ।\nध॒र्तारा॑ चर्षणी॒नाम् ॥",
     "iast": "gantā̭rā̱ hi stho'va̭se̱ hava̱ṃ vipra̭sya̱ māva̭taḥ |\ndha̱rtārā̭ carṣaṇī̱nām ||",

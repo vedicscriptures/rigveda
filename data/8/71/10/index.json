@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 71,
+        "mantra": 10
+    },
     "number": 10,
     "text": "अच्छा॑ नः शी॒रशो॑चिषं॒ गिरो॑ यन्तु दर्श॒तम् ।\nअच्छा॑ य॒ज्ञासो॒ नम॑सा पुरू॒वसुं॑ पुरुप्रश॒स्तमू॒तये॑ ॥",
     "iast": "acchā̭ naḥ śī̱raśo̭ciṣa̱ṃ giro̭ yantu darśa̱tam |\nacchā̭ ya̱jñāso̱ nama̭sā purū̱vasṷṃ purupraśa̱stamū̱tayḙ ||",

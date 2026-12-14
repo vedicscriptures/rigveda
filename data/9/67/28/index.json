@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 28
+    },
     "number": 28,
     "text": "प्र प्या॑यस्व॒ प्र स्य॑न्दस्व॒ सोम॒ विश्वे॑भिरं॒शुभि॑ः ।\nदे॒वेभ्य॑ उत्त॒मं ह॒विः ॥",
     "iast": "pra pyā̭yasva̱ pra sya̭ndasva̱ soma̱ viśvḙbhira̱ṃśubhi̭ḥ |\nde̱vebhya̭ utta̱maṃ ha̱viḥ ||",

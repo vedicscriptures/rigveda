@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 18
+    },
     "number": 18,
     "text": "येना॒व तु॒र्वशं॒ यदुं॒ येन॒ कण्वं॑ धन॒स्पृत॑म् ।\nरा॒ये सु तस्य॑ धीमहि ॥",
     "iast": "yenā̱va tu̱rvaśa̱ṃ yadu̱ṃ yena̱ kaṇva̭ṃ dhana̱spṛta̭m |\nrā̱ye su tasya̭ dhīmahi ||",

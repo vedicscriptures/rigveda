@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 46,
+        "mantra": 9
+    },
     "number": 9,
     "text": "दि॒वस्क॑ण्वास॒ इन्द॑वो॒ वसु॒ सिन्धू॑नां प॒दे ।\nस्वं व॒व्रिं कुह॑ धित्सथः ॥",
     "iast": "di̱vaska̭ṇvāsa̱ inda̭vo̱ vasu̱ sindhṷ̄nāṃ pa̱de |\nsvaṃ va̱vriṃ kuha̭ dhitsathaḥ ||",

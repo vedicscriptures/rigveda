@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 43,
+        "mantra": 16
+    },
     "number": 16,
     "text": "उ॒रौ दे॑वा अनिबा॒धे स्या॑म ॥",
     "iast": "u̱rau dḙvā anibā̱dhe syā̭ma ||",

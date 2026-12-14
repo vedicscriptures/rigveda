@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 86,
+        "mantra": 11
+    },
     "number": 11,
     "text": "इ॒न्द्रा॒णीमा॒सु नारि॑षु सु॒भगा॑म॒हम॑श्रवम् ।\nन॒ह्य॑स्या अप॒रं च॒न ज॒रसा॒ मर॑ते॒ पति॒र्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥",
     "iast": "i̱ndrā̱ṇīmā̱su nāri̭ṣu su̱bhagā̭ma̱hama̭śravam |\nna̱hya̭syā apa̱raṃ ca̱na ja̱rasā̱ mara̭te̱ pati̱rviśva̭smā̱dindra̱ utta̭raḥ ||",

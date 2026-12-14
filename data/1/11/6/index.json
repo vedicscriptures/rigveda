@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 11,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तवा॒हं शू॑र रा॒तिभि॒ः प्रत्या॑यं॒ सिन्धु॑मा॒वद॑न् ।\nउपा॑तिष्ठन्त गिर्वणो वि॒दुष्टे॒ तस्य॑ का॒रव॑ः ॥",
     "iast": "tavā̱haṃ śṷ̄ra rā̱tibhi̱ḥ pratyā̭ya̱ṃ sindhṷmā̱vada̭n |\nupā̭tiṣṭhanta girvaṇo vi̱duṣṭe̱ tasya̭ kā̱rava̭ḥ ||",

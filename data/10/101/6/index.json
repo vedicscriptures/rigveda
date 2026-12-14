@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 101,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इष्कृ॑ताहावमव॒तं सु॑वर॒त्रं सु॑षेच॒नम् ।\nउ॒द्रिणं॑ सिञ्चे॒ अक्षि॑तम् ॥",
     "iast": "iṣkṛ̭tāhāvamava̱taṃ sṷvara̱traṃ sṷṣeca̱nam |\nu̱driṇa̭ṃ siñce̱ akṣi̭tam ||",

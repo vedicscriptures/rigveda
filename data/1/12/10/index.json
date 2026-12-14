@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 12,
+        "mantra": 10
+    },
     "number": 10,
     "text": "स न॑ः पावक दीदि॒वोऽग्ने॑ दे॒वाँ इ॒हा व॑ह ।\nउप॑ य॒ज्ञं ह॒विश्च॑ नः ॥",
     "iast": "sa na̭ḥ pāvaka dīdi̱vo'gnḙ de̱vām̐ i̱hā va̭ha |\nupa̭ ya̱jñaṃ ha̱viśca̭ naḥ ||",

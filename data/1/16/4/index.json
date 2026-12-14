@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 16,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उप॑ नः सु॒तमा ग॑हि॒ हरि॑भिरिन्द्र के॒शिभि॑ः ।\nसु॒ते हि त्वा॒ हवा॑महे ॥",
     "iast": "upa̭ naḥ su̱tamā ga̭hi̱ hari̭bhirindra ke̱śibhi̭ḥ |\nsu̱te hi tvā̱ havā̭mahe ||",

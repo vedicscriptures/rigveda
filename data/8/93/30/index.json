@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 30
+    },
     "number": 30,
     "text": "त्वामिद्वृ॑त्रहन्तम सु॒ताव॑न्तो हवामहे ।\nयदि॑न्द्र मृ॒ळया॑सि नः ॥",
     "iast": "tvāmidvṛ̭trahantama su̱tāva̭nto havāmahe |\nyadi̭ndra mṛ̱ḻayā̭si naḥ ||",

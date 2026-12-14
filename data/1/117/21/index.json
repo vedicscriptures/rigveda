@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 117,
+        "mantra": 21
+    },
     "number": 21,
     "text": "यवं॒ वृके॑णाश्विना॒ वप॒न्तेषं॑ दु॒हन्ता॒ मनु॑षाय दस्रा ।\nअ॒भि दस्युं॒ बकु॑रेणा॒ धम॑न्तो॒रु ज्योति॑श्चक्रथु॒रार्या॑य ॥",
     "iast": "yava̱ṃ vṛkḙṇāśvinā̱ vapa̱nteṣa̭ṃ du̱hantā̱ manṷṣāya dasrā |\na̱bhi dasyu̱ṃ bakṷreṇā̱ dhama̭nto̱ru jyoti̭ścakrathu̱rāryā̭ya ||",

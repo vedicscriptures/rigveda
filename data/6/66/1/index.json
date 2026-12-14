@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 66,
+        "mantra": 1
+    },
     "number": 1,
     "text": "वपु॒र्नु तच्चि॑कि॒तुषे॑ चिदस्तु समा॒नं नाम॑ धे॒नु पत्य॑मानम् ।\nमर्ते॑ष्व॒न्यद्दो॒हसे॑ पी॒पाय॑ स॒कृच्छु॒क्रं दु॑दुहे॒ पृश्नि॒रूध॑ः ॥",
     "iast": "vapu̱rnu tacci̭ki̱tuṣḙ cidastu samā̱naṃ nāma̭ dhe̱nu patya̭mānam |\nmartḙṣva̱nyaddo̱hasḙ pī̱pāya̭ sa̱kṛcchu̱kraṃ dṷduhe̱ pṛśni̱rūdha̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 113,
+        "mantra": 15
+    },
     "number": 15,
     "text": "आ॒वह॑न्ती॒ पोष्या॒ वार्या॑णि चि॒त्रं के॒तुं कृ॑णुते॒ चेकि॑ताना ।\nई॒युषी॑णामुप॒मा शश्व॑तीनां विभाती॒नां प्र॑थ॒मोषा व्य॑श्वैत् ॥",
     "iast": "ā̱vaha̭ntī̱ poṣyā̱ vāryā̭ṇi ci̱traṃ ke̱tuṃ kṛ̭ṇute̱ ceki̭tānā |\nī̱yuṣī̭ṇāmupa̱mā śaśva̭tīnāṃ vibhātī̱nāṃ pra̭tha̱moṣā vya̭śvait ||",

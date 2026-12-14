@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 32,
+        "mantra": 3
+    },
     "number": 3,
     "text": "न्यर्बु॑दस्य वि॒ष्टपं॑ व॒र्ष्माणं॑ बृह॒तस्ति॑र ।\nकृ॒षे तदि॑न्द्र॒ पौंस्य॑म् ॥",
     "iast": "nyarbṷdasya vi̱ṣṭapa̭ṃ va̱rṣmāṇa̭ṃ bṛha̱tasti̭ra |\nkṛ̱ṣe tadi̭ndra̱ pauṃsya̭m ||",

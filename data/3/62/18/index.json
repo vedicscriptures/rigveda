@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 18
+    },
     "number": 18,
     "text": "गृ॒णा॒ना ज॒मद॑ग्निना॒ योना॑वृ॒तस्य॑ सीदतम् ।\nपा॒तं सोम॑मृतावृधा ॥",
     "iast": "gṛ̱ṇā̱nā ja̱mada̭gninā̱ yonā̭vṛ̱tasya̭ sīdatam |\npā̱taṃ soma̭mṛtāvṛdhā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 40
+    },
     "number": 40,
     "text": "सोम॑ः प्रथ॒मो वि॑विदे गन्ध॒र्वो वि॑विद॒ उत्त॑रः ।\nतृ॒तीयो॑ अ॒ग्निष्टे॒ पति॑स्तु॒रीय॑स्ते मनुष्य॒जाः ॥",
     "iast": "soma̭ḥ pratha̱mo vi̭vide gandha̱rvo vi̭vida̱ utta̭raḥ |\ntṛ̱tīyo̭ a̱gniṣṭe̱ pati̭stu̱rīya̭ste manuṣya̱jāḥ ||",

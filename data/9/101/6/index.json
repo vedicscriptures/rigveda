@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 101,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स॒हस्र॑धारः पवते समु॒द्रो वा॑चमीङ्ख॒यः ।\nसोम॒ः पती॑ रयी॒णां सखेन्द्र॑स्य दि॒वेदि॑वे ॥",
     "iast": "sa̱hasra̭dhāraḥ pavate samu̱dro vā̭camīṅkha̱yaḥ |\nsoma̱ḥ patī̭ rayī̱ṇāṃ sakhendra̭sya di̱vedi̭ve ||",

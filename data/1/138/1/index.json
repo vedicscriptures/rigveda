@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 138,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्रप्र॑ पू॒ष्णस्तु॑विजा॒तस्य॑ शस्यते महि॒त्वम॑स्य त॒वसो॒ न त॑न्दते स्तो॒त्रम॑स्य॒ न त॑न्दते ।\nअर्चा॑मि सुम्न॒यन्न॒हमन्त्यू॑तिं मयो॒भुव॑म् ।\nविश्व॑स्य॒ यो मन॑ आयुयु॒वे म॒खो दे॒व आ॑युयु॒वे म॒खः ॥",
     "iast": "prapra̭ pū̱ṣṇastṷvijā̱tasya̭ śasyate mahi̱tvama̭sya ta̱vaso̱ na ta̭ndate sto̱trama̭sya̱ na ta̭ndate |\narcā̭mi sumna̱yanna̱hamantyṷ̄tiṃ mayo̱bhuva̭m |\nviśva̭sya̱ yo mana̭ āyuyu̱ve ma̱kho de̱va ā̭yuyu̱ve ma̱khaḥ ||",

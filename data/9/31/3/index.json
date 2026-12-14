@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 31,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तुभ्यं॒ वाता॑ अभि॒प्रिय॒स्तुभ्य॑मर्षन्ति॒ सिन्ध॑वः ।\nसोम॒ वर्ध॑न्ति ते॒ मह॑ः ॥",
     "iast": "tubhya̱ṃ vātā̭ abhi̱priya̱stubhya̭marṣanti̱ sindha̭vaḥ |\nsoma̱ vardha̭nti te̱ maha̭ḥ ||",

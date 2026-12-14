@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 30
+    },
     "number": 30,
     "text": "ते घेद॑ग्ने स्वा॒ध्योऽहा॒ विश्वा॑ नृ॒चक्ष॑सः ।\nतर॑न्तः स्याम दु॒र्गहा॑ ॥",
     "iast": "te gheda̭gne svā̱dhyo'hā̱ viśvā̭ nṛ̱cakṣa̭saḥ |\ntara̭ntaḥ syāma du̱rgahā̭ ||",

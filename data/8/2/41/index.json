@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 41
+    },
     "number": 41,
     "text": "शिक्षा॑ विभिन्दो अस्मै च॒त्वार्य॒युता॒ दद॑त् ।\nअ॒ष्टा प॒रः स॒हस्रा॑ ॥",
     "iast": "śikṣā̭ vibhindo asmai ca̱tvārya̱yutā̱ dada̭t |\na̱ṣṭā pa̱raḥ sa̱hasrā̭ ||",

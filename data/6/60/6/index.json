@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 60,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ह॒तो वृ॒त्राण्यार्या॑ ह॒तो दासा॑नि॒ सत्प॑ती ।\nह॒तो विश्वा॒ अप॒ द्विष॑ः ॥",
     "iast": "ha̱to vṛ̱trāṇyāryā̭ ha̱to dāsā̭ni̱ satpa̭tī |\nha̱to viśvā̱ apa̱ dviṣa̭ḥ ||",

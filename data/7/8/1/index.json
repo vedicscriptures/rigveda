@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 8,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इ॒न्धे राजा॒ सम॒र्यो नमो॑भि॒र्यस्य॒ प्रती॑क॒माहु॑तं घृ॒तेन॑ ।\nनरो॑ ह॒व्येभि॑रीळते स॒बाध॒ आग्निरग्र॑ उ॒षसा॑मशोचि ॥",
     "iast": "i̱ndhe rājā̱ sama̱ryo namo̭bhi̱ryasya̱ pratī̭ka̱māhṷtaṃ ghṛ̱tena̭ |\nnaro̭ ha̱vyebhi̭rīḻate sa̱bādha̱ āgniragra̭ u̱ṣasā̭maśoci ||",

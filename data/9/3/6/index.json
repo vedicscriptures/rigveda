@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 3,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ए॒ष विप्रै॑र॒भिष्टु॑तो॒ऽपो दे॒वो वि गा॑हते ।\nदध॒द्रत्ना॑नि दा॒शुषे॑ ॥",
     "iast": "e̱ṣa viprai̭ra̱bhiṣṭṷto̱'po de̱vo vi gā̭hate |\ndadha̱dratnā̭ni dā̱śuṣḙ ||",

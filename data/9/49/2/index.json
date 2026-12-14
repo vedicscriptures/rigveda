@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 49,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तया॑ पवस्व॒ धार॑या॒ यया॒ गाव॑ इ॒हागम॑न् ।\nजन्या॑स॒ उप॑ नो गृ॒हम् ॥",
     "iast": "tayā̭ pavasva̱ dhāra̭yā̱ yayā̱ gāva̭ i̱hāgama̭n |\njanyā̭sa̱ upa̭ no gṛ̱ham ||",

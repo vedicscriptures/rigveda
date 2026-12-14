@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 110,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आदीं॒ के चि॒त्पश्य॑मानास॒ आप्यं॑ वसु॒रुचो॑ दि॒व्या अ॒भ्य॑नूषत ।\nवारं॒ न दे॒वः स॑वि॒ता व्यू॑र्णुते ॥",
     "iast": "ādī̱ṃ ke ci̱tpaśya̭mānāsa̱ āpya̭ṃ vasu̱ruco̭ di̱vyā a̱bhya̭nūṣata |\nvāra̱ṃ na de̱vaḥ sa̭vi̱tā vyṷ̄rṇute ||",

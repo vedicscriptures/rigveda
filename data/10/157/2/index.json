@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 157,
+        "mantra": 2
+    },
     "number": 2,
     "text": "य॒ज्ञं च॑ नस्त॒न्वं॑ च प्र॒जां चा॑दि॒त्यैरिन्द्र॑ः स॒ह ची॑कॢपाति ॥",
     "iast": "ya̱jñaṃ ca̭ nasta̱nva̭ṃ ca pra̱jāṃ cā̭di̱tyairindra̭ḥ sa̱ha cī̭kḷpāti ||",

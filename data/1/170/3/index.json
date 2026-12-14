@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 170,
+        "mantra": 3
+    },
     "number": 3,
     "text": "किं नो॑ भ्रातरगस्त्य॒ सखा॒ सन्नति॑ मन्यसे ।\nवि॒द्मा हि ते॒ यथा॒ मनो॒ऽस्मभ्य॒मिन्न दि॑त्ससि ॥",
     "iast": "kiṃ no̭ bhrātaragastya̱ sakhā̱ sannati̭ manyase |\nvi̱dmā hi te̱ yathā̱ mano̱'smabhya̱minna di̭tsasi ||",

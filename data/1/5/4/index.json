@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 5,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यस्य॑ सं॒स्थे न वृ॒ण्वते॒ हरी॑ स॒मत्सु॒ शत्र॑वः ।\nतस्मा॒ इन्द्रा॑य गायत ॥",
     "iast": "yasya̭ sa̱ṃsthe na vṛ̱ṇvate̱ harī̭ sa̱matsu̱ śatra̭vaḥ |\ntasmā̱ indrā̭ya gāyata ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 78,
+        "mantra": 6
+    },
     "number": 6,
     "text": "भी॒ताय॒ नाध॑मानाय॒ ऋष॑ये स॒प्तव॑ध्रये ।\nमा॒याभि॑रश्विना यु॒वं वृ॒क्षं सं च॒ वि चा॑चथः ॥",
     "iast": "bhī̱tāya̱ nādha̭mānāya̱ ṛṣa̭ye sa̱ptava̭dhraye |\nmā̱yābhi̭raśvinā yu̱vaṃ vṛ̱kṣaṃ saṃ ca̱ vi cā̭cathaḥ ||",

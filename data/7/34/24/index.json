@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 24
+    },
     "number": 24,
     "text": "अनु॒ तदु॒र्वी रोद॑सी जिहाता॒मनु॑ द्यु॒क्षो वरु॑ण॒ इन्द्र॑सखा ।\nअनु॒ विश्वे॑ म॒रुतो॒ ये स॒हासो॑ रा॒यः स्या॑म ध॒रुणं॑ धि॒यध्यै॑ ॥",
     "iast": "anu̱ tadu̱rvī roda̭sī jihātā̱manṷ dyu̱kṣo varṷṇa̱ indra̭sakhā |\nanu̱ viśvḙ ma̱ruto̱ ye sa̱hāso̭ rā̱yaḥ syā̭ma dha̱ruṇa̭ṃ dhi̱yadhyai̭ ||",

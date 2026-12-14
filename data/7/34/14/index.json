@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अवी॑न्नो अ॒ग्निर्ह॒व्यान्नमो॑भि॒ः प्रेष्ठो॑ अस्मा अधायि॒ स्तोम॑ः ॥",
     "iast": "avī̭nno a̱gnirha̱vyānnamo̭bhi̱ḥ preṣṭho̭ asmā adhāyi̱ stoma̭ḥ ||",

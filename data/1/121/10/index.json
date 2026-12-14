@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 121,
+        "mantra": 10
+    },
     "number": 10,
     "text": "पु॒रा यत्सूर॒स्तम॑सो॒ अपी॑ते॒स्तम॑द्रिवः फलि॒गं हे॒तिम॑स्य ।\nशुष्ण॑स्य चि॒त्परि॑हितं॒ यदोजो॑ दि॒वस्परि॒ सुग्र॑थितं॒ तदाद॑ः ॥",
     "iast": "pu̱rā yatsūra̱stama̭so̱ apī̭te̱stama̭drivaḥ phali̱gaṃ he̱tima̭sya |\nśuṣṇa̭sya ci̱tpari̭hita̱ṃ yadojo̭ di̱vaspari̱ sugra̭thita̱ṃ tadāda̭ḥ ||",

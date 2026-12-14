@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 6,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒भि त्यं मद्यं॒ मद॒मिन्द॒विन्द्र॒ इति॑ क्षर ।\nअ॒भि वा॒जिनो॒ अर्व॑तः ॥",
     "iast": "a̱bhi tyaṃ madya̱ṃ mada̱minda̱vindra̱ iti̭ kṣara |\na̱bhi vā̱jino̱ arva̭taḥ ||",

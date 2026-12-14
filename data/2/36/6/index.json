@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 36,
+        "mantra": 6
+    },
     "number": 6,
     "text": "जु॒षेथां॑ य॒ज्ञं बोध॑तं॒ हव॑स्य मे स॒त्तो होता॑ नि॒विद॑ः पू॒र्व्या अनु॑ ।\nअच्छा॒ राजा॑ना॒ नम॑ एत्या॒वृतं॑ प्रशा॒स्त्रादा पि॑बतं सो॒म्यं मधु॑ ॥",
     "iast": "ju̱ṣethā̭ṃ ya̱jñaṃ bodha̭ta̱ṃ hava̭sya me sa̱tto hotā̭ ni̱vida̭ḥ pū̱rvyā anṷ |\nacchā̱ rājā̭nā̱ nama̭ etyā̱vṛta̭ṃ praśā̱strādā pi̭bataṃ so̱myaṃ madhṷ ||",

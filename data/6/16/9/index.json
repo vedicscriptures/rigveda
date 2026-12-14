@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्वं होता॒ मनु॑र्हितो॒ वह्नि॑रा॒सा वि॒दुष्ट॑रः ।\nअग्ने॒ यक्षि॑ दि॒वो विश॑ः ॥",
     "iast": "tvaṃ hotā̱ manṷrhito̱ vahni̭rā̱sā vi̱duṣṭa̭raḥ |\nagne̱ yakṣi̭ di̱vo viśa̭ḥ ||",

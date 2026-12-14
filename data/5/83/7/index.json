@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 83,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒भि क्र॑न्द स्त॒नय॒ गर्भ॒मा धा॑ उद॒न्वता॒ परि॑ दीया॒ रथे॑न ।\nदृतिं॒ सु क॑र्ष॒ विषि॑तं॒ न्य॑ञ्चं स॒मा भ॑वन्तू॒द्वतो॑ निपा॒दाः ॥",
     "iast": "a̱bhi kra̭nda sta̱naya̱ garbha̱mā dhā̭ uda̱nvatā̱ pari̭ dīyā̱ rathḙna |\ndṛti̱ṃ su ka̭rṣa̱ viṣi̭ta̱ṃ nya̭ñcaṃ sa̱mā bha̭vantū̱dvato̭ nipā̱dāḥ ||",

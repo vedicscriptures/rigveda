@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 84,
+        "mantra": 9
+    },
     "number": 9,
     "text": "क्षेति॒ क्षेमे॑भिः सा॒धुभि॒र्नकि॒र्यं घ्नन्ति॒ हन्ति॒ यः ।\nअग्ने॑ सु॒वीर॑ एधते ॥",
     "iast": "kṣeti̱ kṣemḙbhiḥ sā̱dhubhi̱rnaki̱ryaṃ ghnanti̱ hanti̱ yaḥ |\nagnḙ su̱vīra̭ edhate ||",

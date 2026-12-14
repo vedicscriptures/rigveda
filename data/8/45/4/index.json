@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 4
+    },
     "number": 4,
     "text": "आ बु॒न्दं वृ॑त्र॒हा द॑दे जा॒तः पृ॑च्छ॒द्वि मा॒तर॑म् ।\nक उ॒ग्राः के ह॑ शृण्विरे ॥",
     "iast": "ā bu̱ndaṃ vṛ̭tra̱hā da̭de jā̱taḥ pṛ̭ccha̱dvi mā̱tara̭m |\nka u̱grāḥ ke ha̭ śṛṇvire ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 75,
+        "mantra": 2
+    },
     "number": 2,
     "text": "उ॒त नो॑ देव दे॒वाँ अच्छा॑ वोचो वि॒दुष्ट॑रः ।\nश्रद्विश्वा॒ वार्या॑ कृधि ॥",
     "iast": "u̱ta no̭ deva de̱vām̐ acchā̭ voco vi̱duṣṭa̭raḥ |\nśradviśvā̱ vāryā̭ kṛdhi ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 99,
+        "mantra": 4
+    },
     "number": 4,
     "text": "तं गाथ॑या पुरा॒ण्या पु॑ना॒नम॒भ्य॑नूषत ।\nउ॒तो कृ॑पन्त धी॒तयो॑ दे॒वानां॒ नाम॒ बिभ्र॑तीः ॥",
     "iast": "taṃ gātha̭yā purā̱ṇyā pṷnā̱nama̱bhya̭nūṣata |\nu̱to kṛ̭panta dhī̱tayo̭ de̱vānā̱ṃ nāma̱ bibhra̭tīḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 19,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्रति॒ त्यं चारु॑मध्व॒रं गो॑पी॒थाय॒ प्र हू॑यसे ।\nम॒रुद्भि॑रग्न॒ आ ग॑हि ॥",
     "iast": "prati̱ tyaṃ cārṷmadhva̱raṃ go̭pī̱thāya̱ pra hṷ̄yase |\nma̱rudbhi̭ragna̱ ā ga̭hi ||",

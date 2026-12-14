@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 27,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अग्ने॑ श॒केम॑ ते व॒यं यमं॑ दे॒वस्य॑ वा॒जिन॑ः ।\nअति॒ द्वेषां॑सि तरेम ॥",
     "iast": "agnḙ śa̱kema̭ te va̱yaṃ yama̭ṃ de̱vasya̭ vā̱jina̭ḥ |\nati̱ dveṣā̭ṃsi tarema ||",

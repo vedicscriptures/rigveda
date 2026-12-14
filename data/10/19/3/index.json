@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 19,
+        "mantra": 3
+    },
     "number": 3,
     "text": "पुन॑रे॒ता नि व॑र्तन्ताम॒स्मिन्पु॑ष्यन्तु॒ गोप॑तौ ।\nइ॒हैवाग्ने॒ नि धा॑रये॒ह ति॑ष्ठतु॒ या र॒यिः ॥",
     "iast": "puna̭re̱tā ni va̭rtantāma̱sminpṷṣyantu̱ gopa̭tau |\ni̱haivāgne̱ ni dhā̭raye̱ha ti̭ṣṭhatu̱ yā ra̱yiḥ ||",

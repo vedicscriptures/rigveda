@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 21
+    },
     "number": 21,
     "text": "उ॒त नो॑ दि॒व्या इष॑ उ॒त सिन्धूँ॑रहर्विदा ।\nअप॒ द्वारे॑व वर्षथः ॥",
     "iast": "u̱ta no̭ di̱vyā iṣa̭ u̱ta sindhṷ̄m̐raharvidā |\napa̱ dvārḙva varṣathaḥ ||",

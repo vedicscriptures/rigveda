@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 75,
+        "mantra": 13
+    },
     "number": 13,
     "text": "आ ज॑ङ्घन्ति॒ सान्वे॑षां ज॒घनाँ॒ उप॑ जिघ्नते ।\nअश्वा॑जनि॒ प्रचे॑त॒सोऽश्वा॑न्स॒मत्सु॑ चोदय ॥",
     "iast": "ā ja̭ṅghanti̱ sānvḙṣāṃ ja̱ghanā̱m̐ upa̭ jighnate |\naśvā̭jani̱ pracḙta̱so'śvā̭nsa̱matsṷ codaya ||",

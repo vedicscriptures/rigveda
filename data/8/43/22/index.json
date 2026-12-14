@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 22
+    },
     "number": 22,
     "text": "तमी॑ळिष्व॒ य आहु॑तो॒ऽग्निर्वि॒भ्राज॑ते घृ॒तैः ।\nइ॒मं न॑ः शृणव॒द्धव॑म् ॥",
     "iast": "tamī̭ḻiṣva̱ ya āhṷto̱'gnirvi̱bhrāja̭te ghṛ̱taiḥ |\ni̱maṃ na̭ḥ śṛṇava̱ddhava̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 7
+    },
     "number": 7,
     "text": "पव॑मानास॒ इन्द॑वस्ति॒रः प॒वित्र॑मा॒शव॑ः ।\nइन्द्रं॒ यामे॑भिराशत ॥",
     "iast": "pava̭mānāsa̱ inda̭vasti̱raḥ pa̱vitra̭mā̱śava̭ḥ |\nindra̱ṃ yāmḙbhirāśata ||",

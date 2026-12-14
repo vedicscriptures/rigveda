@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 137,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आप॒ इद्वा उ॑ भेष॒जीरापो॑ अमीव॒चात॑नीः ।\nआप॒ः सर्व॑स्य भेष॒जीस्तास्ते॑ कृण्वन्तु भेष॒जम् ॥",
     "iast": "āpa̱ idvā ṷ bheṣa̱jīrāpo̭ amīva̱cāta̭nīḥ |\nāpa̱ḥ sarva̭sya bheṣa̱jīstāstḙ kṛṇvantu bheṣa̱jam ||",

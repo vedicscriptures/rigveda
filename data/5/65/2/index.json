@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 65,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ता हि श्रेष्ठ॑वर्चसा॒ राजा॑ना दीर्घ॒श्रुत्त॑मा ।\nता सत्प॑ती ऋता॒वृध॑ ऋ॒तावा॑ना॒ जने॑जने ॥",
     "iast": "tā hi śreṣṭha̭varcasā̱ rājā̭nā dīrgha̱śrutta̭mā |\ntā satpa̭tī ṛtā̱vṛdha̭ ṛ̱tāvā̭nā̱ janḙjane ||",

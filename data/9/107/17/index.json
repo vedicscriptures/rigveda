@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 107,
+        "mantra": 17
+    },
     "number": 17,
     "text": "इन्द्रा॑य पवते॒ मद॒ः सोमो॑ म॒रुत्व॑ते सु॒तः ।\nस॒हस्र॑धारो॒ अत्यव्य॑मर्षति॒ तमी॑ मृजन्त्या॒यव॑ः ॥",
     "iast": "indrā̭ya pavate̱ mada̱ḥ somo̭ ma̱rutva̭te su̱taḥ |\nsa̱hasra̭dhāro̱ atyavya̭marṣati̱ tamī̭ mṛjantyā̱yava̭ḥ ||",

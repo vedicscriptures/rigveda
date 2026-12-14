@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 66,
+        "mantra": 5
+    },
     "number": 5,
     "text": "दु॒रोक॑शोचि॒ः क्रतु॒र्न नित्यो॑ जा॒येव॒ योना॒वरं॒ विश्व॑स्मै ॥",
     "iast": "du̱roka̭śoci̱ḥ kratu̱rna nityo̭ jā̱yeva̱ yonā̱vara̱ṃ viśva̭smai ||",

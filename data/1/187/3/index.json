@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 187,
+        "mantra": 3
+    },
     "number": 3,
     "text": "उप॑ नः पित॒वा च॑र शि॒वः शि॒वाभि॑रू॒तिभि॑ः ।\nम॒यो॒भुर॑द्विषे॒ण्यः सखा॑ सु॒शेवो॒ अद्व॑याः ॥",
     "iast": "upa̭ naḥ pita̱vā ca̭ra śi̱vaḥ śi̱vābhi̭rū̱tibhi̭ḥ |\nma̱yo̱bhura̭dviṣe̱ṇyaḥ sakhā̭ su̱śevo̱ adva̭yāḥ ||",

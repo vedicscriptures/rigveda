@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 54,
+        "mantra": 7
+    },
     "number": 7,
     "text": "न स जी॑यते मरुतो॒ न ह॑न्यते॒ न स्रे॑धति॒ न व्य॑थते॒ न रि॑ष्यति ।\nनास्य॒ राय॒ उप॑ दस्यन्ति॒ नोतय॒ ऋषिं॑ वा॒ यं राजा॑नं वा॒ सुषू॑दथ ॥",
     "iast": "na sa jī̭yate maruto̱ na ha̭nyate̱ na srḙdhati̱ na vya̭thate̱ na ri̭ṣyati |\nnāsya̱ rāya̱ upa̭ dasyanti̱ notaya̱ ṛṣi̭ṃ vā̱ yaṃ rājā̭naṃ vā̱ suṣṷ̄datha ||",

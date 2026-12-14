@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 33,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्रय॑ः कृण्वन्ति॒ भुव॑नेषु॒ रेत॑स्ति॒स्रः प्र॒जा आर्या॒ ज्योति॑रग्राः ।\nत्रयो॑ घ॒र्मास॑ उ॒षसं॑ सचन्ते॒ सर्वाँ॒ इत्ताँ अनु॑ विदु॒र्वसि॑ष्ठाः ॥",
     "iast": "traya̭ḥ kṛṇvanti̱ bhuva̭neṣu̱ reta̭sti̱sraḥ pra̱jā āryā̱ jyoti̭ragrāḥ |\ntrayo̭ gha̱rmāsa̭ u̱ṣasa̭ṃ sacante̱ sarvā̱m̐ ittām̐ anṷ vidu̱rvasi̭ṣṭhāḥ ||",

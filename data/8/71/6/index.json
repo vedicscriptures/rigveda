@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 71,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वं र॒यिं पु॑रु॒वीर॒मग्ने॑ दा॒शुषे॒ मर्ता॑य ।\nप्र णो॑ नय॒ वस्यो॒ अच्छ॑ ॥",
     "iast": "tvaṃ ra̱yiṃ pṷru̱vīra̱magnḙ dā̱śuṣe̱ martā̭ya |\npra ṇo̭ naya̱ vasyo̱ accha̭ ||",

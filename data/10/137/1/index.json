@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 137,
+        "mantra": 1
+    },
     "number": 1,
     "text": "उ॒त दे॑वा॒ अव॑हितं॒ देवा॒ उन्न॑यथा॒ पुन॑ः ।\nउ॒ताग॑श्च॒क्रुषं॑ देवा॒ देवा॑ जी॒वय॑था॒ पुन॑ः ॥",
     "iast": "u̱ta dḙvā̱ ava̭hita̱ṃ devā̱ unna̭yathā̱ puna̭ḥ |\nu̱tāga̭śca̱kruṣa̭ṃ devā̱ devā̭ jī̱vaya̭thā̱ puna̭ḥ ||",

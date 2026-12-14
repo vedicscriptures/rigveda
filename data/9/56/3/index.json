@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 56,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒भि त्वा॒ योष॑णो॒ दश॑ जा॒रं न क॒न्या॑नूषत ।\nमृ॒ज्यसे॑ सोम सा॒तये॑ ॥",
     "iast": "a̱bhi tvā̱ yoṣa̭ṇo̱ daśa̭ jā̱raṃ na ka̱nyā̭nūṣata |\nmṛ̱jyasḙ soma sā̱tayḙ ||",

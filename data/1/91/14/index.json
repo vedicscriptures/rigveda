@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 91,
+        "mantra": 14
+    },
     "number": 14,
     "text": "यः सो॑म स॒ख्ये तव॑ रा॒रण॑द्देव॒ मर्त्य॑ः ।\nतं दक्ष॑ः सचते क॒विः ॥",
     "iast": "yaḥ so̭ma sa̱khye tava̭ rā̱raṇa̭ddeva̱ martya̭ḥ |\ntaṃ dakṣa̭ḥ sacate ka̱viḥ ||",

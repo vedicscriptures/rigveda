@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 128,
+        "mantra": 7
+    },
     "number": 7,
     "text": "स मानु॑षे वृ॒जने॒ शंत॑मो हि॒तो॒३॒॑ऽग्निर्य॒ज्ञेषु॒ जेन्यो॒ न वि॒श्पति॑ः प्रि॒यो य॒ज्ञेषु॑ वि॒श्पति॑ः ।\nस ह॒व्या मानु॑षाणामि॒ळा कृ॒तानि॑ पत्यते ।\nस न॑स्त्रासते॒ वरु॑णस्य धू॒र्तेर्म॒हो दे॒वस्य॑ धू॒र्तेः ॥",
     "iast": "sa mānṷṣe vṛ̱jane̱ śaṃta̭mo hi̱to̱3̱̭'gnirya̱jñeṣu̱ jenyo̱ na vi̱śpati̭ḥ pri̱yo ya̱jñeṣṷ vi̱śpati̭ḥ |\nsa ha̱vyā mānṷṣāṇāmi̱ḻā kṛ̱tāni̭ patyate |\nsa na̭strāsate̱ varṷṇasya dhū̱rterma̱ho de̱vasya̭ dhū̱rteḥ ||",

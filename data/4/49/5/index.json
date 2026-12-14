@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 49,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इन्द्रा॒बृह॒स्पती॑ व॒यं सु॒ते गी॒र्भिर्ह॑वामहे ।\nअ॒स्य सोम॑स्य पी॒तये॑ ॥",
     "iast": "indrā̱bṛha̱spatī̭ va̱yaṃ su̱te gī̱rbhirha̭vāmahe |\na̱sya soma̭sya pī̱tayḙ ||",

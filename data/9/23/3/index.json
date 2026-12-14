@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 23,
+        "mantra": 3
+    },
     "number": 3,
     "text": "आ प॑वमान नो भरा॒र्यो अदा॑शुषो॒ गय॑म् ।\nकृ॒धि प्र॒जाव॑ती॒रिष॑ः ॥",
     "iast": "ā pa̭vamāna no bharā̱ryo adā̭śuṣo̱ gaya̭m |\nkṛ̱dhi pra̱jāva̭tī̱riṣa̭ḥ ||",

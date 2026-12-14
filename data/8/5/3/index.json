@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यु॒वाभ्यां॑ वाजिनीवसू॒ प्रति॒ स्तोमा॑ अदृक्षत ।\nवाचं॑ दू॒तो यथो॑हिषे ॥",
     "iast": "yu̱vābhyā̭ṃ vājinīvasū̱ prati̱ stomā̭ adṛkṣata |\nvāca̭ṃ dū̱to yatho̭hiṣe ||",

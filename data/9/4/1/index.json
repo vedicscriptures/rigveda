@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 4,
+        "mantra": 1
+    },
     "number": 1,
     "text": "सना॑ च सोम॒ जेषि॑ च॒ पव॑मान॒ महि॒ श्रव॑ः ।\nअथा॑ नो॒ वस्य॑सस्कृधि ॥",
     "iast": "sanā̭ ca soma̱ jeṣi̭ ca̱ pava̭māna̱ mahi̱ śrava̭ḥ |\nathā̭ no̱ vasya̭saskṛdhi ||",

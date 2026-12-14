@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 32,
+        "mantra": 22
+    },
     "number": 22,
     "text": "इ॒हि ति॒स्रः प॑रा॒वत॑ इ॒हि पञ्च॒ जनाँ॒ अति॑ ।\nधेना॑ इन्द्राव॒चाक॑शत् ॥",
     "iast": "i̱hi ti̱sraḥ pa̭rā̱vata̭ i̱hi pañca̱ janā̱m̐ ati̭ |\ndhenā̭ indrāva̱cāka̭śat ||",

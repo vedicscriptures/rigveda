@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 132,
+        "mantra": 5
+    },
     "number": 5,
     "text": "सं यज्जना॒न्क्रतु॑भि॒ः शूर॑ ई॒क्षय॒द्धने॑ हि॒ते त॑रुषन्त श्रव॒स्यव॒ः प्र य॑क्षन्त श्रव॒स्यव॑ः ।\nतस्मा॒ आयु॑ः प्र॒जाव॒दिद्बाधे॑ अर्च॒न्त्योज॑सा ।\nइन्द्र॑ ओ॒क्यं॑ दिधिषन्त धी॒तयो॑ दे॒वाँ अच्छा॒ न धी॒तय॑ः ॥",
     "iast": "saṃ yajjanā̱nkratṷbhi̱ḥ śūra̭ ī̱kṣaya̱ddhanḙ hi̱te ta̭ruṣanta śrava̱syava̱ḥ pra ya̭kṣanta śrava̱syava̭ḥ |\ntasmā̱ āyṷḥ pra̱jāva̱didbādhḙ arca̱ntyoja̭sā |\nindra̭ o̱kya̭ṃ didhiṣanta dhī̱tayo̭ de̱vām̐ acchā̱ na dhī̱taya̭ḥ ||",

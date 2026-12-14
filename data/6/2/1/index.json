@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 2,
+        "mantra": 1
+    },
     "number": 1,
     "text": "त्वं हि क्षैत॑व॒द्यशोऽग्ने॑ मि॒त्रो न पत्य॑से ।\nत्वं वि॑चर्षणे॒ श्रवो॒ वसो॑ पु॒ष्टिं न पु॑ष्यसि ॥",
     "iast": "tvaṃ hi kṣaita̭va̱dyaśo'gnḙ mi̱tro na patya̭se |\ntvaṃ vi̭carṣaṇe̱ śravo̱ vaso̭ pu̱ṣṭiṃ na pṷṣyasi ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 78,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अश्वि॑ना हरि॒णावि॑व गौ॒रावि॒वानु॒ यव॑सम् ।\nहं॒सावि॑व पतत॒मा सु॒ताँ उप॑ ॥",
     "iast": "aśvi̭nā hari̱ṇāvi̭va gau̱rāvi̱vānu̱ yava̭sam |\nha̱ṃsāvi̭va patata̱mā su̱tām̐ upa̭ ||",

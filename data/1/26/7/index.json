@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 26,
+        "mantra": 7
+    },
     "number": 7,
     "text": "प्रि॒यो नो॑ अस्तु वि॒श्पति॒र्होता॑ म॒न्द्रो वरे॑ण्यः ।\nप्रि॒याः स्व॒ग्नयो॑ व॒यम् ॥",
     "iast": "pri̱yo no̭ astu vi̱śpati̱rhotā̭ ma̱ndro varḙṇyaḥ |\npri̱yāḥ sva̱gnayo̭ va̱yam ||",

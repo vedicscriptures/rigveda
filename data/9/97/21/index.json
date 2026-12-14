@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 21
+    },
     "number": 21,
     "text": "ए॒वा न॑ इन्दो अ॒भि दे॒ववी॑तिं॒ परि॑ स्रव॒ नभो॒ अर्ण॑श्च॒मूषु॑ ।\nसोमो॑ अ॒स्मभ्यं॒ काम्यं॑ बृ॒हन्तं॑ र॒यिं द॑दातु वी॒रव॑न्तमु॒ग्रम् ॥",
     "iast": "e̱vā na̭ indo a̱bhi de̱vavī̭ti̱ṃ pari̭ srava̱ nabho̱ arṇa̭śca̱mūṣṷ |\nsomo̭ a̱smabhya̱ṃ kāmya̭ṃ bṛ̱hanta̭ṃ ra̱yiṃ da̭dātu vī̱rava̭ntamu̱gram ||",

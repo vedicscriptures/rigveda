@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 17,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वामु॒ ते द॑धिरे हव्य॒वाहं॑ दे॒वासो॑ अग्न ऊ॒र्ज आ नपा॑तम् ॥",
     "iast": "tvāmu̱ te da̭dhire havya̱vāha̭ṃ de̱vāso̭ agna ū̱rja ā napā̭tam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 174,
+        "mantra": 4
+    },
     "number": 4,
     "text": "येनेन्द्रो॑ ह॒विषा॑ कृ॒त्व्यभ॑वद्द्यु॒म्न्यु॑त्त॒मः ।\nइ॒दं तद॑क्रि देवा असप॒त्नः किला॑भुवम् ॥",
     "iast": "yenendro̭ ha̱viṣā̭ kṛ̱tvyabha̭vaddyu̱mnyṷtta̱maḥ |\ni̱daṃ tada̭kri devā asapa̱tnaḥ kilā̭bhuvam ||",

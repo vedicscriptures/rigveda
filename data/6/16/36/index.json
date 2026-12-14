@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 36
+    },
     "number": 36,
     "text": "ब्रह्म॑ प्र॒जाव॒दा भ॑र॒ जात॑वेदो॒ विच॑र्षणे ।\nअग्ने॒ यद्दी॒दय॑द्दि॒वि ॥",
     "iast": "brahma̭ pra̱jāva̱dā bha̭ra̱ jāta̭vedo̱ vica̭rṣaṇe |\nagne̱ yaddī̱daya̭ddi̱vi ||",

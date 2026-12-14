@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 11
+    },
     "number": 11,
     "text": "पर्षि॑ दी॒ने ग॑भी॒र आँ उग्र॑पुत्रे॒ जिघां॑सतः ।\nमाकि॑स्तो॒कस्य॑ नो रिषत् ॥",
     "iast": "parṣi̭ dī̱ne ga̭bhī̱ra ām̐ ugra̭putre̱ jighā̭ṃsataḥ |\nmāki̭sto̱kasya̭ no riṣat ||",

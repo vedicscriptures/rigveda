@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 5
+    },
     "number": 5,
     "text": "शु॒क्रः प॑वस्व दे॒वेभ्य॑ः सोम दि॒वे पृ॑थि॒व्यै शं च॑ प्र॒जायै॑ ॥",
     "iast": "śu̱kraḥ pa̭vasva de̱vebhya̭ḥ soma di̱ve pṛ̭thi̱vyai śaṃ ca̭ pra̱jāyai̭ ||",

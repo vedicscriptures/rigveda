@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 26
+    },
     "number": 26,
     "text": "त्वं स॑मु॒द्रिया॑ अ॒पो॑ऽग्रि॒यो वाच॑ ई॒रय॑न् ।\nपव॑स्व विश्वमेजय ॥",
     "iast": "tvaṃ sa̭mu̱driyā̭ a̱po̭'gri̱yo vāca̭ ī̱raya̭n |\npava̭sva viśvamejaya ||",

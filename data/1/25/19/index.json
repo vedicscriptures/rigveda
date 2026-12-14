@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 19
+    },
     "number": 19,
     "text": "इ॒मं मे॑ वरुण श्रुधी॒ हव॑म॒द्या च॑ मृळय ।\nत्वाम॑व॒स्युरा च॑के ॥",
     "iast": "i̱maṃ mḙ varuṇa śrudhī̱ hava̭ma̱dyā ca̭ mṛḻaya |\ntvāma̭va̱syurā ca̭ke ||",

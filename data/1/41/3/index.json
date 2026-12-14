@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 41,
+        "mantra": 3
+    },
     "number": 3,
     "text": "वि दु॒र्गा वि द्विष॑ः पु॒रो घ्नन्ति॒ राजा॑न एषाम् ।\nनय॑न्ति दुरि॒ता ति॒रः ॥",
     "iast": "vi du̱rgā vi dviṣa̭ḥ pu̱ro ghnanti̱ rājā̭na eṣām |\nnaya̭nti duri̱tā ti̱raḥ ||",

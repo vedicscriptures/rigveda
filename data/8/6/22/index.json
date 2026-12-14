@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 22
+    },
     "number": 22,
     "text": "तवेदि॑न्द्र॒ प्रणी॑तिषू॒त प्रश॑स्तिरद्रिवः ।\nय॒ज्ञो वि॑तन्त॒साय्य॑ः ॥",
     "iast": "tavedi̭ndra̱ praṇī̭tiṣū̱ta praśa̭stiradrivaḥ |\nya̱jño vi̭tanta̱sāyya̭ḥ ||",

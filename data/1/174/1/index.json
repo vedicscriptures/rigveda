@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 174,
+        "mantra": 1
+    },
     "number": 1,
     "text": "त्वं राजे॑न्द्र॒ ये च॑ दे॒वा रक्षा॒ नॄन्पा॒ह्य॑सुर॒ त्वम॒स्मान् ।\nत्वं सत्प॑तिर्म॒घवा॑ न॒स्तरु॑त्र॒स्त्वं स॒त्यो वस॑वानः सहो॒दाः ॥",
     "iast": "tvaṃ rājḙndra̱ ye ca̭ de̱vā rakṣā̱ nṝnpā̱hya̭sura̱ tvama̱smān |\ntvaṃ satpa̭tirma̱ghavā̭ na̱starṷtra̱stvaṃ sa̱tyo vasa̭vānaḥ saho̱dāḥ ||",

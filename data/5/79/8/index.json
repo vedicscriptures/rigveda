@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 79,
+        "mantra": 8
+    },
     "number": 8,
     "text": "उ॒त नो॒ गोम॑ती॒रिष॒ आ व॑हा दुहितर्दिवः ।\nसा॒कं सूर्य॑स्य र॒श्मिभि॑ः शु॒क्रैः शोच॑द्भिर॒र्चिभि॒ः सुजा॑ते॒ अश्व॑सूनृते ॥",
     "iast": "u̱ta no̱ goma̭tī̱riṣa̱ ā va̭hā duhitardivaḥ |\nsā̱kaṃ sūrya̭sya ra̱śmibhi̭ḥ śu̱kraiḥ śoca̭dbhira̱rcibhi̱ḥ sujā̭te̱ aśva̭sūnṛte ||",

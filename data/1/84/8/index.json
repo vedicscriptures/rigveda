@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 8
+    },
     "number": 8,
     "text": "क॒दा मर्त॑मरा॒धसं॑ प॒दा क्षुम्प॑मिव स्फुरत् ।\nक॒दा न॑ः शुश्रव॒द्गिर॒ इन्द्रो॑ अ॒ङ्ग ॥",
     "iast": "ka̱dā marta̭marā̱dhasa̭ṃ pa̱dā kṣumpa̭miva sphurat |\nka̱dā na̭ḥ śuśrava̱dgira̱ indro̭ a̱ṅga ||",

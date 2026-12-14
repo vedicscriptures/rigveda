@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 31,
+        "mantra": 2
+    },
     "number": 2,
     "text": "परि॑ चि॒न्मर्तो॒ द्रवि॑णं ममन्यादृ॒तस्य॑ प॒था नम॒सा वि॑वासेत् ।\nउ॒त स्वेन॒ क्रतु॑ना॒ सं व॑देत॒ श्रेयां॑सं॒ दक्षं॒ मन॑सा जगृभ्यात् ॥",
     "iast": "pari̭ ci̱nmarto̱ dravi̭ṇaṃ mamanyādṛ̱tasya̭ pa̱thā nama̱sā vi̭vāset |\nu̱ta svena̱ kratṷnā̱ saṃ va̭deta̱ śreyā̭ṃsa̱ṃ dakṣa̱ṃ mana̭sā jagṛbhyāt ||",

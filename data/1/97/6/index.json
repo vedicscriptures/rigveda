@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 97,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वं हि वि॑श्वतोमुख वि॒श्वत॑ः परि॒भूरसि॑ ।\nअप॑ न॒ः शोशु॑चद॒घम् ॥",
     "iast": "tvaṃ hi vi̭śvatomukha vi̱śvata̭ḥ pari̱bhūrasi̭ |\napa̭ na̱ḥ śośṷcada̱gham ||",

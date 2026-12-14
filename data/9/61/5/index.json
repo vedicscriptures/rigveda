@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ये ते॑ प॒वित्र॑मू॒र्मयो॑ऽभि॒क्षर॑न्ति॒ धार॑या ।\nतेभि॑र्नः सोम मृळय ॥",
     "iast": "ye tḙ pa̱vitra̭mū̱rmayo̭'bhi̱kṣara̭nti̱ dhāra̭yā |\ntebhi̭rnaḥ soma mṛḻaya ||",

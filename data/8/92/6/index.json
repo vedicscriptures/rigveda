@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒स्य पी॒त्वा मदा॑नां दे॒वो दे॒वस्यौज॑सा ।\nविश्वा॒भि भुव॑ना भुवत् ॥",
     "iast": "a̱sya pī̱tvā madā̭nāṃ de̱vo de̱vasyauja̭sā |\nviśvā̱bhi bhuva̭nā bhuvat ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 36,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अनु॒ प्र ये॑जे॒ जन॒ ओजो॑ अस्य स॒त्रा द॑धिरे॒ अनु॑ वी॒र्या॑य ।\nस्यू॒म॒गृभे॒ दुध॒येऽर्व॑ते च॒ क्रतुं॑ वृञ्ज॒न्त्यपि॑ वृत्र॒हत्ये॑ ॥",
     "iast": "anu̱ pra yḙje̱ jana̱ ojo̭ asya sa̱trā da̭dhire̱ anṷ vī̱ryā̭ya |\nsyū̱ma̱gṛbhe̱ dudha̱ye'rva̭te ca̱ kratṷṃ vṛñja̱ntyapi̭ vṛtra̱hatyḙ ||",

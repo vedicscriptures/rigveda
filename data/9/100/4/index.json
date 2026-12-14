@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 100,
+        "mantra": 4
+    },
     "number": 4,
     "text": "परि॑ ते जि॒ग्युषो॑ यथा॒ धारा॑ सु॒तस्य॑ धावति ।\nरंह॑माणा॒ व्य१॒॑व्ययं॒ वारं॑ वा॒जीव॑ सान॒सिः ॥",
     "iast": "pari̭ te ji̱gyuṣo̭ yathā̱ dhārā̭ su̱tasya̭ dhāvati |\nraṃha̭māṇā̱ vya1̱̭vyaya̱ṃ vāra̭ṃ vā̱jīva̭ sāna̱siḥ ||",

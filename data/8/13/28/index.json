@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 28
+    },
     "number": 28,
     "text": "अ॒भि स्व॑रन्तु॒ ये तव॑ रु॒द्रास॑ः सक्षत॒ श्रिय॑म् ।\nउ॒तो म॒रुत्व॑ती॒र्विशो॑ अ॒भि प्रय॑ः ॥",
     "iast": "a̱bhi sva̭rantu̱ ye tava̭ ru̱drāsa̭ḥ sakṣata̱ śriya̭m |\nu̱to ma̱rutva̭tī̱rviśo̭ a̱bhi praya̭ḥ ||",

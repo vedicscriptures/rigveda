@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 14
+    },
     "number": 14,
     "text": "आ क॒लशे॑षु धावति श्ये॒नो वर्म॒ वि गा॑हते ।\nअ॒भि द्रोणा॒ कनि॑क्रदत् ॥",
     "iast": "ā ka̱laśḙṣu dhāvati śye̱no varma̱ vi gā̭hate |\na̱bhi droṇā̱ kani̭kradat ||",

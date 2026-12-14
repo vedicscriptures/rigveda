@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 135,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अत्राह॒ तद्व॑हेथे॒ मध्व॒ आहु॑तिं॒ यम॑श्व॒त्थमु॑प॒तिष्ठ॑न्त जा॒यवो॒ऽस्मे ते स॑न्तु जा॒यव॑ः ।\nसा॒कं गाव॒ः सुव॑ते॒ पच्य॑ते॒ यवो॒ न ते॑ वाय॒ उप॑ दस्यन्ति धे॒नवो॒ नाप॑ दस्यन्ति धे॒नव॑ः ॥",
     "iast": "atrāha̱ tadva̭hethe̱ madhva̱ āhṷti̱ṃ yama̭śva̱tthamṷpa̱tiṣṭha̭nta jā̱yavo̱'sme te sa̭ntu jā̱yava̭ḥ |\nsā̱kaṃ gāva̱ḥ suva̭te̱ pacya̭te̱ yavo̱ na tḙ vāya̱ upa̭ dasyanti dhe̱navo̱ nāpa̭ dasyanti dhe̱nava̭ḥ ||",

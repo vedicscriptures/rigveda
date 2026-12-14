@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 154,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तद॑स्य प्रि॒यम॒भि पाथो॑ अश्यां॒ नरो॒ यत्र॑ देव॒यवो॒ मद॑न्ति ।\nउ॒रु॒क्र॒मस्य॒ स हि बन्धु॑रि॒त्था विष्णो॑ः प॒दे प॑र॒मे मध्व॒ उत्स॑ः ॥",
     "iast": "tada̭sya pri̱yama̱bhi pātho̭ aśyā̱ṃ naro̱ yatra̭ deva̱yavo̱ mada̭nti |\nu̱ru̱kra̱masya̱ sa hi bandhṷri̱tthā viṣṇo̭ḥ pa̱de pa̭ra̱me madhva̱ utsa̭ḥ ||",

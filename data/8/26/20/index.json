@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 26,
+        "mantra": 20
+    },
     "number": 20,
     "text": "यु॒क्ष्वा हि त्वं र॑था॒सहा॑ यु॒वस्व॒ पोष्या॑ वसो ।\nआन्नो॑ वायो॒ मधु॑ पिबा॒स्माकं॒ सव॒ना ग॑हि ॥",
     "iast": "yu̱kṣvā hi tvaṃ ra̭thā̱sahā̭ yu̱vasva̱ poṣyā̭ vaso |\nānno̭ vāyo̱ madhṷ pibā̱smāka̱ṃ sava̱nā ga̭hi ||",

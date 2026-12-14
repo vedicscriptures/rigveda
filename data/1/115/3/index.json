@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 115,
+        "mantra": 3
+    },
     "number": 3,
     "text": "भ॒द्रा अश्वा॑ ह॒रित॒ः सूर्य॑स्य चि॒त्रा एत॑ग्वा अनु॒माद्या॑सः ।\nन॒म॒स्यन्तो॑ दि॒व आ पृ॒ष्ठम॑स्थु॒ः परि॒ द्यावा॑पृथि॒वी य॑न्ति स॒द्यः ॥",
     "iast": "bha̱drā aśvā̭ ha̱rita̱ḥ sūrya̭sya ci̱trā eta̭gvā anu̱mādyā̭saḥ |\nna̱ma̱syanto̭ di̱va ā pṛ̱ṣṭhama̭sthu̱ḥ pari̱ dyāvā̭pṛthi̱vī ya̭nti sa̱dyaḥ ||",

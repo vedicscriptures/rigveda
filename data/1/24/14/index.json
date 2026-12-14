@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 24,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अव॑ ते॒ हेळो॑ वरुण॒ नमो॑भि॒रव॑ य॒ज्ञेभि॑रीमहे ह॒विर्भि॑ः ।\nक्षय॑न्न॒स्मभ्य॑मसुर प्रचेता॒ राज॒न्नेनां॑सि शिश्रथः कृ॒तानि॑ ॥",
     "iast": "ava̭ te̱ heḻo̭ varuṇa̱ namo̭bhi̱rava̭ ya̱jñebhi̭rīmahe ha̱virbhi̭ḥ |\nkṣaya̭nna̱smabhya̭masura pracetā̱ rāja̱nnenā̭ṃsi śiśrathaḥ kṛ̱tāni̭ ||",

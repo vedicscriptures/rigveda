@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 21,
+        "mantra": 16
+    },
     "number": 16,
     "text": "मा ते॑ गोदत्र॒ निर॑राम॒ राध॑स॒ इन्द्र॒ मा ते॑ गृहामहि ।\nदृ॒ळ्हा चि॑द॒र्यः प्र मृ॑शा॒भ्या भ॑र॒ न ते॑ दा॒मान॑ आ॒दभे॑ ॥",
     "iast": "mā tḙ godatra̱ nira̭rāma̱ rādha̭sa̱ indra̱ mā tḙ gṛhāmahi |\ndṛ̱ḻhā ci̭da̱ryaḥ pra mṛ̭śā̱bhyā bha̭ra̱ na tḙ dā̱māna̭ ā̱dabhḙ ||",

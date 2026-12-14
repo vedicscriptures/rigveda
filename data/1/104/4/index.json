@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 104,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यु॒योप॒ नाभि॒रुप॑रस्या॒योः प्र पूर्वा॑भिस्तिरते॒ राष्टि॒ शूर॑ः ।\nअ॒ञ्ज॒सी कु॑लि॒शी वी॒रप॑त्नी॒ पयो॑ हिन्वा॒ना उ॒दभि॑र्भरन्ते ॥",
     "iast": "yu̱yopa̱ nābhi̱rupa̭rasyā̱yoḥ pra pūrvā̭bhistirate̱ rāṣṭi̱ śūra̭ḥ |\na̱ñja̱sī kṷli̱śī vī̱rapa̭tnī̱ payo̭ hinvā̱nā u̱dabhi̭rbharante ||",

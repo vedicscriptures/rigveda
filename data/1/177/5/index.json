@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 177,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ओ सुष्टु॑त इन्द्र याह्य॒र्वाङुप॒ ब्रह्मा॑णि मा॒न्यस्य॑ का॒रोः ।\nवि॒द्याम॒ वस्तो॒रव॑सा गृ॒णन्तो॑ वि॒द्यामे॒षं वृ॒जनं॑ जी॒रदा॑नुम् ॥",
     "iast": "o suṣṭṷta indra yāhya̱rvāṅupa̱ brahmā̭ṇi mā̱nyasya̭ kā̱roḥ |\nvi̱dyāma̱ vasto̱rava̭sā gṛ̱ṇanto̭ vi̱dyāme̱ṣaṃ vṛ̱jana̭ṃ jī̱radā̭num ||",

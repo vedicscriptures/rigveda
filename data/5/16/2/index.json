@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 16,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स हि द्युभि॒र्जना॑नां॒ होता॒ दक्ष॑स्य बा॒ह्वोः ।\nवि ह॒व्यम॒ग्निरा॑नु॒षग्भगो॒ न वार॑मृण्वति ॥",
     "iast": "sa hi dyubhi̱rjanā̭nā̱ṃ hotā̱ dakṣa̭sya bā̱hvoḥ |\nvi ha̱vyama̱gnirā̭nu̱ṣagbhago̱ na vāra̭mṛṇvati ||",

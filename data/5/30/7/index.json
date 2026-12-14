@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 30,
+        "mantra": 7
+    },
     "number": 7,
     "text": "वि षू मृधो॑ ज॒नुषा॒ दान॒मिन्व॒न्नह॒न्गवा॑ मघवन्संचका॒नः ।\nअत्रा॑ दा॒सस्य॒ नमु॑चे॒ः शिरो॒ यदव॑र्तयो॒ मन॑वे गा॒तुमि॒च्छन् ॥",
     "iast": "vi ṣū mṛdho̭ ja̱nuṣā̱ dāna̱minva̱nnaha̱ngavā̭ maghavansaṃcakā̱naḥ |\natrā̭ dā̱sasya̱ namṷce̱ḥ śiro̱ yadava̭rtayo̱ mana̭ve gā̱tumi̱cchan ||",

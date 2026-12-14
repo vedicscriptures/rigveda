@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 3
+    },
     "number": 3,
     "text": "कृ॒ण्वन्तो॒ वरि॑वो॒ गवे॒ऽभ्य॑र्षन्ति सुष्टु॒तिम् ।\nइळा॑म॒स्मभ्यं॑ सं॒यत॑म् ॥",
     "iast": "kṛ̱ṇvanto̱ vari̭vo̱ gave̱'bhya̭rṣanti suṣṭu̱tim |\niḻā̭ma̱smabhya̭ṃ sa̱ṃyata̭m ||",

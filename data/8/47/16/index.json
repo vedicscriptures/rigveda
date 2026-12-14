@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 47,
+        "mantra": 16
+    },
     "number": 16,
     "text": "तद॑न्नाय॒ तद॑पसे॒ तं भा॒गमु॑पसे॒दुषे॑ ।\nत्रि॒ताय॑ च द्वि॒ताय॒ चोषो॑ दु॒ष्ष्वप्न्यं॑ वहाने॒हसो॑ व ऊ॒तय॑ः सुऊ॒तयो॑ व ऊ॒तय॑ः ॥",
     "iast": "tada̭nnāya̱ tada̭pase̱ taṃ bhā̱gamṷpase̱duṣḙ |\ntri̱tāya̭ ca dvi̱tāya̱ coṣo̭ du̱ṣṣvapnya̭ṃ vahāne̱haso̭ va ū̱taya̭ḥ suū̱tayo̭ va ū̱taya̭ḥ ||",

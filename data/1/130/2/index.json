@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 130,
+        "mantra": 2
+    },
     "number": 2,
     "text": "पिबा॒ सोम॑मिन्द्र सुवा॒नमद्रि॑भि॒ः कोशे॑न सि॒क्तम॑व॒तं न वंस॑गस्तातृषा॒णो न वंस॑गः ।\nमदा॑य हर्य॒ताय॑ ते तु॒विष्ट॑माय॒ धाय॑से ।\nआ त्वा॑ यच्छन्तु ह॒रितो॒ न सूर्य॒महा॒ विश्वे॑व॒ सूर्य॑म् ॥",
     "iast": "pibā̱ soma̭mindra suvā̱namadri̭bhi̱ḥ kośḙna si̱ktama̭va̱taṃ na vaṃsa̭gastātṛṣā̱ṇo na vaṃsa̭gaḥ |\nmadā̭ya harya̱tāya̭ te tu̱viṣṭa̭māya̱ dhāya̭se |\nā tvā̭ yacchantu ha̱rito̱ na sūrya̱mahā̱ viśvḙva̱ sūrya̭m ||",

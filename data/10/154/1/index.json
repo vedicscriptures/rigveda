@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 154,
+        "mantra": 1
+    },
     "number": 1,
     "text": "सोम॒ एके॑भ्यः पवते घृ॒तमेक॒ उपा॑सते ।\nयेभ्यो॒ मधु॑ प्र॒धाव॑ति॒ ताँश्चि॑दे॒वापि॑ गच्छतात् ॥",
     "iast": "soma̱ ekḙbhyaḥ pavate ghṛ̱tameka̱ upā̭sate |\nyebhyo̱ madhṷ pra̱dhāva̭ti̱ tām̐ści̭de̱vāpi̭ gacchatāt ||",

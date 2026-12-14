@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 102,
+        "mantra": 10
+    },
     "number": 10,
     "text": "त्वं जि॑गेथ॒ न धना॑ रुरोधि॒थार्भे॑ष्वा॒जा म॑घवन्म॒हत्सु॑ च ।\nत्वामु॒ग्रमव॑से॒ सं शि॑शीम॒स्यथा॑ न इन्द्र॒ हव॑नेषु चोदय ॥",
     "iast": "tvaṃ ji̭getha̱ na dhanā̭ rurodhi̱thārbhḙṣvā̱jā ma̭ghavanma̱hatsṷ ca |\ntvāmu̱gramava̭se̱ saṃ śi̭śīma̱syathā̭ na indra̱ hava̭neṣu codaya ||",

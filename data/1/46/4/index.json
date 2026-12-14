@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 46,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ह॒विषा॑ जा॒रो अ॒पां पिप॑र्ति॒ पपु॑रिर्नरा ।\nपि॒ता कुट॑स्य चर्ष॒णिः ॥",
     "iast": "ha̱viṣā̭ jā̱ro a̱pāṃ pipa̭rti̱ papṷrirnarā |\npi̱tā kuṭa̭sya carṣa̱ṇiḥ ||",

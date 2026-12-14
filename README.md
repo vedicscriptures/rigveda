@@ -14,6 +14,8 @@ curl -fsSL https://vedicscriptures.github.io/rigveda/1/1/1/
 
 The canonical JSON lives under `data/<mandala>/`. The mandala and its suktas have their own metadata files. Each mantra has a separate file at `data/<mandala>/<sukta>/<mantra>/index.json`. The [website build](https://github.com/vedicscriptures/vedicscriptures.github.io) reads these files to publish the following endpoints.
 
+The `reference` identifies Rigveda and gives the mandala, sukta and mantra numbers applicable to the record.
+
 | GET endpoint                                                        | Response                                                  |
 | ------------------------------------------------------------------- | --------------------------------------------------------- |
 | [/rigveda/](https://vedicscriptures.github.io/rigveda/)             | Edition totals and mandala index                          |

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 19
+    },
     "number": 19,
     "text": "कया॒ त्वं न॑ ऊ॒त्याभि प्र म॑न्दसे वृषन् ।\nकया॑ स्तो॒तृभ्य॒ आ भ॑र ॥",
     "iast": "kayā̱ tvaṃ na̭ ū̱tyābhi pra ma̭ndase vṛṣan |\nkayā̭ sto̱tṛbhya̱ ā bha̭ra ||",

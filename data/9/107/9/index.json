@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 107,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒नू॒पे गोमा॒न्गोभि॑रक्षा॒ः सोमो॑ दु॒ग्धाभि॑रक्षाः ।\nस॒मु॒द्रं न सं॒वर॑णान्यग्मन्म॒न्दी मदा॑य तोशते ॥",
     "iast": "a̱nū̱pe gomā̱ngobhi̭rakṣā̱ḥ somo̭ du̱gdhābhi̭rakṣāḥ |\nsa̱mu̱draṃ na sa̱ṃvara̭ṇānyagmanma̱ndī madā̭ya tośate ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 18,
+        "mantra": 23
+    },
     "number": 23,
     "text": "च॒त्वारो॑ मा पैजव॒नस्य॒ दाना॒ः स्मद्दि॑ष्टयः कृश॒निनो॑ निरे॒के ।\nऋ॒ज्रासो॑ मा पृथिवि॒ष्ठाः सु॒दास॑स्तो॒कं तो॒काय॒ श्रव॑से वहन्ति ॥",
     "iast": "ca̱tvāro̭ mā paijava̱nasya̱ dānā̱ḥ smaddi̭ṣṭayaḥ kṛśa̱nino̭ nire̱ke |\nṛ̱jrāso̭ mā pṛthivi̱ṣṭhāḥ su̱dāsa̭sto̱kaṃ to̱kāya̱ śrava̭se vahanti ||",

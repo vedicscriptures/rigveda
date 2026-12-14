@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 48,
+        "mantra": 18
+    },
     "number": 18,
     "text": "दृते॑रिव तेऽवृ॒कम॑स्तु स॒ख्यम् ।\nअच्छि॑द्रस्य दध॒न्वत॒ः सुपू॑र्णस्य दध॒न्वत॑ः ॥",
     "iast": "dṛtḙriva te'vṛ̱kama̭stu sa̱khyam |\nacchi̭drasya dadha̱nvata̱ḥ supṷ̄rṇasya dadha̱nvata̭ḥ ||",

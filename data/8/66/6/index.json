@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 66,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सचा॒ सोमे॑षु पुरुहूत वज्रिवो॒ मदा॑य द्युक्ष सोमपाः ।\nत्वमिद्धि ब्र॑ह्म॒कृते॒ काम्यं॒ वसु॒ देष्ठ॑ः सुन्व॒ते भुव॑ः ॥",
     "iast": "sacā̱ somḙṣu puruhūta vajrivo̱ madā̭ya dyukṣa somapāḥ |\ntvamiddhi bra̭hma̱kṛte̱ kāmya̱ṃ vasu̱ deṣṭha̭ḥ sunva̱te bhuva̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 51,
+        "mantra": 12
+    },
     "number": 12,
     "text": "नू स॒द्मानं॑ दि॒व्यं नंशि॑ देवा॒ भार॑द्वाजः सुम॒तिं या॑ति॒ होता॑ ।\nआ॒सा॒नेभि॒र्यज॑मानो मि॒येधै॑र्दे॒वानां॒ जन्म॑ वसू॒युर्व॑वन्द ॥",
     "iast": "nū sa̱dmāna̭ṃ di̱vyaṃ naṃśi̭ devā̱ bhāra̭dvājaḥ suma̱tiṃ yā̭ti̱ hotā̭ |\nā̱sā̱nebhi̱ryaja̭māno mi̱yedhai̭rde̱vānā̱ṃ janma̭ vasū̱yurva̭vanda ||",

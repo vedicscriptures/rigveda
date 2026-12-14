@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 17
+    },
     "number": 17,
     "text": "असृ॑ग्रन्दे॒ववी॑तये वाज॒यन्तो॒ रथा॑ इव ॥",
     "iast": "asṛ̭grande̱vavī̭taye vāja̱yanto̱ rathā̭ iva ||",

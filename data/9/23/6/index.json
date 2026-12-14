@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 23,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इन्द्रा॑य सोम पवसे दे॒वेभ्य॑ः सध॒माद्य॑ः ।\nइन्दो॒ वाजं॑ सिषाससि ॥",
     "iast": "indrā̭ya soma pavase de̱vebhya̭ḥ sadha̱mādya̭ḥ |\nindo̱ vāja̭ṃ siṣāsasi ||",

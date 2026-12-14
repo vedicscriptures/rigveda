@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 4
+    },
     "number": 4,
     "text": "बृह॑स्पते जु॒षस्व॑ नो ह॒व्यानि॑ विश्वदेव्य ।\nरास्व॒ रत्ना॑नि दा॒शुषे॑ ॥",
     "iast": "bṛha̭spate ju̱ṣasva̭ no ha̱vyāni̭ viśvadevya |\nrāsva̱ ratnā̭ni dā̱śuṣḙ ||",

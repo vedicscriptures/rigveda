@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 119,
+        "mantra": 9
+    },
     "number": 9,
     "text": "हन्ता॒हं पृ॑थि॒वीमि॒मां नि द॑धानी॒ह वे॒ह वा॑ ।\nकु॒वित्सोम॒स्यापा॒मिति॑ ॥",
     "iast": "hantā̱haṃ pṛ̭thi̱vīmi̱māṃ ni da̭dhānī̱ha ve̱ha vā̭ |\nku̱vitsoma̱syāpā̱miti̭ ||",

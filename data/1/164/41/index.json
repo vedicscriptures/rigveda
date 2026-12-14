@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 41
+    },
     "number": 41,
     "text": "गौ॒रीर्मि॑माय सलि॒लानि॒ तक्ष॒त्येक॑पदी द्वि॒पदी॒ सा चतु॑ष्पदी ।\nअ॒ष्टाप॑दी॒ नव॑पदी बभू॒वुषी॑ स॒हस्रा॑क्षरा पर॒मे व्यो॑मन् ॥",
     "iast": "gau̱rīrmi̭māya sali̱lāni̱ takṣa̱tyeka̭padī dvi̱padī̱ sā catṷṣpadī |\na̱ṣṭāpa̭dī̱ nava̭padī babhū̱vuṣī̭ sa̱hasrā̭kṣarā para̱me vyo̭man ||",

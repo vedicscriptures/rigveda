@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 12
+    },
     "number": 12,
     "text": "स नो॑ अर्ष प॒वित्र॒ आ मदो॒ यो दे॑व॒वीत॑मः ।\nइन्द॒विन्द्रा॑य पी॒तये॑ ॥",
     "iast": "sa no̭ arṣa pa̱vitra̱ ā mado̱ yo dḙva̱vīta̭maḥ |\ninda̱vindrā̭ya pī̱tayḙ ||",

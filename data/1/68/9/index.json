@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 68,
+        "mantra": 9
+    },
     "number": 9,
     "text": "पि॒तुर्न पु॒त्राः क्रतुं॑ जुषन्त॒ श्रोष॒न्ये अ॑स्य॒ शासं॑ तु॒रास॑ः ॥",
     "iast": "pi̱turna pu̱trāḥ kratṷṃ juṣanta̱ śroṣa̱nye a̭sya̱ śāsa̭ṃ tu̱rāsa̭ḥ ||",

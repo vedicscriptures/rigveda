@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 51,
+        "mantra": 2
+    },
     "number": 2,
     "text": "को मा॑ ददर्श कत॒मः स दे॒वो यो मे॑ त॒न्वो॑ बहु॒धा प॒र्यप॑श्यत् ।\nक्वाह॑ मित्रावरुणा क्षियन्त्य॒ग्नेर्विश्वा॑ः स॒मिधो॑ देव॒यानी॑ः ॥",
     "iast": "ko mā̭ dadarśa kata̱maḥ sa de̱vo yo mḙ ta̱nvo̭ bahu̱dhā pa̱ryapa̭śyat |\nkvāha̭ mitrāvaruṇā kṣiyantya̱gnerviśvā̭ḥ sa̱midho̭ deva̱yānī̭ḥ ||",

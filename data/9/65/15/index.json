@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 15
+    },
     "number": 15,
     "text": "यस्य॑ ते॒ मद्यं॒ रसं॑ ती॒व्रं दु॒हन्त्यद्रि॑भिः ।\nस प॑वस्वाभिमाति॒हा ॥",
     "iast": "yasya̭ te̱ madya̱ṃ rasa̭ṃ tī̱vraṃ du̱hantyadri̭bhiḥ |\nsa pa̭vasvābhimāti̱hā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 28,
+        "mantra": 2
+    },
     "number": 2,
     "text": "हवं॑ त इन्द्र महि॒मा व्या॑न॒ड्ब्रह्म॒ यत्पासि॑ शवसि॒न्नृषी॑णाम् ।\nआ यद्वज्रं॑ दधि॒षे हस्त॑ उग्र घो॒रः सन्क्रत्वा॑ जनिष्ठा॒ अषा॑ळ्हः ॥",
     "iast": "hava̭ṃ ta indra mahi̱mā vyā̭na̱ḍbrahma̱ yatpāsi̭ śavasi̱nnṛṣī̭ṇām |\nā yadvajra̭ṃ dadhi̱ṣe hasta̭ ugra gho̱raḥ sankratvā̭ janiṣṭhā̱ aṣā̭ḻhaḥ ||",

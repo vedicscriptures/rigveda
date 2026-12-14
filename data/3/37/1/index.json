@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 37,
+        "mantra": 1
+    },
     "number": 1,
     "text": "वार्त्र॑हत्याय॒ शव॑से पृतना॒षाह्या॑य च ।\nइन्द्र॒ त्वा व॑र्तयामसि ॥",
     "iast": "vārtra̭hatyāya̱ śava̭se pṛtanā̱ṣāhyā̭ya ca |\nindra̱ tvā va̭rtayāmasi ||",

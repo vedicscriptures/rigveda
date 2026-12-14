@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 29,
+        "mantra": 4
+    },
     "number": 4,
     "text": "वज्र॒मेको॑ बिभर्ति॒ हस्त॒ आहि॑तं॒ तेन॑ वृ॒त्राणि॑ जिघ्नते ॥",
     "iast": "vajra̱meko̭ bibharti̱ hasta̱ āhi̭ta̱ṃ tena̭ vṛ̱trāṇi̭ jighnate ||",

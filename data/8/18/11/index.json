@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 18,
+        "mantra": 11
+    },
     "number": 11,
     "text": "यु॒योता॒ शरु॑म॒स्मदाँ आदि॑त्यास उ॒ताम॑तिम् ।\nऋध॒ग्द्वेष॑ः कृणुत विश्ववेदसः ॥",
     "iast": "yu̱yotā̱ śarṷma̱smadām̐ ādi̭tyāsa u̱tāma̭tim |\nṛdha̱gdveṣa̭ḥ kṛṇuta viśvavedasaḥ ||",

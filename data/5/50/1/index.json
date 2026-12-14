@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 50,
+        "mantra": 1
+    },
     "number": 1,
     "text": "विश्वो॑ दे॒वस्य॑ ने॒तुर्मर्तो॑ वुरीत स॒ख्यम् ।\nविश्वो॑ रा॒य इ॑षुध्यति द्यु॒म्नं वृ॑णीत पु॒ष्यसे॑ ॥",
     "iast": "viśvo̭ de̱vasya̭ ne̱turmarto̭ vurīta sa̱khyam |\nviśvo̭ rā̱ya i̭ṣudhyati dyu̱mnaṃ vṛ̭ṇīta pu̱ṣyasḙ ||",

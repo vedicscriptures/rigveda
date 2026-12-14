@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 26,
+        "mantra": 25
+    },
     "number": 25,
     "text": "स त्वं नो॑ देव॒ मन॑सा॒ वायो॑ मन्दा॒नो अ॑ग्रि॒यः ।\nकृ॒धि वाजाँ॑ अ॒पो धिय॑ः ॥",
     "iast": "sa tvaṃ no̭ deva̱ mana̭sā̱ vāyo̭ mandā̱no a̭gri̱yaḥ |\nkṛ̱dhi vājā̭m̐ a̱po dhiya̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 31,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒भी न॒ आ व॑वृत्स्व च॒क्रं न वृ॒त्तमर्व॑तः ।\nनि॒युद्भि॑श्चर्षणी॒नाम् ॥",
     "iast": "a̱bhī na̱ ā va̭vṛtsva ca̱kraṃ na vṛ̱ttamarva̭taḥ |\nni̱yudbhi̭ścarṣaṇī̱nām ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 125,
+        "mantra": 5
+    },
     "number": 5,
     "text": "नाक॑स्य पृ॒ष्ठे अधि॑ तिष्ठति श्रि॒तो यः पृ॒णाति॒ स ह॑ दे॒वेषु॑ गच्छति ।\nतस्मा॒ आपो॑ घृ॒तम॑र्षन्ति॒ सिन्ध॑व॒स्तस्मा॑ इ॒यं दक्षि॑णा पिन्वते॒ सदा॑ ॥",
     "iast": "nāka̭sya pṛ̱ṣṭhe adhi̭ tiṣṭhati śri̱to yaḥ pṛ̱ṇāti̱ sa ha̭ de̱veṣṷ gacchati |\ntasmā̱ āpo̭ ghṛ̱tama̭rṣanti̱ sindha̭va̱stasmā̭ i̱yaṃ dakṣi̭ṇā pinvate̱ sadā̭ ||",

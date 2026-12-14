@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 39,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अस्मा॒ इत्काव्यं॒ वच॑ उ॒क्थमिन्द्रा॑य॒ शंस्य॑म् ।\nतस्मा॑ उ॒ ब्रह्म॑वाहसे॒ गिरो॑ वर्ध॒न्त्यत्र॑यो॒ गिर॑ः शुम्भ॒न्त्यत्र॑यः ॥",
     "iast": "asmā̱ itkāvya̱ṃ vaca̭ u̱kthamindrā̭ya̱ śaṃsya̭m |\ntasmā̭ u̱ brahma̭vāhase̱ giro̭ vardha̱ntyatra̭yo̱ gira̭ḥ śumbha̱ntyatra̭yaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 9,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तद्भ॒द्रं तव॑ दं॒सना॒ पाका॑य चिच्छदयति ।\nत्वां यद॑ग्ने प॒शव॑ः स॒मास॑ते॒ समि॑द्धमपिशर्व॒रे ॥",
     "iast": "tadbha̱draṃ tava̭ da̱ṃsanā̱ pākā̭ya cicchadayati |\ntvāṃ yada̭gne pa̱śava̭ḥ sa̱māsa̭te̱ sami̭ddhamapiśarva̱re ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 101,
+        "mantra": 9
+    },
     "number": 9,
     "text": "आ नो॑ य॒ज्ञं दि॑वि॒स्पृशं॒ वायो॑ या॒हि सु॒मन्म॑भिः ।\nअ॒न्तः प॒वित्र॑ उ॒परि॑ श्रीणा॒नो॒३॒॑ऽयं शु॒क्रो अ॑यामि ते ॥",
     "iast": "ā no̭ ya̱jñaṃ di̭vi̱spṛśa̱ṃ vāyo̭ yā̱hi su̱manma̭bhiḥ |\na̱ntaḥ pa̱vitra̭ u̱pari̭ śrīṇā̱no̱3̱̭'yaṃ śu̱kro a̭yāmi te ||",

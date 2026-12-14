@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 118,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तं म॑र्ता॒ अम॑र्त्यं घृ॒तेना॒ग्निं स॑पर्यत ।\nअदा॑भ्यं गृ॒हप॑तिम् ॥",
     "iast": "taṃ ma̭rtā̱ ama̭rtyaṃ ghṛ̱tenā̱gniṃ sa̭paryata |\nadā̭bhyaṃ gṛ̱hapa̭tim ||",

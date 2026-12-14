@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 2,
+        "mantra": 5
+    },
     "number": 5,
     "text": "वाय॒विन्द्र॑श्च चेतथः सु॒तानां॑ वाजिनीवसू ।\nतावा या॑त॒मुप॑ द्र॒वत् ॥",
     "iast": "vāya̱vindra̭śca cetathaḥ su̱tānā̭ṃ vājinīvasū |\ntāvā yā̭ta̱mupa̭ dra̱vat ||",

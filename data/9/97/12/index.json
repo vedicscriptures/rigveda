@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अ॒भि प्रि॒याणि॑ पवते पुना॒नो दे॒वो दे॒वान्स्वेन॒ रसे॑न पृ॒ञ्चन् ।\nइन्दु॒र्धर्मा॑ण्यृतु॒था वसा॑नो॒ दश॒ क्षिपो॑ अव्यत॒ सानो॒ अव्ये॑ ॥",
     "iast": "a̱bhi pri̱yāṇi̭ pavate punā̱no de̱vo de̱vānsvena̱ rasḙna pṛ̱ñcan |\nindu̱rdharmā̭ṇyṛtu̱thā vasā̭no̱ daśa̱ kṣipo̭ avyata̱ sāno̱ avyḙ ||",

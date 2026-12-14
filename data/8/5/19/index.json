@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 19
+    },
     "number": 19,
     "text": "यो ह॑ वां॒ मधु॑नो॒ दृति॒राहि॑तो रथ॒चर्ष॑णे ।\nतत॑ः पिबतमश्विना ॥",
     "iast": "yo ha̭ vā̱ṃ madhṷno̱ dṛti̱rāhi̭to ratha̱carṣa̭ṇe |\ntata̭ḥ pibatamaśvinā ||",

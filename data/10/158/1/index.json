@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 158,
+        "mantra": 1
+    },
     "number": 1,
     "text": "सूर्यो॑ नो दि॒वस्पा॑तु॒ वातो॑ अ॒न्तरि॑क्षात् ।\nअ॒ग्निर्न॒ः पार्थि॑वेभ्यः ॥",
     "iast": "sūryo̭ no di̱vaspā̭tu̱ vāto̭ a̱ntari̭kṣāt |\na̱gnirna̱ḥ pārthi̭vebhyaḥ ||",

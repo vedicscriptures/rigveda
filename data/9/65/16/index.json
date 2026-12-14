@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 16
+    },
     "number": 16,
     "text": "राजा॑ मे॒धाभि॑रीयते॒ पव॑मानो म॒नावधि॑ ।\nअ॒न्तरि॑क्षेण॒ यात॑वे ॥",
     "iast": "rājā̭ me̱dhābhi̭rīyate̱ pava̭māno ma̱nāvadhi̭ |\na̱ntari̭kṣeṇa̱ yāta̭ve ||",

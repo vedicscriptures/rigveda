@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 82,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अना॑गसो॒ अदि॑तये दे॒वस्य॑ सवि॒तुः स॒वे ।\nविश्वा॑ वा॒मानि॑ धीमहि ॥",
     "iast": "anā̭gaso̱ adi̭taye de̱vasya̭ savi̱tuḥ sa̱ve |\nviśvā̭ vā̱māni̭ dhīmahi ||",

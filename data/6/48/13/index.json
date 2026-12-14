@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 48,
+        "mantra": 13
+    },
     "number": 13,
     "text": "भ॒रद्वा॑जा॒याव॑ धुक्षत द्वि॒ता ।\nधे॒नुं च॑ वि॒श्वदो॑हस॒मिषं॑ च वि॒श्वभो॑जसम् ॥",
     "iast": "bha̱radvā̭jā̱yāva̭ dhukṣata dvi̱tā |\ndhe̱nuṃ ca̭ vi̱śvado̭hasa̱miṣa̭ṃ ca vi̱śvabho̭jasam ||",

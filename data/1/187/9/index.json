@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 187,
+        "mantra": 9
+    },
     "number": 9,
     "text": "यत्ते॑ सोम॒ गवा॑शिरो॒ यवा॑शिरो॒ भजा॑महे ।\nवाता॑पे॒ पीव॒ इद्भ॑व ॥",
     "iast": "yattḙ soma̱ gavā̭śiro̱ yavā̭śiro̱ bhajā̭mahe |\nvātā̭pe̱ pīva̱ idbha̭va ||",

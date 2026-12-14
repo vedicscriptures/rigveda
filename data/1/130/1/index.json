@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 130,
+        "mantra": 1
+    },
     "number": 1,
     "text": "एन्द्र॑ या॒ह्युप॑ नः परा॒वतो॒ नायमच्छा॑ वि॒दथा॑नीव॒ सत्प॑ति॒रस्तं॒ राजे॑व॒ सत्प॑तिः ।\nहवा॑महे त्वा व॒यं प्रय॑स्वन्तः सु॒ते सचा॑ ।\nपु॒त्रासो॒ न पि॒तरं॒ वाज॑सातये॒ मंहि॑ष्ठं॒ वाज॑सातये ॥",
     "iast": "endra̭ yā̱hyupa̭ naḥ parā̱vato̱ nāyamacchā̭ vi̱dathā̭nīva̱ satpa̭ti̱rasta̱ṃ rājḙva̱ satpa̭tiḥ |\nhavā̭mahe tvā va̱yaṃ praya̭svantaḥ su̱te sacā̭ |\npu̱trāso̱ na pi̱tara̱ṃ vāja̭sātaye̱ maṃhi̭ṣṭha̱ṃ vāja̭sātaye ||",

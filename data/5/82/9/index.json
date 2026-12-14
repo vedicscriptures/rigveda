@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 82,
+        "mantra": 9
+    },
     "number": 9,
     "text": "य इ॒मा विश्वा॑ जा॒तान्या॑श्रा॒वय॑ति॒ श्लोके॑न ।\nप्र च॑ सु॒वाति॑ सवि॒ता ॥",
     "iast": "ya i̱mā viśvā̭ jā̱tānyā̭śrā̱vaya̭ti̱ ślokḙna |\npra ca̭ su̱vāti̭ savi̱tā ||",

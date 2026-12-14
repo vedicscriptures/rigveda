@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 27,
+        "mantra": 1
+    },
     "number": 1,
     "text": "ए॒ष क॒विर॒भिष्टु॑तः प॒वित्रे॒ अधि॑ तोशते ।\nपु॒ना॒नो घ्नन्नप॒ स्रिध॑ः ॥",
     "iast": "e̱ṣa ka̱vira̱bhiṣṭṷtaḥ pa̱vitre̱ adhi̭ tośate |\npu̱nā̱no ghnannapa̱ sridha̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 70,
+        "mantra": 13
+    },
     "number": 13,
     "text": "सखा॑य॒ः क्रतु॑मिच्छत क॒था रा॑धाम श॒रस्य॑ ।\nउप॑स्तुतिं भो॒जः सू॒रिर्यो अह्र॑यः ॥",
     "iast": "sakhā̭ya̱ḥ kratṷmicchata ka̱thā rā̭dhāma śa̱rasya̭ |\nupa̭stutiṃ bho̱jaḥ sū̱riryo ahra̭yaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 7
+    },
     "number": 7,
     "text": "ए॒तमु॒ त्यं दश॒ क्षिपो॑ मृ॒जन्ति॒ सिन्धु॑मातरम् ।\nसमा॑दि॒त्येभि॑रख्यत ॥",
     "iast": "e̱tamu̱ tyaṃ daśa̱ kṣipo̭ mṛ̱janti̱ sindhṷmātaram |\nsamā̭di̱tyebhi̭rakhyata ||",

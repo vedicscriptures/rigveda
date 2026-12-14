@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 21
+    },
     "number": 21,
     "text": "तद्विप्रा॑सो विप॒न्यवो॑ जागृ॒वांस॒ः समि॑न्धते ।\nविष्णो॒र्यत्प॑र॒मं प॒दम् ॥",
     "iast": "tadviprā̭so vipa̱nyavo̭ jāgṛ̱vāṃsa̱ḥ sami̭ndhate |\nviṣṇo̱ryatpa̭ra̱maṃ pa̱dam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 23,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒ग्निं व॑ः पू॒र्व्यं हु॑वे॒ होता॑रं चर्षणी॒नाम् ।\nतम॒या वा॒चा गृ॑णे॒ तमु॑ वः स्तुषे ॥",
     "iast": "a̱gniṃ va̭ḥ pū̱rvyaṃ hṷve̱ hotā̭raṃ carṣaṇī̱nām |\ntama̱yā vā̱cā gṛ̭ṇe̱ tamṷ vaḥ stuṣe ||",

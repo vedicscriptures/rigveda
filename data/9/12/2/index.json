@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 12,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒भि विप्रा॑ अनूषत॒ गावो॑ व॒त्सं न मा॒तर॑ः ।\nइन्द्रं॒ सोम॑स्य पी॒तये॑ ॥",
     "iast": "a̱bhi viprā̭ anūṣata̱ gāvo̭ va̱tsaṃ na mā̱tara̭ḥ |\nindra̱ṃ soma̭sya pī̱tayḙ ||",

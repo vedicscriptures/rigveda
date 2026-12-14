@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 26,
+        "mantra": 3
+    },
     "number": 3,
     "text": "वी॒तिहो॑त्रं त्वा कवे द्यु॒मन्तं॒ समि॑धीमहि ।\nअग्ने॑ बृ॒हन्त॑मध्व॒रे ॥",
     "iast": "vī̱tiho̭traṃ tvā kave dyu̱manta̱ṃ sami̭dhīmahi |\nagnḙ bṛ̱hanta̭madhva̱re ||",

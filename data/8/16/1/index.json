@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 16,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र स॒म्राजं॑ चर्षणी॒नामिन्द्रं॑ स्तोता॒ नव्यं॑ गी॒र्भिः ।\nनरं॑ नृ॒षाहं॒ मंहि॑ष्ठम् ॥",
     "iast": "pra sa̱mrāja̭ṃ carṣaṇī̱nāmindra̭ṃ stotā̱ navya̭ṃ gī̱rbhiḥ |\nnara̭ṃ nṛ̱ṣāha̱ṃ maṃhi̭ṣṭham ||",

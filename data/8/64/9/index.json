@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 64,
+        "mantra": 9
+    },
     "number": 9,
     "text": "कं ते॑ दा॒ना अ॑सक्षत॒ वृत्र॑ह॒न्कं सु॒वीर्या॑ ।\nउ॒क्थे क उ॑ स्वि॒दन्त॑मः ॥",
     "iast": "kaṃ tḙ dā̱nā a̭sakṣata̱ vṛtra̭ha̱nkaṃ su̱vīryā̭ |\nu̱kthe ka ṷ svi̱danta̭maḥ ||",

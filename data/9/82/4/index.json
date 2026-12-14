@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 82,
+        "mantra": 4
+    },
     "number": 4,
     "text": "जा॒येव॒ पत्या॒वधि॒ शेव॑ मंहसे॒ पज्रा॑या गर्भ शृणु॒हि ब्रवी॑मि ते ।\nअ॒न्तर्वाणी॑षु॒ प्र च॑रा॒ सु जी॒वसे॑ऽनि॒न्द्यो वृ॒जने॑ सोम जागृहि ॥",
     "iast": "jā̱yeva̱ patyā̱vadhi̱ śeva̭ maṃhase̱ pajrā̭yā garbha śṛṇu̱hi bravī̭mi te |\na̱ntarvāṇī̭ṣu̱ pra ca̭rā̱ su jī̱vasḙ'ni̱ndyo vṛ̱janḙ soma jāgṛhi ||",

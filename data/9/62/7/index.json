@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यास्ते॒ धारा॑ मधु॒श्चुतोऽसृ॑ग्रमिन्द ऊ॒तये॑ ।\nताभि॑ः प॒वित्र॒मास॑दः ॥",
     "iast": "yāste̱ dhārā̭ madhu̱ścuto'sṛ̭graminda ū̱tayḙ |\ntābhi̭ḥ pa̱vitra̱māsa̭daḥ ||",

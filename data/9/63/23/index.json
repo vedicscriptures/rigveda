@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 23
+    },
     "number": 23,
     "text": "पव॑मान॒ नि तो॑शसे र॒यिं सो॑म श्र॒वाय्य॑म् ।\nप्रि॒यः स॑मु॒द्रमा वि॑श ॥",
     "iast": "pava̭māna̱ ni to̭śase ra̱yiṃ so̭ma śra̱vāyya̭m |\npri̱yaḥ sa̭mu̱dramā vi̭śa ||",

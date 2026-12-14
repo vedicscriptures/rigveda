@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्वं ह्येक॒ ईशि॑ष॒ इन्द्र॒ वाज॑स्य॒ गोम॑तः ।\nस नो॑ यन्धि म॒हीमिष॑म् ॥",
     "iast": "tvaṃ hyeka̱ īśi̭ṣa̱ indra̱ vāja̭sya̱ goma̭taḥ |\nsa no̭ yandhi ma̱hīmiṣa̭m ||",

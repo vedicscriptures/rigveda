@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 83,
+        "mantra": 8
+    },
     "number": 8,
     "text": "प्र भ्रा॑तृ॒त्वं सु॑दान॒वोऽध॑ द्वि॒ता स॑मा॒न्या ।\nमा॒तुर्गर्भे॑ भरामहे ॥",
     "iast": "pra bhrā̭tṛ̱tvaṃ sṷdāna̱vo'dha̭ dvi̱tā sa̭mā̱nyā |\nmā̱turgarbhḙ bharāmahe ||",

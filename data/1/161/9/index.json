@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 161,
+        "mantra": 9
+    },
     "number": 9,
     "text": "आपो॒ भूयि॑ष्ठा॒ इत्येको॑ अब्रवीद॒ग्निर्भूयि॑ष्ठ॒ इत्य॒न्यो अ॑ब्रवीत् ।\nव॒ध॒र्यन्तीं॑ ब॒हुभ्य॒ः प्रैको॑ अब्रवीदृ॒ता वद॑न्तश्चम॒साँ अ॑पिंशत ॥",
     "iast": "āpo̱ bhūyi̭ṣṭhā̱ ityeko̭ abravīda̱gnirbhūyi̭ṣṭha̱ itya̱nyo a̭bravīt |\nva̱dha̱ryantī̭ṃ ba̱hubhya̱ḥ praiko̭ abravīdṛ̱tā vada̭ntaścama̱sām̐ a̭piṃśata ||",

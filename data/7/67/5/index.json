@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 67,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्राची॑मु देवाश्विना॒ धियं॒ मेऽमृ॑ध्रां सा॒तये॑ कृतं वसू॒युम् ।\nविश्वा॑ अविष्टं॒ वाज॒ आ पुरं॑धी॒स्ता न॑ः शक्तं शचीपती॒ शची॑भिः ॥",
     "iast": "prācī̭mu devāśvinā̱ dhiya̱ṃ me'mṛ̭dhrāṃ sā̱tayḙ kṛtaṃ vasū̱yum |\nviśvā̭ aviṣṭa̱ṃ vāja̱ ā pura̭ṃdhī̱stā na̭ḥ śaktaṃ śacīpatī̱ śacī̭bhiḥ ||",

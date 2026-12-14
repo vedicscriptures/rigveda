@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 20,
+        "mantra": 23
+    },
     "number": 23,
     "text": "मरु॑तो॒ मारु॑तस्य न॒ आ भे॑ष॒जस्य॑ वहता सुदानवः ।\nयू॒यं स॑खायः सप्तयः ॥",
     "iast": "marṷto̱ mārṷtasya na̱ ā bhḙṣa̱jasya̭ vahatā sudānavaḥ |\nyū̱yaṃ sa̭khāyaḥ saptayaḥ ||",

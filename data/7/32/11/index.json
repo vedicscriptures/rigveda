@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 32,
+        "mantra": 11
+    },
     "number": 11,
     "text": "गम॒द्वाजं॑ वा॒जय॑न्निन्द्र॒ मर्त्यो॒ यस्य॒ त्वम॑वि॒ता भुव॑ः ।\nअ॒स्माकं॑ बोध्यवि॒ता रथा॑नाम॒स्माकं॑ शूर नृ॒णाम् ॥",
     "iast": "gama̱dvāja̭ṃ vā̱jaya̭nnindra̱ martyo̱ yasya̱ tvama̭vi̱tā bhuva̭ḥ |\na̱smāka̭ṃ bodhyavi̱tā rathā̭nāma̱smāka̭ṃ śūra nṛ̱ṇām ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 30
+    },
     "number": 30,
     "text": "तेन॑ नो वाजिनीवसू परा॒वत॑श्चि॒दा ग॑तम् ।\nउपे॒मां सु॑ष्टु॒तिं मम॑ ॥",
     "iast": "tena̭ no vājinīvasū parā̱vata̭ści̱dā ga̭tam |\nupe̱māṃ sṷṣṭu̱tiṃ mama̭ ||",

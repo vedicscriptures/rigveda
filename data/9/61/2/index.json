@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 2
+    },
     "number": 2,
     "text": "पुर॑ः स॒द्य इ॒त्थाधि॑ये॒ दिवो॑दासाय॒ शम्ब॑रम् ।\nअध॒ त्यं तु॒र्वशं॒ यदु॑म् ॥",
     "iast": "pura̭ḥ sa̱dya i̱tthādhi̭ye̱ divo̭dāsāya̱ śamba̭ram |\nadha̱ tyaṃ tu̱rvaśa̱ṃ yadṷm ||",

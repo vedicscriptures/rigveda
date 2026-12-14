@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 4
+    },
     "number": 4,
     "text": "सम॑स्य म॒न्यवे॒ विशो॒ विश्वा॑ नमन्त कृ॒ष्टय॑ः ।\nस॒मु॒द्राये॑व॒ सिन्ध॑वः ॥",
     "iast": "sama̭sya ma̱nyave̱ viśo̱ viśvā̭ namanta kṛ̱ṣṭaya̭ḥ |\nsa̱mu̱drāyḙva̱ sindha̭vaḥ ||",

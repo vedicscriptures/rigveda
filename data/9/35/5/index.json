@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 35,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तं गी॒र्भिर्वा॑चमीङ्ख॒यं पु॑ना॒नं वा॑सयामसि ।\nसोमं॒ जन॑स्य॒ गोप॑तिम् ॥",
     "iast": "taṃ gī̱rbhirvā̭camīṅkha̱yaṃ pṷnā̱naṃ vā̭sayāmasi |\nsoma̱ṃ jana̭sya̱ gopa̭tim ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 71,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अग्ने॒ माकि॑ष्टे दे॒वस्य॑ रा॒तिमदे॑वो युयोत ।\nत्वमी॑शिषे॒ वसू॑नाम् ॥",
     "iast": "agne̱ māki̭ṣṭe de̱vasya̭ rā̱timadḙvo yuyota |\ntvamī̭śiṣe̱ vasṷ̄nām ||",

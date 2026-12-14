@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 88,
+        "mantra": 3
+    },
     "number": 3,
     "text": "श्रि॒ये कं वो॒ अधि॑ त॒नूषु॒ वाशी॑र्मे॒धा वना॒ न कृ॑णवन्त ऊ॒र्ध्वा ।\nयु॒ष्मभ्यं॒ कं म॑रुतः सुजातास्तुविद्यु॒म्नासो॑ धनयन्ते॒ अद्रि॑म् ॥",
     "iast": "śri̱ye kaṃ vo̱ adhi̭ ta̱nūṣu̱ vāśī̭rme̱dhā vanā̱ na kṛ̭ṇavanta ū̱rdhvā |\nyu̱ṣmabhya̱ṃ kaṃ ma̭rutaḥ sujātāstuvidyu̱mnāso̭ dhanayante̱ adri̭m ||",

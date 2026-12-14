@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 80,
+        "mantra": 5
+    },
     "number": 5,
     "text": "हन्तो॒ नु किमा॑ससे प्रथ॒मं नो॒ रथं॑ कृधि ।\nउ॒प॒मं वा॑ज॒यु श्रव॑ः ॥",
     "iast": "hanto̱ nu kimā̭sase pratha̱maṃ no̱ ratha̭ṃ kṛdhi |\nu̱pa̱maṃ vā̭ja̱yu śrava̭ḥ ||",

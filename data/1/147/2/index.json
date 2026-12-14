@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 147,
+        "mantra": 2
+    },
     "number": 2,
     "text": "बोधा॑ मे अ॒स्य वच॑सो यविष्ठ॒ मंहि॑ष्ठस्य॒ प्रभृ॑तस्य स्वधावः ।\nपीय॑ति त्वो॒ अनु॑ त्वो गृणाति व॒न्दारु॑स्ते त॒न्वं॑ वन्दे अग्ने ॥",
     "iast": "bodhā̭ me a̱sya vaca̭so yaviṣṭha̱ maṃhi̭ṣṭhasya̱ prabhṛ̭tasya svadhāvaḥ |\npīya̭ti tvo̱ anṷ tvo gṛṇāti va̱ndārṷste ta̱nva̭ṃ vande agne ||",

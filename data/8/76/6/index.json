@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 76,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इन्द्रं॑ प्र॒त्नेन॒ मन्म॑ना म॒रुत्व॑न्तं हवामहे ।\nअ॒स्य सोम॑स्य पी॒तये॑ ॥",
     "iast": "indra̭ṃ pra̱tnena̱ manma̭nā ma̱rutva̭ntaṃ havāmahe |\na̱sya soma̭sya pī̱tayḙ ||",

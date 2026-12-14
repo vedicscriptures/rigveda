@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 14,
+        "mantra": 11
+    },
     "number": 11,
     "text": "त्वं होता॒ मनु॑र्हि॒तोऽग्ने॑ य॒ज्ञेषु॑ सीदसि ।\nसेमं नो॑ अध्व॒रं य॑ज ॥",
     "iast": "tvaṃ hotā̱ manṷrhi̱to'gnḙ ya̱jñeṣṷ sīdasi |\nsemaṃ no̭ adhva̱raṃ ya̭ja ||",

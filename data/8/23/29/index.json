@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 23,
+        "mantra": 29
+    },
     "number": 29,
     "text": "त्वं हि सु॑प्र॒तूरसि॒ त्वं नो॒ गोम॑ती॒रिष॑ः ।\nम॒हो रा॒यः सा॒तिम॑ग्ने॒ अपा॑ वृधि ॥",
     "iast": "tvaṃ hi sṷpra̱tūrasi̱ tvaṃ no̱ goma̭tī̱riṣa̭ḥ |\nma̱ho rā̱yaḥ sā̱tima̭gne̱ apā̭ vṛdhi ||",

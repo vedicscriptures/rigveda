@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 86,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उ॒वे अ॑म्ब सुलाभिके॒ यथे॑वा॒ङ्ग भ॑वि॒ष्यति॑ ।\nभ॒सन्मे॑ अम्ब॒ सक्थि॑ मे॒ शिरो॑ मे॒ वी॑व हृष्यति॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥",
     "iast": "u̱ve a̭mba sulābhike̱ yathḙvā̱ṅga bha̭vi̱ṣyati̭ |\nbha̱sanmḙ amba̱ sakthi̭ me̱ śiro̭ me̱ vī̭va hṛṣyati̱ viśva̭smā̱dindra̱ utta̭raḥ ||",

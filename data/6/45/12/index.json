@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 12
+    },
     "number": 12,
     "text": "धी॒भिरर्व॑द्भि॒रर्व॑तो॒ वाजाँ॑ इन्द्र श्र॒वाय्या॑न् ।\nत्वया॑ जेष्म हि॒तं धन॑म् ॥",
     "iast": "dhī̱bhirarva̭dbhi̱rarva̭to̱ vājā̭m̐ indra śra̱vāyyā̭n |\ntvayā̭ jeṣma hi̱taṃ dhana̭m ||",

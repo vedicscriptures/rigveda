@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 47
+    },
     "number": 47,
     "text": "कृ॒ष्णं नि॒यानं॒ हर॑यः सुप॒र्णा अ॒पो वसा॑ना॒ दिव॒मुत्प॑तन्ति ।\nत आव॑वृत्र॒न्सद॑नादृ॒तस्यादिद्घृ॒तेन॑ पृथि॒वी व्यु॑द्यते ॥",
     "iast": "kṛ̱ṣṇaṃ ni̱yāna̱ṃ hara̭yaḥ supa̱rṇā a̱po vasā̭nā̱ diva̱mutpa̭tanti |\nta āva̭vṛtra̱nsada̭nādṛ̱tasyādidghṛ̱tena̭ pṛthi̱vī vyṷdyate ||",

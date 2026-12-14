@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 55,
+        "mantra": 7
+    },
     "number": 7,
     "text": "दा॒नाय॒ मन॑ः सोमपावन्नस्तु ते॒ऽर्वाञ्चा॒ हरी॑ वन्दनश्रु॒दा कृ॑धि ।\nयमि॑ष्ठास॒ः सार॑थयो॒ य इ॑न्द्र ते॒ न त्वा॒ केता॒ आ द॑भ्नुवन्ति॒ भूर्ण॑यः ॥",
     "iast": "dā̱nāya̱ mana̭ḥ somapāvannastu te̱'rvāñcā̱ harī̭ vandanaśru̱dā kṛ̭dhi |\nyami̭ṣṭhāsa̱ḥ sāra̭thayo̱ ya i̭ndra te̱ na tvā̱ ketā̱ ā da̭bhnuvanti̱ bhūrṇa̭yaḥ ||",

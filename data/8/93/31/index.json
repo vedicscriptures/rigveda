@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 31
+    },
     "number": 31,
     "text": "उप॑ नो॒ हरि॑भिः सु॒तं या॒हि म॑दानां पते ।\nउप॑ नो॒ हरि॑भिः सु॒तम् ॥",
     "iast": "upa̭ no̱ hari̭bhiḥ su̱taṃ yā̱hi ma̭dānāṃ pate |\nupa̭ no̱ hari̭bhiḥ su̱tam ||",

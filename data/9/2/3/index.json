@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 2,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अधु॑क्षत प्रि॒यं मधु॒ धारा॑ सु॒तस्य॑ वे॒धस॑ः ।\nअ॒पो व॑सिष्ट सु॒क्रतु॑ः ॥",
     "iast": "adhṷkṣata pri̱yaṃ madhu̱ dhārā̭ su̱tasya̭ ve̱dhasa̭ḥ |\na̱po va̭siṣṭa su̱kratṷḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 56,
+        "mantra": 2
+    },
     "number": 2,
     "text": "नकि॒र्ह्ये॑षां ज॒नूंषि॒ वेद॒ ते अ॒ङ्ग वि॑द्रे मि॒थो ज॒नित्र॑म् ॥",
     "iast": "naki̱rhyḙṣāṃ ja̱nūṃṣi̱ veda̱ te a̱ṅga vi̭dre mi̱tho ja̱nitra̭m ||",

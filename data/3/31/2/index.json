@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 31,
+        "mantra": 2
+    },
     "number": 2,
     "text": "न जा॒मये॒ तान्वो॑ रि॒क्थमा॑रैक्च॒कार॒ गर्भं॑ सनि॒तुर्नि॒धान॑म् ।\nयदी॑ मा॒तरो॑ ज॒नय॑न्त॒ वह्नि॑म॒न्यः क॒र्ता सु॒कृतो॑र॒न्य ऋ॒न्धन् ॥",
     "iast": "na jā̱maye̱ tānvo̭ ri̱kthamā̭raikca̱kāra̱ garbha̭ṃ sani̱turni̱dhāna̭m |\nyadī̭ mā̱taro̭ ja̱naya̭nta̱ vahni̭ma̱nyaḥ ka̱rtā su̱kṛto̭ra̱nya ṛ̱ndhan ||",

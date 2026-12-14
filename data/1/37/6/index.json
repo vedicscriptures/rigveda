@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 37,
+        "mantra": 6
+    },
     "number": 6,
     "text": "को वो॒ वर्षि॑ष्ठ॒ आ न॑रो दि॒वश्च॒ ग्मश्च॑ धूतयः ।\nयत्सी॒मन्तं॒ न धू॑नु॒थ ॥",
     "iast": "ko vo̱ varṣi̭ṣṭha̱ ā na̭ro di̱vaśca̱ gmaśca̭ dhūtayaḥ |\nyatsī̱manta̱ṃ na dhṷ̄nu̱tha ||",

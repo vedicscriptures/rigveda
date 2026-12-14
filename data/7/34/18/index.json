@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 18
+    },
     "number": 18,
     "text": "उ॒त न॑ ए॒षु नृषु॒ श्रवो॑ धु॒ः प्र रा॒ये य॑न्तु॒ शर्ध॑न्तो अ॒र्यः ॥",
     "iast": "u̱ta na̭ e̱ṣu nṛṣu̱ śravo̭ dhu̱ḥ pra rā̱ye ya̭ntu̱ śardha̭nto a̱ryaḥ ||",

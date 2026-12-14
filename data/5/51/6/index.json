@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 51,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इन्द्र॑श्च वायवेषां सु॒तानां॑ पी॒तिम॑र्हथः ।\nताञ्जु॑षेथामरे॒पसा॑व॒भि प्रय॑ः ॥",
     "iast": "indra̭śca vāyaveṣāṃ su̱tānā̭ṃ pī̱tima̭rhathaḥ |\ntāñjṷṣethāmare̱pasā̭va̱bhi praya̭ḥ ||",

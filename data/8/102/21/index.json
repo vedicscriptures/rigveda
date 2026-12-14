@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 21
+    },
     "number": 21,
     "text": "यदत्त्यु॑प॒जिह्वि॑का॒ यद्व॒म्रो अ॑ति॒सर्प॑ति ।\nसर्वं॒ तद॑स्तु ते घृ॒तम् ॥",
     "iast": "yadattyṷpa̱jihvi̭kā̱ yadva̱mro a̭ti̱sarpa̭ti |\nsarva̱ṃ tada̭stu te ghṛ̱tam ||",

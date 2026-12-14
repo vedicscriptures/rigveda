@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 171,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स्तु॒तासो॑ नो म॒रुतो॑ मृळयन्तू॒त स्तु॒तो म॒घवा॒ शम्भ॑विष्ठः ।\nऊ॒र्ध्वा न॑ः सन्तु को॒म्या वना॒न्यहा॑नि॒ विश्वा॑ मरुतो जिगी॒षा ॥",
     "iast": "stu̱tāso̭ no ma̱ruto̭ mṛḻayantū̱ta stu̱to ma̱ghavā̱ śambha̭viṣṭhaḥ |\nū̱rdhvā na̭ḥ santu ko̱myā vanā̱nyahā̭ni̱ viśvā̭ maruto jigī̱ṣā ||",

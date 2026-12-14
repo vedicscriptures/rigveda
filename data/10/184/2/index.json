@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 184,
+        "mantra": 2
+    },
     "number": 2,
     "text": "गर्भं॑ धेहि सिनीवालि॒ गर्भं॑ धेहि सरस्वति ।\nगर्भं॑ ते अ॒श्विनौ॑ दे॒वावा ध॑त्तां॒ पुष्क॑रस्रजा ॥",
     "iast": "garbha̭ṃ dhehi sinīvāli̱ garbha̭ṃ dhehi sarasvati |\ngarbha̭ṃ te a̱śvinaṷ de̱vāvā dha̭ttā̱ṃ puṣka̭rasrajā ||",

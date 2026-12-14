@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 16,
+        "mantra": 9
+    },
     "number": 9,
     "text": "सेमं न॒ः काम॒मा पृ॑ण॒ गोभि॒रश्वै॑ः शतक्रतो ।\nस्तवा॑म त्वा स्वा॒ध्य॑ः ॥",
     "iast": "semaṃ na̱ḥ kāma̱mā pṛ̭ṇa̱ gobhi̱raśvai̭ḥ śatakrato |\nstavā̭ma tvā svā̱dhya̭ḥ ||",

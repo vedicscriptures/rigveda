@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 174,
+        "mantra": 8
+    },
     "number": 8,
     "text": "सना॒ ता त॑ इन्द्र॒ नव्या॒ आगु॒ः सहो॒ नभोऽवि॑रणाय पू॒र्वीः ।\nभि॒नत्पुरो॒ न भिदो॒ अदे॑वीर्न॒नमो॒ वध॒रदे॑वस्य पी॒योः ॥",
     "iast": "sanā̱ tā ta̭ indra̱ navyā̱ āgu̱ḥ saho̱ nabho'vi̭raṇāya pū̱rvīḥ |\nbhi̱natpuro̱ na bhido̱ adḙvīrna̱namo̱ vadha̱radḙvasya pī̱yoḥ ||",

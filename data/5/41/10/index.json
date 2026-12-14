@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 41,
+        "mantra": 10
+    },
     "number": 10,
     "text": "वृष्णो॑ अस्तोषि भू॒म्यस्य॒ गर्भं॑ त्रि॒तो नपा॑तम॒पां सु॑वृ॒क्ति ।\nगृ॒णी॒ते अ॒ग्निरे॒तरी॒ न शू॒षैः शो॒चिष्के॑शो॒ नि रि॑णाति॒ वना॑ ॥",
     "iast": "vṛṣṇo̭ astoṣi bhū̱myasya̱ garbha̭ṃ tri̱to napā̭tama̱pāṃ sṷvṛ̱kti |\ngṛ̱ṇī̱te a̱gnire̱tarī̱ na śū̱ṣaiḥ śo̱ciṣkḙśo̱ ni ri̭ṇāti̱ vanā̭ ||",

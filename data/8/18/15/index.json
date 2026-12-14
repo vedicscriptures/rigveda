@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 18,
+        "mantra": 15
+    },
     "number": 15,
     "text": "पा॒क॒त्रा स्थ॑न देवा हृ॒त्सु जा॑नीथ॒ मर्त्य॑म् ।\nउप॑ द्व॒युं चाद्व॑युं च वसवः ॥",
     "iast": "pā̱ka̱trā stha̭na devā hṛ̱tsu jā̭nītha̱ martya̭m |\nupa̭ dva̱yuṃ cādva̭yuṃ ca vasavaḥ ||",

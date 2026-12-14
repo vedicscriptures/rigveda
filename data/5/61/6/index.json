@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उ॒त त्वा॒ स्त्री शशी॑यसी पुं॒सो भ॑वति॒ वस्य॑सी ।\nअदे॑वत्रादरा॒धस॑ः ॥",
     "iast": "u̱ta tvā̱ strī śaśī̭yasī pu̱ṃso bha̭vati̱ vasya̭sī |\nadḙvatrādarā̱dhasa̭ḥ ||",

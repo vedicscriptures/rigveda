@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 35,
+        "mantra": 3
+    },
     "number": 3,
     "text": "सम॒न्या यन्त्युप॑ यन्त्य॒न्याः स॑मा॒नमू॒र्वं न॒द्य॑ः पृणन्ति ।\nतमू॒ शुचिं॒ शुच॑यो दीदि॒वांस॑म॒पां नपा॑तं॒ परि॑ तस्थु॒राप॑ः ॥",
     "iast": "sama̱nyā yantyupa̭ yantya̱nyāḥ sa̭mā̱namū̱rvaṃ na̱dya̭ḥ pṛṇanti |\ntamū̱ śuci̱ṃ śuca̭yo dīdi̱vāṃsa̭ma̱pāṃ napā̭ta̱ṃ pari̭ tasthu̱rāpa̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 19
+    },
     "number": 19,
     "text": "ग्राव्णा॑ तु॒न्नो अ॒भिष्टु॑तः प॒वित्रं॑ सोम गच्छसि ।\nदध॑त्स्तो॒त्रे सु॒वीर्य॑म् ॥",
     "iast": "grāvṇā̭ tu̱nno a̱bhiṣṭṷtaḥ pa̱vitra̭ṃ soma gacchasi |\ndadha̭tsto̱tre su̱vīrya̭m ||",

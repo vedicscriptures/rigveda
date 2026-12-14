@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 14
+    },
     "number": 14,
     "text": "उपो॒ हरी॑णां॒ पतिं॒ दक्षं॑ पृ॒ञ्चन्त॑मब्रवम् ।\nनू॒नं श्रु॑धि स्तुव॒तो अ॒श्व्यस्य॑ ॥",
     "iast": "upo̱ harī̭ṇā̱ṃ pati̱ṃ dakṣa̭ṃ pṛ̱ñcanta̭mabravam |\nnū̱naṃ śrṷdhi stuva̱to a̱śvyasya̭ ||",

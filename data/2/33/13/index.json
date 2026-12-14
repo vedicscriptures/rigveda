@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 33,
+        "mantra": 13
+    },
     "number": 13,
     "text": "या वो॑ भेष॒जा म॑रुत॒ः शुची॑नि॒ या शंत॑मा वृषणो॒ या म॑यो॒भु ।\nयानि॒ मनु॒रवृ॑णीता पि॒ता न॒स्ता शं च॒ योश्च॑ रु॒द्रस्य॑ वश्मि ॥",
     "iast": "yā vo̭ bheṣa̱jā ma̭ruta̱ḥ śucī̭ni̱ yā śaṃta̭mā vṛṣaṇo̱ yā ma̭yo̱bhu |\nyāni̱ manu̱ravṛ̭ṇītā pi̱tā na̱stā śaṃ ca̱ yośca̭ ru̱drasya̭ vaśmi ||",

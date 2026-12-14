@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 58
+    },
     "number": 58,
     "text": "त्वया॑ व॒यं पव॑मानेन सोम॒ भरे॑ कृ॒तं वि चि॑नुयाम॒ शश्व॑त् ।\nतन्नो॑ मि॒त्रो वरु॑णो मामहन्ता॒मदि॑ति॒ः सिन्धु॑ः पृथि॒वी उ॒त द्यौः ॥",
     "iast": "tvayā̭ va̱yaṃ pava̭mānena soma̱ bharḙ kṛ̱taṃ vi ci̭nuyāma̱ śaśva̭t |\ntanno̭ mi̱tro varṷṇo māmahantā̱madi̭ti̱ḥ sindhṷḥ pṛthi̱vī u̱ta dyauḥ ||",

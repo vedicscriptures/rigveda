@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 23
+    },
     "number": 23,
     "text": "म॒हान्तं॑ महि॒ना व॒यं स्तोमे॑भिर्हवन॒श्रुत॑म् ।\nअ॒र्कैर॒भि प्र णो॑नुम॒ः समोज॑से ॥",
     "iast": "ma̱hānta̭ṃ mahi̱nā va̱yaṃ stomḙbhirhavana̱śruta̭m |\na̱rkaira̱bhi pra ṇo̭numa̱ḥ samoja̭se ||",

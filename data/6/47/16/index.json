@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 47,
+        "mantra": 16
+    },
     "number": 16,
     "text": "शृ॒ण्वे वी॒र उ॒ग्रमु॑ग्रं दमा॒यन्न॒न्यम॑न्यमतिनेनी॒यमा॑नः ।\nए॒ध॒मा॒न॒द्विळु॒भय॑स्य॒ राजा॑ चोष्कू॒यते॒ विश॒ इन्द्रो॑ मनु॒ष्या॑न् ॥",
     "iast": "śṛ̱ṇve vī̱ra u̱gramṷgraṃ damā̱yanna̱nyama̭nyamatinenī̱yamā̭naḥ |\ne̱dha̱mā̱na̱dviḻu̱bhaya̭sya̱ rājā̭ coṣkū̱yate̱ viśa̱ indro̭ manu̱ṣyā̭n ||",

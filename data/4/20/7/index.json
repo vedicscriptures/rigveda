@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 20,
+        "mantra": 7
+    },
     "number": 7,
     "text": "न यस्य॑ व॒र्ता ज॒नुषा॒ न्वस्ति॒ न राध॑स आमरी॒ता म॒घस्य॑ ।\nउ॒द्वा॒वृ॒षा॒णस्त॑विषीव उग्रा॒स्मभ्यं॑ दद्धि पुरुहूत रा॒यः ॥",
     "iast": "na yasya̭ va̱rtā ja̱nuṣā̱ nvasti̱ na rādha̭sa āmarī̱tā ma̱ghasya̭ |\nu̱dvā̱vṛ̱ṣā̱ṇasta̭viṣīva ugrā̱smabhya̭ṃ daddhi puruhūta rā̱yaḥ ||",

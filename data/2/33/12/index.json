@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 33,
+        "mantra": 12
+    },
     "number": 12,
     "text": "कु॒मा॒रश्चि॑त्पि॒तरं॒ वन्द॑मानं॒ प्रति॑ नानाम रुद्रोप॒यन्त॑म् ।\nभूरे॑र्दा॒तारं॒ सत्प॑तिं गृणीषे स्तु॒तस्त्वं भे॑ष॒जा रा॑स्य॒स्मे ॥",
     "iast": "ku̱mā̱raści̭tpi̱tara̱ṃ vanda̭māna̱ṃ prati̭ nānāma rudropa̱yanta̭m |\nbhūrḙrdā̱tāra̱ṃ satpa̭tiṃ gṛṇīṣe stu̱tastvaṃ bhḙṣa̱jā rā̭sya̱sme ||",

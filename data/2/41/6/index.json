@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 41,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ता स॒म्राजा॑ घृ॒तासु॑ती आदि॒त्या दानु॑न॒स्पती॑ ।\nसचे॑ते॒ अन॑वह्वरम् ॥",
     "iast": "tā sa̱mrājā̭ ghṛ̱tāsṷtī ādi̱tyā dānṷna̱spatī̭ |\nsacḙte̱ ana̭vahvaram ||",

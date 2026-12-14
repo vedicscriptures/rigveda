@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 101,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यो विश्व॑स्य॒ जग॑तः प्राण॒तस्पति॒र्यो ब्र॒ह्मणे॑ प्रथ॒मो गा अवि॑न्दत् ।\nइन्द्रो॒ यो दस्यूँ॒रध॑राँ अ॒वाति॑रन्म॒रुत्व॑न्तं स॒ख्याय॑ हवामहे ॥",
     "iast": "yo viśva̭sya̱ jaga̭taḥ prāṇa̱taspati̱ryo bra̱hmaṇḙ pratha̱mo gā avi̭ndat |\nindro̱ yo dasyū̱m̐radha̭rām̐ a̱vāti̭ranma̱rutva̭ntaṃ sa̱khyāya̭ havāmahe ||",

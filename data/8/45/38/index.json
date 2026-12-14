@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 38
+    },
     "number": 38,
     "text": "ए॒वारे॑ वृषभा सु॒तेऽसि॑न्व॒न्भूर्या॑वयः ।\nश्व॒घ्नीव॑ नि॒वता॒ चर॑न् ॥",
     "iast": "e̱vārḙ vṛṣabhā su̱te'si̭nva̱nbhūryā̭vayaḥ |\nśva̱ghnīva̭ ni̱vatā̱ cara̭n ||",

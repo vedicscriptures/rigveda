@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 98,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इन्द्रा॑य॒ साम॑ गायत॒ विप्रा॑य बृह॒ते बृ॒हत् ।\nध॒र्म॒कृते॑ विप॒श्चिते॑ पन॒स्यवे॑ ॥",
     "iast": "indrā̭ya̱ sāma̭ gāyata̱ viprā̭ya bṛha̱te bṛ̱hat |\ndha̱rma̱kṛtḙ vipa̱ścitḙ pana̱syavḙ ||",

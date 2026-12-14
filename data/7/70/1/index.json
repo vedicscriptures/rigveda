@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 70,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आ वि॑श्ववाराश्विना गतं न॒ः प्र तत्स्थान॑मवाचि वां पृथि॒व्याम् ।\nअश्वो॒ न वा॒जी शु॒नपृ॑ष्ठो अस्था॒दा यत्से॒दथु॑र्ध्रु॒वसे॒ न योनि॑म् ॥",
     "iast": "ā vi̭śvavārāśvinā gataṃ na̱ḥ pra tatsthāna̭mavāci vāṃ pṛthi̱vyām |\naśvo̱ na vā̱jī śu̱napṛ̭ṣṭho asthā̱dā yatse̱dathṷrdhru̱vase̱ na yoni̭m ||",

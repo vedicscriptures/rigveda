@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 30
+    },
     "number": 30,
     "text": "अ॒स्मे वसू॑नि धारय॒ सोम॑ दि॒व्यानि॒ पार्थि॑वा ।\nइन्दो॒ विश्वा॑नि॒ वार्या॑ ॥",
     "iast": "a̱sme vasṷ̄ni dhāraya̱ soma̭ di̱vyāni̱ pārthi̭vā |\nindo̱ viśvā̭ni̱ vāryā̭ ||",

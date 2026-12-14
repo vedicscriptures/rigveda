@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 33
+    },
     "number": 33,
     "text": "दि॒व्यः सु॑प॒र्णोऽव॑ चक्षि सोम॒ पिन्व॒न्धारा॒ः कर्म॑णा दे॒ववी॑तौ ।\nएन्दो॑ विश क॒लशं॑ सोम॒धानं॒ क्रन्द॑न्निहि॒ सूर्य॒स्योप॑ र॒श्मिम् ॥",
     "iast": "di̱vyaḥ sṷpa̱rṇo'va̭ cakṣi soma̱ pinva̱ndhārā̱ḥ karma̭ṇā de̱vavī̭tau |\nendo̭ viśa ka̱laśa̭ṃ soma̱dhāna̱ṃ kranda̭nnihi̱ sūrya̱syopa̭ ra̱śmim ||",

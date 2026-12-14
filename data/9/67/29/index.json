@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 29
+    },
     "number": 29,
     "text": "उप॑ प्रि॒यं पनि॑प्नतं॒ युवा॑नमाहुती॒वृध॑म् ।\nअग॑न्म॒ बिभ्र॑तो॒ नम॑ः ॥",
     "iast": "upa̭ pri̱yaṃ pani̭pnata̱ṃ yuvā̭namāhutī̱vṛdha̭m |\naga̭nma̱ bibhra̭to̱ nama̭ḥ ||",

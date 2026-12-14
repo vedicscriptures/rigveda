@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 130,
+        "mantra": 7
+    },
     "number": 7,
     "text": "भि॒नत्पुरो॑ नव॒तिमि॑न्द्र पू॒रवे॒ दिवो॑दासाय॒ महि॑ दा॒शुषे॑ नृतो॒ वज्रे॑ण दा॒शुषे॑ नृतो ।\nअ॒ति॒थि॒ग्वाय॒ शम्ब॑रं गि॒रेरु॒ग्रो अवा॑भरत् ।\nम॒हो धना॑नि॒ दय॑मान॒ ओज॑सा॒ विश्वा॒ धना॒न्योज॑सा ॥",
     "iast": "bhi̱natpuro̭ nava̱timi̭ndra pū̱rave̱ divo̭dāsāya̱ mahi̭ dā̱śuṣḙ nṛto̱ vajrḙṇa dā̱śuṣḙ nṛto |\na̱ti̱thi̱gvāya̱ śamba̭raṃ gi̱reru̱gro avā̭bharat |\nma̱ho dhanā̭ni̱ daya̭māna̱ oja̭sā̱ viśvā̱ dhanā̱nyoja̭sā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 17
+    },
     "number": 17,
     "text": "स वा॒ज्य॑क्षाः स॒हस्र॑रेता अ॒द्भिर्मृ॑जा॒नो गोभि॑ः श्रीणा॒नः ॥",
     "iast": "sa vā̱jya̭kṣāḥ sa̱hasra̭retā a̱dbhirmṛ̭jā̱no gobhi̭ḥ śrīṇā̱naḥ ||",

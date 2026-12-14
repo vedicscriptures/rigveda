@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 179,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ये चि॒द्धि पूर्व॑ ऋत॒साप॒ आस॑न्सा॒कं दे॒वेभि॒रव॑दन्नृ॒तानि॑ ।\nते चि॒दवा॑सुर्न॒ह्यन्त॑मा॒पुः समू॒ नु पत्नी॒र्वृष॑भिर्जगम्युः ॥",
     "iast": "ye ci̱ddhi pūrva̭ ṛta̱sāpa̱ āsa̭nsā̱kaṃ de̱vebhi̱rava̭dannṛ̱tāni̭ |\nte ci̱davā̭surna̱hyanta̭mā̱puḥ samū̱ nu patnī̱rvṛṣa̭bhirjagamyuḥ ||",

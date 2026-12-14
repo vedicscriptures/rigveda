@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 120,
+        "mantra": 10
+    },
     "number": 10,
     "text": "अ॒श्विनो॑रसनं॒ रथ॑मन॒श्वं वा॒जिनी॑वतोः ।\nतेना॒हं भूरि॑ चाकन ॥",
     "iast": "a̱śvino̭rasana̱ṃ ratha̭mana̱śvaṃ vā̱jinī̭vatoḥ |\ntenā̱haṃ bhūri̭ cākana ||",

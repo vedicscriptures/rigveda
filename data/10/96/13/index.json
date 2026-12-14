@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 96,
+        "mantra": 13
+    },
     "number": 13,
     "text": "अपा॒ः पूर्वे॑षां हरिवः सु॒ताना॒मथो॑ इ॒दं सव॑नं॒ केव॑लं ते ।\nम॒म॒द्धि सोमं॒ मधु॑मन्तमिन्द्र स॒त्रा वृ॑षञ्ज॒ठर॒ आ वृ॑षस्व ॥",
     "iast": "apā̱ḥ pūrvḙṣāṃ harivaḥ su̱tānā̱matho̭ i̱daṃ sava̭na̱ṃ keva̭laṃ te |\nma̱ma̱ddhi soma̱ṃ madhṷmantamindra sa̱trā vṛ̭ṣañja̱ṭhara̱ ā vṛ̭ṣasva ||",

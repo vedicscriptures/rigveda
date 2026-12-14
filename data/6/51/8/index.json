@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 51,
+        "mantra": 8
+    },
     "number": 8,
     "text": "नम॒ इदु॒ग्रं नम॒ आ वि॑वासे॒ नमो॑ दाधार पृथि॒वीमु॒त द्याम् ।\nनमो॑ दे॒वेभ्यो॒ नम॑ ईश एषां कृ॒तं चि॒देनो॒ नम॒सा वि॑वासे ॥",
     "iast": "nama̱ idu̱graṃ nama̱ ā vi̭vāse̱ namo̭ dādhāra pṛthi̱vīmu̱ta dyām |\nnamo̭ de̱vebhyo̱ nama̭ īśa eṣāṃ kṛ̱taṃ ci̱deno̱ nama̱sā vi̭vāse ||",

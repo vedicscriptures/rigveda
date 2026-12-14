@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 1,
+        "mantra": 1
+    },
     "number": 1,
     "text": "त्वां ह्य॑ग्ने॒ सद॒मित्स॑म॒न्यवो॑ दे॒वासो॑ दे॒वम॑र॒तिं न्ये॑रि॒र इति॒ क्रत्वा॑ न्येरि॒रे ।\nअम॑र्त्यं यजत॒ मर्त्ये॒ष्वा दे॒वमादे॑वं जनत॒ प्रचे॑तसं॒ विश्व॒मादे॑वं जनत॒ प्रचे॑तसम् ॥",
     "iast": "tvāṃ hya̭gne̱ sada̱mitsa̭ma̱nyavo̭ de̱vāso̭ de̱vama̭ra̱tiṃ nyḙri̱ra iti̱ kratvā̭ nyeri̱re |\nama̭rtyaṃ yajata̱ martye̱ṣvā de̱vamādḙvaṃ janata̱ pracḙtasa̱ṃ viśva̱mādḙvaṃ janata̱ pracḙtasam ||",

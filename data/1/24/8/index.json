@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 24,
+        "mantra": 8
+    },
     "number": 8,
     "text": "उ॒रुं हि राजा॒ वरु॑णश्च॒कार॒ सूर्या॑य॒ पन्था॒मन्वे॑त॒वा उ॑ ।\nअ॒पदे॒ पादा॒ प्रति॑धातवेऽकरु॒ताप॑व॒क्ता हृ॑दया॒विध॑श्चित् ॥",
     "iast": "u̱ruṃ hi rājā̱ varṷṇaśca̱kāra̱ sūryā̭ya̱ panthā̱manvḙta̱vā ṷ |\na̱pade̱ pādā̱ prati̭dhātave'karu̱tāpa̭va̱ktā hṛ̭dayā̱vidha̭ścit ||",

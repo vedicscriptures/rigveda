@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 37,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्र शं॑सा॒ गोष्वघ्न्यं॑ क्री॒ळं यच्छर्धो॒ मारु॑तम् ।\nजम्भे॒ रस॑स्य वावृधे ॥",
     "iast": "pra śa̭ṃsā̱ goṣvaghnya̭ṃ krī̱ḻaṃ yacchardho̱ mārṷtam |\njambhe̱ rasa̭sya vāvṛdhe ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 57,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यु॒वां दे॒वास्त्रय॑ एकाद॒शास॑ः स॒त्याः स॒त्यस्य॑ ददृशे पु॒रस्ता॑त् ।\nअ॒स्माकं॑ य॒ज्ञं सव॑नं जुषा॒णा पा॒तं सोम॑मश्विना॒ दीद्य॑ग्नी ॥",
     "iast": "yu̱vāṃ de̱vāstraya̭ ekāda̱śāsa̭ḥ sa̱tyāḥ sa̱tyasya̭ dadṛśe pu̱rastā̭t |\na̱smāka̭ṃ ya̱jñaṃ sava̭naṃ juṣā̱ṇā pā̱taṃ soma̭maśvinā̱ dīdya̭gnī ||",

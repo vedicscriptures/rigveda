@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 2
+    },
     "number": 2,
     "text": "इन्द्र॑स्ते सोम सु॒तस्य॑ पेया॒ः क्रत्वे॒ दक्षा॑य॒ विश्वे॑ च दे॒वाः ॥",
     "iast": "indra̭ste soma su̱tasya̭ peyā̱ḥ kratve̱ dakṣā̭ya̱ viśvḙ ca de̱vāḥ ||",

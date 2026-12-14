@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 32,
+        "mantra": 15
+    },
     "number": 15,
     "text": "इन्द्रो॑ या॒तोऽव॑सितस्य॒ राजा॒ शम॑स्य च शृ॒ङ्गिणो॒ वज्र॑बाहुः ।\nसेदु॒ राजा॑ क्षयति चर्षणी॒नाम॒रान्न ने॒मिः परि॒ ता ब॑भूव ॥",
     "iast": "indro̭ yā̱to'va̭sitasya̱ rājā̱ śama̭sya ca śṛ̱ṅgiṇo̱ vajra̭bāhuḥ |\nsedu̱ rājā̭ kṣayati carṣaṇī̱nāma̱rānna ne̱miḥ pari̱ tā ba̭bhūva ||",

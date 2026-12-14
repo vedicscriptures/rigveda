@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 2
+    },
     "number": 2,
     "text": "क्व१॒॑ वोऽश्वा॒ः क्वा॒३॒॑भीश॑वः क॒थं शे॑क क॒था य॑य ।\nपृ॒ष्ठे सदो॑ न॒सोर्यम॑ः ॥",
     "iast": "kva1̱̭ vo'śvā̱ḥ kvā̱3̱̭bhīśa̭vaḥ ka̱thaṃ śḙka ka̱thā ya̭ya |\npṛ̱ṣṭhe sado̭ na̱soryama̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 12
+    },
     "number": 12,
     "text": "उ॒त त्वा॒ नम॑सा व॒यं होत॒र्वरे॑ण्यक्रतो ।\nअग्ने॑ स॒मिद्भि॑रीमहे ॥",
     "iast": "u̱ta tvā̱ nama̭sā va̱yaṃ hota̱rvarḙṇyakrato |\nagnḙ sa̱midbhi̭rīmahe ||",

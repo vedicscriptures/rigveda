@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 94,
+        "mantra": 8
+    },
     "number": 8,
     "text": "पूर्वो॑ देवा भवतु सुन्व॒तो रथो॒ऽस्माकं॒ शंसो॑ अ॒भ्य॑स्तु दू॒ढ्य॑ः ।\nतदा जा॑नीतो॒त पु॑ष्यता॒ वचोऽग्ने॑ स॒ख्ये मा रि॑षामा व॒यं तव॑ ॥",
     "iast": "pūrvo̭ devā bhavatu sunva̱to ratho̱'smāka̱ṃ śaṃso̭ a̱bhya̭stu dū̱ḍhya̭ḥ |\ntadā jā̭nīto̱ta pṷṣyatā̱ vaco'gnḙ sa̱khye mā ri̭ṣāmā va̱yaṃ tava̭ ||",

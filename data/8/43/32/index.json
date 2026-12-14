@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 32
+    },
     "number": 32,
     "text": "स त्वम॑ग्ने वि॒भाव॑सुः सृ॒जन्सूर्यो॒ न र॒श्मिभि॑ः ।\nशर्ध॒न्तमां॑सि जिघ्नसे ॥",
     "iast": "sa tvama̭gne vi̱bhāva̭suḥ sṛ̱jansūryo̱ na ra̱śmibhi̭ḥ |\nśardha̱ntamā̭ṃsi jighnase ||",

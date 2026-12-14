@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 28
+    },
     "number": 28,
     "text": "ए॒वा ह्यसि॑ वीर॒युरे॒वा शूर॑ उ॒त स्थि॒रः ।\nए॒वा ते॒ राध्यं॒ मन॑ः ॥",
     "iast": "e̱vā hyasi̭ vīra̱yure̱vā śūra̭ u̱ta sthi̱raḥ |\ne̱vā te̱ rādhya̱ṃ mana̭ḥ ||",

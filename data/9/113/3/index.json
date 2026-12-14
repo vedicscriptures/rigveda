@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 113,
+        "mantra": 3
+    },
     "number": 3,
     "text": "प॒र्जन्य॑वृद्धं महि॒षं तं सूर्य॑स्य दुहि॒ताभ॑रत् ।\nतं ग॑न्ध॒र्वाः प्रत्य॑गृभ्ण॒न्तं सोमे॒ रस॒माद॑धु॒रिन्द्रा॑येन्दो॒ परि॑ स्रव ॥",
     "iast": "pa̱rjanya̭vṛddhaṃ mahi̱ṣaṃ taṃ sūrya̭sya duhi̱tābha̭rat |\ntaṃ ga̭ndha̱rvāḥ pratya̭gṛbhṇa̱ntaṃ some̱ rasa̱māda̭dhu̱rindrā̭yendo̱ pari̭ srava ||",

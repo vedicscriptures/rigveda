@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 97,
+        "mantra": 15
+    },
     "number": 15,
     "text": "याः फ॒लिनी॒र्या अ॑फ॒ला अ॑पु॒ष्पा याश्च॑ पु॒ष्पिणी॑ः ।\nबृह॒स्पति॑प्रसूता॒स्ता नो॑ मुञ्च॒न्त्वंह॑सः ॥",
     "iast": "yāḥ pha̱linī̱ryā a̭pha̱lā a̭pu̱ṣpā yāśca̭ pu̱ṣpiṇī̭ḥ |\nbṛha̱spati̭prasūtā̱stā no̭ muñca̱ntvaṃha̭saḥ ||",

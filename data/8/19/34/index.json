@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 34
+    },
     "number": 34,
     "text": "यमा॑दित्यासो अद्रुहः पा॒रं नय॑थ॒ मर्त्य॑म् ।\nम॒घोनां॒ विश्वे॑षां सुदानवः ॥",
     "iast": "yamā̭dityāso adruhaḥ pā̱raṃ naya̭tha̱ martya̭m |\nma̱ghonā̱ṃ viśvḙṣāṃ sudānavaḥ ||",

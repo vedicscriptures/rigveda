@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 11,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒ग्निर्धि॒या स चे॑तति के॒तुर्य॒ज्ञस्य॑ पू॒र्व्यः ।\nअर्थं॒ ह्य॑स्य त॒रणि॑ ॥",
     "iast": "a̱gnirdhi̱yā sa cḙtati ke̱turya̱jñasya̭ pū̱rvyaḥ |\nartha̱ṃ hya̭sya ta̱raṇi̭ ||",

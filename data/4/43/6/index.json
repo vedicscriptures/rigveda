@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 43,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सिन्धु॑र्ह वां र॒सया॑ सिञ्च॒दश्वा॑न्घृ॒णा वयो॑ऽरु॒षास॒ः परि॑ ग्मन् ।\nतदू॒ षु वा॑मजि॒रं चे॑ति॒ यानं॒ येन॒ पती॒ भव॑थः सू॒र्याया॑ः ॥",
     "iast": "sindhṷrha vāṃ ra̱sayā̭ siñca̱daśvā̭nghṛ̱ṇā vayo̭'ru̱ṣāsa̱ḥ pari̭ gman |\ntadū̱ ṣu vā̭maji̱raṃ cḙti̱ yāna̱ṃ yena̱ patī̱ bhava̭thaḥ sū̱ryāyā̭ḥ ||",

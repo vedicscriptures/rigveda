@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 189,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्रिं॒शद्धाम॒ वि रा॑जति॒ वाक्प॑तं॒गाय॑ धीयते ।\nप्रति॒ वस्तो॒रह॒ द्युभि॑ः ॥",
     "iast": "tri̱ṃśaddhāma̱ vi rā̭jati̱ vākpa̭ta̱ṃgāya̭ dhīyate |\nprati̱ vasto̱raha̱ dyubhi̭ḥ ||",

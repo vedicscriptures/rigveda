@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 14
+    },
     "number": 14,
     "text": "तमिद्व॑र्धन्तु नो॒ गिरो॑ व॒त्सं सं॒शिश्व॑रीरिव ।\nय इन्द्र॑स्य हृदं॒सनि॑ः ॥",
     "iast": "tamidva̭rdhantu no̱ giro̭ va̱tsaṃ sa̱ṃśiśva̭rīriva |\nya indra̭sya hṛda̱ṃsani̭ḥ ||",

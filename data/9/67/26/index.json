@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 26
+    },
     "number": 26,
     "text": "त्रि॒भिष्ट्वं दे॑व सवित॒र्वर्षि॑ष्ठैः सोम॒ धाम॑भिः ।\nअग्ने॒ दक्षै॑ः पुनीहि नः ॥",
     "iast": "tri̱bhiṣṭvaṃ dḙva savita̱rvarṣi̭ṣṭhaiḥ soma̱ dhāma̭bhiḥ |\nagne̱ dakṣai̭ḥ punīhi naḥ ||",

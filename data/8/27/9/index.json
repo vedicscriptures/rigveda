@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 27,
+        "mantra": 9
+    },
     "number": 9,
     "text": "वि नो॑ देवासो अद्रु॒होऽच्छि॑द्रं॒ शर्म॑ यच्छत ।\nन यद्दू॒राद्व॑सवो॒ नू चि॒दन्ति॑तो॒ वरू॑थमाद॒धर्ष॑ति ॥",
     "iast": "vi no̭ devāso adru̱ho'cchi̭dra̱ṃ śarma̭ yacchata |\nna yaddū̱rādva̭savo̱ nū ci̱danti̭to̱ varṷ̄thamāda̱dharṣa̭ti ||",

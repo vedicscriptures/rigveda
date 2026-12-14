@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 21,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उ॒ग्रा सन्ता॑ हवामह॒ उपे॒दं सव॑नं सु॒तम् ।\nइ॒न्द्रा॒ग्नी एह ग॑च्छताम् ॥",
     "iast": "u̱grā santā̭ havāmaha̱ upe̱daṃ sava̭naṃ su̱tam |\ni̱ndrā̱gnī eha ga̭cchatām ||",

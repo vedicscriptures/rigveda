@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 62,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तत्सु वां॑ मित्रावरुणा महि॒त्वमी॒र्मा त॒स्थुषी॒रह॑भिर्दुदुह्रे ।\nविश्वा॑ः पिन्वथ॒ः स्वस॑रस्य॒ धेना॒ अनु॑ वा॒मेक॑ः प॒विरा व॑वर्त ॥",
     "iast": "tatsu vā̭ṃ mitrāvaruṇā mahi̱tvamī̱rmā ta̱sthuṣī̱raha̭bhirduduhre |\nviśvā̭ḥ pinvatha̱ḥ svasa̭rasya̱ dhenā̱ anṷ vā̱meka̭ḥ pa̱virā va̭varta ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 29,
+        "mantra": 12
+    },
     "number": 12,
     "text": "सु॒नि॒र्मथा॒ निर्म॑थितः सुनि॒धा निहि॑तः क॒विः ।\nअग्ने॑ स्वध्व॒रा कृ॑णु दे॒वान्दे॑वय॒ते य॑ज ॥",
     "iast": "su̱ni̱rmathā̱ nirma̭thitaḥ suni̱dhā nihi̭taḥ ka̱viḥ |\nagnḙ svadhva̱rā kṛ̭ṇu de̱vāndḙvaya̱te ya̭ja ||",

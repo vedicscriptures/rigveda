@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 29,
+        "mantra": 11
+    },
     "number": 11,
     "text": "तनू॒नपा॑दुच्यते॒ गर्भ॑ आसु॒रो नरा॒शंसो॑ भवति॒ यद्वि॒जाय॑ते ।\nमा॒त॒रिश्वा॒ यदमि॑मीत मा॒तरि॒ वात॑स्य॒ सर्गो॑ अभव॒त्सरी॑मणि ॥",
     "iast": "tanū̱napā̭ducyate̱ garbha̭ āsu̱ro narā̱śaṃso̭ bhavati̱ yadvi̱jāya̭te |\nmā̱ta̱riśvā̱ yadami̭mīta mā̱tari̱ vāta̭sya̱ sargo̭ abhava̱tsarī̭maṇi ||",

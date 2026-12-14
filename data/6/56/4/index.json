@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 56,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यद॒द्य त्वा॑ पुरुष्टुत॒ ब्रवा॑म दस्र मन्तुमः ।\nतत्सु नो॒ मन्म॑ साधय ॥",
     "iast": "yada̱dya tvā̭ puruṣṭuta̱ bravā̭ma dasra mantumaḥ |\ntatsu no̱ manma̭ sādhaya ||",

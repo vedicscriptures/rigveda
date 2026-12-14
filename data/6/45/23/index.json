@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 23
+    },
     "number": 23,
     "text": "न घा॒ वसु॒र्नि य॑मते दा॒नं वाज॑स्य॒ गोम॑तः ।\nयत्सी॒मुप॒ श्रव॒द्गिर॑ः ॥",
     "iast": "na ghā̱ vasu̱rni ya̭mate dā̱naṃ vāja̭sya̱ goma̭taḥ |\nyatsī̱mupa̱ śrava̱dgira̭ḥ ||",

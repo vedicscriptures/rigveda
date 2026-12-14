@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 19
+    },
     "number": 19,
     "text": "अर्षा॑ सोम द्यु॒मत्त॑मो॒ऽभि द्रोणा॑नि॒ रोरु॑वत् ।\nसीद॑ञ्छ्ये॒नो न योनि॒मा ॥",
     "iast": "arṣā̭ soma dyu̱matta̭mo̱'bhi droṇā̭ni̱ rorṷvat |\nsīda̭ñchye̱no na yoni̱mā ||",

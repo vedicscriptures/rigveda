@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 55,
+        "mantra": 6
+    },
     "number": 6,
     "text": "य आस्ते॒ यश्च॒ चर॑ति॒ यश्च॒ पश्य॑ति नो॒ जन॑ः ।\nतेषां॒ सं ह॑न्मो अ॒क्षाणि॒ यथे॒दं ह॒र्म्यं तथा॑ ॥",
     "iast": "ya āste̱ yaśca̱ cara̭ti̱ yaśca̱ paśya̭ti no̱ jana̭ḥ |\nteṣā̱ṃ saṃ ha̭nmo a̱kṣāṇi̱ yathe̱daṃ ha̱rmyaṃ tathā̭ ||",

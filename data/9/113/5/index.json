@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 113,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स॒त्यमु॑ग्रस्य बृह॒तः सं स्र॑वन्ति संस्र॒वाः ।\nसं य॑न्ति र॒सिनो॒ रसा॑ः पुना॒नो ब्रह्म॑णा हर॒ इन्द्रा॑येन्दो॒ परि॑ स्रव ॥",
     "iast": "sa̱tyamṷgrasya bṛha̱taḥ saṃ sra̭vanti saṃsra̱vāḥ |\nsaṃ ya̭nti ra̱sino̱ rasā̭ḥ punā̱no brahma̭ṇā hara̱ indrā̭yendo̱ pari̭ srava ||",

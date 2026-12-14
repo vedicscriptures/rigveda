@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 79,
+        "mantra": 4
+    },
     "number": 4,
     "text": "त्वं चि॒त्ती तव॒ दक्षै॑र्दि॒व आ पृ॑थि॒व्या ऋ॑जीषिन् ।\nयावी॑र॒घस्य॑ चि॒द्द्वेष॑ः ॥",
     "iast": "tvaṃ ci̱ttī tava̱ dakṣai̭rdi̱va ā pṛ̭thi̱vyā ṛ̭jīṣin |\nyāvī̭ra̱ghasya̭ ci̱ddveṣa̭ḥ ||",

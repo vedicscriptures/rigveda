@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 76,
+        "mantra": 10
+    },
     "number": 10,
     "text": "उ॒त्तिष्ठ॒न्नोज॑सा स॒ह पी॒त्वी शिप्रे॑ अवेपयः ।\nसोम॑मिन्द्र च॒मू सु॒तम् ॥",
     "iast": "u̱ttiṣṭha̱nnoja̭sā sa̱ha pī̱tvī śiprḙ avepayaḥ |\nsoma̭mindra ca̱mū su̱tam ||",

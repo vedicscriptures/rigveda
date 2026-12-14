@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 71,
+        "mantra": 2
+    },
     "number": 2,
     "text": "दे॒वस्य॑ व॒यं स॑वि॒तुः सवी॑मनि॒ श्रेष्ठे॑ स्याम॒ वसु॑नश्च दा॒वने॑ ।\nयो विश्व॑स्य द्वि॒पदो॒ यश्चतु॑ष्पदो नि॒वेश॑ने प्रस॒वे चासि॒ भूम॑नः ॥",
     "iast": "de̱vasya̭ va̱yaṃ sa̭vi̱tuḥ savī̭mani̱ śreṣṭhḙ syāma̱ vasṷnaśca dā̱vanḙ |\nyo viśva̭sya dvi̱pado̱ yaścatṷṣpado ni̱veśa̭ne prasa̱ve cāsi̱ bhūma̭naḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 95,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उ॒भे भ॒द्रे जो॑षयेते॒ न मेने॒ गावो॒ न वा॒श्रा उप॑ तस्थु॒रेवै॑ः ।\nस दक्षा॑णां॒ दक्ष॑पतिर्बभूवा॒ञ्जन्ति॒ यं द॑क्षिण॒तो ह॒विर्भि॑ः ॥",
     "iast": "u̱bhe bha̱dre jo̭ṣayete̱ na mene̱ gāvo̱ na vā̱śrā upa̭ tasthu̱revai̭ḥ |\nsa dakṣā̭ṇā̱ṃ dakṣa̭patirbabhūvā̱ñjanti̱ yaṃ da̭kṣiṇa̱to ha̱virbhi̭ḥ ||",

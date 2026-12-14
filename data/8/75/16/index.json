@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 75,
+        "mantra": 16
+    },
     "number": 16,
     "text": "वि॒द्मा हि ते॑ पु॒रा व॒यमग्ने॑ पि॒तुर्यथाव॑सः ।\nअधा॑ ते सु॒म्नमी॑महे ॥",
     "iast": "vi̱dmā hi tḙ pu̱rā va̱yamagnḙ pi̱turyathāva̭saḥ |\nadhā̭ te su̱mnamī̭mahe ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 131,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्वं तमि॑न्द्र वावृधा॒नो अ॑स्म॒युर॑मित्र॒यन्तं॑ तुविजात॒ मर्त्यं॒ वज्रे॑ण शूर॒ मर्त्य॑म् ।\nज॒हि यो नो॑ अघा॒यति॑ शृणु॒ष्व सु॒श्रव॑स्तमः ।\nरि॒ष्टं न याम॒न्नप॑ भूतु दुर्म॒तिर्विश्वाप॑ भूतु दुर्म॒तिः ॥",
     "iast": "tvaṃ tami̭ndra vāvṛdhā̱no a̭sma̱yura̭mitra̱yanta̭ṃ tuvijāta̱ martya̱ṃ vajrḙṇa śūra̱ martya̭m |\nja̱hi yo no̭ aghā̱yati̭ śṛṇu̱ṣva su̱śrava̭stamaḥ |\nri̱ṣṭaṃ na yāma̱nnapa̭ bhūtu durma̱tirviśvāpa̭ bhūtu durma̱tiḥ ||",

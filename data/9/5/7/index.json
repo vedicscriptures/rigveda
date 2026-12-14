@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 5,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उ॒भा दे॒वा नृ॒चक्ष॑सा॒ होता॑रा॒ दैव्या॑ हुवे ।\nपव॑मान॒ इन्द्रो॒ वृषा॑ ॥",
     "iast": "u̱bhā de̱vā nṛ̱cakṣa̭sā̱ hotā̭rā̱ daivyā̭ huve |\npava̭māna̱ indro̱ vṛṣā̭ ||",

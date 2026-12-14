@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 48,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उषो॒ ये ते॒ प्र यामे॑षु यु॒ञ्जते॒ मनो॑ दा॒नाय॑ सू॒रय॑ः ।\nअत्राह॒ तत्कण्व॑ एषां॒ कण्व॑तमो॒ नाम॑ गृणाति नृ॒णाम् ॥",
     "iast": "uṣo̱ ye te̱ pra yāmḙṣu yu̱ñjate̱ mano̭ dā̱nāya̭ sū̱raya̭ḥ |\natrāha̱ tatkaṇva̭ eṣā̱ṃ kaṇva̭tamo̱ nāma̭ gṛṇāti nṛ̱ṇām ||",

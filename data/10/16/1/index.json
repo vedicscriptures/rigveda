@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 16,
+        "mantra": 1
+    },
     "number": 1,
     "text": "मैन॑मग्ने॒ वि द॑हो॒ माभि शो॑चो॒ मास्य॒ त्वचं॑ चिक्षिपो॒ मा शरी॑रम् ।\nय॒दा शृ॒तं कृ॒णवो॑ जातवे॒दोऽथे॑मेनं॒ प्र हि॑णुतात्पि॒तृभ्य॑ः ॥",
     "iast": "maina̭magne̱ vi da̭ho̱ mābhi śo̭co̱ māsya̱ tvaca̭ṃ cikṣipo̱ mā śarī̭ram |\nya̱dā śṛ̱taṃ kṛ̱ṇavo̭ jātave̱do'thḙmena̱ṃ pra hi̭ṇutātpi̱tṛbhya̭ḥ ||",

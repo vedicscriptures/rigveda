@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 23
+    },
     "number": 23,
     "text": "आ न॑ इन्द्र म॒हीमिषं॒ पुरं॒ न द॑र्षि॒ गोम॑तीम् ।\nउ॒त प्र॒जां सु॒वीर्य॑म् ॥",
     "iast": "ā na̭ indra ma̱hīmiṣa̱ṃ pura̱ṃ na da̭rṣi̱ goma̭tīm |\nu̱ta pra̱jāṃ su̱vīrya̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 37,
+        "mantra": 8
+    },
     "number": 8,
     "text": "आ नो॒ राधां॑सि सवितः स्त॒वध्या॒ आ रायो॑ यन्तु॒ पर्व॑तस्य रा॒तौ ।\nसदा॑ नो दि॒व्यः पा॒युः सि॑षक्तु यू॒यं पा॑त स्व॒स्तिभि॒ः सदा॑ नः ॥",
     "iast": "ā no̱ rādhā̭ṃsi savitaḥ sta̱vadhyā̱ ā rāyo̭ yantu̱ parva̭tasya rā̱tau |\nsadā̭ no di̱vyaḥ pā̱yuḥ si̭ṣaktu yū̱yaṃ pā̭ta sva̱stibhi̱ḥ sadā̭ naḥ ||",

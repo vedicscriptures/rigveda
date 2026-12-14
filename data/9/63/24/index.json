@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 24
+    },
     "number": 24,
     "text": "अ॒प॒घ्नन्प॑वसे॒ मृध॑ः क्रतु॒वित्सो॑म मत्स॒रः ।\nनु॒दस्वादे॑वयुं॒ जन॑म् ॥",
     "iast": "a̱pa̱ghnanpa̭vase̱ mṛdha̭ḥ kratu̱vitso̭ma matsa̱raḥ |\nnu̱dasvādḙvayu̱ṃ jana̭m ||",

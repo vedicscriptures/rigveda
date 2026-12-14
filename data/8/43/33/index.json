@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 33
+    },
     "number": 33,
     "text": "तत्ते॑ सहस्व ईमहे दा॒त्रं यन्नोप॒दस्य॑ति ।\nत्वद॑ग्ने॒ वार्यं॒ वसु॑ ॥",
     "iast": "tattḙ sahasva īmahe dā̱traṃ yannopa̱dasya̭ti |\ntvada̭gne̱ vārya̱ṃ vasṷ ||",

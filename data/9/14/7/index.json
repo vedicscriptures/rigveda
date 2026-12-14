@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 14,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒भि क्षिप॒ः सम॑ग्मत म॒र्जय॑न्तीरि॒षस्पति॑म् ।\nपृ॒ष्ठा गृ॑भ्णत वा॒जिन॑ः ॥",
     "iast": "a̱bhi kṣipa̱ḥ sama̭gmata ma̱rjaya̭ntīri̱ṣaspati̭m |\npṛ̱ṣṭhā gṛ̭bhṇata vā̱jina̭ḥ ||",

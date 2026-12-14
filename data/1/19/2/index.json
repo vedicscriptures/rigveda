@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 19,
+        "mantra": 2
+    },
     "number": 2,
     "text": "न॒हि दे॒वो न मर्त्यो॑ म॒हस्तव॒ क्रतुं॑ प॒रः ।\nम॒रुद्भि॑रग्न॒ आ ग॑हि ॥",
     "iast": "na̱hi de̱vo na martyo̭ ma̱hastava̱ kratṷṃ pa̱raḥ |\nma̱rudbhi̭ragna̱ ā ga̭hi ||",

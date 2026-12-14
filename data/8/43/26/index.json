@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 26
+    },
     "number": 26,
     "text": "घ्नन्मृ॒ध्राण्यप॒ द्विषो॒ दह॒न्रक्षां॑सि वि॒श्वहा॑ ।\nअग्ने॑ ति॒ग्मेन॑ दीदिहि ॥",
     "iast": "ghnanmṛ̱dhrāṇyapa̱ dviṣo̱ daha̱nrakṣā̭ṃsi vi̱śvahā̭ |\nagnḙ ti̱gmena̭ dīdihi ||",

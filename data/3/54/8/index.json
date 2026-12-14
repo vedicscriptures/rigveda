@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 54,
+        "mantra": 8
+    },
     "number": 8,
     "text": "विश्वेदे॒ते जनि॑मा॒ सं वि॑विक्तो म॒हो दे॒वान्बिभ्र॑ती॒ न व्य॑थेते ।\nएज॑द्ध्रु॒वं प॑त्यते॒ विश्व॒मेकं॒ चर॑त्पत॒त्रि विषु॑णं॒ वि जा॒तम् ॥",
     "iast": "viśvede̱te jani̭mā̱ saṃ vi̭vikto ma̱ho de̱vānbibhra̭tī̱ na vya̭thete |\neja̭ddhru̱vaṃ pa̭tyate̱ viśva̱meka̱ṃ cara̭tpata̱tri viṣṷṇa̱ṃ vi jā̱tam ||",

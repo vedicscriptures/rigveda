@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 33
+    },
     "number": 33,
     "text": "एह वां॑ प्रुषि॒तप्स॑वो॒ वयो॑ वहन्तु प॒र्णिन॑ः ।\nअच्छा॑ स्वध्व॒रं जन॑म् ॥",
     "iast": "eha vā̭ṃ pruṣi̱tapsa̭vo̱ vayo̭ vahantu pa̱rṇina̭ḥ |\nacchā̭ svadhva̱raṃ jana̭m ||",

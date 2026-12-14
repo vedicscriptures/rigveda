@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 36
+    },
     "number": 36,
     "text": "ए॒वा न॑ः सोम परिषि॒च्यमा॑न॒ आ प॑वस्व पू॒यमा॑नः स्व॒स्ति ।\nइन्द्र॒मा वि॑श बृह॒ता रवे॑ण व॒र्धया॒ वाचं॑ ज॒नया॒ पुरं॑धिम् ॥",
     "iast": "e̱vā na̭ḥ soma pariṣi̱cyamā̭na̱ ā pa̭vasva pū̱yamā̭naḥ sva̱sti |\nindra̱mā vi̭śa bṛha̱tā ravḙṇa va̱rdhayā̱ vāca̭ṃ ja̱nayā̱ pura̭ṃdhim ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 18,
+        "mantra": 8
+    },
     "number": 8,
     "text": "न म॒ इन्द्रे॑ण स॒ख्यं वि यो॑षद॒स्मभ्य॑मस्य॒ दक्षि॑णा दुहीत ।\nउप॒ ज्येष्ठे॒ वरू॑थे॒ गभ॑स्तौ प्रा॒येप्रा॑ये जिगी॒वांस॑ः स्याम ॥",
     "iast": "na ma̱ indrḙṇa sa̱khyaṃ vi yo̭ṣada̱smabhya̭masya̱ dakṣi̭ṇā duhīta |\nupa̱ jyeṣṭhe̱ varṷ̄the̱ gabha̭stau prā̱yeprā̭ye jigī̱vāṃsa̭ḥ syāma ||",

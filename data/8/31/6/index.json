@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 31,
+        "mantra": 6
+    },
     "number": 6,
     "text": "प्रति॑ प्राश॒व्याँ॑ इतः स॒म्यञ्चा॑ ब॒र्हिरा॑शाते ।\nन ता वाजे॑षु वायतः ॥",
     "iast": "prati̭ prāśa̱vyā̭m̐ itaḥ sa̱myañcā̭ ba̱rhirā̭śāte |\nna tā vājḙṣu vāyataḥ ||",

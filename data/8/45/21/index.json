@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 21
+    },
     "number": 21,
     "text": "स्तो॒त्रमिन्द्रा॑य गायत पुरुनृ॒म्णाय॒ सत्व॑ने ।\nनकि॒र्यं वृ॑ण्व॒ते यु॒धि ॥",
     "iast": "sto̱tramindrā̭ya gāyata purunṛ̱mṇāya̱ satva̭ne |\nnaki̱ryaṃ vṛ̭ṇva̱te yu̱dhi ||",

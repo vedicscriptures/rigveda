@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 95,
+        "mantra": 2
+    },
     "number": 2,
     "text": "हरि॑ः सृजा॒नः प॒थ्या॑मृ॒तस्येय॑र्ति॒ वाच॑मरि॒तेव॒ नाव॑म् ।\nदे॒वो दे॒वानां॒ गुह्या॑नि॒ नामा॒विष्कृ॑णोति ब॒र्हिषि॑ प्र॒वाचे॑ ॥",
     "iast": "hari̭ḥ sṛjā̱naḥ pa̱thyā̭mṛ̱tasyeya̭rti̱ vāca̭mari̱teva̱ nāva̭m |\nde̱vo de̱vānā̱ṃ guhyā̭ni̱ nāmā̱viṣkṛ̭ṇoti ba̱rhiṣi̭ pra̱vācḙ ||",

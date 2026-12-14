@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 18
+    },
     "number": 18,
     "text": "प्रचे॑तसं त्वा क॒वेऽग्ने॑ दू॒तं वरे॑ण्यम् ।\nह॒व्य॒वाहं॒ नि षे॑दिरे ॥",
     "iast": "pracḙtasaṃ tvā ka̱ve'gnḙ dū̱taṃ varḙṇyam |\nha̱vya̱vāha̱ṃ ni ṣḙdire ||",

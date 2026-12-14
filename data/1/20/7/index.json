@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 20,
+        "mantra": 7
+    },
     "number": 7,
     "text": "ते नो॒ रत्ना॑नि धत्तन॒ त्रिरा साप्ता॑नि सुन्व॒ते ।\nएक॑मेकं सुश॒स्तिभि॑ः ॥",
     "iast": "te no̱ ratnā̭ni dhattana̱ trirā sāptā̭ni sunva̱te |\neka̭mekaṃ suśa̱stibhi̭ḥ ||",

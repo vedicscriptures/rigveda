@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 29,
+        "mantra": 7
+    },
     "number": 7,
     "text": "जा॒तो अ॒ग्नी रो॑चते॒ चेकि॑तानो वा॒जी विप्र॑ः कविश॒स्तः सु॒दानु॑ः ।\nयं दे॒वास॒ ईड्यं॑ विश्व॒विदं॑ हव्य॒वाह॒मद॑धुरध्व॒रेषु॑ ॥",
     "iast": "jā̱to a̱gnī ro̭cate̱ ceki̭tāno vā̱jī vipra̭ḥ kaviśa̱staḥ su̱dānṷḥ |\nyaṃ de̱vāsa̱ īḍya̭ṃ viśva̱vida̭ṃ havya̱vāha̱mada̭dhuradhva̱reṣṷ ||",

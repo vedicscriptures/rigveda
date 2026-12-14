@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 113,
+        "mantra": 10
+    },
     "number": 10,
     "text": "यत्र॒ कामा॑ निका॒माश्च॒ यत्र॑ ब्र॒ध्नस्य॑ वि॒ष्टप॑म् ।\nस्व॒धा च॒ यत्र॒ तृप्ति॑श्च॒ तत्र॒ माम॒मृतं॑ कृ॒धीन्द्रा॑येन्दो॒ परि॑ स्रव ॥",
     "iast": "yatra̱ kāmā̭ nikā̱māśca̱ yatra̭ bra̱dhnasya̭ vi̱ṣṭapa̭m |\nsva̱dhā ca̱ yatra̱ tṛpti̭śca̱ tatra̱ māma̱mṛta̭ṃ kṛ̱dhīndrā̭yendo̱ pari̭ srava ||",

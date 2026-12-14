@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 75,
+        "mantra": 17
+    },
     "number": 17,
     "text": "यत्र॑ बा॒णाः स॒म्पत॑न्ति कुमा॒रा वि॑शि॒खा इ॑व ।\nतत्रा॑ नो॒ ब्रह्म॑ण॒स्पति॒रदि॑ति॒ः शर्म॑ यच्छतु वि॒श्वाहा॒ शर्म॑ यच्छतु ॥",
     "iast": "yatra̭ bā̱ṇāḥ sa̱mpata̭nti kumā̱rā vi̭śi̱khā i̭va |\ntatrā̭ no̱ brahma̭ṇa̱spati̱radi̭ti̱ḥ śarma̭ yacchatu vi̱śvāhā̱ śarma̭ yacchatu ||",

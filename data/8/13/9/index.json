@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उ॒तो पति॒र्य उ॒च्यते॑ कृष्टी॒नामेक॒ इद्व॒शी ।\nन॒मो॒वृ॒धैर॑व॒स्युभि॑ः सु॒ते र॑ण ॥",
     "iast": "u̱to pati̱rya u̱cyatḙ kṛṣṭī̱nāmeka̱ idva̱śī |\nna̱mo̱vṛ̱dhaira̭va̱syubhi̭ḥ su̱te ra̭ṇa ||",

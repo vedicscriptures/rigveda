@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 56
+    },
     "number": 56,
     "text": "ए॒ष वि॑श्व॒वित्प॑वते मनी॒षी सोमो॒ विश्व॑स्य॒ भुव॑नस्य॒ राजा॑ ।\nद्र॒प्साँ ई॒रय॑न्वि॒दथे॒ष्विन्दु॒र्वि वार॒मव्यं॑ स॒मयाति॑ याति ॥",
     "iast": "e̱ṣa vi̭śva̱vitpa̭vate manī̱ṣī somo̱ viśva̭sya̱ bhuva̭nasya̱ rājā̭ |\ndra̱psām̐ ī̱raya̭nvi̱dathe̱ṣvindu̱rvi vāra̱mavya̭ṃ sa̱mayāti̭ yāti ||",

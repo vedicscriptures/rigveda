@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 32,
+        "mantra": 7
+    },
     "number": 7,
     "text": "व॒यं घा॑ ते॒ अपि॑ ष्मसि स्तो॒तार॑ इन्द्र गिर्वणः ।\nत्वं नो॑ जिन्व सोमपाः ॥",
     "iast": "va̱yaṃ ghā̭ te̱ api̭ ṣmasi sto̱tāra̭ indra girvaṇaḥ |\ntvaṃ no̭ jinva somapāḥ ||",

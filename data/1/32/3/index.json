@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 32,
+        "mantra": 3
+    },
     "number": 3,
     "text": "वृ॒षा॒यमा॑णोऽवृणीत॒ सोमं॒ त्रिक॑द्रुकेष्वपिबत्सु॒तस्य॑ ।\nआ साय॑कं म॒घवा॑दत्त॒ वज्र॒मह॑न्नेनं प्रथम॒जामही॑नाम् ॥",
     "iast": "vṛ̱ṣā̱yamā̭ṇo'vṛṇīta̱ soma̱ṃ trika̭drukeṣvapibatsu̱tasya̭ |\nā sāya̭kaṃ ma̱ghavā̭datta̱ vajra̱maha̭nnenaṃ prathama̱jāmahī̭nām ||",

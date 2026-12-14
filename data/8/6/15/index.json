@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 15
+    },
     "number": 15,
     "text": "न द्याव॒ इन्द्र॒मोज॑सा॒ नान्तरि॑क्षाणि व॒ज्रिण॑म् ।\nन वि॑व्यचन्त॒ भूम॑यः ॥",
     "iast": "na dyāva̱ indra̱moja̭sā̱ nāntari̭kṣāṇi va̱jriṇa̭m |\nna vi̭vyacanta̱ bhūma̭yaḥ ||",

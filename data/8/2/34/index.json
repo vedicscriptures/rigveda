@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 34
+    },
     "number": 34,
     "text": "ए॒ष ए॒तानि॑ चका॒रेन्द्रो॒ विश्वा॒ योऽति॑ शृ॒ण्वे ।\nवा॒ज॒दावा॑ म॒घोना॑म् ॥",
     "iast": "e̱ṣa e̱tāni̭ cakā̱rendro̱ viśvā̱ yo'ti̭ śṛ̱ṇve |\nvā̱ja̱dāvā̭ ma̱ghonā̭m ||",

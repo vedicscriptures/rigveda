@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 47,
+        "mantra": 14
+    },
     "number": 14,
     "text": "यच्च॒ गोषु॑ दु॒ष्ष्वप्न्यं॒ यच्चा॒स्मे दु॑हितर्दिवः ।\nत्रि॒ताय॒ तद्वि॑भावर्या॒प्त्याय॒ परा॑ वहाने॒हसो॑ व ऊ॒तय॑ः सुऊ॒तयो॑ व ऊ॒तय॑ः ॥",
     "iast": "yacca̱ goṣṷ du̱ṣṣvapnya̱ṃ yaccā̱sme dṷhitardivaḥ |\ntri̱tāya̱ tadvi̭bhāvaryā̱ptyāya̱ parā̭ vahāne̱haso̭ va ū̱taya̭ḥ suū̱tayo̭ va ū̱taya̭ḥ ||",

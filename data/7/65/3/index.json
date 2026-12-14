@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 65,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ता भूरि॑पाशा॒वनृ॑तस्य॒ सेतू॑ दुर॒त्येतू॑ रि॒पवे॒ मर्त्या॑य ।\nऋ॒तस्य॑ मित्रावरुणा प॒था वा॑म॒पो न ना॒वा दु॑रि॒ता त॑रेम ॥",
     "iast": "tā bhūri̭pāśā̱vanṛ̭tasya̱ setṷ̄ dura̱tyetṷ̄ ri̱pave̱ martyā̭ya |\nṛ̱tasya̭ mitrāvaruṇā pa̱thā vā̭ma̱po na nā̱vā dṷri̱tā ta̭rema ||",

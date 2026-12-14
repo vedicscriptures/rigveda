@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 19
+    },
     "number": 19,
     "text": "ये अ॒र्वाञ्च॒स्ताँ उ॒ परा॑च आहु॒र्ये परा॑ञ्च॒स्ताँ उ॑ अ॒र्वाच॑ आहुः ।\nइन्द्र॑श्च॒ या च॒क्रथु॑ः सोम॒ तानि॑ धु॒रा न यु॒क्ता रज॑सो वहन्ति ॥",
     "iast": "ye a̱rvāñca̱stām̐ u̱ parā̭ca āhu̱rye parā̭ñca̱stām̐ ṷ a̱rvāca̭ āhuḥ |\nindra̭śca̱ yā ca̱krathṷḥ soma̱ tāni̭ dhu̱rā na yu̱ktā raja̭so vahanti ||",

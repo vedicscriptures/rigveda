@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 96,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ज॒नी॒यन्तो॒ न्वग्र॑वः पुत्री॒यन्त॑ः सु॒दान॑वः ।\nसर॑स्वन्तं हवामहे ॥",
     "iast": "ja̱nī̱yanto̱ nvagra̭vaḥ putrī̱yanta̭ḥ su̱dāna̭vaḥ |\nsara̭svantaṃ havāmahe ||",

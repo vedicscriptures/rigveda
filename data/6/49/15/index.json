@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 49,
+        "mantra": 15
+    },
     "number": 15,
     "text": "नु नो॑ र॒यिं र॒थ्यं॑ चर्षणि॒प्रां पु॑रु॒वीरं॑ म॒ह ऋ॒तस्य॑ गो॒पाम् ।\nक्षयं॑ दाता॒जरं॒ येन॒ जना॒न्स्पृधो॒ अदे॑वीर॒भि च॒ क्रमा॑म॒ विश॒ आदे॑वीर॒भ्य१॒॑श्नवा॑म ॥",
     "iast": "nu no̭ ra̱yiṃ ra̱thya̭ṃ carṣaṇi̱prāṃ pṷru̱vīra̭ṃ ma̱ha ṛ̱tasya̭ go̱pām |\nkṣaya̭ṃ dātā̱jara̱ṃ yena̱ janā̱nspṛdho̱ adḙvīra̱bhi ca̱ kramā̭ma̱ viśa̱ ādḙvīra̱bhya1̱̭śnavā̭ma ||",

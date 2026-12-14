@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 6,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तं गोभि॒र्वृष॑णं॒ रसं॒ मदा॑य दे॒ववी॑तये ।\nसु॒तं भरा॑य॒ सं सृ॑ज ॥",
     "iast": "taṃ gobhi̱rvṛṣa̭ṇa̱ṃ rasa̱ṃ madā̭ya de̱vavī̭taye |\nsu̱taṃ bharā̭ya̱ saṃ sṛ̭ja ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 21,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒भि क्रत्वे॑न्द्र भू॒रध॒ ज्मन्न ते॑ विव्यङ्महि॒मानं॒ रजां॑सि ।\nस्वेना॒ हि वृ॒त्रं शव॑सा ज॒घन्थ॒ न शत्रु॒रन्तं॑ विविदद्यु॒धा ते॑ ॥",
     "iast": "a̱bhi kratvḙndra bhū̱radha̱ jmanna tḙ vivyaṅmahi̱māna̱ṃ rajā̭ṃsi |\nsvenā̱ hi vṛ̱traṃ śava̭sā ja̱ghantha̱ na śatru̱ranta̭ṃ vividadyu̱dhā tḙ ||",

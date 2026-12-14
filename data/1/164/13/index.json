@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 13
+    },
     "number": 13,
     "text": "पञ्चा॑रे च॒क्रे प॑रि॒वर्त॑माने॒ तस्मि॒न्ना त॑स्थु॒र्भुव॑नानि॒ विश्वा॑ ।\nतस्य॒ नाक्ष॑स्तप्यते॒ भूरि॑भारः स॒नादे॒व न शी॑र्यते॒ सना॑भिः ॥",
     "iast": "pañcā̭re ca̱kre pa̭ri̱varta̭māne̱ tasmi̱nnā ta̭sthu̱rbhuva̭nāni̱ viśvā̭ |\ntasya̱ nākṣa̭stapyate̱ bhūri̭bhāraḥ sa̱nāde̱va na śī̭ryate̱ sanā̭bhiḥ ||",

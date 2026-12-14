@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 64,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ता बा॒हवा॑ सुचे॒तुना॒ प्र य॑न्तमस्मा॒ अर्च॑ते ।\nशेवं॒ हि जा॒र्यं॑ वां॒ विश्वा॑सु॒ क्षासु॒ जोगु॑वे ॥",
     "iast": "tā bā̱havā̭ suce̱tunā̱ pra ya̭ntamasmā̱ arca̭te |\nśeva̱ṃ hi jā̱rya̭ṃ vā̱ṃ viśvā̭su̱ kṣāsu̱ jogṷve ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 45,
+        "mantra": 9
+    },
     "number": 9,
     "text": "आ सूर्यो॑ यातु स॒प्ताश्व॒ः क्षेत्रं॒ यद॑स्योर्वि॒या दी॑र्घया॒थे ।\nर॒घुः श्ये॒नः प॑तय॒दन्धो॒ अच्छा॒ युवा॑ क॒विर्दी॑दय॒द्गोषु॒ गच्छ॑न् ॥",
     "iast": "ā sūryo̭ yātu sa̱ptāśva̱ḥ kṣetra̱ṃ yada̭syorvi̱yā dī̭rghayā̱the |\nra̱ghuḥ śye̱naḥ pa̭taya̱dandho̱ acchā̱ yuvā̭ ka̱virdī̭daya̱dgoṣu̱ gaccha̭n ||",

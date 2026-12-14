@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 82,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स॒म्राळ॒न्यः स्व॒राळ॒न्य उ॑च्यते वां म॒हान्ता॒विन्द्रा॒वरु॑णा म॒हाव॑सू ।\nविश्वे॑ दे॒वास॑ः पर॒मे व्यो॑मनि॒ सं वा॒मोजो॑ वृषणा॒ सं बलं॑ दधुः ॥",
     "iast": "sa̱mrāḻa̱nyaḥ sva̱rāḻa̱nya ṷcyate vāṃ ma̱hāntā̱vindrā̱varṷṇā ma̱hāva̭sū |\nviśvḙ de̱vāsa̭ḥ para̱me vyo̭mani̱ saṃ vā̱mojo̭ vṛṣaṇā̱ saṃ bala̭ṃ dadhuḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आ स॒वं स॑वि॒तुर्य॑था॒ भग॑स्येव भु॒जिं हु॑वे ।\nअ॒ग्निं स॑मु॒द्रवा॑ससम् ॥",
     "iast": "ā sa̱vaṃ sa̭vi̱turya̭thā̱ bhaga̭syeva bhu̱jiṃ hṷve |\na̱gniṃ sa̭mu̱dravā̭sasam ||",

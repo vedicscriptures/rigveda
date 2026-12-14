@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 64,
+        "mantra": 1
+    },
     "number": 1,
     "text": "उत्त्वा॑ मन्दन्तु॒ स्तोमा॑ः कृणु॒ष्व राधो॑ अद्रिवः ।\nअव॑ ब्रह्म॒द्विषो॑ जहि ॥",
     "iast": "uttvā̭ mandantu̱ stomā̭ḥ kṛṇu̱ṣva rādho̭ adrivaḥ |\nava̭ brahma̱dviṣo̭ jahi ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 1,
+        "mantra": 4
+    },
     "number": 4,
     "text": "प॒दं दे॒वस्य॒ नम॑सा॒ व्यन्त॑ः श्रव॒स्यव॒ः श्रव॑ आप॒न्नमृ॑क्तम् ।\nनामा॑नि चिद्दधिरे य॒ज्ञिया॑नि भ॒द्रायां॑ ते रणयन्त॒ संदृ॑ष्टौ ॥",
     "iast": "pa̱daṃ de̱vasya̱ nama̭sā̱ vyanta̭ḥ śrava̱syava̱ḥ śrava̭ āpa̱nnamṛ̭ktam |\nnāmā̭ni ciddadhire ya̱jñiyā̭ni bha̱drāyā̭ṃ te raṇayanta̱ saṃdṛ̭ṣṭau ||",

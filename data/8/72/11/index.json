@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 72,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अ॒भ्यार॒मिदद्र॑यो॒ निषि॑क्तं॒ पुष्क॑रे॒ मधु॑ ।\nअ॒व॒तस्य॑ वि॒सर्ज॑ने ॥",
     "iast": "a̱bhyāra̱midadra̭yo̱ niṣi̭kta̱ṃ puṣka̭re̱ madhṷ |\na̱va̱tasya̭ vi̱sarja̭ne ||",

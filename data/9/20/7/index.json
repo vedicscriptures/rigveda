@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 20,
+        "mantra": 7
+    },
     "number": 7,
     "text": "क्री॒ळुर्म॒खो न मं॑ह॒युः प॒वित्रं॑ सोम गच्छसि ।\nदध॑त्स्तो॒त्रे सु॒वीर्य॑म् ॥",
     "iast": "krī̱ḻurma̱kho na ma̭ṃha̱yuḥ pa̱vitra̭ṃ soma gacchasi |\ndadha̭tsto̱tre su̱vīrya̭m ||",

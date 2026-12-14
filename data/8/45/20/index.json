@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 20
+    },
     "number": 20,
     "text": "आ त्वा॑ र॒म्भं न जिव्र॑यो रर॒भ्मा श॑वसस्पते ।\nउ॒श्मसि॑ त्वा स॒धस्थ॒ आ ॥",
     "iast": "ā tvā̭ ra̱mbhaṃ na jivra̭yo rara̱bhmā śa̭vasaspate |\nu̱śmasi̭ tvā sa̱dhastha̱ ā ||",

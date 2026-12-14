@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 31,
+        "mantra": 8
+    },
     "number": 8,
     "text": "पु॒त्रिणा॒ ता कु॑मा॒रिणा॒ विश्व॒मायु॒र्व्य॑श्नुतः ।\nउ॒भा हिर॑ण्यपेशसा ॥",
     "iast": "pu̱triṇā̱ tā kṷmā̱riṇā̱ viśva̱māyu̱rvya̭śnutaḥ |\nu̱bhā hira̭ṇyapeśasā ||",

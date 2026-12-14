@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 111,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒या रु॒चा हरि॑ण्या पुना॒नो विश्वा॒ द्वेषां॑सि तरति स्व॒युग्व॑भि॒ः सूरो॒ न स्व॒युग्व॑भिः ।\nधारा॑ सु॒तस्य॑ रोचते पुना॒नो अ॑रु॒षो हरि॑ः ।\nविश्वा॒ यद्रू॒पा प॑रि॒यात्यृक्व॑भिः स॒प्तास्ये॑भि॒रृक्व॑भिः ॥",
     "iast": "a̱yā ru̱cā hari̭ṇyā punā̱no viśvā̱ dveṣā̭ṃsi tarati sva̱yugva̭bhi̱ḥ sūro̱ na sva̱yugva̭bhiḥ |\ndhārā̭ su̱tasya̭ rocate punā̱no a̭ru̱ṣo hari̭ḥ |\nviśvā̱ yadrū̱pā pa̭ri̱yātyṛkva̭bhiḥ sa̱ptāsyḙbhi̱rṛkva̭bhiḥ ||",

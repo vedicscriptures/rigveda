@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 46,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यं सोम॑मिन्द्र पृथि॒वीद्यावा॒ गर्भं॒ न मा॒ता बि॑भृ॒तस्त्वा॒या ।\nतं ते॑ हिन्वन्ति॒ तमु॑ ते मृजन्त्यध्व॒र्यवो॑ वृषभ॒ पात॒वा उ॑ ॥",
     "iast": "yaṃ soma̭mindra pṛthi̱vīdyāvā̱ garbha̱ṃ na mā̱tā bi̭bhṛ̱tastvā̱yā |\ntaṃ tḙ hinvanti̱ tamṷ te mṛjantyadhva̱ryavo̭ vṛṣabha̱ pāta̱vā ṷ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 4,
+        "mantra": 14
+    },
     "number": 14,
     "text": "उप॑ ब्र॒ध्नं वा॒वाता॒ वृष॑णा॒ हरी॒ इन्द्र॑म॒पसु॑ वक्षतः ।\nअ॒र्वाञ्चं॑ त्वा॒ सप्त॑योऽध्वर॒श्रियो॒ वह॑न्तु॒ सव॒नेदुप॑ ॥",
     "iast": "upa̭ bra̱dhnaṃ vā̱vātā̱ vṛṣa̭ṇā̱ harī̱ indra̭ma̱pasṷ vakṣataḥ |\na̱rvāñca̭ṃ tvā̱ sapta̭yo'dhvara̱śriyo̱ vaha̭ntu̱ sava̱nedupa̭ ||",

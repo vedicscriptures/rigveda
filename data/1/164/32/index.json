@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 32
+    },
     "number": 32,
     "text": "य ईं॑ च॒कार॒ न सो अ॒स्य वे॑द॒ य ईं॑ द॒दर्श॒ हिरु॒गिन्नु तस्मा॑त् ।\nस मा॒तुर्योना॒ परि॑वीतो अ॒न्तर्ब॑हुप्र॒जा निरृ॑ति॒मा वि॑वेश ॥",
     "iast": "ya ī̭ṃ ca̱kāra̱ na so a̱sya vḙda̱ ya ī̭ṃ da̱darśa̱ hiru̱ginnu tasmā̭t |\nsa mā̱turyonā̱ pari̭vīto a̱ntarba̭hupra̱jā nirṛ̭ti̱mā vi̭veśa ||",

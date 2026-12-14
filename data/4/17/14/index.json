@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 17,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अ॒यं च॒क्रमि॑षण॒त्सूर्य॑स्य॒ न्येत॑शं रीरमत्ससृमा॒णम् ।\nआ कृ॒ष्ण ईं॑ जुहुरा॒णो जि॑घर्ति त्व॒चो बु॒ध्ने रज॑सो अ॒स्य योनौ॑ ॥",
     "iast": "a̱yaṃ ca̱krami̭ṣaṇa̱tsūrya̭sya̱ nyeta̭śaṃ rīramatsasṛmā̱ṇam |\nā kṛ̱ṣṇa ī̭ṃ juhurā̱ṇo ji̭gharti tva̱co bu̱dhne raja̭so a̱sya yonaṷ ||",

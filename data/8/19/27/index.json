@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 27
+    },
     "number": 27,
     "text": "पि॒तुर्न पु॒त्रः सुभृ॑तो दुरो॒ण आ दे॒वाँ ए॑तु॒ प्र णो॑ ह॒विः ॥",
     "iast": "pi̱turna pu̱traḥ subhṛ̭to duro̱ṇa ā de̱vām̐ ḙtu̱ pra ṇo̭ ha̱viḥ ||",

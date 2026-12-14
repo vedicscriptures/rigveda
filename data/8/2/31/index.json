@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 31
+    },
     "number": 31,
     "text": "ए॒वेदे॒ष तु॑विकू॒र्मिर्वाजाँ॒ एको॒ वज्र॑हस्तः ।\nस॒नादमृ॑क्तो दयते ॥",
     "iast": "e̱vede̱ṣa tṷvikū̱rmirvājā̱m̐ eko̱ vajra̭hastaḥ |\nsa̱nādamṛ̭kto dayate ||",

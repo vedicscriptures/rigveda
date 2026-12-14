@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 4
+    },
     "number": 4,
     "text": "परा॑ वीरास एतन॒ मर्या॑सो॒ भद्र॑जानयः ।\nअ॒ग्नि॒तपो॒ यथास॑थ ॥",
     "iast": "parā̭ vīrāsa etana̱ maryā̭so̱ bhadra̭jānayaḥ |\na̱gni̱tapo̱ yathāsa̭tha ||",

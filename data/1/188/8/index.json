@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 188,
+        "mantra": 8
+    },
     "number": 8,
     "text": "भार॒तीळे॒ सर॑स्वति॒ या व॒ः सर्वा॑ उपब्रु॒वे ।\nता न॑श्चोदयत श्रि॒ये ॥",
     "iast": "bhāra̱tīḻe̱ sara̭svati̱ yā va̱ḥ sarvā̭ upabru̱ve |\ntā na̭ścodayata śri̱ye ||",

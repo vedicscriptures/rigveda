@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 137,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तां वां॑ धे॒नुं न वा॑स॒रीमं॒शुं दु॑ह॒न्त्यद्रि॑भि॒ः सोमं॑ दुह॒न्त्यद्रि॑भिः ।\nअ॒स्म॒त्रा ग॑न्त॒मुप॑ नो॒ऽर्वाञ्चा॒ सोम॑पीतये ।\nअ॒यं वां॑ मित्रावरुणा॒ नृभि॑ः सु॒तः सोम॒ आ पी॒तये॑ सु॒तः ॥",
     "iast": "tāṃ vā̭ṃ dhe̱nuṃ na vā̭sa̱rīma̱ṃśuṃ dṷha̱ntyadri̭bhi̱ḥ soma̭ṃ duha̱ntyadri̭bhiḥ |\na̱sma̱trā ga̭nta̱mupa̭ no̱'rvāñcā̱ soma̭pītaye |\na̱yaṃ vā̭ṃ mitrāvaruṇā̱ nṛbhi̭ḥ su̱taḥ soma̱ ā pī̱tayḙ su̱taḥ ||",

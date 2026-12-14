@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 14,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तान्यज॑त्राँ ऋता॒वृधोऽग्ने॒ पत्नी॑वतस्कृधि ।\nमध्व॑ः सुजिह्व पायय ॥",
     "iast": "tānyaja̭trām̐ ṛtā̱vṛdho'gne̱ patnī̭vataskṛdhi |\nmadhva̭ḥ sujihva pāyaya ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 90,
+        "mantra": 9
+    },
     "number": 9,
     "text": "तस्मा॑द्य॒ज्ञात्स॑र्व॒हुत॒ ऋच॒ः सामा॑नि जज्ञिरे ।\nछन्दां॑सि जज्ञिरे॒ तस्मा॒द्यजु॒स्तस्मा॑दजायत ॥",
     "iast": "tasmā̭dya̱jñātsa̭rva̱huta̱ ṛca̱ḥ sāmā̭ni jajñire |\nchandā̭ṃsi jajñire̱ tasmā̱dyaju̱stasmā̭dajāyata ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 105,
+        "mantra": 10
+    },
     "number": 10,
     "text": "श्रि॒ये ते॒ पृश्नि॑रुप॒सेच॑नी भूच्छ्रि॒ये दर्वि॑ररे॒पाः ।\nयया॒ स्वे पात्रे॑ सि॒ञ्चस॒ उत् ॥",
     "iast": "śri̱ye te̱ pṛśni̭rupa̱seca̭nī bhūcchri̱ye darvi̭rare̱pāḥ |\nyayā̱ sve pātrḙ si̱ñcasa̱ ut ||",

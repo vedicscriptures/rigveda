@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 5
+    },
     "number": 5,
     "text": "त्वमि॒मा वार्या॑ पु॒रु दिवो॑दासाय सुन्व॒ते ।\nभ॒रद्वा॑जाय दा॒शुषे॑ ॥",
     "iast": "tvami̱mā vāryā̭ pu̱ru divo̭dāsāya sunva̱te |\nbha̱radvā̭jāya dā̱śuṣḙ ||",

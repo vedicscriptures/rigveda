@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 24,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अग्ने॒ त्वं नो॒ अन्त॑म उ॒त त्रा॒ता शि॒वो भ॑वा वरू॒थ्य॑ः ॥",
     "iast": "agne̱ tvaṃ no̱ anta̭ma u̱ta trā̱tā śi̱vo bha̭vā varū̱thya̭ḥ ||",

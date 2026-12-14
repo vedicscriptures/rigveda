@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 20,
+        "mantra": 22
+    },
     "number": 22,
     "text": "मर्त॑श्चिद्वो नृतवो रुक्मवक्षस॒ उप॑ भ्रातृ॒त्वमाय॑ति ।\nअधि॑ नो गात मरुत॒ः सदा॒ हि व॑ आपि॒त्वमस्ति॒ निध्रु॑वि ॥",
     "iast": "marta̭ścidvo nṛtavo rukmavakṣasa̱ upa̭ bhrātṛ̱tvamāya̭ti |\nadhi̭ no gāta maruta̱ḥ sadā̱ hi va̭ āpi̱tvamasti̱ nidhrṷvi ||",

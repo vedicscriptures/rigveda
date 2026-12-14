@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 42,
+        "mantra": 5
+    },
     "number": 5,
     "text": "मां नर॒ः स्वश्वा॑ वा॒जय॑न्तो॒ मां वृ॒ताः स॒मर॑णे हवन्ते ।\nकृ॒णोम्या॒जिं म॒घवा॒हमिन्द्र॒ इय॑र्मि रे॒णुम॒भिभू॑त्योजाः ॥",
     "iast": "māṃ nara̱ḥ svaśvā̭ vā̱jaya̭nto̱ māṃ vṛ̱tāḥ sa̱mara̭ṇe havante |\nkṛ̱ṇomyā̱jiṃ ma̱ghavā̱hamindra̱ iya̭rmi re̱ṇuma̱bhibhṷ̄tyojāḥ ||",

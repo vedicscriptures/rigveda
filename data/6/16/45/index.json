@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 45
+    },
     "number": 45,
     "text": "उद॑ग्ने भारत द्यु॒मदज॑स्रेण॒ दवि॑द्युतत् ।\nशोचा॒ वि भा॑ह्यजर ॥",
     "iast": "uda̭gne bhārata dyu̱madaja̭sreṇa̱ davi̭dyutat |\nśocā̱ vi bhā̭hyajara ||",

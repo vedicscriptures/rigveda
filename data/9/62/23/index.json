@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 23
+    },
     "number": 23,
     "text": "अ॒भि गव्या॑नि वी॒तये॑ नृ॒म्णा पु॑ना॒नो अ॑र्षसि ।\nस॒नद्वा॑ज॒ः परि॑ स्रव ॥",
     "iast": "a̱bhi gavyā̭ni vī̱tayḙ nṛ̱mṇā pṷnā̱no a̭rṣasi |\nsa̱nadvā̭ja̱ḥ pari̭ srava ||",

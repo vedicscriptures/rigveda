@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 66,
+        "mantra": 9
+    },
     "number": 9,
     "text": "प्र चि॒त्रम॒र्कं गृ॑ण॒ते तु॒राय॒ मारु॑ताय॒ स्वत॑वसे भरध्वम् ।\nये सहां॑सि॒ सह॑सा॒ सह॑न्ते॒ रेज॑ते अग्ने पृथि॒वी म॒खेभ्य॑ः ॥",
     "iast": "pra ci̱trama̱rkaṃ gṛ̭ṇa̱te tu̱rāya̱ mārṷtāya̱ svata̭vase bharadhvam |\nye sahā̭ṃsi̱ saha̭sā̱ saha̭nte̱ reja̭te agne pṛthi̱vī ma̱khebhya̭ḥ ||",

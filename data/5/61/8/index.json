@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 8
+    },
     "number": 8,
     "text": "उ॒त घा॒ नेमो॒ अस्तु॑त॒ः पुमाँ॒ इति॑ ब्रुवे प॒णिः ।\nस वैर॑देय॒ इत्स॒मः ॥",
     "iast": "u̱ta ghā̱ nemo̱ astṷta̱ḥ pumā̱m̐ iti̭ bruve pa̱ṇiḥ |\nsa vaira̭deya̱ itsa̱maḥ ||",

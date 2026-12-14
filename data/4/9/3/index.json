@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 9,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स सद्म॒ परि॑ णीयते॒ होता॑ म॒न्द्रो दिवि॑ष्टिषु ।\nउ॒त पोता॒ नि षी॑दति ॥",
     "iast": "sa sadma̱ pari̭ ṇīyate̱ hotā̭ ma̱ndro divi̭ṣṭiṣu |\nu̱ta potā̱ ni ṣī̭dati ||",

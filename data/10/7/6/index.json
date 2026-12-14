@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 7,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स्व॒यं य॑जस्व दि॒वि दे॑व दे॒वान्किं ते॒ पाक॑ः कृणव॒दप्र॑चेताः ।\nयथाय॑ज ऋ॒तुभि॑र्देव दे॒वाने॒वा य॑जस्व त॒न्वं॑ सुजात ॥",
     "iast": "sva̱yaṃ ya̭jasva di̱vi dḙva de̱vānkiṃ te̱ pāka̭ḥ kṛṇava̱dapra̭cetāḥ |\nyathāya̭ja ṛ̱tubhi̭rdeva de̱vāne̱vā ya̭jasva ta̱nva̭ṃ sujāta ||",

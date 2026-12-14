@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 38
+    },
     "number": 38,
     "text": "यो मे॒ हिर॑ण्यसंदृशो॒ दश॒ राज्ञो॒ अमं॑हत ।\nअ॒ध॒स्प॒दा इच्चै॒द्यस्य॑ कृ॒ष्टय॑श्चर्म॒म्ना अ॒भितो॒ जना॑ः ॥",
     "iast": "yo me̱ hira̭ṇyasaṃdṛśo̱ daśa̱ rājño̱ ama̭ṃhata |\na̱dha̱spa̱dā iccai̱dyasya̭ kṛ̱ṣṭaya̭ścarma̱mnā a̱bhito̱ janā̭ḥ ||",

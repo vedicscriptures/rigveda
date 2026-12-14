@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 191,
+        "mantra": 4
+    },
     "number": 4,
     "text": "नि गावो॑ गो॒ष्ठे अ॑सद॒न्नि मृ॒गासो॑ अविक्षत ।\nनि के॒तवो॒ जना॑नां॒ न्य१॒॑दृष्टा॑ अलिप्सत ॥",
     "iast": "ni gāvo̭ go̱ṣṭhe a̭sada̱nni mṛ̱gāso̭ avikṣata |\nni ke̱tavo̱ janā̭nā̱ṃ nya1̱̭dṛṣṭā̭ alipsata ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 51,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ऋत॑धीतय॒ आ ग॑त॒ सत्य॑धर्माणो अध्व॒रम् ।\nअ॒ग्नेः पि॑बत जि॒ह्वया॑ ॥",
     "iast": "ṛta̭dhītaya̱ ā ga̭ta̱ satya̭dharmāṇo adhva̱ram |\na̱gneḥ pi̭bata ji̱hvayā̭ ||",

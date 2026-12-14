@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 30,
+        "mantra": 4
+    },
     "number": 4,
     "text": "प्र सोमो॒ अति॒ धार॑या॒ पव॑मानो असिष्यदत् ।\nअ॒भि द्रोणा॑न्या॒सद॑म् ॥",
     "iast": "pra somo̱ ati̱ dhāra̭yā̱ pava̭māno asiṣyadat |\na̱bhi droṇā̭nyā̱sada̭m ||",

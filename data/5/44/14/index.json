@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 44,
+        "mantra": 14
+    },
     "number": 14,
     "text": "यो जा॒गार॒ तमृच॑ः कामयन्ते॒ यो जा॒गार॒ तमु॒ सामा॑नि यन्ति ।\nयो जा॒गार॒ तम॒यं सोम॑ आह॒ तवा॒हम॑स्मि स॒ख्ये न्यो॑काः ॥",
     "iast": "yo jā̱gāra̱ tamṛca̭ḥ kāmayante̱ yo jā̱gāra̱ tamu̱ sāmā̭ni yanti |\nyo jā̱gāra̱ tama̱yaṃ soma̭ āha̱ tavā̱hama̭smi sa̱khye nyo̭kāḥ ||",

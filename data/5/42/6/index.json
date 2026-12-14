@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 42,
+        "mantra": 6
+    },
     "number": 6,
     "text": "म॒रुत्व॑तो॒ अप्र॑तीतस्य जि॒ष्णोरजू॑र्यत॒ः प्र ब्र॑वामा कृ॒तानि॑ ।\nन ते॒ पूर्वे॑ मघव॒न्नाप॑रासो॒ न वी॒र्यं१॒॑ नूत॑न॒ः कश्च॒नाप॑ ॥",
     "iast": "ma̱rutva̭to̱ apra̭tītasya ji̱ṣṇorajṷ̄ryata̱ḥ pra bra̭vāmā kṛ̱tāni̭ |\nna te̱ pūrvḙ maghava̱nnāpa̭rāso̱ na vī̱ryaṃ1̱̭ nūta̭na̱ḥ kaśca̱nāpa̭ ||",

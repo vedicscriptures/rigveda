@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 50,
+        "mantra": 2
+    },
     "number": 2,
     "text": "धु॒नेत॑यः सुप्रके॒तं मद॑न्तो॒ बृह॑स्पते अ॒भि ये न॑स्तत॒स्रे ।\nपृष॑न्तं सृ॒प्रमद॑ब्धमू॒र्वं बृह॑स्पते॒ रक्ष॑तादस्य॒ योनि॑म् ॥",
     "iast": "dhu̱neta̭yaḥ suprake̱taṃ mada̭nto̱ bṛha̭spate a̱bhi ye na̭stata̱sre |\npṛṣa̭ntaṃ sṛ̱pramada̭bdhamū̱rvaṃ bṛha̭spate̱ rakṣa̭tādasya̱ yoni̭m ||",

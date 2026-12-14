@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 139,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मो षु वो॑ अ॒स्मद॒भि तानि॒ पौंस्या॒ सना॑ भूवन्द्यु॒म्नानि॒ मोत जा॑रिषुर॒स्मत्पु॒रोत जा॑रिषुः ।\nयद्व॑श्चि॒त्रं यु॒गेयु॑गे॒ नव्यं॒ घोषा॒दम॑र्त्यम् ।\nअ॒स्मासु॒ तन्म॑रुतो॒ यच्च॑ दु॒ष्टरं॑ दिधृ॒ता यच्च॑ दु॒ष्टर॑म् ॥",
     "iast": "mo ṣu vo̭ a̱smada̱bhi tāni̱ pauṃsyā̱ sanā̭ bhūvandyu̱mnāni̱ mota jā̭riṣura̱smatpu̱rota jā̭riṣuḥ |\nyadva̭ści̱traṃ yu̱geyṷge̱ navya̱ṃ ghoṣā̱dama̭rtyam |\na̱smāsu̱ tanma̭ruto̱ yacca̭ du̱ṣṭara̭ṃ didhṛ̱tā yacca̭ du̱ṣṭara̭m ||",

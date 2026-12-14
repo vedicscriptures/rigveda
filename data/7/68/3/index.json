@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 68,
+        "mantra": 3
+    },
     "number": 3,
     "text": "प्र वां॒ रथो॒ मनो॑जवा इयर्ति ति॒रो रजां॑स्यश्विना श॒तोति॑ः ।\nअ॒स्मभ्यं॑ सूर्यावसू इया॒नः ॥",
     "iast": "pra vā̱ṃ ratho̱ mano̭javā iyarti ti̱ro rajā̭ṃsyaśvinā śa̱toti̭ḥ |\na̱smabhya̭ṃ sūryāvasū iyā̱naḥ ||",

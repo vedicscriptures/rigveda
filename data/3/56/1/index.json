@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 56,
+        "mantra": 1
+    },
     "number": 1,
     "text": "न ता मि॑नन्ति मा॒यिनो॒ न धीरा॑ व्र॒ता दे॒वानां॑ प्रथ॒मा ध्रु॒वाणि॑ ।\nन रोद॑सी अ॒द्रुहा॑ वे॒द्याभि॒र्न पर्व॑ता नि॒नमे॑ तस्थि॒वांस॑ः ॥",
     "iast": "na tā mi̭nanti mā̱yino̱ na dhīrā̭ vra̱tā de̱vānā̭ṃ pratha̱mā dhru̱vāṇi̭ |\nna roda̭sī a̱druhā̭ ve̱dyābhi̱rna parva̭tā ni̱namḙ tasthi̱vāṃsa̭ḥ ||",

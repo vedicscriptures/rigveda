@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 159,
+        "mantra": 1
+    },
     "number": 1,
     "text": "उद॒सौ सूर्यो॑ अगा॒दुद॒यं मा॑म॒को भग॑ः ।\nअ॒हं तद्वि॑द्व॒ला पति॑म॒भ्य॑साक्षि विषास॒हिः ॥",
     "iast": "uda̱sau sūryo̭ agā̱duda̱yaṃ mā̭ma̱ko bhaga̭ḥ |\na̱haṃ tadvi̭dva̱lā pati̭ma̱bhya̭sākṣi viṣāsa̱hiḥ ||",

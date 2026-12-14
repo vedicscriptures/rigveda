@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 87,
+        "mantra": 14
+    },
     "number": 14,
     "text": "परा॑ शृणीहि॒ तप॑सा यातु॒धाना॒न्परा॑ग्ने॒ रक्षो॒ हर॑सा शृणीहि ।\nपरा॒र्चिषा॒ मूर॑देवाञ्छृणीहि॒ परा॑सु॒तृपो॑ अ॒भि शोशु॑चानः ॥",
     "iast": "parā̭ śṛṇīhi̱ tapa̭sā yātu̱dhānā̱nparā̭gne̱ rakṣo̱ hara̭sā śṛṇīhi |\nparā̱rciṣā̱ mūra̭devāñchṛṇīhi̱ parā̭su̱tṛpo̭ a̱bhi śośṷcānaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 16
+    },
     "number": 16,
     "text": "ते नो॒ वसू॑नि॒ काम्या॑ पुरुश्च॒न्द्रा रि॑शादसः ।\nआ य॑ज्ञियासो ववृत्तन ॥",
     "iast": "te no̱ vasṷ̄ni̱ kāmyā̭ puruśca̱ndrā ri̭śādasaḥ |\nā ya̭jñiyāso vavṛttana ||",

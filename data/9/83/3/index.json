@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 83,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अरू॑रुचदु॒षस॒ः पृश्नि॑रग्रि॒य उ॒क्षा बि॑भर्ति॒ भुव॑नानि वाज॒युः ।\nमा॒या॒विनो॑ ममिरे अस्य मा॒यया॑ नृ॒चक्ष॑सः पि॒तरो॒ गर्भ॒मा द॑धुः ॥",
     "iast": "arṷ̄rucadu̱ṣasa̱ḥ pṛśni̭ragri̱ya u̱kṣā bi̭bharti̱ bhuva̭nāni vāja̱yuḥ |\nmā̱yā̱vino̭ mamire asya mā̱yayā̭ nṛ̱cakṣa̭saḥ pi̱taro̱ garbha̱mā da̭dhuḥ ||",

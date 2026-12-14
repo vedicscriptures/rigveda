@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 35,
+        "mantra": 4
+    },
     "number": 4,
     "text": "वृषा॒ ह्यसि॒ राध॑से जज्ञि॒षे वृष्णि॑ ते॒ शव॑ः ।\nस्वक्ष॑त्रं ते धृ॒षन्मन॑ः सत्रा॒हमि॑न्द्र॒ पौंस्य॑म् ॥",
     "iast": "vṛṣā̱ hyasi̱ rādha̭se jajñi̱ṣe vṛṣṇi̭ te̱ śava̭ḥ |\nsvakṣa̭traṃ te dhṛ̱ṣanmana̭ḥ satrā̱hami̭ndra̱ pauṃsya̭m ||",

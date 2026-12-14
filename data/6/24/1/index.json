@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 24,
+        "mantra": 1
+    },
     "number": 1,
     "text": "वृषा॒ मद॒ इन्द्रे॒ श्लोक॑ उ॒क्था सचा॒ सोमे॑षु सुत॒पा ऋ॑जी॒षी ।\nअ॒र्च॒त्र्यो॑ म॒घवा॒ नृभ्य॑ उ॒क्थैर्द्यु॒क्षो राजा॑ गि॒रामक्षि॑तोतिः ॥",
     "iast": "vṛṣā̱ mada̱ indre̱ śloka̭ u̱kthā sacā̱ somḙṣu suta̱pā ṛ̭jī̱ṣī |\na̱rca̱tryo̭ ma̱ghavā̱ nṛbhya̭ u̱kthairdyu̱kṣo rājā̭ gi̱rāmakṣi̭totiḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 20
+    },
     "number": 20,
     "text": "ए॒ष तु॒न्नो अ॒भिष्टु॑तः प॒वित्र॒मति॑ गाहते ।\nर॒क्षो॒हा वार॑म॒व्यय॑म् ॥",
     "iast": "e̱ṣa tu̱nno a̱bhiṣṭṷtaḥ pa̱vitra̱mati̭ gāhate |\nra̱kṣo̱hā vāra̭ma̱vyaya̭m ||",

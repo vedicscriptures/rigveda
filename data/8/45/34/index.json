@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 34
+    },
     "number": 34,
     "text": "मा न॒ एक॑स्मि॒न्नाग॑सि॒ मा द्वयो॑रु॒त त्रि॒षु ।\nवधी॒र्मा शू॑र॒ भूरि॑षु ॥",
     "iast": "mā na̱ eka̭smi̱nnāga̭si̱ mā dvayo̭ru̱ta tri̱ṣu |\nvadhī̱rmā śṷ̄ra̱ bhūri̭ṣu ||",

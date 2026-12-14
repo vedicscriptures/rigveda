@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 79,
+        "mantra": 10
+    },
     "number": 10,
     "text": "प्र पू॒तास्ति॒ग्मशो॑चिषे॒ वाचो॑ गोतमा॒ग्नये॑ ।\nभर॑स्व सुम्न॒युर्गिर॑ः ॥",
     "iast": "pra pū̱tāsti̱gmaśo̭ciṣe̱ vāco̭ gotamā̱gnayḙ |\nbhara̭sva sumna̱yurgira̭ḥ ||",

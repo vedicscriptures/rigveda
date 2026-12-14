@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 13,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अन्वेको॑ वदति॒ यद्ददा॑ति॒ तद्रू॒पा मि॒नन्तद॑पा॒ एक॑ ईयते ।\nविश्वा॒ एक॑स्य वि॒नुद॑स्तितिक्षते॒ यस्ताकृ॑णोः प्रथ॒मं सास्यु॒क्थ्य॑ः ॥",
     "iast": "anveko̭ vadati̱ yaddadā̭ti̱ tadrū̱pā mi̱nantada̭pā̱ eka̭ īyate |\nviśvā̱ eka̭sya vi̱nuda̭stitikṣate̱ yastākṛ̭ṇoḥ pratha̱maṃ sāsyu̱kthya̭ḥ ||",

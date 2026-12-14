@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 46,
+        "mantra": 7
+    },
     "number": 7,
     "text": "दे॒वानां॒ पत्नी॑रुश॒तीर॑वन्तु न॒ः प्राव॑न्तु नस्तु॒जये॒ वाज॑सातये ।\nयाः पार्थि॑वासो॒ या अ॒पामपि॑ व्र॒ते ता नो॑ देवीः सुहवा॒ः शर्म॑ यच्छत ॥",
     "iast": "de̱vānā̱ṃ patnī̭ruśa̱tīra̭vantu na̱ḥ prāva̭ntu nastu̱jaye̱ vāja̭sātaye |\nyāḥ pārthi̭vāso̱ yā a̱pāmapi̭ vra̱te tā no̭ devīḥ suhavā̱ḥ śarma̭ yacchata ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 69,
+        "mantra": 17
+    },
     "number": 17,
     "text": "तं घे॑मि॒त्था न॑म॒स्विन॒ उप॑ स्व॒राज॑मासते ।\nअर्थं॑ चिदस्य॒ सुधि॑तं॒ यदेत॑व आव॒र्तय॑न्ति दा॒वने॑ ॥",
     "iast": "taṃ ghḙmi̱tthā na̭ma̱svina̱ upa̭ sva̱rāja̭māsate |\nartha̭ṃ cidasya̱ sudhi̭ta̱ṃ yadeta̭va āva̱rtaya̭nti dā̱vanḙ ||",

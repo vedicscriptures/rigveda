@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 156,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अग्ने॒ नक्ष॑त्रम॒जर॒मा सूर्यं॑ रोहयो दि॒वि ।\nदध॒ज्ज्योति॒र्जने॑भ्यः ॥",
     "iast": "agne̱ nakṣa̭trama̱jara̱mā sūrya̭ṃ rohayo di̱vi |\ndadha̱jjyoti̱rjanḙbhyaḥ ||",

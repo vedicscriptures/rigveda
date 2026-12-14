@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 28
+    },
     "number": 28,
     "text": "उ॒प॒ह्व॒रे गि॑री॒णां सं॑ग॒थे च॑ न॒दीना॑म् ।\nधि॒या विप्रो॑ अजायत ॥",
     "iast": "u̱pa̱hva̱re gi̭rī̱ṇāṃ sa̭ṃga̱the ca̭ na̱dīnā̭m |\ndhi̱yā vipro̭ ajāyata ||",

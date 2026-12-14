@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 13,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अव॑ सृजा वनस्पते॒ देव॑ दे॒वेभ्यो॑ ह॒विः ।\nप्र दा॒तुर॑स्तु॒ चेत॑नम् ॥",
     "iast": "ava̭ sṛjā vanaspate̱ deva̭ de̱vebhyo̭ ha̱viḥ |\npra dā̱tura̭stu̱ ceta̭nam ||",

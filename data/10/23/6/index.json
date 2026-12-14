@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 23,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स्तोमं॑ त इन्द्र विम॒दा अ॑जीजन॒न्नपू॑र्व्यं पुरु॒तमं॑ सु॒दान॑वे ।\nवि॒द्मा ह्य॑स्य॒ भोज॑नमि॒नस्य॒ यदा प॒शुं न गो॒पाः क॑रामहे ॥",
     "iast": "stoma̭ṃ ta indra vima̱dā a̭jījana̱nnapṷ̄rvyaṃ puru̱tama̭ṃ su̱dāna̭ve |\nvi̱dmā hya̭sya̱ bhoja̭nami̱nasya̱ yadā pa̱śuṃ na go̱pāḥ ka̭rāmahe ||",

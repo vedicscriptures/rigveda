@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 20
+    },
     "number": 20,
     "text": "तदिद्रु॒द्रस्य॑ चेतति य॒ह्वं प्र॒त्नेषु॒ धाम॑सु ।\nमनो॒ यत्रा॒ वि तद्द॒धुर्विचे॑तसः ॥",
     "iast": "tadidru̱drasya̭ cetati ya̱hvaṃ pra̱tneṣu̱ dhāma̭su |\nmano̱ yatrā̱ vi tadda̱dhurvicḙtasaḥ ||",

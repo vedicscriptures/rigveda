@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 179,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इ॒मं नु सोम॒मन्ति॑तो हृ॒त्सु पी॒तमुप॑ ब्रुवे ।\nयत्सी॒माग॑श्चकृ॒मा तत्सु मृ॑ळतु पुलु॒कामो॒ हि मर्त्य॑ः ॥",
     "iast": "i̱maṃ nu soma̱manti̭to hṛ̱tsu pī̱tamupa̭ bruve |\nyatsī̱māga̭ścakṛ̱mā tatsu mṛ̭ḻatu pulu̱kāmo̱ hi martya̭ḥ ||",

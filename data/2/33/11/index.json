@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 33,
+        "mantra": 11
+    },
     "number": 11,
     "text": "स्तु॒हि श्रु॒तं ग॑र्त॒सदं॒ युवा॑नं मृ॒गं न भी॒ममु॑पह॒त्नुमु॒ग्रम् ।\nमृ॒ळा ज॑रि॒त्रे रु॑द्र॒ स्तवा॑नो॒ऽन्यं ते॑ अ॒स्मन्नि व॑पन्तु॒ सेना॑ः ॥",
     "iast": "stu̱hi śru̱taṃ ga̭rta̱sada̱ṃ yuvā̭naṃ mṛ̱gaṃ na bhī̱mamṷpaha̱tnumu̱gram |\nmṛ̱ḻā ja̭ri̱tre rṷdra̱ stavā̭no̱'nyaṃ tḙ a̱smanni va̭pantu̱ senā̭ḥ ||",

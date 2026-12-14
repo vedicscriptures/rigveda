@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 186,
+        "mantra": 11
+    },
     "number": 11,
     "text": "इ॒यं सा वो॑ अ॒स्मे दीधि॑तिर्यजत्रा अपि॒प्राणी॑ च॒ सद॑नी च भूयाः ।\nनि या दे॒वेषु॒ यत॑ते वसू॒युर्वि॒द्यामे॒षं वृ॒जनं॑ जी॒रदा॑नुम् ॥",
     "iast": "i̱yaṃ sā vo̭ a̱sme dīdhi̭tiryajatrā api̱prāṇī̭ ca̱ sada̭nī ca bhūyāḥ |\nni yā de̱veṣu̱ yata̭te vasū̱yurvi̱dyāme̱ṣaṃ vṛ̱jana̭ṃ jī̱radā̭num ||",

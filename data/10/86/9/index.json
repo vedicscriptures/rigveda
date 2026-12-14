@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 86,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒वीरा॑मिव॒ माम॒यं श॒रारु॑र॒भि म॑न्यते ।\nउ॒ताहम॑स्मि वी॒रिणीन्द्र॑पत्नी म॒रुत्स॑खा॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥",
     "iast": "a̱vīrā̭miva̱ māma̱yaṃ śa̱rārṷra̱bhi ma̭nyate |\nu̱tāhama̭smi vī̱riṇīndra̭patnī ma̱rutsa̭khā̱ viśva̭smā̱dindra̱ utta̭raḥ ||",

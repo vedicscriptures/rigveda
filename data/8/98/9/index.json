@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 98,
+        "mantra": 9
+    },
     "number": 9,
     "text": "यु॒ञ्जन्ति॒ हरी॑ इषि॒रस्य॒ गाथ॑यो॒रौ रथ॑ उ॒रुयु॑गे ।\nइ॒न्द्र॒वाहा॑ वचो॒युजा॑ ॥",
     "iast": "yu̱ñjanti̱ harī̭ iṣi̱rasya̱ gātha̭yo̱rau ratha̭ u̱ruyṷge |\ni̱ndra̱vāhā̭ vaco̱yujā̭ ||",

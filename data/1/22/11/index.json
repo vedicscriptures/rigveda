@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अ॒भि नो॑ दे॒वीरव॑सा म॒हः शर्म॑णा नृ॒पत्नी॑ः ।\nअच्छि॑न्नपत्राः सचन्ताम् ॥",
     "iast": "a̱bhi no̭ de̱vīrava̭sā ma̱haḥ śarma̭ṇā nṛ̱patnī̭ḥ |\nacchi̭nnapatrāḥ sacantām ||",

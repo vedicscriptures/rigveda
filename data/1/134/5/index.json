@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 134,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तुभ्यं॑ शु॒क्रास॒ः शुच॑यस्तुर॒ण्यवो॒ मदे॑षू॒ग्रा इ॑षणन्त भु॒र्वण्य॒पामि॑षन्त भु॒र्वणि॑ ।\nत्वां त्सा॒री दस॑मानो॒ भग॑मीट्टे तक्व॒वीये॑ ।\nत्वं विश्व॑स्मा॒द्भुव॑नात्पासि॒ धर्म॑णासु॒र्या॑त्पासि॒ धर्म॑णा ॥",
     "iast": "tubhya̭ṃ śu̱krāsa̱ḥ śuca̭yastura̱ṇyavo̱ madḙṣū̱grā i̭ṣaṇanta bhu̱rvaṇya̱pāmi̭ṣanta bhu̱rvaṇi̭ |\ntvāṃ tsā̱rī dasa̭māno̱ bhaga̭mīṭṭe takva̱vīyḙ |\ntvaṃ viśva̭smā̱dbhuva̭nātpāsi̱ dharma̭ṇāsu̱ryā̭tpāsi̱ dharma̭ṇā ||",

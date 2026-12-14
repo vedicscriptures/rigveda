@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 22
+    },
     "number": 22,
     "text": "स घेदु॒तासि॑ वृत्रहन्समा॒न इ॑न्द्र॒ गोप॑तिः ।\nयस्ता विश्वा॑नि चिच्यु॒षे ॥",
     "iast": "sa ghedu̱tāsi̭ vṛtrahansamā̱na i̭ndra̱ gopa̭tiḥ |\nyastā viśvā̭ni cicyu̱ṣe ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 82,
+        "mantra": 5
+    },
     "number": 5,
     "text": "विश्वा॑नि देव सवितर्दुरि॒तानि॒ परा॑ सुव ।\nयद्भ॒द्रं तन्न॒ आ सु॑व ॥",
     "iast": "viśvā̭ni deva savitarduri̱tāni̱ parā̭ suva |\nyadbha̱draṃ tanna̱ ā sṷva ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 97,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तं श॒ग्मासो॑ अरु॒षासो॒ अश्वा॒ बृह॒स्पतिं॑ सह॒वाहो॑ वहन्ति ।\nसह॑श्चि॒द्यस्य॒ नील॑वत्स॒धस्थं॒ नभो॒ न रू॒पम॑रु॒षं वसा॑नाः ॥",
     "iast": "taṃ śa̱gmāso̭ aru̱ṣāso̱ aśvā̱ bṛha̱spati̭ṃ saha̱vāho̭ vahanti |\nsaha̭ści̱dyasya̱ nīla̭vatsa̱dhastha̱ṃ nabho̱ na rū̱pama̭ru̱ṣaṃ vasā̭nāḥ ||",

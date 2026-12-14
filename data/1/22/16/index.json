@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अतो॑ दे॒वा अ॑वन्तु नो॒ यतो॒ विष्णु॑र्विचक्र॒मे ।\nपृ॒थि॒व्याः स॒प्त धाम॑भिः ॥",
     "iast": "ato̭ de̱vā a̭vantu no̱ yato̱ viṣṇṷrvicakra̱me |\npṛ̱thi̱vyāḥ sa̱pta dhāma̭bhiḥ ||",

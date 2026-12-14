@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 38,
+        "mantra": 3
+    },
     "number": 3,
     "text": "इ॒दं वां॑ मदि॒रं मध्वधु॑क्ष॒न्नद्रि॑भि॒र्नर॑ः ।\nइन्द्रा॑ग्नी॒ तस्य॑ बोधतम् ॥",
     "iast": "i̱daṃ vā̭ṃ madi̱raṃ madhvadhṷkṣa̱nnadri̭bhi̱rnara̭ḥ |\nindrā̭gnī̱ tasya̭ bodhatam ||",

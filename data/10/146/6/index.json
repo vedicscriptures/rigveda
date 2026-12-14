@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 146,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आञ्ज॑नगन्धिं सुर॒भिं ब॑ह्व॒न्नामकृ॑षीवलाम् ।\nप्राहं मृ॒गाणां॑ मा॒तर॑मरण्या॒निम॑शंसिषम् ॥",
     "iast": "āñja̭nagandhiṃ sura̱bhiṃ ba̭hva̱nnāmakṛ̭ṣīvalām |\nprāhaṃ mṛ̱gāṇā̭ṃ mā̱tara̭maraṇyā̱nima̭śaṃsiṣam ||",

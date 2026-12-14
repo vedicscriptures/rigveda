@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 5,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वं सु॒तस्य॑ पी॒तये॑ स॒द्यो वृ॒द्धो अ॑जायथाः ।\nइन्द्र॒ ज्यैष्ठ्या॑य सुक्रतो ॥",
     "iast": "tvaṃ su̱tasya̭ pī̱tayḙ sa̱dyo vṛ̱ddho a̭jāyathāḥ |\nindra̱ jyaiṣṭhyā̭ya sukrato ||",

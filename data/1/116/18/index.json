@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 116,
+        "mantra": 18
+    },
     "number": 18,
     "text": "यदया॑तं॒ दिवो॑दासाय व॒र्तिर्भ॒रद्वा॑जायाश्विना॒ हय॑न्ता ।\nरे॒वदु॑वाह सच॒नो रथो॑ वां वृष॒भश्च॑ शिंशु॒मार॑श्च यु॒क्ता ॥",
     "iast": "yadayā̭ta̱ṃ divo̭dāsāya va̱rtirbha̱radvā̭jāyāśvinā̱ haya̭ntā |\nre̱vadṷvāha saca̱no ratho̭ vāṃ vṛṣa̱bhaśca̭ śiṃśu̱māra̭śca yu̱ktā ||",

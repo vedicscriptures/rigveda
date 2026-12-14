@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 1,
+        "mantra": 13
+    },
     "number": 13,
     "text": "अ॒पां गर्भं॑ दर्श॒तमोष॑धीनां॒ वना॑ जजान सु॒भगा॒ विरू॑पम् ।\nदे॒वास॑श्चि॒न्मन॑सा॒ सं हि ज॒ग्मुः पनि॑ष्ठं जा॒तं त॒वसं॑ दुवस्यन् ॥",
     "iast": "a̱pāṃ garbha̭ṃ darśa̱tamoṣa̭dhīnā̱ṃ vanā̭ jajāna su̱bhagā̱ virṷ̄pam |\nde̱vāsa̭ści̱nmana̭sā̱ saṃ hi ja̱gmuḥ pani̭ṣṭhaṃ jā̱taṃ ta̱vasa̭ṃ duvasyan ||",

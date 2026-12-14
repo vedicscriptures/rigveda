@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 81,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यो अ॒र्यो म॑र्त॒भोज॑नं परा॒ददा॑ति दा॒शुषे॑ ।\nइन्द्रो॑ अ॒स्मभ्यं॑ शिक्षतु॒ वि भ॑जा॒ भूरि॑ ते॒ वसु॑ भक्षी॒य तव॒ राध॑सः ॥",
     "iast": "yo a̱ryo ma̭rta̱bhoja̭naṃ parā̱dadā̭ti dā̱śuṣḙ |\nindro̭ a̱smabhya̭ṃ śikṣatu̱ vi bha̭jā̱ bhūri̭ te̱ vasṷ bhakṣī̱ya tava̱ rādha̭saḥ ||",

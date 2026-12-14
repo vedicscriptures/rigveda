@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 44
+    },
     "number": 44,
     "text": "वि॒प॒श्चिते॒ पव॑मानाय गायत म॒ही न धारात्यन्धो॑ अर्षति ।\nअहि॒र्न जू॒र्णामति॑ सर्पति॒ त्वच॒मत्यो॒ न क्रीळ॑न्नसर॒द्वृषा॒ हरि॑ः ॥",
     "iast": "vi̱pa̱ścite̱ pava̭mānāya gāyata ma̱hī na dhārātyandho̭ arṣati |\nahi̱rna jū̱rṇāmati̭ sarpati̱ tvaca̱matyo̱ na krīḻa̭nnasara̱dvṛṣā̱ hari̭ḥ ||",

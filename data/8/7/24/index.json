@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 24
+    },
     "number": 24,
     "text": "अनु॑ त्रि॒तस्य॒ युध्य॑त॒ः शुष्म॑मावन्नु॒त क्रतु॑म् ।\nअन्विन्द्रं॑ वृत्र॒तूर्ये॑ ॥",
     "iast": "anṷ tri̱tasya̱ yudhya̭ta̱ḥ śuṣma̭māvannu̱ta kratṷm |\nanvindra̭ṃ vṛtra̱tūryḙ ||",

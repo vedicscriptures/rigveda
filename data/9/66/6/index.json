@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तवे॒मे स॒प्त सिन्ध॑वः प्र॒शिषं॑ सोम सिस्रते ।\nतुभ्यं॑ धावन्ति धे॒नव॑ः ॥",
     "iast": "tave̱me sa̱pta sindha̭vaḥ pra̱śiṣa̭ṃ soma sisrate |\ntubhya̭ṃ dhāvanti dhe̱nava̭ḥ ||",

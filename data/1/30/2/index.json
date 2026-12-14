@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 2
+    },
     "number": 2,
     "text": "श॒तं वा॒ यः शुची॑नां स॒हस्रं॑ वा॒ समा॑शिराम् ।\nएदु॑ नि॒म्नं न री॑यते ॥",
     "iast": "śa̱taṃ vā̱ yaḥ śucī̭nāṃ sa̱hasra̭ṃ vā̱ samā̭śirām |\nedṷ ni̱mnaṃ na rī̭yate ||",

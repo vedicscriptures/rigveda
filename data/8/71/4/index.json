@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 71,
+        "mantra": 4
+    },
     "number": 4,
     "text": "न तम॑ग्ने॒ अरा॑तयो॒ मर्तं॑ युवन्त रा॒यः ।\nयं त्राय॑से दा॒श्वांस॑म् ॥",
     "iast": "na tama̭gne̱ arā̭tayo̱ marta̭ṃ yuvanta rā̱yaḥ |\nyaṃ trāya̭se dā̱śvāṃsa̭m ||",

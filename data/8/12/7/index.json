@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 7
+    },
     "number": 7,
     "text": "व॒व॒क्षुर॑स्य के॒तवो॑ उ॒त वज्रो॒ गभ॑स्त्योः ।\nयत्सूर्यो॒ न रोद॑सी॒ अव॑र्धयत् ॥",
     "iast": "va̱va̱kṣura̭sya ke̱tavo̭ u̱ta vajro̱ gabha̭styoḥ |\nyatsūryo̱ na roda̭sī̱ ava̭rdhayat ||",

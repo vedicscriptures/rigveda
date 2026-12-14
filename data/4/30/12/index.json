@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 12
+    },
     "number": 12,
     "text": "उ॒त सिन्धुं॑ विबा॒ल्यं॑ वितस्था॒नामधि॒ क्षमि॑ ।\nपरि॑ ष्ठा इन्द्र मा॒यया॑ ॥",
     "iast": "u̱ta sindhṷṃ vibā̱lya̭ṃ vitasthā̱nāmadhi̱ kṣami̭ |\npari̭ ṣṭhā indra mā̱yayā̭ ||",

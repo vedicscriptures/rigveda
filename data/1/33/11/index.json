@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 33,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अनु॑ स्व॒धाम॑क्षर॒न्नापो॑ अ॒स्याव॑र्धत॒ मध्य॒ आ ना॒व्या॑नाम् ।\nस॒ध्री॒चीने॑न॒ मन॑सा॒ तमिन्द्र॒ ओजि॑ष्ठेन॒ हन्म॑नाहन्न॒भि द्यून् ॥",
     "iast": "anṷ sva̱dhāma̭kṣara̱nnāpo̭ a̱syāva̭rdhata̱ madhya̱ ā nā̱vyā̭nām |\nsa̱dhrī̱cīnḙna̱ mana̭sā̱ tamindra̱ oji̭ṣṭhena̱ hanma̭nāhanna̱bhi dyūn ||",

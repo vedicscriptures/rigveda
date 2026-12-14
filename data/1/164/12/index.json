@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 12
+    },
     "number": 12,
     "text": "पञ्च॑पादं पि॒तरं॒ द्वाद॑शाकृतिं दि॒व आ॑हु॒ः परे॒ अर्धे॑ पुरी॒षिण॑म् ।\nअथे॒मे अ॒न्य उप॑रे विचक्ष॒णं स॒प्तच॑क्रे॒ षळ॑र आहु॒रर्पि॑तम् ॥",
     "iast": "pañca̭pādaṃ pi̱tara̱ṃ dvāda̭śākṛtiṃ di̱va ā̭hu̱ḥ pare̱ ardhḙ purī̱ṣiṇa̭m |\nathe̱me a̱nya upa̭re vicakṣa̱ṇaṃ sa̱ptaca̭kre̱ ṣaḻa̭ra āhu̱rarpi̭tam ||",

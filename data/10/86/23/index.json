@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 86,
+        "mantra": 23
+    },
     "number": 23,
     "text": "पर्शु॑र्ह॒ नाम॑ मान॒वी सा॒कं स॑सूव विंश॒तिम् ।\nभ॒द्रं भ॑ल॒ त्यस्या॑ अभू॒द्यस्या॑ उ॒दर॒माम॑य॒द्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥",
     "iast": "parśṷrha̱ nāma̭ māna̱vī sā̱kaṃ sa̭sūva viṃśa̱tim |\nbha̱draṃ bha̭la̱ tyasyā̭ abhū̱dyasyā̭ u̱dara̱māma̭ya̱dviśva̭smā̱dindra̱ utta̭raḥ ||",

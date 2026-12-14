@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 94,
+        "mantra": 10
+    },
     "number": 10,
     "text": "त्यान्नु पू॒तद॑क्षसो दि॒वो वो॑ मरुतो हुवे ।\nअ॒स्य सोम॑स्य पी॒तये॑ ॥",
     "iast": "tyānnu pū̱tada̭kṣaso di̱vo vo̭ maruto huve |\na̱sya soma̭sya pī̱tayḙ ||",

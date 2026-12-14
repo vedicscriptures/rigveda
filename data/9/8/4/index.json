@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 8,
+        "mantra": 4
+    },
     "number": 4,
     "text": "मृ॒जन्ति॑ त्वा॒ दश॒ क्षिपो॑ हि॒न्वन्ति॑ स॒प्त धी॒तय॑ः ।\nअनु॒ विप्रा॑ अमादिषुः ॥",
     "iast": "mṛ̱janti̭ tvā̱ daśa̱ kṣipo̭ hi̱nvanti̭ sa̱pta dhī̱taya̭ḥ |\nanu̱ viprā̭ amādiṣuḥ ||",

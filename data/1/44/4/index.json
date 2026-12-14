@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 44,
+        "mantra": 4
+    },
     "number": 4,
     "text": "श्रेष्ठं॒ यवि॑ष्ठ॒मति॑थिं॒ स्वा॑हुतं॒ जुष्टं॒ जना॑य दा॒शुषे॑ ।\nदे॒वाँ अच्छा॒ यात॑वे जा॒तवे॑दसम॒ग्निमी॑ळे॒ व्यु॑ष्टिषु ॥",
     "iast": "śreṣṭha̱ṃ yavi̭ṣṭha̱mati̭thi̱ṃ svā̭huta̱ṃ juṣṭa̱ṃ janā̭ya dā̱śuṣḙ |\nde̱vām̐ acchā̱ yāta̭ve jā̱tavḙdasama̱gnimī̭ḻe̱ vyṷṣṭiṣu ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 61,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तं हि स्व॒राजं॑ वृष॒भं तमोज॑से धि॒षणे॑ निष्टत॒क्षतु॑ः ।\nउ॒तोप॒मानां॑ प्रथ॒मो नि षी॑दसि॒ सोम॑कामं॒ हि ते॒ मन॑ः ॥",
     "iast": "taṃ hi sva̱rāja̭ṃ vṛṣa̱bhaṃ tamoja̭se dhi̱ṣaṇḙ niṣṭata̱kṣatṷḥ |\nu̱topa̱mānā̭ṃ pratha̱mo ni ṣī̭dasi̱ soma̭kāma̱ṃ hi te̱ mana̭ḥ ||",

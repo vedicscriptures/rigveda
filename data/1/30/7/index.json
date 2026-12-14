@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 7
+    },
     "number": 7,
     "text": "योगे॑योगे त॒वस्त॑रं॒ वाजे॑वाजे हवामहे ।\nसखा॑य॒ इन्द्र॑मू॒तये॑ ॥",
     "iast": "yogḙyoge ta̱vasta̭ra̱ṃ vājḙvāje havāmahe |\nsakhā̭ya̱ indra̭mū̱tayḙ ||",

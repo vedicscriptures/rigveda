@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 119,
+        "mantra": 11
+    },
     "number": 11,
     "text": "दि॒वि मे॑ अ॒न्यः प॒क्षो॒३॒॑ऽधो अ॒न्यम॑चीकृषम् ।\nकु॒वित्सोम॒स्यापा॒मिति॑ ॥",
     "iast": "di̱vi mḙ a̱nyaḥ pa̱kṣo̱3̱̭'dho a̱nyama̭cīkṛṣam |\nku̱vitsoma̱syāpā̱miti̭ ||",

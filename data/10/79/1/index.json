@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 79,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अप॑श्यमस्य मह॒तो म॑हि॒त्वमम॑र्त्यस्य॒ मर्त्या॑सु वि॒क्षु ।\nनाना॒ हनू॒ विभृ॑ते॒ सं भ॑रेते॒ असि॑न्वती॒ बप्स॑ती॒ भूर्य॑त्तः ॥",
     "iast": "apa̭śyamasya maha̱to ma̭hi̱tvamama̭rtyasya̱ martyā̭su vi̱kṣu |\nnānā̱ hanū̱ vibhṛ̭te̱ saṃ bha̭rete̱ asi̭nvatī̱ bapsa̭tī̱ bhūrya̭ttaḥ ||",

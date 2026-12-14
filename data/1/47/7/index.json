@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 47,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यन्ना॑सत्या परा॒वति॒ यद्वा॒ स्थो अधि॑ तु॒र्वशे॑ ।\nअतो॒ रथे॑न सु॒वृता॑ न॒ आ ग॑तं सा॒कं सूर्य॑स्य र॒श्मिभि॑ः ॥",
     "iast": "yannā̭satyā parā̱vati̱ yadvā̱ stho adhi̭ tu̱rvaśḙ |\nato̱ rathḙna su̱vṛtā̭ na̱ ā ga̭taṃ sā̱kaṃ sūrya̭sya ra̱śmibhi̭ḥ ||",

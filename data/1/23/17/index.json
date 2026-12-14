@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 23,
+        "mantra": 17
+    },
     "number": 17,
     "text": "अ॒मूर्या उप॒ सूर्ये॒ याभि॑र्वा॒ सूर्य॑ः स॒ह ।\nता नो॑ हिन्वन्त्वध्व॒रम् ॥",
     "iast": "a̱mūryā upa̱ sūrye̱ yābhi̭rvā̱ sūrya̭ḥ sa̱ha |\ntā no̭ hinvantvadhva̱ram ||",

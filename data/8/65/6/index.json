@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 65,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सु॒ताव॑न्तस्त्वा व॒यं प्रय॑स्वन्तो हवामहे ।\nइ॒दं नो॑ ब॒र्हिरा॒सदे॑ ॥",
     "iast": "su̱tāva̭ntastvā va̱yaṃ praya̭svanto havāmahe |\ni̱daṃ no̭ ba̱rhirā̱sadḙ ||",

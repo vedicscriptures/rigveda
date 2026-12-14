@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 51,
+        "mantra": 7
+    },
     "number": 7,
     "text": "सु॒ता इन्द्रा॑य वा॒यवे॒ सोमा॑सो॒ दध्या॑शिरः ।\nनि॒म्नं न य॑न्ति॒ सिन्ध॑वो॒ऽभि प्रय॑ः ॥",
     "iast": "su̱tā indrā̭ya vā̱yave̱ somā̭so̱ dadhyā̭śiraḥ |\nni̱mnaṃ na ya̭nti̱ sindha̭vo̱'bhi praya̭ḥ ||",

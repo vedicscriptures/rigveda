@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तस्येदर्व॑न्तो रंहयन्त आ॒शव॒स्तस्य॑ द्यु॒म्नित॑मं॒ यश॑ः ।\nन तमंहो॑ दे॒वकृ॑तं॒ कुत॑श्च॒न न मर्त्य॑कृतं नशत् ॥",
     "iast": "tasyedarva̭nto raṃhayanta ā̱śava̱stasya̭ dyu̱mnita̭ma̱ṃ yaśa̭ḥ |\nna tamaṃho̭ de̱vakṛ̭ta̱ṃ kuta̭śca̱na na martya̭kṛtaṃ naśat ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 32,
+        "mantra": 8
+    },
     "number": 8,
     "text": "या गु॒ङ्गूर्या सि॑नीवा॒ली या रा॒का या सर॑स्वती ।\nइ॒न्द्रा॒णीम॑ह्व ऊ॒तये॑ वरुणा॒नीं स्व॒स्तये॑ ॥",
     "iast": "yā gu̱ṅgūryā si̭nīvā̱lī yā rā̱kā yā sara̭svatī |\ni̱ndrā̱ṇīma̭hva ū̱tayḙ varuṇā̱nīṃ sva̱stayḙ ||",

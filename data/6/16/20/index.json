@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 20
+    },
     "number": 20,
     "text": "स हि विश्वाति॒ पार्थि॑वा र॒यिं दाश॑न्महित्व॒ना ।\nव॒न्वन्नवा॑तो॒ अस्तृ॑तः ॥",
     "iast": "sa hi viśvāti̱ pārthi̭vā ra̱yiṃ dāśa̭nmahitva̱nā |\nva̱nvannavā̭to̱ astṛ̭taḥ ||",

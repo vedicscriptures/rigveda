@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 22,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्वं सो॑म प॒णिभ्य॒ आ वसु॒ गव्या॑नि धारयः ।\nत॒तं तन्तु॑मचिक्रदः ॥",
     "iast": "tvaṃ so̭ma pa̱ṇibhya̱ ā vasu̱ gavyā̭ni dhārayaḥ |\nta̱taṃ tantṷmacikradaḥ ||",

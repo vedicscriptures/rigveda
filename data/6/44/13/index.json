@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 44,
+        "mantra": 13
+    },
     "number": 13,
     "text": "अध्व॑र्यो वीर॒ प्र म॒हे सु॒ताना॒मिन्द्रा॑य भर॒ स ह्य॑स्य॒ राजा॑ ।\nयः पू॒र्व्याभि॑रु॒त नूत॑नाभिर्गी॒र्भिर्वा॑वृ॒धे गृ॑ण॒तामृषी॑णाम् ॥",
     "iast": "adhva̭ryo vīra̱ pra ma̱he su̱tānā̱mindrā̭ya bhara̱ sa hya̭sya̱ rājā̭ |\nyaḥ pū̱rvyābhi̭ru̱ta nūta̭nābhirgī̱rbhirvā̭vṛ̱dhe gṛ̭ṇa̱tāmṛṣī̭ṇām ||",

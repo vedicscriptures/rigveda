@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 35
+    },
     "number": 35,
     "text": "आक्ष्ण॒यावा॑नो वहन्त्य॒न्तरि॑क्षेण॒ पत॑तः ।\nधाता॑रः स्तुव॒ते वय॑ः ॥",
     "iast": "ākṣṇa̱yāvā̭no vahantya̱ntari̭kṣeṇa̱ pata̭taḥ |\ndhātā̭raḥ stuva̱te vaya̭ḥ ||",

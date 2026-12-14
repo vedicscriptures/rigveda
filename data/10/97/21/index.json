@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 97,
+        "mantra": 21
+    },
     "number": 21,
     "text": "याश्चे॒दमु॑पशृ॒ण्वन्ति॒ याश्च॑ दू॒रं परा॑गताः ।\nसर्वा॑ः सं॒गत्य॑ वीरुधो॒ऽस्यै सं द॑त्त वी॒र्य॑म् ॥",
     "iast": "yāśce̱damṷpaśṛ̱ṇvanti̱ yāśca̭ dū̱raṃ parā̭gatāḥ |\nsarvā̭ḥ sa̱ṃgatya̭ vīrudho̱'syai saṃ da̭tta vī̱rya̭m ||",

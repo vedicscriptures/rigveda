@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 24
+    },
     "number": 24,
     "text": "न यं वि॑वि॒क्तो रोद॑सी॒ नान्तरि॑क्षाणि व॒ज्रिण॑म् ।\nअमा॒दिद॑स्य तित्विषे॒ समोज॑सः ॥",
     "iast": "na yaṃ vi̭vi̱kto roda̭sī̱ nāntari̭kṣāṇi va̱jriṇa̭m |\namā̱dida̭sya titviṣe̱ samoja̭saḥ ||",

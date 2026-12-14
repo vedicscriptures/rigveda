@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 20
+    },
     "number": 20,
     "text": "अ॒ग्निरृषि॒ः पव॑मान॒ः पाञ्च॑जन्यः पु॒रोहि॑तः ।\nतमी॑महे महाग॒यम् ॥",
     "iast": "a̱gnirṛṣi̱ḥ pava̭māna̱ḥ pāñca̭janyaḥ pu̱rohi̭taḥ |\ntamī̭mahe mahāga̱yam ||",

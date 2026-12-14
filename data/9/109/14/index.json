@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 14
+    },
     "number": 14,
     "text": "बिभ॑र्ति॒ चार्विन्द्र॑स्य॒ नाम॒ येन॒ विश्वा॑नि वृ॒त्रा ज॒घान॑ ॥",
     "iast": "bibha̭rti̱ cārvindra̭sya̱ nāma̱ yena̱ viśvā̭ni vṛ̱trā ja̱ghāna̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 43
+    },
     "number": 43,
     "text": "इ॒मां सु पू॒र्व्यां धियं॒ मधो॑र्घृ॒तस्य॑ पि॒प्युषी॑म् ।\nकण्वा॑ उ॒क्थेन॑ वावृधुः ॥",
     "iast": "i̱māṃ su pū̱rvyāṃ dhiya̱ṃ madho̭rghṛ̱tasya̭ pi̱pyuṣī̭m |\nkaṇvā̭ u̱kthena̭ vāvṛdhuḥ ||",

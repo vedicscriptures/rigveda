@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 187,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वे पि॑तो म॒हानां॑ दे॒वानां॒ मनो॑ हि॒तम् ।\nअका॑रि॒ चारु॑ के॒तुना॒ तवाहि॒मव॑सावधीत् ॥",
     "iast": "tve pi̭to ma̱hānā̭ṃ de̱vānā̱ṃ mano̭ hi̱tam |\nakā̭ri̱ cārṷ ke̱tunā̱ tavāhi̱mava̭sāvadhīt ||",

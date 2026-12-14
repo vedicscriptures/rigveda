@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 32,
+        "mantra": 16
+    },
     "number": 16,
     "text": "तवेदि॑न्द्राव॒मं वसु॒ त्वं पु॑ष्यसि मध्य॒मम् ।\nस॒त्रा विश्व॑स्य पर॒मस्य॑ राजसि॒ नकि॑ष्ट्वा॒ गोषु॑ वृण्वते ॥",
     "iast": "tavedi̭ndrāva̱maṃ vasu̱ tvaṃ pṷṣyasi madhya̱mam |\nsa̱trā viśva̭sya para̱masya̭ rājasi̱ naki̭ṣṭvā̱ goṣṷ vṛṇvate ||",

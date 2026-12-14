@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 51,
+        "mantra": 15
+    },
     "number": 15,
     "text": "स्व॒स्ति पन्था॒मनु॑ चरेम सूर्याचन्द्र॒मसा॑विव ।\nपुन॒र्दद॒ताघ्न॑ता जान॒ता सं ग॑मेमहि ॥",
     "iast": "sva̱sti panthā̱manṷ carema sūryācandra̱masā̭viva |\npuna̱rdada̱tāghna̭tā jāna̱tā saṃ ga̭memahi ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 37,
+        "mantra": 9
+    },
     "number": 9,
     "text": "यस्य॑ ते॒ विश्वा॒ भुव॑नानि के॒तुना॒ प्र चेर॑ते॒ नि च॑ वि॒शन्ते॑ अ॒क्तुभि॑ः ।\nअ॒ना॒गा॒स्त्वेन॑ हरिकेश सू॒र्याह्ना॑ह्ना नो॒ वस्य॑सावस्य॒सोदि॑हि ॥",
     "iast": "yasya̭ te̱ viśvā̱ bhuva̭nāni ke̱tunā̱ pra cera̭te̱ ni ca̭ vi̱śantḙ a̱ktubhi̭ḥ |\na̱nā̱gā̱stvena̭ harikeśa sū̱ryāhnā̭hnā no̱ vasya̭sāvasya̱sodi̭hi ||",

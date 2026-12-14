@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 42,
+        "mantra": 12
+    },
     "number": 12,
     "text": "दमू॑नसो अ॒पसो॒ ये सु॒हस्ता॒ वृष्ण॒ः पत्नी॑र्न॒द्यो॑ विभ्वत॒ष्टाः ।\nसर॑स्वती बृहद्दि॒वोत रा॒का द॑श॒स्यन्ती॑र्वरिवस्यन्तु शु॒भ्राः ॥",
     "iast": "damṷ̄naso a̱paso̱ ye su̱hastā̱ vṛṣṇa̱ḥ patnī̭rna̱dyo̭ vibhvata̱ṣṭāḥ |\nsara̭svatī bṛhaddi̱vota rā̱kā da̭śa̱syantī̭rvarivasyantu śu̱bhrāḥ ||",

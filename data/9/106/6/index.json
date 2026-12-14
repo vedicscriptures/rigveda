@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 106,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒स्मभ्यं॑ गातु॒वित्त॑मो दे॒वेभ्यो॒ मधु॑मत्तमः ।\nस॒हस्रं॑ याहि प॒थिभि॒ः कनि॑क्रदत् ॥",
     "iast": "a̱smabhya̭ṃ gātu̱vitta̭mo de̱vebhyo̱ madhṷmattamaḥ |\nsa̱hasra̭ṃ yāhi pa̱thibhi̱ḥ kani̭kradat ||",

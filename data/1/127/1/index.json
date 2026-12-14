@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 127,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒ग्निं होता॑रं मन्ये॒ दास्व॑न्तं॒ वसुं॑ सू॒नुं सह॑सो जा॒तवे॑दसं॒ विप्रं॒ न जा॒तवे॑दसम् ।\nय ऊ॒र्ध्वया॑ स्वध्व॒रो दे॒वो दे॒वाच्या॑ कृ॒पा ।\nघृ॒तस्य॒ विभ्रा॑ष्टि॒मनु॑ वष्टि शो॒चिषा॒जुह्वा॑नस्य स॒र्पिष॑ः ॥",
     "iast": "a̱gniṃ hotā̭raṃ manye̱ dāsva̭nta̱ṃ vasṷṃ sū̱nuṃ saha̭so jā̱tavḙdasa̱ṃ vipra̱ṃ na jā̱tavḙdasam |\nya ū̱rdhvayā̭ svadhva̱ro de̱vo de̱vācyā̭ kṛ̱pā |\nghṛ̱tasya̱ vibhrā̭ṣṭi̱manṷ vaṣṭi śo̱ciṣā̱juhvā̭nasya sa̱rpiṣa̭ḥ ||",

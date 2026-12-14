@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 19
+    },
     "number": 19,
     "text": "अग्न॒ आयूं॑षि पवस॒ आ सु॒वोर्ज॒मिषं॑ च नः ।\nआ॒रे बा॑धस्व दु॒च्छुना॑म् ॥",
     "iast": "agna̱ āyṷ̄ṃṣi pavasa̱ ā su̱vorja̱miṣa̭ṃ ca naḥ |\nā̱re bā̭dhasva du̱cchunā̭m ||",

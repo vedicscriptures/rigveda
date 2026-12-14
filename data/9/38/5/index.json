@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 38,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ए॒ष स्य मद्यो॒ रसोऽव॑ चष्टे दि॒वः शिशु॑ः ।\nय इन्दु॒र्वार॒मावि॑शत् ॥",
     "iast": "e̱ṣa sya madyo̱ raso'va̭ caṣṭe di̱vaḥ śiśṷḥ |\nya indu̱rvāra̱māvi̭śat ||",

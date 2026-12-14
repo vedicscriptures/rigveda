@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 17,
+        "mantra": 4
+    },
     "number": 4,
     "text": "आ क॒लशे॑षु धावति प॒वित्रे॒ परि॑ षिच्यते ।\nउ॒क्थैर्य॒ज्ञेषु॑ वर्धते ॥",
     "iast": "ā ka̱laśḙṣu dhāvati pa̱vitre̱ pari̭ ṣicyate |\nu̱kthairya̱jñeṣṷ vardhate ||",

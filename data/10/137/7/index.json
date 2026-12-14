@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 137,
+        "mantra": 7
+    },
     "number": 7,
     "text": "हस्ता॑भ्यां॒ दश॑शाखाभ्यां जि॒ह्वा वा॒चः पु॑रोग॒वी ।\nअ॒ना॒म॒यि॒त्नुभ्यां॑ त्वा॒ ताभ्यां॒ त्वोप॑ स्पृशामसि ॥",
     "iast": "hastā̭bhyā̱ṃ daśa̭śākhābhyāṃ ji̱hvā vā̱caḥ pṷroga̱vī |\na̱nā̱ma̱yi̱tnubhyā̭ṃ tvā̱ tābhyā̱ṃ tvopa̭ spṛśāmasi ||",

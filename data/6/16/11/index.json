@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 11
+    },
     "number": 11,
     "text": "तं त्वा॑ स॒मिद्भि॑रङ्गिरो घृ॒तेन॑ वर्धयामसि ।\nबृ॒हच्छो॑चा यविष्ठ्य ॥",
     "iast": "taṃ tvā̭ sa̱midbhi̭raṅgiro ghṛ̱tena̭ vardhayāmasi |\nbṛ̱haccho̭cā yaviṣṭhya ||",

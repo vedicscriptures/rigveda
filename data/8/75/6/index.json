@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 75,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तस्मै॑ नू॒नम॒भिद्य॑वे वा॒चा वि॑रूप॒ नित्य॑या ।\nवृष्णे॑ चोदस्व सुष्टु॒तिम् ॥",
     "iast": "tasmai̭ nū̱nama̱bhidya̭ve vā̱cā vi̭rūpa̱ nitya̭yā |\nvṛṣṇḙ codasva suṣṭu̱tim ||",

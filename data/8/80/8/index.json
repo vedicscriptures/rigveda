@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 80,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मा सी॑मव॒द्य आ भा॑गु॒र्वी काष्ठा॑ हि॒तं धन॑म् ।\nअ॒पावृ॑क्ता अर॒त्नय॑ः ॥",
     "iast": "mā sī̭mava̱dya ā bhā̭gu̱rvī kāṣṭhā̭ hi̱taṃ dhana̭m |\na̱pāvṛ̭ktā ara̱tnaya̭ḥ ||",

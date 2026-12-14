@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 20
+    },
     "number": 20,
     "text": "भूरि॑दा॒ भूरि॑ देहि नो॒ मा द॒भ्रं भूर्या भ॑र ।\nभूरि॒ घेदि॑न्द्र दित्ससि ॥",
     "iast": "bhūri̭dā̱ bhūri̭ dehi no̱ mā da̱bhraṃ bhūryā bha̭ra |\nbhūri̱ ghedi̭ndra ditsasi ||",

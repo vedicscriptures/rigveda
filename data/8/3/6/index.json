@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 3,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इन्द्रो॑ म॒ह्ना रोद॑सी पप्रथ॒च्छव॒ इन्द्र॒ः सूर्य॑मरोचयत् ।\nइन्द्रे॑ ह॒ विश्वा॒ भुव॑नानि येमिर॒ इन्द्रे॑ सुवा॒नास॒ इन्द॑वः ॥",
     "iast": "indro̭ ma̱hnā roda̭sī papratha̱cchava̱ indra̱ḥ sūrya̭marocayat |\nindrḙ ha̱ viśvā̱ bhuva̭nāni yemira̱ indrḙ suvā̱nāsa̱ inda̭vaḥ ||",

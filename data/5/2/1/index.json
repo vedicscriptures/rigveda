@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 2,
+        "mantra": 1
+    },
     "number": 1,
     "text": "कु॒मा॒रं मा॒ता यु॑व॒तिः समु॑ब्धं॒ गुहा॑ बिभर्ति॒ न द॑दाति पि॒त्रे ।\nअनी॑कमस्य॒ न मि॒नज्जना॑सः पु॒रः प॑श्यन्ति॒ निहि॑तमर॒तौ ॥",
     "iast": "ku̱mā̱raṃ mā̱tā yṷva̱tiḥ samṷbdha̱ṃ guhā̭ bibharti̱ na da̭dāti pi̱tre |\nanī̭kamasya̱ na mi̱najjanā̭saḥ pu̱raḥ pa̭śyanti̱ nihi̭tamara̱tau ||",

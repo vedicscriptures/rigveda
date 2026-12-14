@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 20
+    },
     "number": 20,
     "text": "तेन॑ नो वाजिनीवसू॒ पश्वे॑ तो॒काय॒ शं गवे॑ ।\nवह॑तं॒ पीव॑री॒रिष॑ः ॥",
     "iast": "tena̭ no vājinīvasū̱ paśvḙ to̱kāya̱ śaṃ gavḙ |\nvaha̭ta̱ṃ pīva̭rī̱riṣa̭ḥ ||",

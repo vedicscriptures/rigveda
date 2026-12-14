@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 76,
+        "mantra": 6
+    },
     "number": 6,
     "text": "प्रति॑ त्वा॒ स्तोमै॑रीळते॒ वसि॑ष्ठा उष॒र्बुध॑ः सुभगे तुष्टु॒वांस॑ः ।\nगवां॑ ने॒त्री वाज॑पत्नी न उ॒च्छोष॑ः सुजाते प्रथ॒मा ज॑रस्व ॥",
     "iast": "prati̭ tvā̱ stomai̭rīḻate̱ vasi̭ṣṭhā uṣa̱rbudha̭ḥ subhage tuṣṭu̱vāṃsa̭ḥ |\ngavā̭ṃ ne̱trī vāja̭patnī na u̱cchoṣa̭ḥ sujāte pratha̱mā ja̭rasva ||",

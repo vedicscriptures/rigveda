@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 18,
+        "mantra": 22
+    },
     "number": 22,
     "text": "द्वे नप्तु॑र्दे॒वव॑तः श॒ते गोर्द्वा रथा॑ व॒धूम॑न्ता सु॒दास॑ः ।\nअर्ह॑न्नग्ने पैजव॒नस्य॒ दानं॒ होते॑व॒ सद्म॒ पर्ये॑मि॒ रेभ॑न् ॥",
     "iast": "dve naptṷrde̱vava̭taḥ śa̱te gordvā rathā̭ va̱dhūma̭ntā su̱dāsa̭ḥ |\narha̭nnagne paijava̱nasya̱ dāna̱ṃ hotḙva̱ sadma̱ paryḙmi̱ rebha̭n ||",

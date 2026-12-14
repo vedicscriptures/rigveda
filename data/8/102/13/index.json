@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 13
+    },
     "number": 13,
     "text": "उप॑ त्वा जा॒मयो॒ गिरो॒ देदि॑शतीर्हवि॒ष्कृत॑ः ।\nवा॒योरनी॑के अस्थिरन् ॥",
     "iast": "upa̭ tvā jā̱mayo̱ giro̱ dedi̭śatīrhavi̱ṣkṛta̭ḥ |\nvā̱yoranī̭ke asthiran ||",

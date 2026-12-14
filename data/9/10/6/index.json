@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 10,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अप॒ द्वारा॑ मती॒नां प्र॒त्ना ऋ॑ण्वन्ति का॒रव॑ः ।\nवृष्णो॒ हर॑स आ॒यव॑ः ॥",
     "iast": "apa̱ dvārā̭ matī̱nāṃ pra̱tnā ṛ̭ṇvanti kā̱rava̭ḥ |\nvṛṣṇo̱ hara̭sa ā̱yava̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 20
+    },
     "number": 20,
     "text": "यद॑ग्ने॒ कानि॒ कानि॑ चि॒दा ते॒ दारू॑णि द॒ध्मसि॑ ।\nता जु॑षस्व यविष्ठ्य ॥",
     "iast": "yada̭gne̱ kāni̱ kāni̭ ci̱dā te̱ dārṷ̄ṇi da̱dhmasi̭ |\ntā jṷṣasva yaviṣṭhya ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 36
+    },
     "number": 36,
     "text": "स॒प्तार्ध॑ग॒र्भा भुव॑नस्य॒ रेतो॒ विष्णो॑स्तिष्ठन्ति प्र॒दिशा॒ विध॑र्मणि ।\nते धी॒तिभि॒र्मन॑सा॒ ते वि॑प॒श्चित॑ः परि॒भुव॒ः परि॑ भवन्ति वि॒श्वत॑ः ॥",
     "iast": "sa̱ptārdha̭ga̱rbhā bhuva̭nasya̱ reto̱ viṣṇo̭stiṣṭhanti pra̱diśā̱ vidha̭rmaṇi |\nte dhī̱tibhi̱rmana̭sā̱ te vi̭pa̱ścita̭ḥ pari̱bhuva̱ḥ pari̭ bhavanti vi̱śvata̭ḥ ||",

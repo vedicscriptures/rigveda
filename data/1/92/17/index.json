@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 92,
+        "mantra": 17
+    },
     "number": 17,
     "text": "यावि॒त्था श्लोक॒मा दि॒वो ज्योति॒र्जना॑य च॒क्रथु॑ः ।\nआ न॒ ऊर्जं॑ वहतमश्विना यु॒वम् ॥",
     "iast": "yāvi̱tthā śloka̱mā di̱vo jyoti̱rjanā̭ya ca̱krathṷḥ |\nā na̱ ūrja̭ṃ vahatamaśvinā yu̱vam ||",

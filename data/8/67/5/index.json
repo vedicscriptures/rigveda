@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 5
+    },
     "number": 5,
     "text": "जी॒वान्नो॑ अ॒भि धे॑त॒नादि॑त्यासः पु॒रा हथा॑त् ।\nकद्ध॑ स्थ हवनश्रुतः ॥",
     "iast": "jī̱vānno̭ a̱bhi dhḙta̱nādi̭tyāsaḥ pu̱rā hathā̭t |\nkaddha̭ stha havanaśrutaḥ ||",

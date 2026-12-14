@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 38,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ए॒ष स्य पी॒तये॑ सु॒तो हरि॑रर्षति धर्ण॒सिः ।\nक्रन्द॒न्योनि॑म॒भि प्रि॒यम् ॥",
     "iast": "e̱ṣa sya pī̱tayḙ su̱to hari̭rarṣati dharṇa̱siḥ |\nkranda̱nyoni̭ma̱bhi pri̱yam ||",

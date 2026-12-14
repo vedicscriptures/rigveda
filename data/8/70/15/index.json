@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 70,
+        "mantra": 15
+    },
     "number": 15,
     "text": "क॒र्ण॒गृह्या॑ म॒घवा॑ शौरदे॒व्यो व॒त्सं न॑स्त्रि॒भ्य आन॑यत् ।\nअ॒जां सू॒रिर्न धात॑वे ॥",
     "iast": "ka̱rṇa̱gṛhyā̭ ma̱ghavā̭ śaurade̱vyo va̱tsaṃ na̭stri̱bhya āna̭yat |\na̱jāṃ sū̱rirna dhāta̭ve ||",

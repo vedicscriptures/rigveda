@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 96,
+        "mantra": 19
+    },
     "number": 19,
     "text": "स सु॒क्रतू॒ रणि॑ता॒ यः सु॒तेष्वनु॑त्तमन्यु॒र्यो अहे॑व रे॒वान् ।\nय एक॒ इन्नर्यपां॑सि॒ कर्ता॒ स वृ॑त्र॒हा प्रतीद॒न्यमा॑हुः ॥",
     "iast": "sa su̱kratū̱ raṇi̭tā̱ yaḥ su̱teṣvanṷttamanyu̱ryo ahḙva re̱vān |\nya eka̱ innaryapā̭ṃsi̱ kartā̱ sa vṛ̭tra̱hā pratīda̱nyamā̭huḥ ||",

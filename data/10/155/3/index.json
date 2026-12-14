@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 155,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒दो यद्दारु॒ प्लव॑ते॒ सिन्धो॑ः पा॒रे अ॑पूरु॒षम् ।\nतदा र॑भस्व दुर्हणो॒ तेन॑ गच्छ परस्त॒रम् ॥",
     "iast": "a̱do yaddāru̱ plava̭te̱ sindho̭ḥ pā̱re a̭pūru̱ṣam |\ntadā ra̭bhasva durhaṇo̱ tena̭ gaccha parasta̱ram ||",

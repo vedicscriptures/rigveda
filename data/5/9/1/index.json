@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 9,
+        "mantra": 1
+    },
     "number": 1,
     "text": "त्वाम॑ग्ने ह॒विष्म॑न्तो दे॒वं मर्ता॑स ईळते ।\nमन्ये॑ त्वा जा॒तवे॑दसं॒ स ह॒व्या व॑क्ष्यानु॒षक् ॥",
     "iast": "tvāma̭gne ha̱viṣma̭nto de̱vaṃ martā̭sa īḻate |\nmanyḙ tvā jā̱tavḙdasa̱ṃ sa ha̱vyā va̭kṣyānu̱ṣak ||",

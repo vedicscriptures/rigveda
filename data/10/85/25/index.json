@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 25
+    },
     "number": 25,
     "text": "प्रेतो मु॒ञ्चामि॒ नामुत॑ः सुब॒द्धाम॒मुत॑स्करम् ।\nयथे॒यमि॑न्द्र मीढ्वः सुपु॒त्रा सु॒भगास॑ति ॥",
     "iast": "preto mu̱ñcāmi̱ nāmuta̭ḥ suba̱ddhāma̱muta̭skaram |\nyathe̱yami̭ndra mīḍhvaḥ supu̱trā su̱bhagāsa̭ti ||",

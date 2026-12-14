@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 44,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अ॒ग्निर्जा॑गार॒ तमृच॑ः कामयन्ते॒ऽग्निर्जा॑गार॒ तमु॒ सामा॑नि यन्ति ।\nअ॒ग्निर्जा॑गार॒ तम॒यं सोम॑ आह॒ तवा॒हम॑स्मि स॒ख्ये न्यो॑काः ॥",
     "iast": "a̱gnirjā̭gāra̱ tamṛca̭ḥ kāmayante̱'gnirjā̭gāra̱ tamu̱ sāmā̭ni yanti |\na̱gnirjā̭gāra̱ tama̱yaṃ soma̭ āha̱ tavā̱hama̭smi sa̱khye nyo̭kāḥ ||",

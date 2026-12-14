@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 91,
+        "mantra": 13
+    },
     "number": 13,
     "text": "सोम॑ रार॒न्धि नो॑ हृ॒दि गावो॒ न यव॑से॒ष्वा ।\nमर्य॑ इव॒ स्व ओ॒क्ये॑ ॥",
     "iast": "soma̭ rāra̱ndhi no̭ hṛ̱di gāvo̱ na yava̭se̱ṣvā |\nmarya̭ iva̱ sva o̱kyḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 65,
+        "mantra": 4
+    },
     "number": 4,
     "text": "वर्ध॑न्ती॒माप॑ः प॒न्वा सुशि॑श्विमृ॒तस्य॒ योना॒ गर्भे॒ सुजा॑तम् ॥",
     "iast": "vardha̭ntī̱māpa̭ḥ pa̱nvā suśi̭śvimṛ̱tasya̱ yonā̱ garbhe̱ sujā̭tam ||",

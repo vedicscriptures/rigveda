@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 73,
+        "mantra": 14
+    },
     "number": 14,
     "text": "आ नो॒ गव्ये॑भि॒रश्व्यै॑ः स॒हस्रै॒रुप॑ गच्छतम् ।\nअन्ति॒ षद्भू॑तु वा॒मव॑ः ॥",
     "iast": "ā no̱ gavyḙbhi̱raśvyai̭ḥ sa̱hasrai̱rupa̭ gacchatam |\nanti̱ ṣadbhṷ̄tu vā̱mava̭ḥ ||",

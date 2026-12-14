@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 85,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒यं वां॒ कृष्णो॑ अश्विना॒ हव॑ते वाजिनीवसू ।\nमध्व॒ः सोम॑स्य पी॒तये॑ ॥",
     "iast": "a̱yaṃ vā̱ṃ kṛṣṇo̭ aśvinā̱ hava̭te vājinīvasū |\nmadhva̱ḥ soma̭sya pī̱tayḙ ||",

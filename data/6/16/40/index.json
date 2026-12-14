@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 40
+    },
     "number": 40,
     "text": "आ यं हस्ते॒ न खा॒दिनं॒ शिशुं॑ जा॒तं न बिभ्र॑ति ।\nवि॒शाम॒ग्निं स्व॑ध्व॒रम् ॥",
     "iast": "ā yaṃ haste̱ na khā̱dina̱ṃ śiśṷṃ jā̱taṃ na bibhra̭ti |\nvi̱śāma̱gniṃ sva̭dhva̱ram ||",

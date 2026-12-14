@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 61,
+        "mantra": 8
+    },
     "number": 8,
     "text": "त्वं पु॒रू स॒हस्रा॑णि श॒तानि॑ च यू॒था दा॒नाय॑ मंहसे ।\nआ पु॑रंद॒रं च॑कृम॒ विप्र॑वचस॒ इन्द्रं॒ गाय॒न्तोऽव॑से ॥",
     "iast": "tvaṃ pu̱rū sa̱hasrā̭ṇi śa̱tāni̭ ca yū̱thā dā̱nāya̭ maṃhase |\nā pṷraṃda̱raṃ ca̭kṛma̱ vipra̭vacasa̱ indra̱ṃ gāya̱nto'va̭se ||",

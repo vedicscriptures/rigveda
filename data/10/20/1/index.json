@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 20,
+        "mantra": 1
+    },
     "number": 1,
     "text": "भ॒द्रं नो॒ अपि॑ वातय॒ मन॑ः ॥",
     "iast": "bha̱draṃ no̱ api̭ vātaya̱ mana̭ḥ ||",

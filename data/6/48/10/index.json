@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 48,
+        "mantra": 10
+    },
     "number": 10,
     "text": "पर्षि॑ तो॒कं तन॑यं प॒र्तृभि॒ष्ट्वमद॑ब्धै॒रप्र॑युत्वभिः ।\nअग्ने॒ हेळां॑सि॒ दैव्या॑ युयोधि॒ नोऽदे॑वानि॒ ह्वरां॑सि च ॥",
     "iast": "parṣi̭ to̱kaṃ tana̭yaṃ pa̱rtṛbhi̱ṣṭvamada̭bdhai̱rapra̭yutvabhiḥ |\nagne̱ heḻā̭ṃsi̱ daivyā̭ yuyodhi̱ no'dḙvāni̱ hvarā̭ṃsi ca ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स्तो॒त्रं रा॑धानां पते॒ गिर्वा॑हो वीर॒ यस्य॑ ते ।\nविभू॑तिरस्तु सू॒नृता॑ ॥",
     "iast": "sto̱traṃ rā̭dhānāṃ pate̱ girvā̭ho vīra̱ yasya̭ te |\nvibhṷ̄tirastu sū̱nṛtā̭ ||",

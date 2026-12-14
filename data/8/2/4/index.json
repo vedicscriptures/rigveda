@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 4
+    },
     "number": 4,
     "text": "इन्द्र॒ इत्सो॑म॒पा एक॒ इन्द्र॑ः सुत॒पा वि॒श्वायु॑ः ।\nअ॒न्तर्दे॒वान्मर्त्याँ॑श्च ॥",
     "iast": "indra̱ itso̭ma̱pā eka̱ indra̭ḥ suta̱pā vi̱śvāyṷḥ |\na̱ntarde̱vānmartyā̭m̐śca ||",

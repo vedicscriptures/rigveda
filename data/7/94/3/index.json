@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 94,
+        "mantra": 3
+    },
     "number": 3,
     "text": "मा पा॑प॒त्वाय॑ नो न॒रेन्द्रा॑ग्नी॒ माभिश॑स्तये ।\nमा नो॑ रीरधतं नि॒दे ॥",
     "iast": "mā pā̭pa̱tvāya̭ no na̱rendrā̭gnī̱ mābhiśa̭staye |\nmā no̭ rīradhataṃ ni̱de ||",

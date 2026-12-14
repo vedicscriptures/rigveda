@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 28,
+        "mantra": 2
+    },
     "number": 2,
     "text": "पु॒रो॒ळा अ॑ग्ने पच॒तस्तुभ्यं॑ वा घा॒ परि॑ष्कृतः ।\nतं जु॑षस्व यविष्ठ्य ॥",
     "iast": "pu̱ro̱ḻā a̭gne paca̱tastubhya̭ṃ vā ghā̱ pari̭ṣkṛtaḥ |\ntaṃ jṷṣasva yaviṣṭhya ||",

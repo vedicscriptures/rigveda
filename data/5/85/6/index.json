@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 85,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इ॒मामू॒ नु क॒वित॑मस्य मा॒यां म॒हीं दे॒वस्य॒ नकि॒रा द॑धर्ष ।\nएकं॒ यदु॒द्ना न पृ॒णन्त्येनी॑रासि॒ञ्चन्ती॑र॒वन॑यः समु॒द्रम् ॥",
     "iast": "i̱māmū̱ nu ka̱vita̭masya mā̱yāṃ ma̱hīṃ de̱vasya̱ naki̱rā da̭dharṣa |\neka̱ṃ yadu̱dnā na pṛ̱ṇantyenī̭rāsi̱ñcantī̭ra̱vana̭yaḥ samu̱dram ||",

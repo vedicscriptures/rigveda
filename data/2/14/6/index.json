@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 14,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अध्व॑र्यवो॒ यः श॒तं शम्ब॑रस्य॒ पुरो॑ बि॒भेदाश्म॑नेव पू॒र्वीः ।\nयो व॒र्चिन॑ः श॒तमिन्द्र॑ः स॒हस्र॑म॒पाव॑प॒द्भर॑ता॒ सोम॑मस्मै ॥",
     "iast": "adhva̭ryavo̱ yaḥ śa̱taṃ śamba̭rasya̱ puro̭ bi̱bhedāśma̭neva pū̱rvīḥ |\nyo va̱rcina̭ḥ śa̱tamindra̭ḥ sa̱hasra̭ma̱pāva̭pa̱dbhara̭tā̱ soma̭masmai ||",

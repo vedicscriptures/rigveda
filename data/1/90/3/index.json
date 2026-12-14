@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 90,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ते अ॒स्मभ्यं॒ शर्म॑ यंसन्न॒मृता॒ मर्त्ये॑भ्यः ।\nबाध॑माना॒ अप॒ द्विष॑ः ॥",
     "iast": "te a̱smabhya̱ṃ śarma̭ yaṃsanna̱mṛtā̱ martyḙbhyaḥ |\nbādha̭mānā̱ apa̱ dviṣa̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 61,
+        "mantra": 11
+    },
     "number": 11,
     "text": "आ॒प॒प्रुषी॒ पार्थि॑वान्यु॒रु रजो॑ अ॒न्तरि॑क्षम् ।\nसर॑स्वती नि॒दस्पा॑तु ॥",
     "iast": "ā̱pa̱pruṣī̱ pārthi̭vānyu̱ru rajo̭ a̱ntari̭kṣam |\nsara̭svatī ni̱daspā̭tu ||",

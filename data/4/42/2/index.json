@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 42,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒हं राजा॒ वरु॑णो॒ मह्यं॒ तान्य॑सु॒र्या॑णि प्रथ॒मा धा॑रयन्त ।\nक्रतुं॑ सचन्ते॒ वरु॑णस्य दे॒वा राजा॑मि कृ॒ष्टेरु॑प॒मस्य॑ व॒व्रेः ॥",
     "iast": "a̱haṃ rājā̱ varṷṇo̱ mahya̱ṃ tānya̭su̱ryā̭ṇi pratha̱mā dhā̭rayanta |\nkratṷṃ sacante̱ varṷṇasya de̱vā rājā̭mi kṛ̱ṣṭerṷpa̱masya̭ va̱vreḥ ||",

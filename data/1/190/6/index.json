@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 190,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सु॒प्रैतु॑ः सू॒यव॑सो॒ न पन्था॑ दुर्नि॒यन्तु॒ः परि॑प्रीतो॒ न मि॒त्रः ।\nअ॒न॒र्वाणो॑ अ॒भि ये चक्ष॑ते॒ नोऽपी॑वृता अपोर्णु॒वन्तो॑ अस्थुः ॥",
     "iast": "su̱praitṷḥ sū̱yava̭so̱ na panthā̭ durni̱yantu̱ḥ pari̭prīto̱ na mi̱traḥ |\na̱na̱rvāṇo̭ a̱bhi ye cakṣa̭te̱ no'pī̭vṛtā aporṇu̱vanto̭ asthuḥ ||",

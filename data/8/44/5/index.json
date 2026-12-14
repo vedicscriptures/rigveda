@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 5
+    },
     "number": 5,
     "text": "उप॑ त्वा जु॒ह्वो॒३॒॑ मम॑ घृ॒ताची॑र्यन्तु हर्यत ।\nअग्ने॑ ह॒व्या जु॑षस्व नः ॥",
     "iast": "upa̭ tvā ju̱hvo̱3̱̭ mama̭ ghṛ̱tācī̭ryantu haryata |\nagnḙ ha̱vyā jṷṣasva naḥ ||",

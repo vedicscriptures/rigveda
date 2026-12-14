@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 187,
+        "mantra": 11
+    },
     "number": 11,
     "text": "तं त्वा॑ व॒यं पि॑तो॒ वचो॑भि॒र्गावो॒ न ह॒व्या सु॑षूदिम ।\nदे॒वेभ्य॑स्त्वा सध॒माद॑म॒स्मभ्यं॑ त्वा सध॒माद॑म् ॥",
     "iast": "taṃ tvā̭ va̱yaṃ pi̭to̱ vaco̭bhi̱rgāvo̱ na ha̱vyā sṷṣūdima |\nde̱vebhya̭stvā sadha̱māda̭ma̱smabhya̭ṃ tvā sadha̱māda̭m ||",

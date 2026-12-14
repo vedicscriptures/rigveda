@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 5,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अक्षि॑तोतिः सनेदि॒मं वाज॒मिन्द्र॑ः सह॒स्रिण॑म् ।\nयस्मि॒न्विश्वा॑नि॒ पौंस्या॑ ॥",
     "iast": "akṣi̭totiḥ sanedi̱maṃ vāja̱mindra̭ḥ saha̱sriṇa̭m |\nyasmi̱nviśvā̭ni̱ pauṃsyā̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 27
+    },
     "number": 27,
     "text": "प॒रा॒कात्ता॑च्चिदद्रिव॒स्त्वां न॑क्षन्त नो॒ गिर॑ः ।\nअरं॑ गमाम ते व॒यम् ॥",
     "iast": "pa̱rā̱kāttā̭ccidadriva̱stvāṃ na̭kṣanta no̱ gira̭ḥ |\nara̭ṃ gamāma te va̱yam ||",

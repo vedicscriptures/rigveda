@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 82,
+        "mantra": 7
+    },
     "number": 7,
     "text": "न तमंहो॒ न दु॑रि॒तानि॒ मर्त्य॒मिन्द्रा॑वरुणा॒ न तप॒ः कुत॑श्च॒न ।\nयस्य॑ देवा॒ गच्छ॑थो वी॒थो अ॑ध्व॒रं न तं मर्त॑स्य नशते॒ परि॑ह्वृतिः ॥",
     "iast": "na tamaṃho̱ na dṷri̱tāni̱ martya̱mindrā̭varuṇā̱ na tapa̱ḥ kuta̭śca̱na |\nyasya̭ devā̱ gaccha̭tho vī̱tho a̭dhva̱raṃ na taṃ marta̭sya naśate̱ pari̭hvṛtiḥ ||",

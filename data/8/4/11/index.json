@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 4,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अध्व॑र्यो द्रा॒वया॒ त्वं सोम॒मिन्द्र॑ः पिपासति ।\nउप॑ नू॒नं यु॑युजे॒ वृष॑णा॒ हरी॒ आ च॑ जगाम वृत्र॒हा ॥",
     "iast": "adhva̭ryo drā̱vayā̱ tvaṃ soma̱mindra̭ḥ pipāsati |\nupa̭ nū̱naṃ yṷyuje̱ vṛṣa̭ṇā̱ harī̱ ā ca̭ jagāma vṛtra̱hā ||",

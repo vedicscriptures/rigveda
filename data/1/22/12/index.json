@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 12
+    },
     "number": 12,
     "text": "इ॒हेन्द्रा॒णीमुप॑ ह्वये वरुणा॒नीं स्व॒स्तये॑ ।\nअ॒ग्नायीं॒ सोम॑पीतये ॥",
     "iast": "i̱hendrā̱ṇīmupa̭ hvaye varuṇā̱nīṃ sva̱stayḙ |\na̱gnāyī̱ṃ soma̭pītaye ||",

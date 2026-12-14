@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्रय॒ इन्द्र॑स्य॒ सोमा॑ः सु॒तास॑ः सन्तु दे॒वस्य॑ ।\nस्वे क्षये॑ सुत॒पाव्न॑ः ॥",
     "iast": "traya̱ indra̭sya̱ somā̭ḥ su̱tāsa̭ḥ santu de̱vasya̭ |\nsve kṣayḙ suta̱pāvna̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 119,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒हं तष्टे॑व व॒न्धुरं॒ पर्य॑चामि हृ॒दा म॒तिम् ।\nकु॒वित्सोम॒स्यापा॒मिति॑ ॥",
     "iast": "a̱haṃ taṣṭḙva va̱ndhura̱ṃ parya̭cāmi hṛ̱dā ma̱tim |\nku̱vitsoma̱syāpā̱miti̭ ||",

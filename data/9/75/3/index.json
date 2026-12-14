@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 75,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अव॑ द्युता॒नः क॒लशाँ॑ अचिक्रद॒न्नृभि॑र्येमा॒नः कोश॒ आ हि॑र॒ण्यये॑ ।\nअ॒भीमृ॒तस्य॑ दो॒हना॑ अनूष॒ताधि॑ त्रिपृ॒ष्ठ उ॒षसो॒ वि रा॑जति ॥",
     "iast": "ava̭ dyutā̱naḥ ka̱laśā̭m̐ acikrada̱nnṛbhi̭ryemā̱naḥ kośa̱ ā hi̭ra̱ṇyayḙ |\na̱bhīmṛ̱tasya̭ do̱hanā̭ anūṣa̱tādhi̭ tripṛ̱ṣṭha u̱ṣaso̱ vi rā̭jati ||",

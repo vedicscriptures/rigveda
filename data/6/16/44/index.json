@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 44
+    },
     "number": 44,
     "text": "अच्छा॑ नो या॒ह्या व॑हा॒भि प्रयां॑सि वी॒तये॑ ।\nआ दे॒वान्सोम॑पीतये ॥",
     "iast": "acchā̭ no yā̱hyā va̭hā̱bhi prayā̭ṃsi vī̱tayḙ |\nā de̱vānsoma̭pītaye ||",

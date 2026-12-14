@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 7,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यं मर्त्य॑ः पुरु॒स्पृहं॑ वि॒दद्विश्व॑स्य॒ धाय॑से ।\nप्र स्वाद॑नं पितू॒नामस्त॑तातिं चिदा॒यवे॑ ॥",
     "iast": "yaṃ martya̭ḥ puru̱spṛha̭ṃ vi̱dadviśva̭sya̱ dhāya̭se |\npra svāda̭naṃ pitū̱nāmasta̭tātiṃ cidā̱yavḙ ||",

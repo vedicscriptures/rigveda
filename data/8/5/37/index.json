@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 37
+    },
     "number": 37,
     "text": "ता मे॑ अश्विना सनी॒नां वि॒द्यातं॒ नवा॑नाम् ।\nयथा॑ चिच्चै॒द्यः क॒शुः श॒तमुष्ट्रा॑नां॒ दद॑त्स॒हस्रा॒ दश॒ गोना॑म् ॥",
     "iast": "tā mḙ aśvinā sanī̱nāṃ vi̱dyāta̱ṃ navā̭nām |\nyathā̭ ciccai̱dyaḥ ka̱śuḥ śa̱tamuṣṭrā̭nā̱ṃ dada̭tsa̱hasrā̱ daśa̱ gonā̭m ||",

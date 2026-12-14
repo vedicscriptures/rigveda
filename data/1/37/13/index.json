@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 37,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यद्ध॒ यान्ति॑ म॒रुत॒ः सं ह॑ ब्रुव॒तेऽध्व॒न्ना ।\nशृ॒णोति॒ कश्चि॑देषाम् ॥",
     "iast": "yaddha̱ yānti̭ ma̱ruta̱ḥ saṃ ha̭ bruva̱te'dhva̱nnā |\nśṛ̱ṇoti̱ kaści̭deṣām ||",

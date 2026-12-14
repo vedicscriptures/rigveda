@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 25
+    },
     "number": 25,
     "text": "उ॒भाभ्यां॑ देव सवितः प॒वित्रे॑ण स॒वेन॑ च ।\nमां पु॑नीहि वि॒श्वत॑ः ॥",
     "iast": "u̱bhābhyā̭ṃ deva savitaḥ pa̱vitrḙṇa sa̱vena̭ ca |\nmāṃ pṷnīhi vi̱śvata̭ḥ ||",

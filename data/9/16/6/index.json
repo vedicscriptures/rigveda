@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 16,
+        "mantra": 6
+    },
     "number": 6,
     "text": "पु॒ना॒नो रू॒पे अ॒व्यये॒ विश्वा॒ अर्ष॑न्न॒भि श्रिय॑ः ।\nशूरो॒ न गोषु॑ तिष्ठति ॥",
     "iast": "pu̱nā̱no rū̱pe a̱vyaye̱ viśvā̱ arṣa̭nna̱bhi śriya̭ḥ |\nśūro̱ na goṣṷ tiṣṭhati ||",

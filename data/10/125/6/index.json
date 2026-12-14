@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 125,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒हं रु॒द्राय॒ धनु॒रा त॑नोमि ब्रह्म॒द्विषे॒ शर॑वे॒ हन्त॒वा उ॑ ।\nअ॒हं जना॑य स॒मदं॑ कृणोम्य॒हं द्यावा॑पृथि॒वी आ वि॑वेश ॥",
     "iast": "a̱haṃ ru̱drāya̱ dhanu̱rā ta̭nomi brahma̱dviṣe̱ śara̭ve̱ hanta̱vā ṷ |\na̱haṃ janā̭ya sa̱mada̭ṃ kṛṇomya̱haṃ dyāvā̭pṛthi̱vī ā vi̭veśa ||",

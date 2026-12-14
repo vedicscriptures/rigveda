@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 70,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ए॒ता चि॑कित्वो॒ भूमा॒ नि पा॑हि दे॒वानां॒ जन्म॒ मर्ताँ॑श्च वि॒द्वान् ॥",
     "iast": "e̱tā ci̭kitvo̱ bhūmā̱ ni pā̭hi de̱vānā̱ṃ janma̱ martā̭m̐śca vi̱dvān ||",

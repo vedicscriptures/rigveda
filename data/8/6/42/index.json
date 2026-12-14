@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 42
+    },
     "number": 42,
     "text": "अ॒स्माकं॑ त्वा सु॒ताँ उप॑ वी॒तपृ॑ष्ठा अ॒भि प्रय॑ः ।\nश॒तं व॑हन्तु॒ हर॑यः ॥",
     "iast": "a̱smāka̭ṃ tvā su̱tām̐ upa̭ vī̱tapṛ̭ṣṭhā a̱bhi praya̭ḥ |\nśa̱taṃ va̭hantu̱ hara̭yaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 145,
+        "mantra": 4
+    },
     "number": 4,
     "text": "न॒ह्य॑स्या॒ नाम॑ गृ॒भ्णामि॒ नो अ॒स्मिन्र॑मते॒ जने॑ ।\nपरा॑मे॒व प॑रा॒वतं॑ स॒पत्नीं॑ गमयामसि ॥",
     "iast": "na̱hya̭syā̱ nāma̭ gṛ̱bhṇāmi̱ no a̱sminra̭mate̱ janḙ |\nparā̭me̱va pa̭rā̱vata̭ṃ sa̱patnī̭ṃ gamayāmasi ||",

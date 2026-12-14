@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 19
+    },
     "number": 19,
     "text": "यच्चि॒द्धि ते॒ अपि॒ व्यथि॑र्जग॒न्वांसो॒ अम॑न्महि ।\nगो॒दा इदि॑न्द्र बोधि नः ॥",
     "iast": "yacci̱ddhi te̱ api̱ vyathi̭rjaga̱nvāṃso̱ ama̭nmahi |\ngo̱dā idi̭ndra bodhi naḥ ||",

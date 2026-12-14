@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 52,
+        "mantra": 17
+    },
     "number": 17,
     "text": "स॒प्त मे॑ स॒प्त शा॒किन॒ एक॑मेका श॒ता द॑दुः ।\nय॒मुना॑या॒मधि॑ श्रु॒तमुद्राधो॒ गव्यं॑ मृजे॒ नि राधो॒ अश्व्यं॑ मृजे ॥",
     "iast": "sa̱pta mḙ sa̱pta śā̱kina̱ eka̭mekā śa̱tā da̭duḥ |\nya̱munā̭yā̱madhi̭ śru̱tamudrādho̱ gavya̭ṃ mṛje̱ ni rādho̱ aśvya̭ṃ mṛje ||",

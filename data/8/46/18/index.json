@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 18
+    },
     "number": 18,
     "text": "ये पा॒तय॑न्ते॒ अज्म॑भिर्गिरी॒णां स्नुभि॑रेषाम् ।\nय॒ज्ञं म॑हि॒ष्वणी॑नां सु॒म्नं तु॑वि॒ष्वणी॑नां॒ प्राध्व॒रे ॥",
     "iast": "ye pā̱taya̭nte̱ ajma̭bhirgirī̱ṇāṃ snubhi̭reṣām |\nya̱jñaṃ ma̭hi̱ṣvaṇī̭nāṃ su̱mnaṃ tṷvi̱ṣvaṇī̭nā̱ṃ prādhva̱re ||",

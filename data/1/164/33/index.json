@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 33
+    },
     "number": 33,
     "text": "द्यौर्मे॑ पि॒ता ज॑नि॒ता नाभि॒रत्र॒ बन्धु॑र्मे मा॒ता पृ॑थि॒वी म॒हीयम् ।\nउ॒त्ता॒नयो॑श्च॒म्वो॒३॒॑र्योनि॑र॒न्तरत्रा॑ पि॒ता दु॑हि॒तुर्गर्भ॒माधा॑त् ॥",
     "iast": "dyaurmḙ pi̱tā ja̭ni̱tā nābhi̱ratra̱ bandhṷrme mā̱tā pṛ̭thi̱vī ma̱hīyam |\nu̱ttā̱nayo̭śca̱mvo̱3̱̭ryoni̭ra̱ntaratrā̭ pi̱tā dṷhi̱turgarbha̱mādhā̭t ||",

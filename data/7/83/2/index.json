@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 83,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यत्रा॒ नर॑ः स॒मय॑न्ते कृ॒तध्व॑जो॒ यस्मि॑न्ना॒जा भव॑ति॒ किं च॒न प्रि॒यम् ।\nयत्रा॒ भय॑न्ते॒ भुव॑ना स्व॒र्दृश॒स्तत्रा॑ न इन्द्रावरु॒णाधि॑ वोचतम् ॥",
     "iast": "yatrā̱ nara̭ḥ sa̱maya̭nte kṛ̱tadhva̭jo̱ yasmi̭nnā̱jā bhava̭ti̱ kiṃ ca̱na pri̱yam |\nyatrā̱ bhaya̭nte̱ bhuva̭nā sva̱rdṛśa̱statrā̭ na indrāvaru̱ṇādhi̭ vocatam ||",

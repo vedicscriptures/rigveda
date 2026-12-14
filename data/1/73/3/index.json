@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 73,
+        "mantra": 3
+    },
     "number": 3,
     "text": "दे॒वो न यः पृ॑थि॒वीं वि॒श्वधा॑या उप॒क्षेति॑ हि॒तमि॑त्रो॒ न राजा॑ ।\nपु॒र॒ःसद॑ः शर्म॒सदो॒ न वी॒रा अ॑नव॒द्या पति॑जुष्टेव॒ नारी॑ ॥",
     "iast": "de̱vo na yaḥ pṛ̭thi̱vīṃ vi̱śvadhā̭yā upa̱kṣeti̭ hi̱tami̭tro̱ na rājā̭ |\npu̱ra̱ḥsada̭ḥ śarma̱sado̱ na vī̱rā a̭nava̱dyā pati̭juṣṭeva̱ nārī̭ ||",

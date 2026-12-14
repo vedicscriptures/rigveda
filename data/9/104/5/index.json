@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 104,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स नो॑ मदानां पत॒ इन्दो॑ दे॒वप्स॑रा असि ।\nसखे॑व॒ सख्ये॑ गातु॒वित्त॑मो भव ॥",
     "iast": "sa no̭ madānāṃ pata̱ indo̭ de̱vapsa̭rā asi |\nsakhḙva̱ sakhyḙ gātu̱vitta̭mo bhava ||",

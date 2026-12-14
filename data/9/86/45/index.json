@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 45
+    },
     "number": 45,
     "text": "अ॒ग्रे॒गो राजाप्य॑स्तविष्यते वि॒मानो॒ अह्नां॒ भुव॑ने॒ष्वर्पि॑तः ।\nहरि॑र्घृ॒तस्नु॑ः सु॒दृशी॑को अर्ण॒वो ज्यो॒तीर॑थः पवते रा॒य ओ॒क्य॑ः ॥",
     "iast": "a̱gre̱go rājāpya̭staviṣyate vi̱māno̱ ahnā̱ṃ bhuva̭ne̱ṣvarpi̭taḥ |\nhari̭rghṛ̱tasnṷḥ su̱dṛśī̭ko arṇa̱vo jyo̱tīra̭thaḥ pavate rā̱ya o̱kya̭ḥ ||",

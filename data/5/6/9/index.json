@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 6,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उ॒भे सु॑श्चन्द्र स॒र्पिषो॒ दर्वी॑ श्रीणीष आ॒सनि॑ ।\nउ॒तो न॒ उत्पु॑पूर्या उ॒क्थेषु॑ शवसस्पत॒ इषं॑ स्तो॒तृभ्य॒ आ भ॑र ॥",
     "iast": "u̱bhe sṷścandra sa̱rpiṣo̱ darvī̭ śrīṇīṣa ā̱sani̭ |\nu̱to na̱ utpṷpūryā u̱ktheṣṷ śavasaspata̱ iṣa̭ṃ sto̱tṛbhya̱ ā bha̭ra ||",

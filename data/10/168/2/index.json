@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 168,
+        "mantra": 2
+    },
     "number": 2,
     "text": "सं प्रेर॑ते॒ अनु॒ वात॑स्य वि॒ष्ठा ऐनं॑ गच्छन्ति॒ सम॑नं॒ न योषा॑ः ।\nताभि॑ः स॒युक्स॒रथं॑ दे॒व ई॑यते॒ऽस्य विश्व॑स्य॒ भुव॑नस्य॒ राजा॑ ॥",
     "iast": "saṃ prera̭te̱ anu̱ vāta̭sya vi̱ṣṭhā aina̭ṃ gacchanti̱ sama̭na̱ṃ na yoṣā̭ḥ |\ntābhi̭ḥ sa̱yuksa̱ratha̭ṃ de̱va ī̭yate̱'sya viśva̭sya̱ bhuva̭nasya̱ rājā̭ ||",

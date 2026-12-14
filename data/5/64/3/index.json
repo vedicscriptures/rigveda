@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 64,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यन्नू॒नम॒श्यां गतिं॑ मि॒त्रस्य॑ यायां प॒था ।\nअस्य॑ प्रि॒यस्य॒ शर्म॒ण्यहिं॑सानस्य सश्चिरे ॥",
     "iast": "yannū̱nama̱śyāṃ gati̭ṃ mi̱trasya̭ yāyāṃ pa̱thā |\nasya̭ pri̱yasya̱ śarma̱ṇyahi̭ṃsānasya saścire ||",

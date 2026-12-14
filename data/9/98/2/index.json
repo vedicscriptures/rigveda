@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 98,
+        "mantra": 2
+    },
     "number": 2,
     "text": "परि॒ ष्य सु॑वा॒नो अ॒व्ययं॒ रथे॒ न वर्मा॑व्यत ।\nइन्दु॑र॒भि द्रुणा॑ हि॒तो हि॑या॒नो धारा॑भिरक्षाः ॥",
     "iast": "pari̱ ṣya sṷvā̱no a̱vyaya̱ṃ rathe̱ na varmā̭vyata |\nindṷra̱bhi druṇā̭ hi̱to hi̭yā̱no dhārā̭bhirakṣāḥ ||",

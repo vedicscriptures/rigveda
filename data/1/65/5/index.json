@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 65,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पु॒ष्टिर्न र॒ण्वा क्षि॒तिर्न पृ॒थ्वी गि॒रिर्न भुज्म॒ क्षोदो॒ न श॒म्भु ॥",
     "iast": "pu̱ṣṭirna ra̱ṇvā kṣi̱tirna pṛ̱thvī gi̱rirna bhujma̱ kṣodo̱ na śa̱mbhu ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 1,
+        "mantra": 28
+    },
     "number": 28,
     "text": "त्वं पुरं॑ चरि॒ष्ण्वं॑ व॒धैः शुष्ण॑स्य॒ सं पि॑णक् ।\nत्वं भा अनु॑ चरो॒ अध॑ द्वि॒ता यदि॑न्द्र॒ हव्यो॒ भुव॑ः ॥",
     "iast": "tvaṃ pura̭ṃ cari̱ṣṇva̭ṃ va̱dhaiḥ śuṣṇa̭sya̱ saṃ pi̭ṇak |\ntvaṃ bhā anṷ caro̱ adha̭ dvi̱tā yadi̭ndra̱ havyo̱ bhuva̭ḥ ||",

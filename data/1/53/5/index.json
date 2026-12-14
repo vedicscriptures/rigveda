@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 53,
+        "mantra": 5
+    },
     "number": 5,
     "text": "समि॑न्द्र रा॒या समि॒षा र॑भेमहि॒ सं वाजे॑भिः पुरुश्च॒न्द्रैर॒भिद्यु॑भिः ।\nसं दे॒व्या प्रम॑त्या वी॒रशु॑ष्मया॒ गोअ॑ग्र॒याश्वा॑वत्या रभेमहि ॥",
     "iast": "sami̭ndra rā̱yā sami̱ṣā ra̭bhemahi̱ saṃ vājḙbhiḥ puruśca̱ndraira̱bhidyṷbhiḥ |\nsaṃ de̱vyā prama̭tyā vī̱raśṷṣmayā̱ goa̭gra̱yāśvā̭vatyā rabhemahi ||",

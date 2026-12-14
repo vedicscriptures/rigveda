@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 56,
+        "mantra": 12
+    },
     "number": 12,
     "text": "शुची॑ वो ह॒व्या म॑रुत॒ः शुची॑नां॒ शुचिं॑ हिनोम्यध्व॒रं शुचि॑भ्यः ।\nऋ॒तेन॑ स॒त्यमृ॑त॒साप॑ आय॒ञ्छुचि॑जन्मान॒ः शुच॑यः पाव॒काः ॥",
     "iast": "śucī̭ vo ha̱vyā ma̭ruta̱ḥ śucī̭nā̱ṃ śuci̭ṃ hinomyadhva̱raṃ śuci̭bhyaḥ |\nṛ̱tena̭ sa̱tyamṛ̭ta̱sāpa̭ āya̱ñchuci̭janmāna̱ḥ śuca̭yaḥ pāva̱kāḥ ||",

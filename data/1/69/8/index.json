@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 69,
+        "mantra": 8
+    },
     "number": 8,
     "text": "तत्तु ते॒ दंसो॒ यदह॑न्समा॒नैर्नृभि॒र्यद्यु॒क्तो वि॒वे रपां॑सि ॥",
     "iast": "tattu te̱ daṃso̱ yadaha̭nsamā̱nairnṛbhi̱ryadyu̱kto vi̱ve rapā̭ṃsi ||",

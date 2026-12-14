@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 64,
+        "mantra": 7
+    },
     "number": 7,
     "text": "क्व१॒॑ स्य वृ॑ष॒भो युवा॑ तुवि॒ग्रीवो॒ अना॑नतः ।\nब्र॒ह्मा कस्तं स॑पर्यति ॥",
     "iast": "kva1̱̭ sya vṛ̭ṣa̱bho yuvā̭ tuvi̱grīvo̱ anā̭nataḥ |\nbra̱hmā kastaṃ sa̭paryati ||",

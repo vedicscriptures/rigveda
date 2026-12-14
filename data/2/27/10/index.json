@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 27,
+        "mantra": 10
+    },
     "number": 10,
     "text": "त्वं विश्वे॑षां वरुणासि॒ राजा॒ ये च॑ दे॒वा अ॑सुर॒ ये च॒ मर्ता॑ः ।\nश॒तं नो॑ रास्व श॒रदो॑ वि॒चक्षे॒ऽश्यामायूं॑षि॒ सुधि॑तानि॒ पूर्वा॑ ॥",
     "iast": "tvaṃ viśvḙṣāṃ varuṇāsi̱ rājā̱ ye ca̭ de̱vā a̭sura̱ ye ca̱ martā̭ḥ |\nśa̱taṃ no̭ rāsva śa̱rado̭ vi̱cakṣe̱'śyāmāyṷ̄ṃṣi̱ sudhi̭tāni̱ pūrvā̭ ||",

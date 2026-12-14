@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 185,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यस्मै॑ पु॒त्रासो॒ अदि॑ते॒ः प्र जी॒वसे॒ मर्त्या॑य ।\nज्योति॒र्यच्छ॒न्त्यज॑स्रम् ॥",
     "iast": "yasmai̭ pu̱trāso̱ adi̭te̱ḥ pra jī̱vase̱ martyā̭ya |\njyoti̱ryaccha̱ntyaja̭sram ||",

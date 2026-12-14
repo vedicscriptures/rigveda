@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 162,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यन्नीक्ष॑णं माँ॒स्पच॑न्या उ॒खाया॒ या पात्रा॑णि यू॒ष्ण आ॒सेच॑नानि ।\nऊ॒ष्म॒ण्या॑पि॒धाना॑ चरू॒णाम॒ङ्काः सू॒नाः परि॑ भूष॒न्त्यश्व॑म् ॥",
     "iast": "yannīkṣa̭ṇaṃ mā̱m̐spaca̭nyā u̱khāyā̱ yā pātrā̭ṇi yū̱ṣṇa ā̱seca̭nāni |\nū̱ṣma̱ṇyā̭pi̱dhānā̭ carū̱ṇāma̱ṅkāḥ sū̱nāḥ pari̭ bhūṣa̱ntyaśva̭m ||",

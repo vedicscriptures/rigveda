@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 17,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यस्ते॑ शृङ्गवृषो नपा॒त्प्रण॑पात्कुण्ड॒पाय्य॑ः ।\nन्य॑स्मिन्दध्र॒ आ मन॑ः ॥",
     "iast": "yastḙ śṛṅgavṛṣo napā̱tpraṇa̭pātkuṇḍa̱pāyya̭ḥ |\nnya̭smindadhra̱ ā mana̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 157,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यु॒वं ह॒ गर्भं॒ जग॑तीषु धत्थो यु॒वं विश्वे॑षु॒ भुव॑नेष्व॒न्तः ।\nयु॒वम॒ग्निं च॑ वृषणाव॒पश्च॒ वन॒स्पतीँ॑रश्विना॒वैर॑येथाम् ॥",
     "iast": "yu̱vaṃ ha̱ garbha̱ṃ jaga̭tīṣu dhattho yu̱vaṃ viśvḙṣu̱ bhuva̭neṣva̱ntaḥ |\nyu̱vama̱gniṃ ca̭ vṛṣaṇāva̱paśca̱ vana̱spatī̭m̐raśvinā̱vaira̭yethām ||",

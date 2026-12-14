@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 27,
+        "mantra": 5
+    },
     "number": 5,
     "text": "वधी॒दिन्द्रो॑ व॒रशि॑खस्य॒ शेषो॑ऽभ्याव॒र्तिने॑ चायमा॒नाय॒ शिक्ष॑न् ।\nवृ॒चीव॑तो॒ यद्ध॑रियू॒पीया॑यां॒ हन्पूर्वे॒ अर्धे॑ भि॒यसाप॑रो॒ दर्त् ॥",
     "iast": "vadhī̱dindro̭ va̱raśi̭khasya̱ śeṣo̭'bhyāva̱rtinḙ cāyamā̱nāya̱ śikṣa̭n |\nvṛ̱cīva̭to̱ yaddha̭riyū̱pīyā̭yā̱ṃ hanpūrve̱ ardhḙ bhi̱yasāpa̭ro̱ dart ||",

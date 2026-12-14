@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 22,
+        "mantra": 6
+    },
     "number": 6,
     "text": "भूरि॒ हि ते॒ सव॑ना॒ मानु॑षेषु॒ भूरि॑ मनी॒षी ह॑वते॒ त्वामित् ।\nमारे अ॒स्मन्म॑घव॒ञ्ज्योक्क॑ः ॥",
     "iast": "bhūri̱ hi te̱ sava̭nā̱ mānṷṣeṣu̱ bhūri̭ manī̱ṣī ha̭vate̱ tvāmit |\nmāre a̱smanma̭ghava̱ñjyokka̭ḥ ||",

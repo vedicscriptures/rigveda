@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 14
+    },
     "number": 14,
     "text": "उ॒त दा॒सं कौ॑लित॒रं बृ॑ह॒तः पर्व॑ता॒दधि॑ ।\nअवा॑हन्निन्द्र॒ शम्ब॑रम् ॥",
     "iast": "u̱ta dā̱saṃ kaṷlita̱raṃ bṛ̭ha̱taḥ parva̭tā̱dadhi̭ |\navā̭hannindra̱ śamba̭ram ||",

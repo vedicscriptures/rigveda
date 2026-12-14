@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 28,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ते नो॑ गो॒पा अ॑पा॒च्यास्त उद॒क्त इ॒त्था न्य॑क् ।\nपु॒रस्ता॒त्सर्व॑या वि॒शा ॥",
     "iast": "te no̭ go̱pā a̭pā̱cyāsta uda̱kta i̱tthā nya̭k |\npu̱rastā̱tsarva̭yā vi̱śā ||",

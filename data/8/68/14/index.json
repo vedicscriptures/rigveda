@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 68,
+        "mantra": 14
+    },
     "number": 14,
     "text": "उप॑ मा॒ षड्द्वाद्वा॒ नर॒ः सोम॑स्य॒ हर्ष्या॑ ।\nतिष्ठ॑न्ति स्वादुरा॒तय॑ः ॥",
     "iast": "upa̭ mā̱ ṣaḍdvādvā̱ nara̱ḥ soma̭sya̱ harṣyā̭ |\ntiṣṭha̭nti svādurā̱taya̭ḥ ||",

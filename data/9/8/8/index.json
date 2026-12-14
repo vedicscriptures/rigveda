@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 8,
+        "mantra": 8
+    },
     "number": 8,
     "text": "वृ॒ष्टिं दि॒वः परि॑ स्रव द्यु॒म्नं पृ॑थि॒व्या अधि॑ ।\nसहो॑ नः सोम पृ॒त्सु धा॑ः ॥",
     "iast": "vṛ̱ṣṭiṃ di̱vaḥ pari̭ srava dyu̱mnaṃ pṛ̭thi̱vyā adhi̭ |\nsaho̭ naḥ soma pṛ̱tsu dhā̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अग्ने॒ पत्नी॑रि॒हा व॑ह दे॒वाना॑मुश॒तीरुप॑ ।\nत्वष्टा॑रं॒ सोम॑पीतये ॥",
     "iast": "agne̱ patnī̭ri̱hā va̭ha de̱vānā̭muśa̱tīrupa̭ |\ntvaṣṭā̭ra̱ṃ soma̭pītaye ||",

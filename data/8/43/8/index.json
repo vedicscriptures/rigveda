@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 8
+    },
     "number": 8,
     "text": "जि॒ह्वाभि॒रह॒ नन्न॑मद॒र्चिषा॑ जञ्जणा॒भव॑न् ।\nअ॒ग्निर्वने॑षु रोचते ॥",
     "iast": "ji̱hvābhi̱raha̱ nanna̭mada̱rciṣā̭ jañjaṇā̱bhava̭n |\na̱gnirvanḙṣu rocate ||",

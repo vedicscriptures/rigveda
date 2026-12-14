@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 8,
+        "mantra": 23
+    },
     "number": 23,
     "text": "त्रीणि॑ प॒दान्य॒श्विनो॑रा॒विः सान्ति॒ गुहा॑ प॒रः ।\nक॒वी ऋ॒तस्य॒ पत्म॑भिर॒र्वाग्जी॒वेभ्य॒स्परि॑ ॥",
     "iast": "trīṇi̭ pa̱dānya̱śvino̭rā̱viḥ sānti̱ guhā̭ pa̱raḥ |\nka̱vī ṛ̱tasya̱ patma̭bhira̱rvāgjī̱vebhya̱spari̭ ||",

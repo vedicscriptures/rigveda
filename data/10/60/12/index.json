@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 60,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अ॒यं मे॒ हस्तो॒ भग॑वान॒यं मे॒ भग॑वत्तरः ।\nअ॒यं मे॑ वि॒श्वभे॑षजो॒ऽयं शि॒वाभि॑मर्शनः ॥",
     "iast": "a̱yaṃ me̱ hasto̱ bhaga̭vāna̱yaṃ me̱ bhaga̭vattaraḥ |\na̱yaṃ mḙ vi̱śvabhḙṣajo̱'yaṃ śi̱vābhi̭marśanaḥ ||",

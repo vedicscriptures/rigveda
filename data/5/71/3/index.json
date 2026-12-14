@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 71,
+        "mantra": 3
+    },
     "number": 3,
     "text": "उप॑ नः सु॒तमा ग॑तं॒ वरु॑ण॒ मित्र॑ दा॒शुष॑ः ।\nअ॒स्य सोम॑स्य पी॒तये॑ ॥",
     "iast": "upa̭ naḥ su̱tamā ga̭ta̱ṃ varṷṇa̱ mitra̭ dā̱śuṣa̭ḥ |\na̱sya soma̭sya pī̱tayḙ ||",

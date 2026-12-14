@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 21,
+        "mantra": 15
+    },
     "number": 15,
     "text": "मा ते॑ अमा॒जुरो॑ यथा मू॒रास॑ इन्द्र स॒ख्ये त्वाव॑तः ।\nनि ष॑दाम॒ सचा॑ सु॒ते ॥",
     "iast": "mā tḙ amā̱juro̭ yathā mū̱rāsa̭ indra sa̱khye tvāva̭taḥ |\nni ṣa̭dāma̱ sacā̭ su̱te ||",

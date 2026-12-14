@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 23
+    },
     "number": 23,
     "text": "वि वृ॒त्रं प॑र्व॒शो य॑यु॒र्वि पर्व॑ताँ अरा॒जिन॑ः ।\nच॒क्रा॒णा वृष्णि॒ पौंस्य॑म् ॥",
     "iast": "vi vṛ̱traṃ pa̭rva̱śo ya̭yu̱rvi parva̭tām̐ arā̱jina̭ḥ |\nca̱krā̱ṇā vṛṣṇi̱ pauṃsya̭m ||",

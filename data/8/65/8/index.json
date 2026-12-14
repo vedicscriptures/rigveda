@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 65,
+        "mantra": 8
+    },
     "number": 8,
     "text": "इ॒दं ते॑ सो॒म्यं मध्वधु॑क्ष॒न्नद्रि॑भि॒र्नर॑ः ।\nजु॒षा॒ण इ॑न्द्र॒ तत्पि॑ब ॥",
     "iast": "i̱daṃ tḙ so̱myaṃ madhvadhṷkṣa̱nnadri̭bhi̱rnara̭ḥ |\nju̱ṣā̱ṇa i̭ndra̱ tatpi̭ba ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 44
+    },
     "number": 44,
     "text": "त्रय॑ः के॒शिन॑ ऋतु॒था वि च॑क्षते संवत्स॒रे व॑पत॒ एक॑ एषाम् ।\nविश्व॒मेको॑ अ॒भि च॑ष्टे॒ शची॑भि॒र्ध्राजि॒रेक॑स्य ददृशे॒ न रू॒पम् ॥",
     "iast": "traya̭ḥ ke̱śina̭ ṛtu̱thā vi ca̭kṣate saṃvatsa̱re va̭pata̱ eka̭ eṣām |\nviśva̱meko̭ a̱bhi ca̭ṣṭe̱ śacī̭bhi̱rdhrāji̱reka̭sya dadṛśe̱ na rū̱pam ||",

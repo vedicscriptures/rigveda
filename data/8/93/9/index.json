@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 9
+    },
     "number": 9,
     "text": "गि॒रा वज्रो॒ न सम्भृ॑त॒ः सब॑लो॒ अन॑पच्युतः ।\nव॒व॒क्ष ऋ॒ष्वो अस्तृ॑तः ॥",
     "iast": "gi̱rā vajro̱ na sambhṛ̭ta̱ḥ saba̭lo̱ ana̭pacyutaḥ |\nva̱va̱kṣa ṛ̱ṣvo astṛ̭taḥ ||",

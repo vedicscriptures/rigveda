@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 21
+    },
     "number": 21,
     "text": "ईळे॑ गि॒रा मनु॑र्हितं॒ यं दे॒वा दू॒तम॑र॒तिं न्ये॑रि॒रे ।\nयजि॑ष्ठं हव्य॒वाह॑नम् ॥",
     "iast": "īḻḙ gi̱rā manṷrhita̱ṃ yaṃ de̱vā dū̱tama̭ra̱tiṃ nyḙri̱re |\nyaji̭ṣṭhaṃ havya̱vāha̭nam ||",

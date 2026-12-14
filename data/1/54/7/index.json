@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 54,
+        "mantra": 7
+    },
     "number": 7,
     "text": "स घा॒ राजा॒ सत्प॑तिः शूशुव॒ज्जनो॑ रा॒तह॑व्य॒ः प्रति॒ यः शास॒मिन्व॑ति ।\nउ॒क्था वा॒ यो अ॑भिगृ॒णाति॒ राध॑सा॒ दानु॑रस्मा॒ उप॑रा पिन्वते दि॒वः ॥",
     "iast": "sa ghā̱ rājā̱ satpa̭tiḥ śūśuva̱jjano̭ rā̱taha̭vya̱ḥ prati̱ yaḥ śāsa̱minva̭ti |\nu̱kthā vā̱ yo a̭bhigṛ̱ṇāti̱ rādha̭sā̱ dānṷrasmā̱ upa̭rā pinvate di̱vaḥ ||",

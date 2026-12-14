@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 130,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इ॒मां ते॒ वाचं॑ वसू॒यन्त॑ आ॒यवो॒ रथं॒ न धीर॒ः स्वपा॑ अतक्षिषुः सु॒म्नाय॒ त्वाम॑तक्षिषुः ।\nशु॒म्भन्तो॒ जेन्यं॑ यथा॒ वाजे॑षु विप्र वा॒जिन॑म् ।\nअत्य॑मिव॒ शव॑से सा॒तये॒ धना॒ विश्वा॒ धना॑नि सा॒तये॑ ॥",
     "iast": "i̱māṃ te̱ vāca̭ṃ vasū̱yanta̭ ā̱yavo̱ ratha̱ṃ na dhīra̱ḥ svapā̭ atakṣiṣuḥ su̱mnāya̱ tvāma̭takṣiṣuḥ |\nśu̱mbhanto̱ jenya̭ṃ yathā̱ vājḙṣu vipra vā̱jina̭m |\natya̭miva̱ śava̭se sā̱taye̱ dhanā̱ viśvā̱ dhanā̭ni sā̱tayḙ ||",

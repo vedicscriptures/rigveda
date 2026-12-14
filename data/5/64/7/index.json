@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 64,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उ॒च्छन्त्यां॑ मे यज॒ता दे॒वक्ष॑त्रे॒ रुश॑द्गवि ।\nसु॒तं सोमं॒ न ह॒स्तिभि॒रा प॒ड्भिर्धा॑वतं नरा॒ बिभ्र॑तावर्च॒नान॑सम् ॥",
     "iast": "u̱cchantyā̭ṃ me yaja̱tā de̱vakṣa̭tre̱ ruśa̭dgavi |\nsu̱taṃ soma̱ṃ na ha̱stibhi̱rā pa̱ḍbhirdhā̭vataṃ narā̱ bibhra̭tāvarca̱nāna̭sam ||",

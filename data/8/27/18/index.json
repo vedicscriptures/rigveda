@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 27,
+        "mantra": 18
+    },
     "number": 18,
     "text": "अज्रे॑ चिदस्मै कृणुथा॒ न्यञ्च॑नं दु॒र्गे चि॒दा सु॑सर॒णम् ।\nए॒षा चि॑दस्माद॒शनि॑ः प॒रो नु सास्रे॑धन्ती॒ वि न॑श्यतु ॥",
     "iast": "ajrḙ cidasmai kṛṇuthā̱ nyañca̭naṃ du̱rge ci̱dā sṷsara̱ṇam |\ne̱ṣā ci̭dasmāda̱śani̭ḥ pa̱ro nu sāsrḙdhantī̱ vi na̭śyatu ||",

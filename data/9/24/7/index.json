@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 24,
+        "mantra": 7
+    },
     "number": 7,
     "text": "शुचि॑ः पाव॒क उ॑च्यते॒ सोम॑ः सु॒तस्य॒ मध्व॑ः ।\nदे॒वा॒वीर॑घशंस॒हा ॥",
     "iast": "śuci̭ḥ pāva̱ka ṷcyate̱ soma̭ḥ su̱tasya̱ madhva̭ḥ |\nde̱vā̱vīra̭ghaśaṃsa̱hā ||",

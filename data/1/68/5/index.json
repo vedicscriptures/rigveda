@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 68,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ऋ॒तस्य॒ प्रेषा॑ ऋ॒तस्य॑ धी॒तिर्वि॒श्वायु॒र्विश्वे॒ अपां॑सि चक्रुः ॥",
     "iast": "ṛ̱tasya̱ preṣā̭ ṛ̱tasya̭ dhī̱tirvi̱śvāyu̱rviśve̱ apā̭ṃsi cakruḥ ||",

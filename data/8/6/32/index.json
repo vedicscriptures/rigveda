@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 32
+    },
     "number": 32,
     "text": "इ॒मां म॑ इन्द्र सुष्टु॒तिं जु॒षस्व॒ प्र सु माम॑व ।\nउ॒त प्र व॑र्धया म॒तिम् ॥",
     "iast": "i̱māṃ ma̭ indra suṣṭu̱tiṃ ju̱ṣasva̱ pra su māma̭va |\nu̱ta pra va̭rdhayā ma̱tim ||",

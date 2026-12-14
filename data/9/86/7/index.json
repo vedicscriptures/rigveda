@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 7
+    },
     "number": 7,
     "text": "य॒ज्ञस्य॑ के॒तुः प॑वते स्वध्व॒रः सोमो॑ दे॒वाना॒मुप॑ याति निष्कृ॒तम् ।\nस॒हस्र॑धार॒ः परि॒ कोश॑मर्षति॒ वृषा॑ प॒वित्र॒मत्ये॑ति॒ रोरु॑वत् ॥",
     "iast": "ya̱jñasya̭ ke̱tuḥ pa̭vate svadhva̱raḥ somo̭ de̱vānā̱mupa̭ yāti niṣkṛ̱tam |\nsa̱hasra̭dhāra̱ḥ pari̱ kośa̭marṣati̱ vṛṣā̭ pa̱vitra̱matyḙti̱ rorṷvat ||",

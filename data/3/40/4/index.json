@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 40,
+        "mantra": 4
+    },
     "number": 4,
     "text": "इन्द्र॒ सोमा॑ः सु॒ता इ॒मे तव॒ प्र य॑न्ति सत्पते ।\nक्षयं॑ च॒न्द्रास॒ इन्द॑वः ॥",
     "iast": "indra̱ somā̭ḥ su̱tā i̱me tava̱ pra ya̭nti satpate |\nkṣaya̭ṃ ca̱ndrāsa̱ inda̭vaḥ ||",

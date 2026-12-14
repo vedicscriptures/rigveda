@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 51,
+        "mantra": 7
+    },
     "number": 7,
     "text": "इन्द्र॑ मरुत्व इ॒ह पा॑हि॒ सोमं॒ यथा॑ शार्या॒ते अपि॑बः सु॒तस्य॑ ।\nतव॒ प्रणी॑ती॒ तव॑ शूर॒ शर्म॒न्ना वि॑वासन्ति क॒वय॑ः सुय॒ज्ञाः ॥",
     "iast": "indra̭ marutva i̱ha pā̭hi̱ soma̱ṃ yathā̭ śāryā̱te api̭baḥ su̱tasya̭ |\ntava̱ praṇī̭tī̱ tava̭ śūra̱ śarma̱nnā vi̭vāsanti ka̱vaya̭ḥ suya̱jñāḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 116,
+        "mantra": 15
+    },
     "number": 15,
     "text": "च॒रित्रं॒ हि वेरि॒वाच्छे॑दि प॒र्णमा॒जा खे॒लस्य॒ परि॑तक्म्यायाम् ।\nस॒द्यो जङ्घा॒माय॑सीं वि॒श्पला॑यै॒ धने॑ हि॒ते सर्त॑वे॒ प्रत्य॑धत्तम् ॥",
     "iast": "ca̱ritra̱ṃ hi veri̱vācchḙdi pa̱rṇamā̱jā khe̱lasya̱ pari̭takmyāyām |\nsa̱dyo jaṅghā̱māya̭sīṃ vi̱śpalā̭yai̱ dhanḙ hi̱te sarta̭ve̱ pratya̭dhattam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 95,
+        "mantra": 1
+    },
     "number": 1,
     "text": "द्वे विरू॑पे चरत॒ः स्वर्थे॑ अ॒न्यान्या॑ व॒त्समुप॑ धापयेते ।\nहरि॑र॒न्यस्यां॒ भव॑ति स्व॒धावा॑ञ्छु॒क्रो अ॒न्यस्यां॑ ददृशे सु॒वर्चा॑ः ॥",
     "iast": "dve virṷ̄pe carata̱ḥ svarthḙ a̱nyānyā̭ va̱tsamupa̭ dhāpayete |\nhari̭ra̱nyasyā̱ṃ bhava̭ti sva̱dhāvā̭ñchu̱kro a̱nyasyā̭ṃ dadṛśe su̱varcā̭ḥ ||",

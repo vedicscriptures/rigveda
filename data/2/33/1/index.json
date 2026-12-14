@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 33,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आ ते॑ पितर्मरुतां सु॒म्नमे॑तु॒ मा न॒ः सूर्य॑स्य सं॒दृशो॑ युयोथाः ।\nअ॒भि नो॑ वी॒रो अर्व॑ति क्षमेत॒ प्र जा॑येमहि रुद्र प्र॒जाभि॑ः ॥",
     "iast": "ā tḙ pitarmarutāṃ su̱mnamḙtu̱ mā na̱ḥ sūrya̭sya sa̱ṃdṛśo̭ yuyothāḥ |\na̱bhi no̭ vī̱ro arva̭ti kṣameta̱ pra jā̭yemahi rudra pra̱jābhi̭ḥ ||",

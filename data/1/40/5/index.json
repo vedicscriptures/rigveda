@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 40,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्र नू॒नं ब्रह्म॑ण॒स्पति॒र्मन्त्रं॑ वदत्यु॒क्थ्य॑म् ।\nयस्मि॒न्निन्द्रो॒ वरु॑णो मि॒त्रो अ॑र्य॒मा दे॒वा ओकां॑सि चक्रि॒रे ॥",
     "iast": "pra nū̱naṃ brahma̭ṇa̱spati̱rmantra̭ṃ vadatyu̱kthya̭m |\nyasmi̱nnindro̱ varṷṇo mi̱tro a̭rya̱mā de̱vā okā̭ṃsi cakri̱re ||",

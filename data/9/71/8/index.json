@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 71,
+        "mantra": 8
+    },
     "number": 8,
     "text": "त्वे॒षं रू॒पं कृ॑णुते॒ वर्णो॑ अस्य॒ स यत्राश॑य॒त्समृ॑ता॒ सेध॑ति स्रि॒धः ।\nअ॒प्सा या॑ति स्व॒धया॒ दैव्यं॒ जनं॒ सं सु॑ष्टु॒ती नस॑ते॒ सं गोअ॑ग्रया ॥",
     "iast": "tve̱ṣaṃ rū̱paṃ kṛ̭ṇute̱ varṇo̭ asya̱ sa yatrāśa̭ya̱tsamṛ̭tā̱ sedha̭ti sri̱dhaḥ |\na̱psā yā̭ti sva̱dhayā̱ daivya̱ṃ jana̱ṃ saṃ sṷṣṭu̱tī nasa̭te̱ saṃ goa̭grayā ||",

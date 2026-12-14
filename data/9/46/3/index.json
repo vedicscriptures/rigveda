@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 46,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ए॒ते सोमा॑स॒ इन्द॑व॒ः प्रय॑स्वन्तश्च॒मू सु॒ताः ।\nइन्द्रं॑ वर्धन्ति॒ कर्म॑भिः ॥",
     "iast": "e̱te somā̭sa̱ inda̭va̱ḥ praya̭svantaśca̱mū su̱tāḥ |\nindra̭ṃ vardhanti̱ karma̭bhiḥ ||",

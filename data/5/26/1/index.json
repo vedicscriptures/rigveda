@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 26,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अग्ने॑ पावक रो॒चिषा॑ म॒न्द्रया॑ देव जि॒ह्वया॑ ।\nआ दे॒वान्व॑क्षि॒ यक्षि॑ च ॥",
     "iast": "agnḙ pāvaka ro̱ciṣā̭ ma̱ndrayā̭ deva ji̱hvayā̭ |\nā de̱vānva̭kṣi̱ yakṣi̭ ca ||",

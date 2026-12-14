@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 13
+    },
     "number": 13,
     "text": "सोमो॑ दे॒वो न सूर्योऽद्रि॑भिः पवते सु॒तः ।\nदधा॑नः क॒लशे॒ रस॑म् ॥",
     "iast": "somo̭ de̱vo na sūryo'dri̭bhiḥ pavate su̱taḥ |\ndadhā̭naḥ ka̱laśe̱ rasa̭m ||",

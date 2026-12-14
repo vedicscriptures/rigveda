@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 106,
+        "mantra": 11
+    },
     "number": 11,
     "text": "धी॒भिर्हि॑न्वन्ति वा॒जिनं॒ वने॒ क्रीळ॑न्त॒मत्य॑विम् ।\nअ॒भि त्रि॑पृ॒ष्ठं म॒तय॒ः सम॑स्वरन् ॥",
     "iast": "dhī̱bhirhi̭nvanti vā̱jina̱ṃ vane̱ krīḻa̭nta̱matya̭vim |\na̱bhi tri̭pṛ̱ṣṭhaṃ ma̱taya̱ḥ sama̭svaran ||",

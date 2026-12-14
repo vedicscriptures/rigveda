@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 74,
+        "mantra": 14
+    },
     "number": 14,
     "text": "मां च॒त्वार॑ आ॒शव॒ः शवि॑ष्ठस्य द्रवि॒त्नव॑ः ।\nसु॒रथा॑सो अ॒भि प्रयो॒ वक्ष॒न्वयो॒ न तुग्र्य॑म् ॥",
     "iast": "māṃ ca̱tvāra̭ ā̱śava̱ḥ śavi̭ṣṭhasya dravi̱tnava̭ḥ |\nsu̱rathā̭so a̱bhi prayo̱ vakṣa̱nvayo̱ na tugrya̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 24,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स नो॑ बोधि श्रु॒धी हव॑मुरु॒ष्या णो॑ अघाय॒तः स॑मस्मात् ॥",
     "iast": "sa no̭ bodhi śru̱dhī hava̭muru̱ṣyā ṇo̭ aghāya̱taḥ sa̭masmāt ||",

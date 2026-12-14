@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 101,
+        "mantra": 3
+    },
     "number": 3,
     "text": "प्र यो वां॑ मित्रावरुणाजि॒रो दू॒तो अद्र॑वत् ।\nअय॑ःशीर्षा॒ मदे॑रघुः ॥",
     "iast": "pra yo vā̭ṃ mitrāvaruṇāji̱ro dū̱to adra̭vat |\naya̭ḥśīrṣā̱ madḙraghuḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 103,
+        "mantra": 2
+    },
     "number": 2,
     "text": "परि॒ वारा॑ण्य॒व्यया॒ गोभि॑रञ्जा॒नो अ॑र्षति ।\nत्री ष॒धस्था॑ पुना॒नः कृ॑णुते॒ हरि॑ः ॥",
     "iast": "pari̱ vārā̭ṇya̱vyayā̱ gobhi̭rañjā̱no a̭rṣati |\ntrī ṣa̱dhasthā̭ punā̱naḥ kṛ̭ṇute̱ hari̭ḥ ||",

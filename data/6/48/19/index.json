@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 48,
+        "mantra": 19
+    },
     "number": 19,
     "text": "प॒रो हि मर्त्यै॒रसि॑ स॒मो दे॒वैरु॒त श्रि॒या ।\nअ॒भि ख्य॑ः पूष॒न्पृत॑नासु न॒स्त्वमवा॑ नू॒नं यथा॑ पु॒रा ॥",
     "iast": "pa̱ro hi martyai̱rasi̭ sa̱mo de̱vairu̱ta śri̱yā |\na̱bhi khya̭ḥ pūṣa̱npṛta̭nāsu na̱stvamavā̭ nū̱naṃ yathā̭ pu̱rā ||",

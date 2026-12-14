@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 56,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यथा॑ चि॒न्मन्य॑से हृ॒दा तदिन्मे॑ जग्मुरा॒शस॑ः ।\nये ते॒ नेदि॑ष्ठं॒ हव॑नान्या॒गम॒न्तान्व॑र्ध भी॒मसं॑दृशः ॥",
     "iast": "yathā̭ ci̱nmanya̭se hṛ̱dā tadinmḙ jagmurā̱śasa̭ḥ |\nye te̱ nedi̭ṣṭha̱ṃ hava̭nānyā̱gama̱ntānva̭rdha bhī̱masa̭ṃdṛśaḥ ||",

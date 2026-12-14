@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 44,
+        "mantra": 16
+    },
     "number": 16,
     "text": "इ॒दं त्यत्पात्र॑मिन्द्र॒पान॒मिन्द्र॑स्य प्रि॒यम॒मृत॑मपायि ।\nमत्स॒द्यथा॑ सौमन॒साय॑ दे॒वं व्य१॒॑स्मद्द्वेषो॑ यु॒यव॒द्व्यंह॑ः ॥",
     "iast": "i̱daṃ tyatpātra̭mindra̱pāna̱mindra̭sya pri̱yama̱mṛta̭mapāyi |\nmatsa̱dyathā̭ saumana̱sāya̭ de̱vaṃ vya1̱̭smaddveṣo̭ yu̱yava̱dvyaṃha̭ḥ ||",

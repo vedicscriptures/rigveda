@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 50,
+        "mantra": 11
+    },
     "number": 11,
     "text": "उ॒द्यन्न॒द्य मि॑त्रमह आ॒रोह॒न्नुत्त॑रां॒ दिव॑म् ।\nहृ॒द्रो॒गं मम॑ सूर्य हरि॒माणं॑ च नाशय ॥",
     "iast": "u̱dyanna̱dya mi̭tramaha ā̱roha̱nnutta̭rā̱ṃ diva̭m |\nhṛ̱dro̱gaṃ mama̭ sūrya hari̱māṇa̭ṃ ca nāśaya ||",

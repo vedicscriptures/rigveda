@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 165,
+        "mantra": 1
+    },
     "number": 1,
     "text": "देवा॑ः क॒पोत॑ इषि॒तो यदि॒च्छन्दू॒तो निरृ॑त्या इ॒दमा॑ज॒गाम॑ ।\nतस्मा॑ अर्चाम कृ॒णवा॑म॒ निष्कृ॑तिं॒ शं नो॑ अस्तु द्वि॒पदे॒ शं चतु॑ष्पदे ॥",
     "iast": "devā̭ḥ ka̱pota̭ iṣi̱to yadi̱cchandū̱to nirṛ̭tyā i̱damā̭ja̱gāma̭ |\ntasmā̭ arcāma kṛ̱ṇavā̭ma̱ niṣkṛ̭ti̱ṃ śaṃ no̭ astu dvi̱pade̱ śaṃ catṷṣpade ||",

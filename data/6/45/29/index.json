@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 29
+    },
     "number": 29,
     "text": "पु॒रू॒तमं॑ पुरू॒णां स्तो॑तॄ॒णां विवा॑चि ।\nवाजे॑भिर्वाजय॒ताम् ॥",
     "iast": "pu̱rū̱tama̭ṃ purū̱ṇāṃ sto̭tṝ̱ṇāṃ vivā̭ci |\nvājḙbhirvājaya̱tām ||",

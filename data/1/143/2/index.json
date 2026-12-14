@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 143,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स जाय॑मानः पर॒मे व्यो॑मन्या॒विर॒ग्निर॑भवन्मात॒रिश्व॑ने ।\nअ॒स्य क्रत्वा॑ समिधा॒नस्य॑ म॒ज्मना॒ प्र द्यावा॑ शो॒चिः पृ॑थि॒वी अ॑रोचयत् ॥",
     "iast": "sa jāya̭mānaḥ para̱me vyo̭manyā̱vira̱gnira̭bhavanmāta̱riśva̭ne |\na̱sya kratvā̭ samidhā̱nasya̭ ma̱jmanā̱ pra dyāvā̭ śo̱ciḥ pṛ̭thi̱vī a̭rocayat ||",

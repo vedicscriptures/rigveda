@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 99,
+        "mantra": 2
+    },
     "number": 2,
     "text": "न ते॑ विष्णो॒ जाय॑मानो॒ न जा॒तो देव॑ महि॒म्नः पर॒मन्त॑माप ।\nउद॑स्तभ्ना॒ नाक॑मृ॒ष्वं बृ॒हन्तं॑ दा॒धर्थ॒ प्राचीं॑ क॒कुभं॑ पृथि॒व्याः ॥",
     "iast": "na tḙ viṣṇo̱ jāya̭māno̱ na jā̱to deva̭ mahi̱mnaḥ para̱manta̭māpa |\nuda̭stabhnā̱ nāka̭mṛ̱ṣvaṃ bṛ̱hanta̭ṃ dā̱dhartha̱ prācī̭ṃ ka̱kubha̭ṃ pṛthi̱vyāḥ ||",

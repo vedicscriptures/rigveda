@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 25
+    },
     "number": 25,
     "text": "त्वं सो॑म विप॒श्चितं॑ पुना॒नो वाच॑मिष्यसि ।\nइन्दो॑ स॒हस्र॑भर्णसम् ॥",
     "iast": "tvaṃ so̭ma vipa̱ścita̭ṃ punā̱no vāca̭miṣyasi |\nindo̭ sa̱hasra̭bharṇasam ||",

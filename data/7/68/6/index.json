@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 68,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उ॒त त्यद्वां॑ जुर॒ते अ॑श्विना भू॒च्च्यवा॑नाय प्र॒तीत्यं॑ हवि॒र्दे ।\nअधि॒ यद्वर्प॑ इ॒तऊ॑ति ध॒त्थः ॥",
     "iast": "u̱ta tyadvā̭ṃ jura̱te a̭śvinā bhū̱ccyavā̭nāya pra̱tītya̭ṃ havi̱rde |\nadhi̱ yadvarpa̭ i̱taṷ̄ti dha̱tthaḥ ||",

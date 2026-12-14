@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 168,
+        "mantra": 6
+    },
     "number": 6,
     "text": "क्व॑ स्विद॒स्य रज॑सो म॒हस्परं॒ क्वाव॑रं मरुतो॒ यस्मि॑न्नाय॒य ।\nयच्च्या॒वय॑थ विथु॒रेव॒ संहि॑तं॒ व्यद्रि॑णा पतथ त्वे॒षम॑र्ण॒वम् ॥",
     "iast": "kva̭ svida̱sya raja̭so ma̱haspara̱ṃ kvāva̭raṃ maruto̱ yasmi̭nnāya̱ya |\nyaccyā̱vaya̭tha vithu̱reva̱ saṃhi̭ta̱ṃ vyadri̭ṇā patatha tve̱ṣama̭rṇa̱vam ||",

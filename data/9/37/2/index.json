@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 37,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स प॒वित्रे॑ विचक्ष॒णो हरि॑रर्षति धर्ण॒सिः ।\nअ॒भि योनिं॒ कनि॑क्रदत् ॥",
     "iast": "sa pa̱vitrḙ vicakṣa̱ṇo hari̭rarṣati dharṇa̱siḥ |\na̱bhi yoni̱ṃ kani̭kradat ||",

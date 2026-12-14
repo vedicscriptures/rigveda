@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 9,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यन्ना॑सत्या भुर॒ण्यथो॒ यद्वा॑ देव भिष॒ज्यथ॑ः ।\nअ॒यं वां॑ व॒त्सो म॒तिभि॒र्न वि॑न्धते ह॒विष्म॑न्तं॒ हि गच्छ॑थः ॥",
     "iast": "yannā̭satyā bhura̱ṇyatho̱ yadvā̭ deva bhiṣa̱jyatha̭ḥ |\na̱yaṃ vā̭ṃ va̱tso ma̱tibhi̱rna vi̭ndhate ha̱viṣma̭nta̱ṃ hi gaccha̭thaḥ ||",

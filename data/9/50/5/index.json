@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 50,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स प॑वस्व मदिन्तम॒ गोभि॑रञ्जा॒नो अ॒क्तुभि॑ः ।\nइन्द॒विन्द्रा॑य पी॒तये॑ ॥",
     "iast": "sa pa̭vasva madintama̱ gobhi̭rañjā̱no a̱ktubhi̭ḥ |\ninda̱vindrā̭ya pī̱tayḙ ||",

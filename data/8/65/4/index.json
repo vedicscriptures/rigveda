@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 65,
+        "mantra": 4
+    },
     "number": 4,
     "text": "आ त॑ इन्द्र महि॒मानं॒ हर॑यो देव ते॒ मह॑ः ।\nरथे॑ वहन्तु॒ बिभ्र॑तः ॥",
     "iast": "ā ta̭ indra mahi̱māna̱ṃ hara̭yo deva te̱ maha̭ḥ |\nrathḙ vahantu̱ bibhra̭taḥ ||",

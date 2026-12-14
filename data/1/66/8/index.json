@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 66,
+        "mantra": 8
+    },
     "number": 8,
     "text": "य॒मो ह॑ जा॒तो य॒मो जनि॑त्वं जा॒रः क॒नीनां॒ पति॒र्जनी॑नाम् ॥",
     "iast": "ya̱mo ha̭ jā̱to ya̱mo jani̭tvaṃ jā̱raḥ ka̱nīnā̱ṃ pati̱rjanī̭nām ||",

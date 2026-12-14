@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 139,
+        "mantra": 6
+    },
     "number": 6,
     "text": "वृष॑न्निन्द्र वृष॒पाणा॑स॒ इन्द॑व इ॒मे सु॒ता अद्रि॑षुतास उ॒द्भिद॒स्तुभ्यं॑ सु॒तास॑ उ॒द्भिद॑ः ।\nते त्वा॑ मन्दन्तु दा॒वने॑ म॒हे चि॒त्राय॒ राध॑से ।\nगी॒र्भिर्गि॑र्वाह॒ः स्तव॑मान॒ आ ग॑हि सुमृळी॒को न॒ आ ग॑हि ॥",
     "iast": "vṛṣa̭nnindra vṛṣa̱pāṇā̭sa̱ inda̭va i̱me su̱tā adri̭ṣutāsa u̱dbhida̱stubhya̭ṃ su̱tāsa̭ u̱dbhida̭ḥ |\nte tvā̭ mandantu dā̱vanḙ ma̱he ci̱trāya̱ rādha̭se |\ngī̱rbhirgi̭rvāha̱ḥ stava̭māna̱ ā ga̭hi sumṛḻī̱ko na̱ ā ga̭hi ||",

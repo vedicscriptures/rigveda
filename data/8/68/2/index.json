@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 68,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तुवि॑शुष्म॒ तुवि॑क्रतो॒ शची॑वो॒ विश्व॑या मते ।\nआ प॑प्राथ महित्व॒ना ॥",
     "iast": "tuvi̭śuṣma̱ tuvi̭krato̱ śacī̭vo̱ viśva̭yā mate |\nā pa̭prātha mahitva̱nā ||",

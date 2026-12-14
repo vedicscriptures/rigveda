@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 85,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्वष्टा॒ यद्वज्रं॒ सुकृ॑तं हिर॒ण्ययं॑ स॒हस्र॑भृष्टिं॒ स्वपा॒ अव॑र्तयत् ।\nध॒त्त इन्द्रो॒ नर्यपां॑सि॒ कर्त॒वेऽह॑न्वृ॒त्रं निर॒पामौ॑ब्जदर्ण॒वम् ॥",
     "iast": "tvaṣṭā̱ yadvajra̱ṃ sukṛ̭taṃ hira̱ṇyaya̭ṃ sa̱hasra̭bhṛṣṭi̱ṃ svapā̱ ava̭rtayat |\ndha̱tta indro̱ naryapā̭ṃsi̱ karta̱ve'ha̭nvṛ̱traṃ nira̱pāmaṷbjadarṇa̱vam ||",

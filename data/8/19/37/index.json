@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 37
+    },
     "number": 37,
     "text": "उ॒त मे॑ प्र॒यियो॑र्व॒यियो॑ः सु॒वास्त्वा॒ अधि॒ तुग्व॑नि ।\nति॒सॄ॒णां स॑प्तती॒नां श्या॒वः प्र॑णे॒ता भु॑व॒द्वसु॒र्दिया॑नां॒ पति॑ः ॥",
     "iast": "u̱ta mḙ pra̱yiyo̭rva̱yiyo̭ḥ su̱vāstvā̱ adhi̱ tugva̭ni |\nti̱sṝ̱ṇāṃ sa̭ptatī̱nāṃ śyā̱vaḥ pra̭ṇe̱tā bhṷva̱dvasu̱rdiyā̭nā̱ṃ pati̭ḥ ||",

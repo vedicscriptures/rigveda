@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 24
+    },
     "number": 24,
     "text": "इ॒ह त्वा॒ गोप॑रीणसा म॒हे म॑न्दन्तु॒ राध॑से ।\nसरो॑ गौ॒रो यथा॑ पिब ॥",
     "iast": "i̱ha tvā̱ gopa̭rīṇasā ma̱he ma̭ndantu̱ rādha̭se |\nsaro̭ gau̱ro yathā̭ piba ||",

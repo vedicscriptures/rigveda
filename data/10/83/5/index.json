@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 83,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒भा॒गः सन्नप॒ परे॑तो अस्मि॒ तव॒ क्रत्वा॑ तवि॒षस्य॑ प्रचेतः ।\nतं त्वा॑ मन्यो अक्र॒तुर्जि॑हीळा॒हं स्वा त॒नूर्ब॑ल॒देया॑य॒ मेहि॑ ॥",
     "iast": "a̱bhā̱gaḥ sannapa̱ parḙto asmi̱ tava̱ kratvā̭ tavi̱ṣasya̭ pracetaḥ |\ntaṃ tvā̭ manyo akra̱turji̭hīḻā̱haṃ svā ta̱nūrba̭la̱deyā̭ya̱ mehi̭ ||",

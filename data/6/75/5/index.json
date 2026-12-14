@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 75,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ब॒ह्वी॒नां पि॒ता ब॒हुर॑स्य पु॒त्रश्चि॒श्चा कृ॑णोति॒ सम॑नाव॒गत्य॑ ।\nइ॒षु॒धिः सङ्का॒ः पृत॑नाश्च॒ सर्वा॑ः पृ॒ष्ठे निन॑द्धो जयति॒ प्रसू॑तः ॥",
     "iast": "ba̱hvī̱nāṃ pi̱tā ba̱hura̭sya pu̱traści̱ścā kṛ̭ṇoti̱ sama̭nāva̱gatya̭ |\ni̱ṣu̱dhiḥ saṅkā̱ḥ pṛta̭nāśca̱ sarvā̭ḥ pṛ̱ṣṭhe nina̭ddho jayati̱ prasṷ̄taḥ ||",

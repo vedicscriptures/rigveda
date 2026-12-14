@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 23
+    },
     "number": 23,
     "text": "मा त्वा॑ मू॒रा अ॑वि॒ष्यवो॒ मोप॒हस्वा॑न॒ आ द॑भन् ।\nमाकीं॑ ब्रह्म॒द्विषो॑ वनः ॥",
     "iast": "mā tvā̭ mū̱rā a̭vi̱ṣyavo̱ mopa̱hasvā̭na̱ ā da̭bhan |\nmākī̭ṃ brahma̱dviṣo̭ vanaḥ ||",

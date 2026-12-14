@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 49,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इ॒दं वा॑मा॒स्ये॑ ह॒विः प्रि॒यमि॑न्द्राबृहस्पती ।\nउ॒क्थं मद॑श्च शस्यते ॥",
     "iast": "i̱daṃ vā̭mā̱syḙ ha̱viḥ pri̱yami̭ndrābṛhaspatī |\nu̱kthaṃ mada̭śca śasyate ||",

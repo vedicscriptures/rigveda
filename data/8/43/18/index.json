@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 18
+    },
     "number": 18,
     "text": "तुभ्यं॒ ता अ॑ङ्गिरस्तम॒ विश्वा॑ः सुक्षि॒तय॒ः पृथ॑क् ।\nअग्ने॒ कामा॑य येमिरे ॥",
     "iast": "tubhya̱ṃ tā a̭ṅgirastama̱ viśvā̭ḥ sukṣi̱taya̱ḥ pṛtha̭k |\nagne̱ kāmā̭ya yemire ||",

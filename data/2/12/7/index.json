@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 12,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यस्याश्वा॑सः प्र॒दिशि॒ यस्य॒ गावो॒ यस्य॒ ग्रामा॒ यस्य॒ विश्वे॒ रथा॑सः ।\nयः सूर्यं॒ य उ॒षसं॑ ज॒जान॒ यो अ॒पां ने॒ता स ज॑नास॒ इन्द्र॑ः ॥",
     "iast": "yasyāśvā̭saḥ pra̱diśi̱ yasya̱ gāvo̱ yasya̱ grāmā̱ yasya̱ viśve̱ rathā̭saḥ |\nyaḥ sūrya̱ṃ ya u̱ṣasa̭ṃ ja̱jāna̱ yo a̱pāṃ ne̱tā sa ja̭nāsa̱ indra̭ḥ ||",

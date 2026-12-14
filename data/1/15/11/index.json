@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 15,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अश्वि॑ना॒ पिब॑तं॒ मधु॒ दीद्य॑ग्नी शुचिव्रता ।\nऋ॒तुना॑ यज्ञवाहसा ॥",
     "iast": "aśvi̭nā̱ piba̭ta̱ṃ madhu̱ dīdya̭gnī śucivratā |\nṛ̱tunā̭ yajñavāhasā ||",

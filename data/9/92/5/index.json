@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 92,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तन्नु स॒त्यं पव॑मानस्यास्तु॒ यत्र॒ विश्वे॑ का॒रव॑ः सं॒नस॑न्त ।\nज्योति॒र्यदह्ने॒ अकृ॑णोदु लो॒कं प्राव॒न्मनुं॒ दस्य॑वे कर॒भीक॑म् ॥",
     "iast": "tannu sa̱tyaṃ pava̭mānasyāstu̱ yatra̱ viśvḙ kā̱rava̭ḥ sa̱ṃnasa̭nta |\njyoti̱ryadahne̱ akṛ̭ṇodu lo̱kaṃ prāva̱nmanu̱ṃ dasya̭ve kara̱bhīka̭m ||",

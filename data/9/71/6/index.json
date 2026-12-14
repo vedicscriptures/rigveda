@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 71,
+        "mantra": 6
+    },
     "number": 6,
     "text": "श्ये॒नो न योनिं॒ सद॑नं धि॒या कृ॒तं हि॑र॒ण्यय॑मा॒सदं॑ दे॒व एष॑ति ।\nए रि॑णन्ति ब॒र्हिषि॑ प्रि॒यं गि॒राश्वो॒ न दे॒वाँ अप्ये॑ति य॒ज्ञिय॑ः ॥",
     "iast": "śye̱no na yoni̱ṃ sada̭naṃ dhi̱yā kṛ̱taṃ hi̭ra̱ṇyaya̭mā̱sada̭ṃ de̱va eṣa̭ti |\ne ri̭ṇanti ba̱rhiṣi̭ pri̱yaṃ gi̱rāśvo̱ na de̱vām̐ apyḙti ya̱jñiya̭ḥ ||",

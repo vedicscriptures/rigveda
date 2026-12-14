@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 10
+    },
     "number": 10,
     "text": "पव॑मानस्य ते कवे॒ वाजि॒न्सर्गा॑ असृक्षत ।\nअर्व॑न्तो॒ न श्र॑व॒स्यव॑ः ॥",
     "iast": "pava̭mānasya te kave̱ vāji̱nsargā̭ asṛkṣata |\narva̭nto̱ na śra̭va̱syava̭ḥ ||",

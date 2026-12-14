@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 82,
+        "mantra": 8
+    },
     "number": 8,
     "text": "य इ॒मे उ॒भे अह॑नी पु॒र एत्यप्र॑युच्छन् ।\nस्वा॒धीर्दे॒वः स॑वि॒ता ॥",
     "iast": "ya i̱me u̱bhe aha̭nī pu̱ra etyapra̭yucchan |\nsvā̱dhīrde̱vaḥ sa̭vi̱tā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 4
+    },
     "number": 4,
     "text": "परा॒ हि मे॒ विम॑न्यव॒ः पत॑न्ति॒ वस्य॑इष्टये ।\nवयो॒ न व॑स॒तीरुप॑ ॥",
     "iast": "parā̱ hi me̱ vima̭nyava̱ḥ pata̭nti̱ vasya̭iṣṭaye |\nvayo̱ na va̭sa̱tīrupa̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तमिन्द्रं॑ वाजयामसि म॒हे वृ॒त्राय॒ हन्त॑वे ।\nस वृषा॑ वृष॒भो भु॑वत् ॥",
     "iast": "tamindra̭ṃ vājayāmasi ma̱he vṛ̱trāya̱ hanta̭ve |\nsa vṛṣā̭ vṛṣa̱bho bhṷvat ||",

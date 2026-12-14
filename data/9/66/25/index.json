@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 25
+    },
     "number": 25,
     "text": "पव॑मानस्य॒ जङ्घ्न॑तो॒ हरे॑श्च॒न्द्रा अ॑सृक्षत ।\nजी॒रा अ॑जि॒रशो॑चिषः ॥",
     "iast": "pava̭mānasya̱ jaṅghna̭to̱ harḙśca̱ndrā a̭sṛkṣata |\njī̱rā a̭ji̱raśo̭ciṣaḥ ||",

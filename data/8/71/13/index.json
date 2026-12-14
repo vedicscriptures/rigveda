@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 71,
+        "mantra": 13
+    },
     "number": 13,
     "text": "अ॒ग्निरि॒षां स॒ख्ये द॑दातु न॒ ईशे॒ यो वार्या॑णाम् ।\nअ॒ग्निं तो॒के तन॑ये॒ शश्व॑दीमहे॒ वसुं॒ सन्तं॑ तनू॒पाम् ॥",
     "iast": "a̱gniri̱ṣāṃ sa̱khye da̭dātu na̱ īśe̱ yo vāryā̭ṇām |\na̱gniṃ to̱ke tana̭ye̱ śaśva̭dīmahe̱ vasu̱ṃ santa̭ṃ tanū̱pām ||",

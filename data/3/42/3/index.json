@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 42,
+        "mantra": 3
+    },
     "number": 3,
     "text": "इन्द्र॑मि॒त्था गिरो॒ ममाच्छा॑गुरिषि॒ता इ॒तः ।\nआ॒वृते॒ सोम॑पीतये ॥",
     "iast": "indra̭mi̱tthā giro̱ mamācchā̭guriṣi̱tā i̱taḥ |\nā̱vṛte̱ soma̭pītaye ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 80,
+        "mantra": 8
+    },
     "number": 8,
     "text": "वि ते॒ वज्रा॑सो अस्थिरन्नव॒तिं ना॒व्या॒३॒॑ अनु॑ ।\nम॒हत्त॑ इन्द्र वी॒र्यं॑ बा॒ह्वोस्ते॒ बलं॑ हि॒तमर्च॒न्ननु॑ स्व॒राज्य॑म् ॥",
     "iast": "vi te̱ vajrā̭so asthirannava̱tiṃ nā̱vyā̱3̱̭ anṷ |\nma̱hatta̭ indra vī̱rya̭ṃ bā̱hvoste̱ bala̭ṃ hi̱tamarca̱nnanṷ sva̱rājya̭m ||",

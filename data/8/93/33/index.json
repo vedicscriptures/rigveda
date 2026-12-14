@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 33
+    },
     "number": 33,
     "text": "त्वं हि वृ॑त्रहन्नेषां पा॒ता सोमा॑ना॒मसि॑ ।\nउप॑ नो॒ हरि॑भिः सु॒तम् ॥",
     "iast": "tvaṃ hi vṛ̭trahanneṣāṃ pā̱tā somā̭nā̱masi̭ |\nupa̭ no̱ hari̭bhiḥ su̱tam ||",

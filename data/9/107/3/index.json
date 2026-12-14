@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 107,
+        "mantra": 3
+    },
     "number": 3,
     "text": "परि॑ सुवा॒नश्चक्ष॑से देव॒माद॑न॒ः क्रतु॒रिन्दु॑र्विचक्ष॒णः ॥",
     "iast": "pari̭ suvā̱naścakṣa̭se deva̱māda̭na̱ḥ kratu̱rindṷrvicakṣa̱ṇaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 86,
+        "mantra": 1
+    },
     "number": 1,
     "text": "वि हि सोतो॒रसृ॑क्षत॒ नेन्द्रं॑ दे॒वम॑मंसत ।\nयत्राम॑दद्वृ॒षाक॑पिर॒र्यः पु॒ष्टेषु॒ मत्स॑खा॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥",
     "iast": "vi hi soto̱rasṛ̭kṣata̱ nendra̭ṃ de̱vama̭maṃsata |\nyatrāma̭dadvṛ̱ṣāka̭pira̱ryaḥ pu̱ṣṭeṣu̱ matsa̭khā̱ viśva̭smā̱dindra̱ utta̭raḥ ||",

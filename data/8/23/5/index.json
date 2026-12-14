@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 23,
+        "mantra": 5
+    },
     "number": 5,
     "text": "उदु॑ तिष्ठ स्वध्वर॒ स्तवा॑नो दे॒व्या कृ॒पा ।\nअ॒भि॒ख्या भा॒सा बृ॑ह॒ता शु॑शु॒क्वनि॑ः ॥",
     "iast": "udṷ tiṣṭha svadhvara̱ stavā̭no de̱vyā kṛ̱pā |\na̱bhi̱khyā bhā̱sā bṛ̭ha̱tā śṷśu̱kvani̭ḥ ||",

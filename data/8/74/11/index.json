@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 74,
+        "mantra": 11
+    },
     "number": 11,
     "text": "यं त्वा॑ गो॒पव॑नो गि॒रा चनि॑ष्ठदग्ने अङ्गिरः ।\nस पा॑वक श्रुधी॒ हव॑म् ॥",
     "iast": "yaṃ tvā̭ go̱pava̭no gi̱rā cani̭ṣṭhadagne aṅgiraḥ |\nsa pā̭vaka śrudhī̱ hava̭m ||",

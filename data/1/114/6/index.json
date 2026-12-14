@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 114,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इ॒दं पि॒त्रे म॒रुता॑मुच्यते॒ वच॑ः स्वा॒दोः स्वादी॑यो रु॒द्राय॒ वर्ध॑नम् ।\nरास्वा॑ च नो अमृत मर्त॒भोज॑नं॒ त्मने॑ तो॒काय॒ तन॑याय मृळ ॥",
     "iast": "i̱daṃ pi̱tre ma̱rutā̭mucyate̱ vaca̭ḥ svā̱doḥ svādī̭yo ru̱drāya̱ vardha̭nam |\nrāsvā̭ ca no amṛta marta̱bhoja̭na̱ṃ tmanḙ to̱kāya̱ tana̭yāya mṛḻa ||",

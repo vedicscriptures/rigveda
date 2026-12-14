@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 113,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यत्र॑ ब्र॒ह्मा प॑वमान छन्द॒स्यां॒३॒॑ वाचं॒ वद॑न् ।\nग्राव्णा॒ सोमे॑ मही॒यते॒ सोमे॑नान॒न्दं ज॒नय॒न्निन्द्रा॑येन्दो॒ परि॑ स्रव ॥",
     "iast": "yatra̭ bra̱hmā pa̭vamāna chanda̱syā̱ṃ3̱̭ vāca̱ṃ vada̭n |\ngrāvṇā̱ somḙ mahī̱yate̱ somḙnāna̱ndaṃ ja̱naya̱nnindrā̭yendo̱ pari̭ srava ||",

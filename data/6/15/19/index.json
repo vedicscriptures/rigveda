@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 15,
+        "mantra": 19
+    },
     "number": 19,
     "text": "व॒यमु॑ त्वा गृहपते जनाना॒मग्ने॒ अक॑र्म स॒मिधा॑ बृ॒हन्त॑म् ।\nअ॒स्थू॒रि नो॒ गार्ह॑पत्यानि सन्तु ति॒ग्मेन॑ न॒स्तेज॑सा॒ सं शि॑शाधि ॥",
     "iast": "va̱yamṷ tvā gṛhapate janānā̱magne̱ aka̭rma sa̱midhā̭ bṛ̱hanta̭m |\na̱sthū̱ri no̱ gārha̭patyāni santu ti̱gmena̭ na̱steja̭sā̱ saṃ śi̭śādhi ||",

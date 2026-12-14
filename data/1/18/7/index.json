@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 18,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यस्मा॑दृ॒ते न सिध्य॑ति य॒ज्ञो वि॑प॒श्चित॑श्च॒न ।\nस धी॒नां योग॑मिन्वति ॥",
     "iast": "yasmā̭dṛ̱te na sidhya̭ti ya̱jño vi̭pa̱ścita̭śca̱na |\nsa dhī̱nāṃ yoga̭minvati ||",

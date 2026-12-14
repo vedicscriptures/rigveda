@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 178,
+        "mantra": 2
+    },
     "number": 2,
     "text": "न घा॒ राजेन्द्र॒ आ द॑भन्नो॒ या नु स्वसा॑रा कृ॒णव॑न्त॒ योनौ॑ ।\nआप॑श्चिदस्मै सु॒तुका॑ अवेष॒न्गम॑न्न॒ इन्द्र॑ः स॒ख्या वय॑श्च ॥",
     "iast": "na ghā̱ rājendra̱ ā da̭bhanno̱ yā nu svasā̭rā kṛ̱ṇava̭nta̱ yonaṷ |\nāpa̭ścidasmai su̱tukā̭ aveṣa̱ngama̭nna̱ indra̭ḥ sa̱khyā vaya̭śca ||",

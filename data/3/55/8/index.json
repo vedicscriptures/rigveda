@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 55,
+        "mantra": 8
+    },
     "number": 8,
     "text": "शूर॑स्येव॒ युध्य॑तो अन्त॒मस्य॑ प्रती॒चीनं॑ ददृशे॒ विश्व॑मा॒यत् ।\nअ॒न्तर्म॒तिश्च॑रति नि॒ष्षिधं॒ गोर्म॒हद्दे॒वाना॑मसुर॒त्वमेक॑म् ॥",
     "iast": "śūra̭syeva̱ yudhya̭to anta̱masya̭ pratī̱cīna̭ṃ dadṛśe̱ viśva̭mā̱yat |\na̱ntarma̱tiśca̭rati ni̱ṣṣidha̱ṃ gorma̱hadde̱vānā̭masura̱tvameka̭m ||",

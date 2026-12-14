@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 191,
+        "mantra": 1
+    },
     "number": 1,
     "text": "कङ्क॑तो॒ न कङ्क॒तोऽथो॑ सती॒नक॑ङ्कतः ।\nद्वाविति॒ प्लुषी॒ इति॒ न्य१॒॑दृष्टा॑ अलिप्सत ॥",
     "iast": "kaṅka̭to̱ na kaṅka̱to'tho̭ satī̱naka̭ṅkataḥ |\ndvāviti̱ pluṣī̱ iti̱ nya1̱̭dṛṣṭā̭ alipsata ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 70,
+        "mantra": 2
+    },
     "number": 2,
     "text": "आ दैव्या॑नि व्र॒ता चि॑कि॒त्वाना मानु॑षस्य॒ जन॑स्य॒ जन्म॑ ॥",
     "iast": "ā daivyā̭ni vra̱tā ci̭ki̱tvānā mānṷṣasya̱ jana̭sya̱ janma̭ ||",

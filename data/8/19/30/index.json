@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 30
+    },
     "number": 30,
     "text": "प्र सो अ॑ग्ने॒ तवो॒तिभि॑ः सु॒वीरा॑भिस्तिरते॒ वाज॑भर्मभिः ।\nयस्य॒ त्वं स॒ख्यमा॒वर॑ः ॥",
     "iast": "pra so a̭gne̱ tavo̱tibhi̭ḥ su̱vīrā̭bhistirate̱ vāja̭bharmabhiḥ |\nyasya̱ tvaṃ sa̱khyamā̱vara̭ḥ ||",

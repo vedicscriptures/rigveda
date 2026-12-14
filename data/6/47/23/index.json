@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 47,
+        "mantra": 23
+    },
     "number": 23,
     "text": "दशाश्वा॒न्दश॒ कोशा॒न्दश॒ वस्त्राधि॑भोजना ।\nदशो॑ हिरण्यपि॒ण्डान्दिवो॑दासादसानिषम् ॥",
     "iast": "daśāśvā̱ndaśa̱ kośā̱ndaśa̱ vastrādhi̭bhojanā |\ndaśo̭ hiraṇyapi̱ṇḍāndivo̭dāsādasāniṣam ||",

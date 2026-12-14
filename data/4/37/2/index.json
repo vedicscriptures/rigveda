@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 37,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ते वो॑ हृ॒दे मन॑से सन्तु य॒ज्ञा जुष्टा॑सो अ॒द्य घृ॒तनि॑र्णिजो गुः ।\nप्र व॑ः सु॒तासो॑ हरयन्त पू॒र्णाः क्रत्वे॒ दक्षा॑य हर्षयन्त पी॒ताः ॥",
     "iast": "te vo̭ hṛ̱de mana̭se santu ya̱jñā juṣṭā̭so a̱dya ghṛ̱tani̭rṇijo guḥ |\npra va̭ḥ su̱tāso̭ harayanta pū̱rṇāḥ kratve̱ dakṣā̭ya harṣayanta pī̱tāḥ ||",

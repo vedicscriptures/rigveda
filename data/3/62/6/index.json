@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 6
+    },
     "number": 6,
     "text": "वृ॒ष॒भं च॑र्षणी॒नां वि॒श्वरू॑प॒मदा॑भ्यम् ।\nबृह॒स्पतिं॒ वरे॑ण्यम् ॥",
     "iast": "vṛ̱ṣa̱bhaṃ ca̭rṣaṇī̱nāṃ vi̱śvarṷ̄pa̱madā̭bhyam |\nbṛha̱spati̱ṃ varḙṇyam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 71,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अ॒ग्निं द्वेषो॒ योत॒वै नो॑ गृणीमस्य॒ग्निं शं योश्च॒ दात॑वे ।\nविश्वा॑सु वि॒क्ष्व॑वि॒तेव॒ हव्यो॒ भुव॒द्वस्तु॑रृषू॒णाम् ॥",
     "iast": "a̱gniṃ dveṣo̱ yota̱vai no̭ gṛṇīmasya̱gniṃ śaṃ yośca̱ dāta̭ve |\nviśvā̭su vi̱kṣva̭vi̱teva̱ havyo̱ bhuva̱dvastṷrṛṣū̱ṇām ||",

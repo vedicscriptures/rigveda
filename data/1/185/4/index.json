@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 185,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अत॑प्यमाने॒ अव॒साव॑न्ती॒ अनु॑ ष्याम॒ रोद॑सी दे॒वपु॑त्रे ।\nउ॒भे दे॒वाना॑मु॒भये॑भि॒रह्नां॒ द्यावा॒ रक्ष॑तं पृथिवी नो॒ अभ्वा॑त् ॥",
     "iast": "ata̭pyamāne̱ ava̱sāva̭ntī̱ anṷ ṣyāma̱ roda̭sī de̱vapṷtre |\nu̱bhe de̱vānā̭mu̱bhayḙbhi̱rahnā̱ṃ dyāvā̱ rakṣa̭taṃ pṛthivī no̱ abhvā̭t ||",

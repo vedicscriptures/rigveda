@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 46,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अग्रं॑ पिबा॒ मधू॑नां सु॒तं वा॑यो॒ दिवि॑ष्टिषु ।\nत्वं हि पू॑र्व॒पा असि॑ ॥",
     "iast": "agra̭ṃ pibā̱ madhṷ̄nāṃ su̱taṃ vā̭yo̱ divi̭ṣṭiṣu |\ntvaṃ hi pṷ̄rva̱pā asi̭ ||",

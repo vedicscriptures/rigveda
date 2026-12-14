@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 59,
+        "mantra": 11
+    },
     "number": 11,
     "text": "इ॒हेह॑ वः स्वतवस॒ः कव॑य॒ः सूर्य॑त्वचः ।\nय॒ज्ञं म॑रुत॒ आ वृ॑णे ॥",
     "iast": "i̱heha̭ vaḥ svatavasa̱ḥ kava̭ya̱ḥ sūrya̭tvacaḥ |\nya̱jñaṃ ma̭ruta̱ ā vṛ̭ṇe ||",

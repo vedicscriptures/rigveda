@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 116,
+        "mantra": 7
+    },
     "number": 7,
     "text": "इ॒दं ह॒विर्म॑घव॒न्तुभ्यं॑ रा॒तं प्रति॑ सम्रा॒ळहृ॑णानो गृभाय ।\nतुभ्यं॑ सु॒तो म॑घव॒न्तुभ्यं॑ प॒क्वो॒३॒॑ऽद्धी॑न्द्र॒ पिब॑ च॒ प्रस्थि॑तस्य ॥",
     "iast": "i̱daṃ ha̱virma̭ghava̱ntubhya̭ṃ rā̱taṃ prati̭ samrā̱ḻahṛ̭ṇāno gṛbhāya |\ntubhya̭ṃ su̱to ma̭ghava̱ntubhya̭ṃ pa̱kvo̱3̱̭'ddhī̭ndra̱ piba̭ ca̱ prasthi̭tasya ||",

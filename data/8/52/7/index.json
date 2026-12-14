@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 52,
+        "mantra": 7
+    },
     "number": 7,
     "text": "क॒दा च॒न प्र यु॑च्छस्यु॒भे नि पा॑सि॒ जन्म॑नी ।\nतुरी॑यादित्य॒ हव॑नं त इन्द्रि॒यमा त॑स्थाव॒मृतं॑ दि॒वि ॥",
     "iast": "ka̱dā ca̱na pra yṷcchasyu̱bhe ni pā̭si̱ janma̭nī |\nturī̭yāditya̱ hava̭naṃ ta indri̱yamā ta̭sthāva̱mṛta̭ṃ di̱vi ||",

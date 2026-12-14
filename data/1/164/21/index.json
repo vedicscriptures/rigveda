@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 21
+    },
     "number": 21,
     "text": "यत्रा॑ सुप॒र्णा अ॒मृत॑स्य भा॒गमनि॑मेषं वि॒दथा॑भि॒स्वर॑न्ति ।\nइ॒नो विश्व॑स्य॒ भुव॑नस्य गो॒पाः स मा॒ धीर॒ः पाक॒मत्रा वि॑वेश ॥",
     "iast": "yatrā̭ supa̱rṇā a̱mṛta̭sya bhā̱gamani̭meṣaṃ vi̱dathā̭bhi̱svara̭nti |\ni̱no viśva̭sya̱ bhuva̭nasya go̱pāḥ sa mā̱ dhīra̱ḥ pāka̱matrā vi̭veśa ||",

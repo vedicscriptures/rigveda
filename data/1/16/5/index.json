@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 16,
+        "mantra": 5
+    },
     "number": 5,
     "text": "सेमं न॒ः स्तोम॒मा ग॒ह्युपे॒दं सव॑नं सु॒तम् ।\nगौ॒रो न तृ॑षि॒तः पि॑ब ॥",
     "iast": "semaṃ na̱ḥ stoma̱mā ga̱hyupe̱daṃ sava̭naṃ su̱tam |\ngau̱ro na tṛ̭ṣi̱taḥ pi̭ba ||",

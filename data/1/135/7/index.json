@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 135,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अति॑ वायो सस॒तो या॑हि॒ शश्व॑तो॒ यत्र॒ ग्रावा॒ वद॑ति॒ तत्र॑ गच्छतं गृ॒हमिन्द्र॑श्च गच्छतम् ।\nवि सू॒नृता॒ ददृ॑शे॒ रीय॑ते घृ॒तमा पू॒र्णया॑ नि॒युता॑ याथो अध्व॒रमिन्द्र॑श्च याथो अध्व॒रम् ॥",
     "iast": "ati̭ vāyo sasa̱to yā̭hi̱ śaśva̭to̱ yatra̱ grāvā̱ vada̭ti̱ tatra̭ gacchataṃ gṛ̱hamindra̭śca gacchatam |\nvi sū̱nṛtā̱ dadṛ̭śe̱ rīya̭te ghṛ̱tamā pū̱rṇayā̭ ni̱yutā̭ yātho adhva̱ramindra̭śca yātho adhva̱ram ||",

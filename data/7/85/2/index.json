@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 85,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स्पर्ध॑न्ते॒ वा उ॑ देव॒हूये॒ अत्र॒ येषु॑ ध्व॒जेषु॑ दि॒द्यव॒ः पत॑न्ति ।\nयु॒वं ताँ इ॑न्द्रावरुणाव॒मित्रा॑न्ह॒तं परा॑च॒ः शर्वा॒ विषू॑चः ॥",
     "iast": "spardha̭nte̱ vā ṷ deva̱hūye̱ atra̱ yeṣṷ dhva̱jeṣṷ di̱dyava̱ḥ pata̭nti |\nyu̱vaṃ tām̐ i̭ndrāvaruṇāva̱mitrā̭nha̱taṃ parā̭ca̱ḥ śarvā̱ viṣṷ̄caḥ ||",

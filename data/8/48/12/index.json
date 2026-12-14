@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 48,
+        "mantra": 12
+    },
     "number": 12,
     "text": "यो न॒ इन्दु॑ः पितरो हृ॒त्सु पी॒तोऽम॑र्त्यो॒ मर्त्याँ॑ आवि॒वेश॑ ।\nतस्मै॒ सोमा॑य ह॒विषा॑ विधेम मृळी॒के अ॑स्य सुम॒तौ स्या॑म ॥",
     "iast": "yo na̱ indṷḥ pitaro hṛ̱tsu pī̱to'ma̭rtyo̱ martyā̭m̐ āvi̱veśa̭ |\ntasmai̱ somā̭ya ha̱viṣā̭ vidhema mṛḻī̱ke a̭sya suma̱tau syā̭ma ||",

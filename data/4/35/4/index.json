@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 35,
+        "mantra": 4
+    },
     "number": 4,
     "text": "कि॒म्मय॑ः स्विच्चम॒स ए॒ष आ॑स॒ यं काव्ये॑न च॒तुरो॑ विच॒क्र ।\nअथा॑ सुनुध्वं॒ सव॑नं॒ मदा॑य पा॒त ऋ॑भवो॒ मधु॑नः सो॒म्यस्य॑ ॥",
     "iast": "ki̱mmaya̭ḥ sviccama̱sa e̱ṣa ā̭sa̱ yaṃ kāvyḙna ca̱turo̭ vica̱kra |\nathā̭ sunudhva̱ṃ sava̭na̱ṃ madā̭ya pā̱ta ṛ̭bhavo̱ madhṷnaḥ so̱myasya̭ ||",

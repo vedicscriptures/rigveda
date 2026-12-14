@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 18
+    },
     "number": 18,
     "text": "तत्सु नो॒ नव्यं॒ सन्य॑स॒ आदि॑त्या॒ यन्मुमो॑चति ।\nब॒न्धाद्ब॒द्धमि॑वादिते ॥",
     "iast": "tatsu no̱ navya̱ṃ sanya̭sa̱ ādi̭tyā̱ yanmumo̭cati |\nba̱ndhādba̱ddhami̭vādite ||",

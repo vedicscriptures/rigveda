@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 24
+    },
     "number": 24,
     "text": "गा॒य॒त्रेण॒ प्रति॑ मिमीते अ॒र्कम॒र्केण॒ साम॒ त्रैष्टु॑भेन वा॒कम् ।\nवा॒केन॑ वा॒कं द्वि॒पदा॒ चतु॑ष्पदा॒क्षरे॑ण मिमते स॒प्त वाणी॑ः ॥",
     "iast": "gā̱ya̱treṇa̱ prati̭ mimīte a̱rkama̱rkeṇa̱ sāma̱ traiṣṭṷbhena vā̱kam |\nvā̱kena̭ vā̱kaṃ dvi̱padā̱ catṷṣpadā̱kṣarḙṇa mimate sa̱pta vāṇī̭ḥ ||",

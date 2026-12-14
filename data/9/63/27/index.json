@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 27
+    },
     "number": 27,
     "text": "पव॑माना दि॒वस्पर्य॒न्तरि॑क्षादसृक्षत ।\nपृ॒थि॒व्या अधि॒ सान॑वि ॥",
     "iast": "pava̭mānā di̱vasparya̱ntari̭kṣādasṛkṣata |\npṛ̱thi̱vyā adhi̱ sāna̭vi ||",

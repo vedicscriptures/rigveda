@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 60,
+        "mantra": 13
+    },
     "number": 13,
     "text": "शिशा॑नो वृष॒भो य॑था॒ग्निः शृङ्गे॒ दवि॑ध्वत् ।\nति॒ग्मा अ॑स्य॒ हन॑वो॒ न प्र॑ति॒धृषे॑ सु॒जम्भ॒ः सह॑सो य॒हुः ॥",
     "iast": "śiśā̭no vṛṣa̱bho ya̭thā̱gniḥ śṛṅge̱ davi̭dhvat |\nti̱gmā a̭sya̱ hana̭vo̱ na pra̭ti̱dhṛṣḙ su̱jambha̱ḥ saha̭so ya̱huḥ ||",

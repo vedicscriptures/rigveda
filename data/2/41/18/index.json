@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 41,
+        "mantra": 18
+    },
     "number": 18,
     "text": "इ॒मा ब्रह्म॑ सरस्वति जु॒षस्व॑ वाजिनीवति ।\nया ते॒ मन्म॑ गृत्सम॒दा ऋ॑तावरि प्रि॒या दे॒वेषु॒ जुह्व॑ति ॥",
     "iast": "i̱mā brahma̭ sarasvati ju̱ṣasva̭ vājinīvati |\nyā te̱ manma̭ gṛtsama̱dā ṛ̭tāvari pri̱yā de̱veṣu̱ juhva̭ti ||",

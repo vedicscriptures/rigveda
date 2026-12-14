@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 75,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒भि प्रि॒याणि॑ पवते॒ चनो॑हितो॒ नामा॑नि य॒ह्वो अधि॒ येषु॒ वर्ध॑ते ।\nआ सूर्य॑स्य बृह॒तो बृ॒हन्नधि॒ रथं॒ विष्व॑ञ्चमरुहद्विचक्ष॒णः ॥",
     "iast": "a̱bhi pri̱yāṇi̭ pavate̱ cano̭hito̱ nāmā̭ni ya̱hvo adhi̱ yeṣu̱ vardha̭te |\nā sūrya̭sya bṛha̱to bṛ̱hannadhi̱ ratha̱ṃ viṣva̭ñcamaruhadvicakṣa̱ṇaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 30
+    },
     "number": 30,
     "text": "पव॑मान ऋ॒तः क॒विः सोम॑ः प॒वित्र॒मास॑दत् ।\nदध॑त्स्तो॒त्रे सु॒वीर्य॑म् ॥",
     "iast": "pava̭māna ṛ̱taḥ ka̱viḥ soma̭ḥ pa̱vitra̱māsa̭dat |\ndadha̭tsto̱tre su̱vīrya̭m ||",

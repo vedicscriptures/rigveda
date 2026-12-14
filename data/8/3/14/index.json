@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 3,
+        "mantra": 14
+    },
     "number": 14,
     "text": "कदु॑ स्तु॒वन्त॑ ऋतयन्त दे॒वत॒ ऋषि॒ः को विप्र॑ ओहते ।\nक॒दा हवं॑ मघवन्निन्द्र सुन्व॒तः कदु॑ स्तुव॒त आ ग॑मः ॥",
     "iast": "kadṷ stu̱vanta̭ ṛtayanta de̱vata̱ ṛṣi̱ḥ ko vipra̭ ohate |\nka̱dā hava̭ṃ maghavannindra sunva̱taḥ kadṷ stuva̱ta ā ga̭maḥ ||",

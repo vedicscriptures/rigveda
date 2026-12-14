@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 16
+    },
     "number": 16,
     "text": "पव॑मानः सु॒तो नृभि॒ः सोमो॒ वाज॑मिवासरत् ।\nच॒मूषु॒ शक्म॑ना॒सद॑म् ॥",
     "iast": "pava̭mānaḥ su̱to nṛbhi̱ḥ somo̱ vāja̭mivāsarat |\nca̱mūṣu̱ śakma̭nā̱sada̭m ||",

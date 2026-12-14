@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 181,
+        "mantra": 8
+    },
     "number": 8,
     "text": "उ॒त स्या वां॒ रुश॑तो॒ वप्स॑सो॒ गीस्त्रि॑ब॒र्हिषि॒ सद॑सि पिन्वते॒ नॄन् ।\nवृषा॑ वां मे॒घो वृ॑षणा पीपाय॒ गोर्न सेके॒ मनु॑षो दश॒स्यन् ॥",
     "iast": "u̱ta syā vā̱ṃ ruśa̭to̱ vapsa̭so̱ gīstri̭ba̱rhiṣi̱ sada̭si pinvate̱ nṝn |\nvṛṣā̭ vāṃ me̱gho vṛ̭ṣaṇā pīpāya̱ gorna seke̱ manṷṣo daśa̱syan ||",

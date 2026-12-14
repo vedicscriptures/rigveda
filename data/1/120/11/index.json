@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 120,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अ॒यं स॑मह मा तनू॒ह्याते॒ जनाँ॒ अनु॑ ।\nसो॒म॒पेयं॑ सु॒खो रथ॑ः ॥",
     "iast": "a̱yaṃ sa̭maha mā tanū̱hyāte̱ janā̱m̐ anṷ |\nso̱ma̱peya̭ṃ su̱kho ratha̭ḥ ||",

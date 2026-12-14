@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 42,
+        "mantra": 1
+    },
     "number": 1,
     "text": "मम॑ द्वि॒ता रा॒ष्ट्रं क्ष॒त्रिय॑स्य वि॒श्वायो॒र्विश्वे॑ अ॒मृता॒ यथा॑ नः ।\nक्रतुं॑ सचन्ते॒ वरु॑णस्य दे॒वा राजा॑मि कृ॒ष्टेरु॑प॒मस्य॑ व॒व्रेः ॥",
     "iast": "mama̭ dvi̱tā rā̱ṣṭraṃ kṣa̱triya̭sya vi̱śvāyo̱rviśvḙ a̱mṛtā̱ yathā̭ naḥ |\nkratṷṃ sacante̱ varṷṇasya de̱vā rājā̭mi kṛ̱ṣṭerṷpa̱masya̭ va̱vreḥ ||",

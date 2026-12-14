@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 11,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ब॒भ्रवे॒ नु स्वत॑वसेऽरु॒णाय॑ दिवि॒स्पृशे॑ ।\nसोमा॑य गा॒थम॑र्चत ॥",
     "iast": "ba̱bhrave̱ nu svata̭vase'ru̱ṇāya̭ divi̱spṛśḙ |\nsomā̭ya gā̱thama̭rcata ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 50,
+        "mantra": 6
+    },
     "number": 6,
     "text": "येना॑ पावक॒ चक्ष॑सा भुर॒ण्यन्तं॒ जनाँ॒ अनु॑ ।\nत्वं व॑रुण॒ पश्य॑सि ॥",
     "iast": "yenā̭ pāvaka̱ cakṣa̭sā bhura̱ṇyanta̱ṃ janā̱m̐ anṷ |\ntvaṃ va̭ruṇa̱ paśya̭si ||",

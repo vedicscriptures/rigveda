@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 52,
+        "mantra": 13
+    },
     "number": 13,
     "text": "त्वं भु॑वः प्रति॒मानं॑ पृथि॒व्या ऋ॒ष्ववी॑रस्य बृह॒तः पति॑र्भूः ।\nविश्व॒माप्रा॑ अ॒न्तरि॑क्षं महि॒त्वा स॒त्यम॒द्धा नकि॑र॒न्यस्त्वावा॑न् ॥",
     "iast": "tvaṃ bhṷvaḥ prati̱māna̭ṃ pṛthi̱vyā ṛ̱ṣvavī̭rasya bṛha̱taḥ pati̭rbhūḥ |\nviśva̱māprā̭ a̱ntari̭kṣaṃ mahi̱tvā sa̱tyama̱ddhā naki̭ra̱nyastvāvā̭n ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 30
+    },
     "number": 30,
     "text": "मो षु ब्र॒ह्मेव॑ तन्द्र॒युर्भुवो॑ वाजानां पते ।\nमत्स्वा॑ सु॒तस्य॒ गोम॑तः ॥",
     "iast": "mo ṣu bra̱hmeva̭ tandra̱yurbhuvo̭ vājānāṃ pate |\nmatsvā̭ su̱tasya̱ goma̭taḥ ||",

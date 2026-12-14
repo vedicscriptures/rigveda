@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 57,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र ते॒ धारा॑ अस॒श्चतो॑ दि॒वो न य॑न्ति वृ॒ष्टय॑ः ।\nअच्छा॒ वाजं॑ सह॒स्रिण॑म् ॥",
     "iast": "pra te̱ dhārā̭ asa̱ścato̭ di̱vo na ya̭nti vṛ̱ṣṭaya̭ḥ |\nacchā̱ vāja̭ṃ saha̱sriṇa̭m ||",

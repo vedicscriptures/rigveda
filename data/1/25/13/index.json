@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 13
+    },
     "number": 13,
     "text": "बिभ्र॑द्द्रा॒पिं हि॑र॒ण्ययं॒ वरु॑णो वस्त नि॒र्णिज॑म् ।\nपरि॒ स्पशो॒ नि षे॑दिरे ॥",
     "iast": "bibhra̭ddrā̱piṃ hi̭ra̱ṇyaya̱ṃ varṷṇo vasta ni̱rṇija̭m |\npari̱ spaśo̱ ni ṣḙdire ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 38,
+        "mantra": 1
+    },
     "number": 1,
     "text": "कद्ध॑ नू॒नं क॑धप्रियः पि॒ता पु॒त्रं न हस्त॑योः ।\nद॒धि॒ध्वे वृ॑क्तबर्हिषः ॥",
     "iast": "kaddha̭ nū̱naṃ ka̭dhapriyaḥ pi̱tā pu̱traṃ na hasta̭yoḥ |\nda̱dhi̱dhve vṛ̭ktabarhiṣaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 154,
+        "mantra": 2
+    },
     "number": 2,
     "text": "प्र तद्विष्णु॑ः स्तवते वी॒र्ये॑ण मृ॒गो न भी॒मः कु॑च॒रो गि॑रि॒ष्ठाः ।\nयस्यो॒रुषु॑ त्रि॒षु वि॒क्रम॑णेष्वधिक्षि॒यन्ति॒ भुव॑नानि॒ विश्वा॑ ॥",
     "iast": "pra tadviṣṇṷḥ stavate vī̱ryḙṇa mṛ̱go na bhī̱maḥ kṷca̱ro gi̭ri̱ṣṭhāḥ |\nyasyo̱ruṣṷ tri̱ṣu vi̱krama̭ṇeṣvadhikṣi̱yanti̱ bhuva̭nāni̱ viśvā̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 62,
+        "mantra": 8
+    },
     "number": 8,
     "text": "गृ॒णे तदि॑न्द्र ते॒ शव॑ उप॒मं दे॒वता॑तये ।\nयद्धंसि॑ वृ॒त्रमोज॑सा शचीपते भ॒द्रा इन्द्र॑स्य रा॒तय॑ः ॥",
     "iast": "gṛ̱ṇe tadi̭ndra te̱ śava̭ upa̱maṃ de̱vatā̭taye |\nyaddhaṃsi̭ vṛ̱tramoja̭sā śacīpate bha̱drā indra̭sya rā̱taya̭ḥ ||",

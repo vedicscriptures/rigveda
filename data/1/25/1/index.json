@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यच्चि॒द्धि ते॒ विशो॑ यथा॒ प्र दे॑व वरुण व्र॒तम् ।\nमि॒नी॒मसि॒ द्यवि॑द्यवि ॥",
     "iast": "yacci̱ddhi te̱ viśo̭ yathā̱ pra dḙva varuṇa vra̱tam |\nmi̱nī̱masi̱ dyavi̭dyavi ||",

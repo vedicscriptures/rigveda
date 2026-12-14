@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 170,
+        "mantra": 1
+    },
     "number": 1,
     "text": "न नू॒नमस्ति॒ नो श्वः कस्तद्वे॑द॒ यदद्भु॑तम् ।\nअ॒न्यस्य॑ चि॒त्तम॒भि सं॑च॒रेण्य॑मु॒ताधी॑तं॒ वि न॑श्यति ॥",
     "iast": "na nū̱namasti̱ no śvaḥ kastadvḙda̱ yadadbhṷtam |\na̱nyasya̭ ci̱ttama̱bhi sa̭ṃca̱reṇya̭mu̱tādhī̭ta̱ṃ vi na̭śyati ||",

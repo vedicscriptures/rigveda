@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 72,
+        "mantra": 4
+    },
     "number": 4,
     "text": "भूर्ज॑ज्ञ उत्ता॒नप॑दो भु॒व आशा॑ अजायन्त ।\nअदि॑ते॒र्दक्षो॑ अजायत॒ दक्षा॒द्वदि॑ति॒ः परि॑ ॥",
     "iast": "bhūrja̭jña uttā̱napa̭do bhu̱va āśā̭ ajāyanta |\nadi̭te̱rdakṣo̭ ajāyata̱ dakṣā̱dvadi̭ti̱ḥ pari̭ ||",

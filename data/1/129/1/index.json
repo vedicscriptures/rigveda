@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 129,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यं त्वं रथ॑मिन्द्र मे॒धसा॑तयेऽपा॒का सन्त॑मिषिर प्र॒णय॑सि॒ प्रान॑वद्य॒ नय॑सि ।\nस॒द्यश्चि॒त्तम॒भिष्ट॑ये॒ करो॒ वश॑श्च वा॒जिन॑म् ।\nसास्माक॑मनवद्य तूतुजान वे॒धसा॑मि॒मां वाचं॒ न वे॒धसा॑म् ॥",
     "iast": "yaṃ tvaṃ ratha̭mindra me̱dhasā̭taye'pā̱kā santa̭miṣira pra̱ṇaya̭si̱ prāna̭vadya̱ naya̭si |\nsa̱dyaści̱ttama̱bhiṣṭa̭ye̱ karo̱ vaśa̭śca vā̱jina̭m |\nsāsmāka̭manavadya tūtujāna ve̱dhasā̭mi̱māṃ vāca̱ṃ na ve̱dhasā̭m ||",

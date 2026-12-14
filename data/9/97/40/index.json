@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 40
+    },
     "number": 40,
     "text": "अक्रा॑न्समु॒द्रः प्र॑थ॒मे विध॑र्मञ्ज॒नय॑न्प्र॒जा भुव॑नस्य॒ राजा॑ ।\nवृषा॑ प॒वित्रे॒ अधि॒ सानो॒ अव्ये॑ बृ॒हत्सोमो॑ वावृधे सुवा॒न इन्दु॑ः ॥",
     "iast": "akrā̭nsamu̱draḥ pra̭tha̱me vidha̭rmañja̱naya̭npra̱jā bhuva̭nasya̱ rājā̭ |\nvṛṣā̭ pa̱vitre̱ adhi̱ sāno̱ avyḙ bṛ̱hatsomo̭ vāvṛdhe suvā̱na indṷḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 18
+    },
     "number": 18,
     "text": "त्वं सो॑म॒ सूर॒ एष॑स्तो॒कस्य॑ सा॒ता त॒नूना॑म् ।\nवृ॒णी॒महे॑ स॒ख्याय॑ वृणी॒महे॒ युज्या॑य ॥",
     "iast": "tvaṃ so̭ma̱ sūra̱ eṣa̭sto̱kasya̭ sā̱tā ta̱nūnā̭m |\nvṛ̱ṇī̱mahḙ sa̱khyāya̭ vṛṇī̱mahe̱ yujyā̭ya ||",

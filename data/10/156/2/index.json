@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 156,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यया॒ गा आ॒करा॑महे॒ सेन॑याग्ने॒ तवो॒त्या ।\nतां नो॑ हिन्व म॒घत्त॑ये ॥",
     "iast": "yayā̱ gā ā̱karā̭mahe̱ sena̭yāgne̱ tavo̱tyā |\ntāṃ no̭ hinva ma̱ghatta̭ye ||",

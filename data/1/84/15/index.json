@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अत्राह॒ गोर॑मन्वत॒ नाम॒ त्वष्टु॑रपी॒च्य॑म् ।\nइ॒त्था च॒न्द्रम॑सो गृ॒हे ॥",
     "iast": "atrāha̱ gora̭manvata̱ nāma̱ tvaṣṭṷrapī̱cya̭m |\ni̱tthā ca̱ndrama̭so gṛ̱he ||",

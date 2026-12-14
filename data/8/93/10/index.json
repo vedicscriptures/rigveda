@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 10
+    },
     "number": 10,
     "text": "दु॒र्गे चि॑न्नः सु॒गं कृ॑धि गृणा॒न इ॑न्द्र गिर्वणः ।\nत्वं च॑ मघव॒न्वश॑ः ॥",
     "iast": "du̱rge ci̭nnaḥ su̱gaṃ kṛ̭dhi gṛṇā̱na i̭ndra girvaṇaḥ |\ntvaṃ ca̭ maghava̱nvaśa̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 81,
+        "mantra": 8
+    },
     "number": 8,
     "text": "इन्द्र॒ य उ॒ नु ते॒ अस्ति॒ वाजो॒ विप्रे॑भि॒ः सनि॑त्वः ।\nअ॒स्माभि॒ः सु तं स॑नुहि ॥",
     "iast": "indra̱ ya u̱ nu te̱ asti̱ vājo̱ viprḙbhi̱ḥ sani̭tvaḥ |\na̱smābhi̱ḥ su taṃ sa̭nuhi ||",

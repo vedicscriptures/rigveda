@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 84,
+        "mantra": 1
+    },
     "number": 1,
     "text": "बळि॒त्था पर्व॑तानां खि॒द्रं बि॑भर्षि पृथिवि ।\nप्र या भूमिं॑ प्रवत्वति म॒ह्ना जि॒नोषि॑ महिनि ॥",
     "iast": "baḻi̱tthā parva̭tānāṃ khi̱draṃ bi̭bharṣi pṛthivi |\npra yā bhūmi̭ṃ pravatvati ma̱hnā ji̱noṣi̭ mahini ||",

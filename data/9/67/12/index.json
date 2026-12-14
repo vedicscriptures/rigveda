@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अ॒यं त॑ आघृणे सु॒तो घृ॒तं न प॑वते॒ शुचि॑ ।\nआ भ॑क्षत्क॒न्या॑सु नः ॥",
     "iast": "a̱yaṃ ta̭ āghṛṇe su̱to ghṛ̱taṃ na pa̭vate̱ śuci̭ |\nā bha̭kṣatka̱nyā̭su naḥ ||",

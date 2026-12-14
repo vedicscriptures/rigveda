@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 142,
+        "mantra": 8
+    },
     "number": 8,
     "text": "आय॑ने ते प॒राय॑णे॒ दूर्वा॑ रोहन्तु पु॒ष्पिणी॑ः ।\nह्र॒दाश्च॑ पु॒ण्डरी॑काणि समु॒द्रस्य॑ गृ॒हा इ॒मे ॥",
     "iast": "āya̭ne te pa̱rāya̭ṇe̱ dūrvā̭ rohantu pu̱ṣpiṇī̭ḥ |\nhra̱dāśca̭ pu̱ṇḍarī̭kāṇi samu̱drasya̭ gṛ̱hā i̱me ||",

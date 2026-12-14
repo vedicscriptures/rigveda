@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 24
+    },
     "number": 24,
     "text": "ता राजा॑ना॒ शुचि॑व्रतादि॒त्यान्मारु॑तं ग॒णम् ।\nवसो॒ यक्षी॒ह रोद॑सी ॥",
     "iast": "tā rājā̭nā̱ śuci̭vratādi̱tyānmārṷtaṃ ga̱ṇam |\nvaso̱ yakṣī̱ha roda̭sī ||",

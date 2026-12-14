@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 28,
+        "mantra": 8
+    },
     "number": 8,
     "text": "नम॑ः पु॒रा ते॑ वरुणो॒त नू॒नमु॒ताप॒रं तु॑विजात ब्रवाम ।\nत्वे हि कं॒ पर्व॑ते॒ न श्रि॒तान्यप्र॑च्युतानि दूळभ व्र॒तानि॑ ॥",
     "iast": "nama̭ḥ pu̱rā tḙ varuṇo̱ta nū̱namu̱tāpa̱raṃ tṷvijāta bravāma |\ntve hi ka̱ṃ parva̭te̱ na śri̱tānyapra̭cyutāni dūḻabha vra̱tāni̭ ||",

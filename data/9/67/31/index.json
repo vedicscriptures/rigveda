@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 31
+    },
     "number": 31,
     "text": "यः पा॑वमा॒नीर॒ध्येत्यृषि॑भि॒ः सम्भृ॑तं॒ रस॑म् ।\nसर्वं॒ स पू॒तम॑श्नाति स्वदि॒तं मा॑त॒रिश्व॑ना ॥",
     "iast": "yaḥ pā̭vamā̱nīra̱dhyetyṛṣi̭bhi̱ḥ sambhṛ̭ta̱ṃ rasa̭m |\nsarva̱ṃ sa pū̱tama̭śnāti svadi̱taṃ mā̭ta̱riśva̭nā ||",

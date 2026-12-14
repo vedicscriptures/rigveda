@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 140,
+        "mantra": 3
+    },
     "number": 3,
     "text": "कृ॒ष्ण॒प्रुतौ॑ वेवि॒जे अ॑स्य स॒क्षिता॑ उ॒भा त॑रेते अ॒भि मा॒तरा॒ शिशु॑म् ।\nप्रा॒चाजि॑ह्वं ध्व॒सय॑न्तं तृषु॒च्युत॒मा साच्यं॒ कुप॑यं॒ वर्ध॑नं पि॒तुः ॥",
     "iast": "kṛ̱ṣṇa̱prutaṷ vevi̱je a̭sya sa̱kṣitā̭ u̱bhā ta̭rete a̱bhi mā̱tarā̱ śiśṷm |\nprā̱cāji̭hvaṃ dhva̱saya̭ntaṃ tṛṣu̱cyuta̱mā sācya̱ṃ kupa̭ya̱ṃ vardha̭naṃ pi̱tuḥ ||",

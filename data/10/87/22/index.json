@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 87,
+        "mantra": 22
+    },
     "number": 22,
     "text": "परि॑ त्वाग्ने॒ पुरं॑ व॒यं विप्रं॑ सहस्य धीमहि ।\nधृ॒षद्व॑र्णं दि॒वेदि॑वे ह॒न्तारं॑ भङ्गु॒राव॑ताम् ॥",
     "iast": "pari̭ tvāgne̱ pura̭ṃ va̱yaṃ vipra̭ṃ sahasya dhīmahi |\ndhṛ̱ṣadva̭rṇaṃ di̱vedi̭ve ha̱ntāra̭ṃ bhaṅgu̱rāva̭tām ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 57,
+        "mantra": 1
+    },
     "number": 1,
     "text": "क्षेत्र॑स्य॒ पति॑ना व॒यं हि॒तेने॑व जयामसि ।\nगामश्वं॑ पोषयि॒त्न्वा स नो॑ मृळाती॒दृशे॑ ॥",
     "iast": "kṣetra̭sya̱ pati̭nā va̱yaṃ hi̱tenḙva jayāmasi |\ngāmaśva̭ṃ poṣayi̱tnvā sa no̭ mṛḻātī̱dṛśḙ ||",

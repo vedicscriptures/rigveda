@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 10
+    },
     "number": 10,
     "text": "उ॒त त्वाम॑दिते मह्य॒हं दे॒व्युप॑ ब्रुवे ।\nसु॒मृ॒ळी॒काम॒भिष्ट॑ये ॥",
     "iast": "u̱ta tvāma̭dite mahya̱haṃ de̱vyupa̭ bruve |\nsu̱mṛ̱ḻī̱kāma̱bhiṣṭa̭ye ||",

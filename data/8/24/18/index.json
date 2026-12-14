@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 18
+    },
     "number": 18,
     "text": "तं वो॒ वाजा॑नां॒ पति॒महू॑महि श्रव॒स्यव॑ः ।\nअप्रा॑युभिर्य॒ज्ञेभि॑र्वावृ॒धेन्य॑म् ॥",
     "iast": "taṃ vo̱ vājā̭nā̱ṃ pati̱mahṷ̄mahi śrava̱syava̭ḥ |\naprā̭yubhirya̱jñebhi̭rvāvṛ̱dhenya̭m ||",

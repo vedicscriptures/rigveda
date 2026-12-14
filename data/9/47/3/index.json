@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 47,
+        "mantra": 3
+    },
     "number": 3,
     "text": "आत्सोम॑ इन्द्रि॒यो रसो॒ वज्र॑ः सहस्र॒सा भु॑वत् ।\nउ॒क्थं यद॑स्य॒ जाय॑ते ॥",
     "iast": "ātsoma̭ indri̱yo raso̱ vajra̭ḥ sahasra̱sā bhṷvat |\nu̱kthaṃ yada̭sya̱ jāya̭te ||",

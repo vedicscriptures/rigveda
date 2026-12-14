@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 7,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अव्यो॒ वारे॒ परि॑ प्रि॒यो हरि॒र्वने॑षु सीदति ।\nरे॒भो व॑नुष्यते म॒ती ॥",
     "iast": "avyo̱ vāre̱ pari̭ pri̱yo hari̱rvanḙṣu sīdati |\nre̱bho va̭nuṣyate ma̱tī ||",

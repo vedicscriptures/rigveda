@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 31,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अ॒स्माक॑मुत्त॒मं कृ॑धि॒ श्रवो॑ दे॒वेषु॑ सूर्य ।\nवर्षि॑ष्ठं॒ द्यामि॑वो॒परि॑ ॥",
     "iast": "a̱smāka̭mutta̱maṃ kṛ̭dhi̱ śravo̭ de̱veṣṷ sūrya |\nvarṣi̭ṣṭha̱ṃ dyāmi̭vo̱pari̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 22
+    },
     "number": 22,
     "text": "उ॒त त्वा॑ धी॒तयो॒ मम॒ गिरो॑ वर्धन्तु वि॒श्वहा॑ ।\nअग्ने॑ स॒ख्यस्य॑ बोधि नः ॥",
     "iast": "u̱ta tvā̭ dhī̱tayo̱ mama̱ giro̭ vardhantu vi̱śvahā̭ |\nagnḙ sa̱khyasya̭ bodhi naḥ ||",

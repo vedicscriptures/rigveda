@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 32,
+        "mantra": 26
+    },
     "number": 26,
     "text": "इन्द्र॒ क्रतुं॑ न॒ आ भ॑र पि॒ता पु॒त्रेभ्यो॒ यथा॑ ।\nशिक्षा॑ णो अ॒स्मिन्पु॑रुहूत॒ याम॑नि जी॒वा ज्योति॑रशीमहि ॥",
     "iast": "indra̱ kratṷṃ na̱ ā bha̭ra pi̱tā pu̱trebhyo̱ yathā̭ |\nśikṣā̭ ṇo a̱sminpṷruhūta̱ yāma̭ni jī̱vā jyoti̭raśīmahi ||",

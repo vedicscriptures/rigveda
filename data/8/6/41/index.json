@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 41
+    },
     "number": 41,
     "text": "ऋषि॒र्हि पू॑र्व॒जा अस्येक॒ ईशा॑न॒ ओज॑सा ।\nइन्द्र॑ चोष्कू॒यसे॒ वसु॑ ॥",
     "iast": "ṛṣi̱rhi pṷ̄rva̱jā asyeka̱ īśā̭na̱ oja̭sā |\nindra̭ coṣkū̱yase̱ vasṷ ||",

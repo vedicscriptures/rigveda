@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 55,
+        "mantra": 7
+    },
     "number": 7,
     "text": "न पर्व॑ता॒ न न॒द्यो॑ वरन्त वो॒ यत्राचि॑ध्वं मरुतो॒ गच्छ॒थेदु॒ तत् ।\nउ॒त द्यावा॑पृथि॒वी या॑थना॒ परि॒ शुभं॑ या॒तामनु॒ रथा॑ अवृत्सत ॥",
     "iast": "na parva̭tā̱ na na̱dyo̭ varanta vo̱ yatrāci̭dhvaṃ maruto̱ gaccha̱thedu̱ tat |\nu̱ta dyāvā̭pṛthi̱vī yā̭thanā̱ pari̱ śubha̭ṃ yā̱tāmanu̱ rathā̭ avṛtsata ||",

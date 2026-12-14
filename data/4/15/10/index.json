@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 15,
+        "mantra": 10
+    },
     "number": 10,
     "text": "तं यु॒वं दे॑वावश्विना कुमा॒रं सा॑हदे॒व्यम् ।\nदी॒र्घायु॑षं कृणोतन ॥",
     "iast": "taṃ yu̱vaṃ dḙvāvaśvinā kumā̱raṃ sā̭hade̱vyam |\ndī̱rghāyṷṣaṃ kṛṇotana ||",

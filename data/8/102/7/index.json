@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒ग्निं वो॑ वृ॒धन्त॑मध्व॒राणां॑ पुरू॒तम॑म् ।\nअच्छा॒ नप्त्रे॒ सह॑स्वते ॥",
     "iast": "a̱gniṃ vo̭ vṛ̱dhanta̭madhva̱rāṇā̭ṃ purū̱tama̭m |\nacchā̱ naptre̱ saha̭svate ||",

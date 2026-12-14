@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 52,
+        "mantra": 5
+    },
     "number": 5,
     "text": "आ वो॑ यक्ष्यमृत॒त्वं सु॒वीरं॒ यथा॑ वो देवा॒ वरि॑व॒ः करा॑णि ।\nआ बा॒ह्वोर्वज्र॒मिन्द्र॑स्य धेया॒मथे॒मा विश्वा॒ः पृत॑ना जयाति ॥",
     "iast": "ā vo̭ yakṣyamṛta̱tvaṃ su̱vīra̱ṃ yathā̭ vo devā̱ vari̭va̱ḥ karā̭ṇi |\nā bā̱hvorvajra̱mindra̭sya dheyā̱mathe̱mā viśvā̱ḥ pṛta̭nā jayāti ||",

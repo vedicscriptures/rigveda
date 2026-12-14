@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 94,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अस्ति॒ सोमो॑ अ॒यं सु॒तः पिब॑न्त्यस्य म॒रुत॑ः ।\nउ॒त स्व॒राजो॑ अ॒श्विना॑ ॥",
     "iast": "asti̱ somo̭ a̱yaṃ su̱taḥ piba̭ntyasya ma̱ruta̭ḥ |\nu̱ta sva̱rājo̭ a̱śvinā̭ ||",

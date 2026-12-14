@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 86,
+        "mantra": 18
+    },
     "number": 18,
     "text": "अ॒यमि॑न्द्र वृ॒षाक॑पि॒ः पर॑स्वन्तं ह॒तं वि॑दत् ।\nअ॒सिं सू॒नां नवं॑ च॒रुमादेध॒स्यान॒ आचि॑तं॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥",
     "iast": "a̱yami̭ndra vṛ̱ṣāka̭pi̱ḥ para̭svantaṃ ha̱taṃ vi̭dat |\na̱siṃ sū̱nāṃ nava̭ṃ ca̱rumādedha̱syāna̱ āci̭ta̱ṃ viśva̭smā̱dindra̱ utta̭raḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 6
+    },
     "number": 6,
     "text": "कृ॒ष्णा रजां॑सि पत्सु॒तः प्र॒याणे॑ जा॒तवे॑दसः ।\nअ॒ग्निर्यद्रोध॑ति॒ क्षमि॑ ॥",
     "iast": "kṛ̱ṣṇā rajā̭ṃsi patsu̱taḥ pra̱yāṇḙ jā̱tavḙdasaḥ |\na̱gniryadrodha̭ti̱ kṣami̭ ||",

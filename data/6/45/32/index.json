@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 32
+    },
     "number": 32,
     "text": "यस्य॑ वा॒योरि॑व द्र॒वद्भ॒द्रा रा॒तिः स॑ह॒स्रिणी॑ ।\nस॒द्यो दा॒नाय॒ मंह॑ते ॥",
     "iast": "yasya̭ vā̱yori̭va dra̱vadbha̱drā rā̱tiḥ sa̭ha̱sriṇī̭ |\nsa̱dyo dā̱nāya̱ maṃha̭te ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 18,
+        "mantra": 2
+    },
     "number": 2,
     "text": "द्वि॒ताय॑ मृ॒क्तवा॑हसे॒ स्वस्य॒ दक्ष॑स्य मं॒हना॑ ।\nइन्दुं॒ स ध॑त्त आनु॒षक्स्तो॒ता चि॑त्ते अमर्त्य ॥",
     "iast": "dvi̱tāya̭ mṛ̱ktavā̭hase̱ svasya̱ dakṣa̭sya ma̱ṃhanā̭ |\nindu̱ṃ sa dha̭tta ānu̱ṣaksto̱tā ci̭tte amartya ||",

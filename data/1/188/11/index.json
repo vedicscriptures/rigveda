@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 188,
+        "mantra": 11
+    },
     "number": 11,
     "text": "पु॒रो॒गा अ॒ग्निर्दे॒वानां॑ गाय॒त्रेण॒ सम॑ज्यते ।\nस्वाहा॑कृतीषु रोचते ॥",
     "iast": "pu̱ro̱gā a̱gnirde̱vānā̭ṃ gāya̱treṇa̱ sama̭jyate |\nsvāhā̭kṛtīṣu rocate ||",

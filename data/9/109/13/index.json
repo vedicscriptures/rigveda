@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 13
+    },
     "number": 13,
     "text": "इन्दु॑ः पविष्ट॒ चारु॒र्मदा॑या॒पामु॒पस्थे॑ क॒विर्भगा॑य ॥",
     "iast": "indṷḥ paviṣṭa̱ cāru̱rmadā̭yā̱pāmu̱pasthḙ ka̱virbhagā̭ya ||",

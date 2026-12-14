@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 61,
+        "mantra": 3
+    },
     "number": 3,
     "text": "सर॑स्वति देव॒निदो॒ नि ब॑र्हय प्र॒जां विश्व॑स्य॒ बृस॑यस्य मा॒यिन॑ः ।\nउ॒त क्षि॒तिभ्यो॒ऽवनी॑रविन्दो वि॒षमे॑भ्यो अस्रवो वाजिनीवति ॥",
     "iast": "sara̭svati deva̱nido̱ ni ba̭rhaya pra̱jāṃ viśva̭sya̱ bṛsa̭yasya mā̱yina̭ḥ |\nu̱ta kṣi̱tibhyo̱'vanī̭ravindo vi̱ṣamḙbhyo asravo vājinīvati ||",

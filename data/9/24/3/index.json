@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 24,
+        "mantra": 3
+    },
     "number": 3,
     "text": "प्र प॑वमान धन्वसि॒ सोमेन्द्रा॑य॒ पात॑वे ।\nनृभि॑र्य॒तो वि नी॑यसे ॥",
     "iast": "pra pa̭vamāna dhanvasi̱ somendrā̭ya̱ pāta̭ve |\nnṛbhi̭rya̱to vi nī̭yase ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 97,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ओष॑धी॒ः प्रति॑ मोदध्वं॒ पुष्प॑वतीः प्र॒सूव॑रीः ।\nअश्वा॑ इव स॒जित्व॑रीर्वी॒रुध॑ः पारयि॒ष्ण्व॑ः ॥",
     "iast": "oṣa̭dhī̱ḥ prati̭ modadhva̱ṃ puṣpa̭vatīḥ pra̱sūva̭rīḥ |\naśvā̭ iva sa̱jitva̭rīrvī̱rudha̭ḥ pārayi̱ṣṇva̭ḥ ||",

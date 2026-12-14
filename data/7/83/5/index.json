@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 83,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इन्द्रा॑वरुणाव॒भ्या त॑पन्ति मा॒घान्य॒र्यो व॒नुषा॒मरा॑तयः ।\nयु॒वं हि वस्व॑ उ॒भय॑स्य॒ राज॒थोऽध॑ स्मा नोऽवतं॒ पार्ये॑ दि॒वि ॥",
     "iast": "indrā̭varuṇāva̱bhyā ta̭panti mā̱ghānya̱ryo va̱nuṣā̱marā̭tayaḥ |\nyu̱vaṃ hi vasva̭ u̱bhaya̭sya̱ rāja̱tho'dha̭ smā no'vata̱ṃ pāryḙ di̱vi ||",

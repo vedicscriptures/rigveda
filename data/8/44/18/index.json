@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 18
+    },
     "number": 18,
     "text": "ईशि॑षे॒ वार्य॑स्य॒ हि दा॒त्रस्या॑ग्ने॒ स्व॑र्पतिः ।\nस्तो॒ता स्यां॒ तव॒ शर्म॑णि ॥",
     "iast": "īśi̭ṣe̱ vārya̭sya̱ hi dā̱trasyā̭gne̱ sva̭rpatiḥ |\nsto̱tā syā̱ṃ tava̱ śarma̭ṇi ||",

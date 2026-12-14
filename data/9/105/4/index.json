@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 105,
+        "mantra": 4
+    },
     "number": 4,
     "text": "गोम॑न्न इन्दो॒ अश्व॑वत्सु॒तः सु॑दक्ष धन्व ।\nशुचिं॑ ते॒ वर्ण॒मधि॒ गोषु॑ दीधरम् ॥",
     "iast": "goma̭nna indo̱ aśva̭vatsu̱taḥ sṷdakṣa dhanva |\nśuci̭ṃ te̱ varṇa̱madhi̱ goṣṷ dīdharam ||",

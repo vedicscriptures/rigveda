@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 81,
+        "mantra": 2
+    },
     "number": 2,
     "text": "असि॒ हि वी॑र॒ सेन्योऽसि॒ भूरि॑ पराद॒दिः ।\nअसि॑ द॒भ्रस्य॑ चिद्वृ॒धो यज॑मानाय शिक्षसि सुन्व॒ते भूरि॑ ते॒ वसु॑ ॥",
     "iast": "asi̱ hi vī̭ra̱ senyo'si̱ bhūri̭ parāda̱diḥ |\nasi̭ da̱bhrasya̭ cidvṛ̱dho yaja̭mānāya śikṣasi sunva̱te bhūri̭ te̱ vasṷ ||",

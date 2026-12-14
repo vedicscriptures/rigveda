@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 132,
+        "mantra": 4
+    },
     "number": 4,
     "text": "नू इ॒त्था ते॑ पू॒र्वथा॑ च प्र॒वाच्यं॒ यदङ्गि॑रो॒भ्योऽवृ॑णो॒रप॑ व्र॒जमिन्द्र॒ शिक्ष॒न्नप॑ व्र॒जम् ।\nऐभ्य॑ः समा॒न्या दि॒शास्मभ्यं॑ जेषि॒ योत्सि॑ च ।\nसु॒न्वद्भ्यो॑ रन्धया॒ कं चि॑दव्र॒तं हृ॑णा॒यन्तं॑ चिदव्र॒तम् ॥",
     "iast": "nū i̱tthā tḙ pū̱rvathā̭ ca pra̱vācya̱ṃ yadaṅgi̭ro̱bhyo'vṛ̭ṇo̱rapa̭ vra̱jamindra̱ śikṣa̱nnapa̭ vra̱jam |\naibhya̭ḥ samā̱nyā di̱śāsmabhya̭ṃ jeṣi̱ yotsi̭ ca |\nsu̱nvadbhyo̭ randhayā̱ kaṃ ci̭davra̱taṃ hṛ̭ṇā̱yanta̭ṃ cidavra̱tam ||",

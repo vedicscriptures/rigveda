@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 40,
+        "mantra": 2
+    },
     "number": 2,
     "text": "इन्द्र॑ क्रतु॒विदं॑ सु॒तं सोमं॑ हर्य पुरुष्टुत ।\nपिबा वृ॑षस्व॒ तातृ॑पिम् ॥",
     "iast": "indra̭ kratu̱vida̭ṃ su̱taṃ soma̭ṃ harya puruṣṭuta |\npibā vṛ̭ṣasva̱ tātṛ̭pim ||",

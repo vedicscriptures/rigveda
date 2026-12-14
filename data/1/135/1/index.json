@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 135,
+        "mantra": 1
+    },
     "number": 1,
     "text": "स्ती॒र्णं ब॒र्हिरुप॑ नो याहि वी॒तये॑ स॒हस्रे॑ण नि॒युता॑ नियुत्वते श॒तिनी॑भिर्नियुत्वते ।\nतुभ्यं॒ हि पू॒र्वपी॑तये दे॒वा दे॒वाय॑ येमि॒रे ।\nप्र ते॑ सु॒तासो॒ मधु॑मन्तो अस्थिर॒न्मदा॑य॒ क्रत्वे॑ अस्थिरन् ॥",
     "iast": "stī̱rṇaṃ ba̱rhirupa̭ no yāhi vī̱tayḙ sa̱hasrḙṇa ni̱yutā̭ niyutvate śa̱tinī̭bhirniyutvate |\ntubhya̱ṃ hi pū̱rvapī̭taye de̱vā de̱vāya̭ yemi̱re |\npra tḙ su̱tāso̱ madhṷmanto asthira̱nmadā̭ya̱ kratvḙ asthiran ||",

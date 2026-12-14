@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 18,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वं ह॒ नु त्यद॑दमायो॒ दस्यूँ॒रेक॑ः कृ॒ष्टीर॑वनो॒रार्या॑य ।\nअस्ति॑ स्वि॒न्नु वी॒र्यं१॒॑ तत्त॑ इन्द्र॒ न स्वि॑दस्ति॒ तदृ॑तु॒था वि वो॑चः ॥",
     "iast": "tvaṃ ha̱ nu tyada̭damāyo̱ dasyū̱m̐reka̭ḥ kṛ̱ṣṭīra̭vano̱rāryā̭ya |\nasti̭ svi̱nnu vī̱ryaṃ1̱̭ tatta̭ indra̱ na svi̭dasti̱ tadṛ̭tu̱thā vi vo̭caḥ ||",

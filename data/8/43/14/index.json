@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 14
+    },
     "number": 14,
     "text": "त्वं ह्य॑ग्ने अ॒ग्निना॒ विप्रो॒ विप्रे॑ण॒ सन्स॒ता ।\nसखा॒ सख्या॑ समि॒ध्यसे॑ ॥",
     "iast": "tvaṃ hya̭gne a̱gninā̱ vipro̱ viprḙṇa̱ sansa̱tā |\nsakhā̱ sakhyā̭ sami̱dhyasḙ ||",

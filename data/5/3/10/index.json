@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 3,
+        "mantra": 10
+    },
     "number": 10,
     "text": "भूरि॒ नाम॒ वन्द॑मानो दधाति पि॒ता व॑सो॒ यदि॒ तज्जो॒षया॑से ।\nकु॒विद्दे॒वस्य॒ सह॑सा चका॒नः सु॒म्नम॒ग्निर्व॑नते वावृधा॒नः ॥",
     "iast": "bhūri̱ nāma̱ vanda̭māno dadhāti pi̱tā va̭so̱ yadi̱ tajjo̱ṣayā̭se |\nku̱vidde̱vasya̱ saha̭sā cakā̱naḥ su̱mnama̱gnirva̭nate vāvṛdhā̱naḥ ||",

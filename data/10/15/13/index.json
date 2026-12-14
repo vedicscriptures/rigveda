@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 15,
+        "mantra": 13
+    },
     "number": 13,
     "text": "ये चे॒ह पि॒तरो॒ ये च॒ नेह याँश्च॑ वि॒द्म याँ उ॑ च॒ न प्र॑वि॒द्म ।\nत्वं वे॑त्थ॒ यति॒ ते जा॑तवेदः स्व॒धाभि॑र्य॒ज्ञं सुकृ॑तं जुषस्व ॥",
     "iast": "ye ce̱ha pi̱taro̱ ye ca̱ neha yām̐śca̭ vi̱dma yām̐ ṷ ca̱ na pra̭vi̱dma |\ntvaṃ vḙttha̱ yati̱ te jā̭tavedaḥ sva̱dhābhi̭rya̱jñaṃ sukṛ̭taṃ juṣasva ||",

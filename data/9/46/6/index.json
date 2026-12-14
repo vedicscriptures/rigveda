@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 46,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ए॒तं मृ॑जन्ति॒ मर्ज्यं॒ पव॑मानं॒ दश॒ क्षिप॑ः ।\nइन्द्रा॑य मत्स॒रं मद॑म् ॥",
     "iast": "e̱taṃ mṛ̭janti̱ marjya̱ṃ pava̭māna̱ṃ daśa̱ kṣipa̭ḥ |\nindrā̭ya matsa̱raṃ mada̭m ||",

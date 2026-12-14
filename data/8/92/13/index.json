@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 13
+    },
     "number": 13,
     "text": "विश्वा॒ हि म॑र्त्यत्व॒नानु॑का॒मा श॑तक्रतो ।\nअग॑न्म वज्रिन्ना॒शस॑ः ॥",
     "iast": "viśvā̱ hi ma̭rtyatva̱nānṷkā̱mā śa̭takrato |\naga̭nma vajrinnā̱śasa̭ḥ ||",

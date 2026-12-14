@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 2,
+        "mantra": 8
+    },
     "number": 8,
     "text": "क्रत्वा॒ हि द्रोणे॑ अ॒ज्यसेऽग्ने॑ वा॒जी न कृत्व्य॑ः ।\nपरि॑ज्मेव स्व॒धा गयोऽत्यो॒ न ह्वा॒र्यः शिशु॑ः ॥",
     "iast": "kratvā̱ hi droṇḙ a̱jyase'gnḙ vā̱jī na kṛtvya̭ḥ |\npari̭jmeva sva̱dhā gayo'tyo̱ na hvā̱ryaḥ śiśṷḥ ||",

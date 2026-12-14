@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 90,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ते हि वस्वो॒ वस॑वाना॒स्ते अप्र॑मूरा॒ महो॑भिः ।\nव्र॒ता र॑क्षन्ते वि॒श्वाहा॑ ॥",
     "iast": "te hi vasvo̱ vasa̭vānā̱ste apra̭mūrā̱ maho̭bhiḥ |\nvra̱tā ra̭kṣante vi̱śvāhā̭ ||",

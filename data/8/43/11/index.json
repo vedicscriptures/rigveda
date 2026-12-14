@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 11
+    },
     "number": 11,
     "text": "उ॒क्षान्ना॑य व॒शान्ना॑य॒ सोम॑पृष्ठाय वे॒धसे॑ ।\nस्तोमै॑र्विधेमा॒ग्नये॑ ॥",
     "iast": "u̱kṣānnā̭ya va̱śānnā̭ya̱ soma̭pṛṣṭhāya ve̱dhasḙ |\nstomai̭rvidhemā̱gnayḙ ||",

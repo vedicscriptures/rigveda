@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 47,
+        "mantra": 15
+    },
     "number": 15,
     "text": "नि॒ष्कं वा॑ घा कृ॒णव॑ते॒ स्रजं॑ वा दुहितर्दिवः ।\nत्रि॒ते दु॒ष्ष्वप्न्यं॒ सर्व॑मा॒प्त्ये परि॑ दद्मस्यने॒हसो॑ व ऊ॒तय॑ः सुऊ॒तयो॑ व ऊ॒तय॑ः ॥",
     "iast": "ni̱ṣkaṃ vā̭ ghā kṛ̱ṇava̭te̱ sraja̭ṃ vā duhitardivaḥ |\ntri̱te du̱ṣṣvapnya̱ṃ sarva̭mā̱ptye pari̭ dadmasyane̱haso̭ va ū̱taya̭ḥ suū̱tayo̭ va ū̱taya̭ḥ ||",

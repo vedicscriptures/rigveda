@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 17,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒यमु॑ त्वा विचर्षणे॒ जनी॑रिवा॒भि संवृ॑तः ।\nप्र सोम॑ इन्द्र सर्पतु ॥",
     "iast": "a̱yamṷ tvā vicarṣaṇe̱ janī̭rivā̱bhi saṃvṛ̭taḥ |\npra soma̭ indra sarpatu ||",

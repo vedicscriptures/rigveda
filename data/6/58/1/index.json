@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 58,
+        "mantra": 1
+    },
     "number": 1,
     "text": "शु॒क्रं ते॑ अ॒न्यद्य॑ज॒तं ते॑ अ॒न्यद्विषु॑रूपे॒ अह॑नी॒ द्यौरि॑वासि ।\nविश्वा॒ हि मा॒या अव॑सि स्वधावो भ॒द्रा ते॑ पूषन्नि॒ह रा॒तिर॑स्तु ॥",
     "iast": "śu̱kraṃ tḙ a̱nyadya̭ja̱taṃ tḙ a̱nyadviṣṷrūpe̱ aha̭nī̱ dyauri̭vāsi |\nviśvā̱ hi mā̱yā ava̭si svadhāvo bha̱drā tḙ pūṣanni̱ha rā̱tira̭stu ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 117,
+        "mantra": 1
+    },
     "number": 1,
     "text": "मध्व॒ः सोम॑स्याश्विना॒ मदा॑य प्र॒त्नो होता वि॑वासते वाम् ।\nब॒र्हिष्म॑ती रा॒तिर्विश्रि॑ता॒ गीरि॒षा या॑तं नास॒त्योप॒ वाजै॑ः ॥",
     "iast": "madhva̱ḥ soma̭syāśvinā̱ madā̭ya pra̱tno hotā vi̭vāsate vām |\nba̱rhiṣma̭tī rā̱tirviśri̭tā̱ gīri̱ṣā yā̭taṃ nāsa̱tyopa̱ vājai̭ḥ ||",

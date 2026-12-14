@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 38
+    },
     "number": 38,
     "text": "अनु॑ त्वा॒ रोद॑सी उ॒भे च॒क्रं न व॒र्त्येत॑शम् ।\nअनु॑ सुवा॒नास॒ इन्द॑वः ॥",
     "iast": "anṷ tvā̱ roda̭sī u̱bhe ca̱kraṃ na va̱rtyeta̭śam |\nanṷ suvā̱nāsa̱ inda̭vaḥ ||",

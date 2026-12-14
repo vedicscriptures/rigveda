@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 21
+    },
     "number": 21,
     "text": "वृष॑णं धी॒भिर॒प्तुरं॒ सोम॑मृ॒तस्य॒ धार॑या ।\nम॒ती विप्रा॒ः सम॑स्वरन् ॥",
     "iast": "vṛṣa̭ṇaṃ dhī̱bhira̱ptura̱ṃ soma̭mṛ̱tasya̱ dhāra̭yā |\nma̱tī viprā̱ḥ sama̭svaran ||",

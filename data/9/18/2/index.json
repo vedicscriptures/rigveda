@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 18,
+        "mantra": 2
+    },
     "number": 2,
     "text": "त्वं विप्र॒स्त्वं क॒विर्मधु॒ प्र जा॒तमन्ध॑सः ।\nमदे॑षु सर्व॒धा अ॑सि ॥",
     "iast": "tvaṃ vipra̱stvaṃ ka̱virmadhu̱ pra jā̱tamandha̭saḥ |\nmadḙṣu sarva̱dhā a̭si ||",

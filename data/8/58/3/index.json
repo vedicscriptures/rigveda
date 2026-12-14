@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 58,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ज्योति॑ष्मन्तं केतु॒मन्तं॑ त्रिच॒क्रं सु॒खं रथं॑ सु॒षदं॒ भूरि॑वारम् ।\nचि॒त्राम॑घा॒ यस्य॒ योगे॑ऽधिजज्ञे॒ तं वां॑ हु॒वे अति॑ रिक्तं॒ पिब॑ध्यै ॥",
     "iast": "jyoti̭ṣmantaṃ ketu̱manta̭ṃ trica̱kraṃ su̱khaṃ ratha̭ṃ su̱ṣada̱ṃ bhūri̭vāram |\nci̱trāma̭ghā̱ yasya̱ yogḙ'dhijajñe̱ taṃ vā̭ṃ hu̱ve ati̭ rikta̱ṃ piba̭dhyai ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 47
+    },
     "number": 47,
     "text": "आ ते॑ अग्न ऋ॒चा ह॒विर्हृ॒दा त॒ष्टं भ॑रामसि ।\nते ते॑ भवन्तू॒क्षण॑ ऋष॒भासो॑ व॒शा उ॒त ॥",
     "iast": "ā tḙ agna ṛ̱cā ha̱virhṛ̱dā ta̱ṣṭaṃ bha̭rāmasi |\nte tḙ bhavantū̱kṣaṇa̭ ṛṣa̱bhāso̭ va̱śā u̱ta ||",

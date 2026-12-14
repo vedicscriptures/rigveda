@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 30,
+        "mantra": 3
+    },
     "number": 3,
     "text": "प्र नु व॒यं सु॒ते या ते॑ कृ॒तानीन्द्र॒ ब्रवा॑म॒ यानि॑ नो॒ जुजो॑षः ।\nवेद॒दवि॑द्वाञ्छृ॒णव॑च्च वि॒द्वान्वह॑ते॒ऽयं म॒घवा॒ सर्व॑सेनः ॥",
     "iast": "pra nu va̱yaṃ su̱te yā tḙ kṛ̱tānīndra̱ bravā̭ma̱ yāni̭ no̱ jujo̭ṣaḥ |\nveda̱davi̭dvāñchṛ̱ṇava̭cca vi̱dvānvaha̭te̱'yaṃ ma̱ghavā̱ sarva̭senaḥ ||",

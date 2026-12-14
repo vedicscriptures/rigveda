@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 29
+    },
     "number": 29,
     "text": "त्वं स॑मु॒द्रो अ॑सि विश्व॒वित्क॑वे॒ तवे॒माः पञ्च॑ प्र॒दिशो॒ विध॑र्मणि ।\nत्वं द्यां च॑ पृथि॒वीं चाति॑ जभ्रिषे॒ तव॒ ज्योतीं॑षि पवमान॒ सूर्य॑ः ॥",
     "iast": "tvaṃ sa̭mu̱dro a̭si viśva̱vitka̭ve̱ tave̱māḥ pañca̭ pra̱diśo̱ vidha̭rmaṇi |\ntvaṃ dyāṃ ca̭ pṛthi̱vīṃ cāti̭ jabhriṣe̱ tava̱ jyotī̭ṃṣi pavamāna̱ sūrya̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 34,
+        "mantra": 18
+    },
     "number": 18,
     "text": "पारा॑वतस्य रा॒तिषु॑ द्र॒वच्च॑क्रेष्वा॒शुषु॑ ।\nतिष्ठं॒ वन॑स्य॒ मध्य॒ आ ॥",
     "iast": "pārā̭vatasya rā̱tiṣṷ dra̱vacca̭kreṣvā̱śuṣṷ |\ntiṣṭha̱ṃ vana̭sya̱ madhya̱ ā ||",

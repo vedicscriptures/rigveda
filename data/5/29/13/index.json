@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 29,
+        "mantra": 13
+    },
     "number": 13,
     "text": "क॒थो नु ते॒ परि॑ चराणि वि॒द्वान्वी॒र्या॑ मघव॒न्या च॒कर्थ॑ ।\nया चो॒ नु नव्या॑ कृ॒णव॑ः शविष्ठ॒ प्रेदु॒ ता ते॑ वि॒दथे॑षु ब्रवाम ॥",
     "iast": "ka̱tho nu te̱ pari̭ carāṇi vi̱dvānvī̱ryā̭ maghava̱nyā ca̱kartha̭ |\nyā co̱ nu navyā̭ kṛ̱ṇava̭ḥ śaviṣṭha̱ predu̱ tā tḙ vi̱dathḙṣu bravāma ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 136,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒यं मि॒त्राय॒ वरु॑णाय॒ शंत॑म॒ः सोमो॑ भूत्वव॒पाने॒ष्वाभ॑गो दे॒वो दे॒वेष्वाभ॑गः ।\nतं दे॒वासो॑ जुषेरत॒ विश्वे॑ अ॒द्य स॒जोष॑सः ।\nतथा॑ राजाना करथो॒ यदीम॑ह॒ ऋता॑वाना॒ यदीम॑हे ॥",
     "iast": "a̱yaṃ mi̱trāya̱ varṷṇāya̱ śaṃta̭ma̱ḥ somo̭ bhūtvava̱pāne̱ṣvābha̭go de̱vo de̱veṣvābha̭gaḥ |\ntaṃ de̱vāso̭ juṣerata̱ viśvḙ a̱dya sa̱joṣa̭saḥ |\ntathā̭ rājānā karatho̱ yadīma̭ha̱ ṛtā̭vānā̱ yadīma̭he ||",

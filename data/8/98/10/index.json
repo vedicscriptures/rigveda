@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 98,
+        "mantra": 10
+    },
     "number": 10,
     "text": "त्वं न॑ इ॒न्द्रा भ॑रँ॒ ओजो॑ नृ॒म्णं श॑तक्रतो विचर्षणे ।\nआ वी॒रं पृ॑तना॒षह॑म् ॥",
     "iast": "tvaṃ na̭ i̱ndrā bha̭ra̱m̐ ojo̭ nṛ̱mṇaṃ śa̭takrato vicarṣaṇe |\nā vī̱raṃ pṛ̭tanā̱ṣaha̭m ||",

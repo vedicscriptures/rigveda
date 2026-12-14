@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 18,
+        "mantra": 8
+    },
     "number": 8,
     "text": "आदृ॑ध्नोति ह॒विष्कृ॑तिं॒ प्राञ्चं॑ कृणोत्यध्व॒रम् ।\nहोत्रा॑ दे॒वेषु॑ गच्छति ॥",
     "iast": "ādṛ̭dhnoti ha̱viṣkṛ̭ti̱ṃ prāñca̭ṃ kṛṇotyadhva̱ram |\nhotrā̭ de̱veṣṷ gacchati ||",

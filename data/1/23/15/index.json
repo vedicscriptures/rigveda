@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 23,
+        "mantra": 15
+    },
     "number": 15,
     "text": "उ॒तो स मह्य॒मिन्दु॑भि॒ः षड्यु॒क्ताँ अ॑नु॒सेषि॑धत् ।\nगोभि॒र्यवं॒ न च॑र्कृषत् ॥",
     "iast": "u̱to sa mahya̱mindṷbhi̱ḥ ṣaḍyu̱ktām̐ a̭nu̱seṣi̭dhat |\ngobhi̱ryava̱ṃ na ca̭rkṛṣat ||",

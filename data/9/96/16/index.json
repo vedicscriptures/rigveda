@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 96,
+        "mantra": 16
+    },
     "number": 16,
     "text": "स्वा॒यु॒धः सो॒तृभि॑ः पू॒यमा॑नो॒ऽभ्य॑र्ष॒ गुह्यं॒ चारु॒ नाम॑ ।\nअ॒भि वाजं॒ सप्ति॑रिव श्रव॒स्याभि वा॒युम॒भि गा दे॑व सोम ॥",
     "iast": "svā̱yu̱dhaḥ so̱tṛbhi̭ḥ pū̱yamā̭no̱'bhya̭rṣa̱ guhya̱ṃ cāru̱ nāma̭ |\na̱bhi vāja̱ṃ sapti̭riva śrava̱syābhi vā̱yuma̱bhi gā dḙva soma ||",

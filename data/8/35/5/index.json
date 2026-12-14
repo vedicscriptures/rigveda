@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 35,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स्तोमं॑ जुषेथां युव॒शेव॑ क॒न्यनां॒ विश्वे॒ह दे॑वौ॒ सव॒नाव॑ गच्छतम् ।\nस॒जोष॑सा उ॒षसा॒ सूर्ये॑ण॒ चेषं॑ नो वोळ्हमश्विना ॥",
     "iast": "stoma̭ṃ juṣethāṃ yuva̱śeva̭ ka̱nyanā̱ṃ viśve̱ha dḙvau̱ sava̱nāva̭ gacchatam |\nsa̱joṣa̭sā u̱ṣasā̱ sūryḙṇa̱ ceṣa̭ṃ no voḻhamaśvinā ||",

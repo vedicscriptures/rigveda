@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 57,
+        "mantra": 3
+    },
     "number": 3,
     "text": "या जा॒मयो॒ वृष्ण॑ इ॒च्छन्ति॑ श॒क्तिं न॑म॒स्यन्ती॑र्जानते॒ गर्भ॑मस्मिन् ।\nअच्छा॑ पु॒त्रं धे॒नवो॑ वावशा॒ना म॒हश्च॑रन्ति॒ बिभ्र॑तं॒ वपूं॑षि ॥",
     "iast": "yā jā̱mayo̱ vṛṣṇa̭ i̱cchanti̭ śa̱ktiṃ na̭ma̱syantī̭rjānate̱ garbha̭masmin |\nacchā̭ pu̱traṃ dhe̱navo̭ vāvaśā̱nā ma̱haśca̭ranti̱ bibhra̭ta̱ṃ vapṷ̄ṃṣi ||",

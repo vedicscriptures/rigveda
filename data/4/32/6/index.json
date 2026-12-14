@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 6
+    },
     "number": 6,
     "text": "भू॒यामो॒ षु त्वाव॑त॒ः सखा॑य इन्द्र॒ गोम॑तः ।\nयुजो॒ वाजा॑य॒ घृष्व॑ये ॥",
     "iast": "bhū̱yāmo̱ ṣu tvāva̭ta̱ḥ sakhā̭ya indra̱ goma̭taḥ |\nyujo̱ vājā̭ya̱ ghṛṣva̭ye ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 26
+    },
     "number": 26,
     "text": "युवा॑नं वि॒श्पतिं॑ क॒विं वि॒श्वादं॑ पुरु॒वेप॑सम् ।\nअ॒ग्निं शु॑म्भामि॒ मन्म॑भिः ॥",
     "iast": "yuvā̭naṃ vi̱śpati̭ṃ ka̱viṃ vi̱śvāda̭ṃ puru̱vepa̭sam |\na̱gniṃ śṷmbhāmi̱ manma̭bhiḥ ||",

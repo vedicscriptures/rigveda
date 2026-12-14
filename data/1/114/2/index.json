@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 114,
+        "mantra": 2
+    },
     "number": 2,
     "text": "मृ॒ळा नो॑ रुद्रो॒त नो॒ मय॑स्कृधि क्ष॒यद्वी॑राय॒ नम॑सा विधेम ते ।\nयच्छं च॒ योश्च॒ मनु॑राये॒जे पि॒ता तद॑श्याम॒ तव॑ रुद्र॒ प्रणी॑तिषु ॥",
     "iast": "mṛ̱ḻā no̭ rudro̱ta no̱ maya̭skṛdhi kṣa̱yadvī̭rāya̱ nama̭sā vidhema te |\nyacchaṃ ca̱ yośca̱ manṷrāye̱je pi̱tā tada̭śyāma̱ tava̭ rudra̱ praṇī̭tiṣu ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 31,
+        "mantra": 5
+    },
     "number": 5,
     "text": "या दम्प॑ती॒ सम॑नसा सुनु॒त आ च॒ धाव॑तः ।\nदेवा॑सो॒ नित्य॑या॒शिरा॑ ॥",
     "iast": "yā dampa̭tī̱ sama̭nasā sunu̱ta ā ca̱ dhāva̭taḥ |\ndevā̭so̱ nitya̭yā̱śirā̭ ||",

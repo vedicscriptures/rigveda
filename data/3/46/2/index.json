@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 46,
+        "mantra": 2
+    },
     "number": 2,
     "text": "म॒हाँ अ॑सि महिष॒ वृष्ण्ये॑भिर्धन॒स्पृदु॑ग्र॒ सह॑मानो अ॒न्यान् ।\nएको॒ विश्व॑स्य॒ भुव॑नस्य॒ राजा॒ स यो॒धया॑ च क्ष॒यया॑ च॒ जना॑न् ॥",
     "iast": "ma̱hām̐ a̭si mahiṣa̱ vṛṣṇyḙbhirdhana̱spṛdṷgra̱ saha̭māno a̱nyān |\neko̱ viśva̭sya̱ bhuva̭nasya̱ rājā̱ sa yo̱dhayā̭ ca kṣa̱yayā̭ ca̱ janā̭n ||",

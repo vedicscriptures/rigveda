@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 8,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अद॑ब्धेभि॒स्तव॑ गो॒पाभि॑रिष्टे॒ऽस्माकं॑ पाहि त्रिषधस्थ सू॒रीन् ।\nरक्षा॑ च नो द॒दुषां॒ शर्धो॑ अग्ने॒ वैश्वा॑नर॒ प्र च॑ तारी॒ः स्तवा॑नः ॥",
     "iast": "ada̭bdhebhi̱stava̭ go̱pābhi̭riṣṭe̱'smāka̭ṃ pāhi triṣadhastha sū̱rīn |\nrakṣā̭ ca no da̱duṣā̱ṃ śardho̭ agne̱ vaiśvā̭nara̱ pra ca̭ tārī̱ḥ stavā̭naḥ ||",

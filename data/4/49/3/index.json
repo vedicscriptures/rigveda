@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 49,
+        "mantra": 3
+    },
     "number": 3,
     "text": "आ न॑ इन्द्राबृहस्पती गृ॒हमिन्द्र॑श्च गच्छतम् ।\nसो॒म॒पा सोम॑पीतये ॥",
     "iast": "ā na̭ indrābṛhaspatī gṛ̱hamindra̭śca gacchatam |\nso̱ma̱pā soma̭pītaye ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 103,
+        "mantra": 13
+    },
     "number": 13,
     "text": "मो ते रि॑ष॒न्ये अच्छो॑क्तिभिर्व॒सोऽग्ने॒ केभि॑श्चि॒देवै॑ः ।\nकी॒रिश्चि॒द्धि त्वामीट्टे॑ दू॒त्या॑य रा॒तह॑व्यः स्वध्व॒रः ॥",
     "iast": "mo te ri̭ṣa̱nye accho̭ktibhirva̱so'gne̱ kebhi̭ści̱devai̭ḥ |\nkī̱riści̱ddhi tvāmīṭṭḙ dū̱tyā̭ya rā̱taha̭vyaḥ svadhva̱raḥ ||",

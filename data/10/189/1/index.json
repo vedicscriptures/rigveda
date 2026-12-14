@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 189,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आयं गौः पृश्नि॑रक्रमी॒दस॑दन्मा॒तरं॑ पु॒रः ।\nपि॒तरं॑ च प्र॒यन्स्व॑ः ॥",
     "iast": "āyaṃ gauḥ pṛśni̭rakramī̱dasa̭danmā̱tara̭ṃ pu̱raḥ |\npi̱tara̭ṃ ca pra̱yansva̭ḥ ||",

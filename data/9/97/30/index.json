@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 30
+    },
     "number": 30,
     "text": "दि॒वो न सर्गा॑ अससृग्र॒मह्नां॒ राजा॒ न मि॒त्रं प्र मि॑नाति॒ धीर॑ः ।\nपि॒तुर्न पु॒त्रः क्रतु॑भिर्यता॒न आ प॑वस्व वि॒शे अ॒स्या अजी॑तिम् ॥",
     "iast": "di̱vo na sargā̭ asasṛgra̱mahnā̱ṃ rājā̱ na mi̱traṃ pra mi̭nāti̱ dhīra̭ḥ |\npi̱turna pu̱traḥ kratṷbhiryatā̱na ā pa̭vasva vi̱śe a̱syā ajī̭tim ||",

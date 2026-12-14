@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 78,
+        "mantra": 5
+    },
     "number": 5,
     "text": "वि जि॑हीष्व वनस्पते॒ योनि॒ः सूष्य॑न्त्या इव ।\nश्रु॒तं मे॑ अश्विना॒ हवं॑ स॒प्तव॑ध्रिं च मुञ्चतम् ॥",
     "iast": "vi ji̭hīṣva vanaspate̱ yoni̱ḥ sūṣya̭ntyā iva |\nśru̱taṃ mḙ aśvinā̱ hava̭ṃ sa̱ptava̭dhriṃ ca muñcatam ||",

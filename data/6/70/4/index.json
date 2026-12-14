@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 70,
+        "mantra": 4
+    },
     "number": 4,
     "text": "घृ॒तेन॒ द्यावा॑पृथि॒वी अ॒भीवृ॑ते घृत॒श्रिया॑ घृत॒पृचा॑ घृता॒वृधा॑ ।\nउ॒र्वी पृ॒थ्वी हो॑तृ॒वूर्ये॑ पु॒रोहि॑ते॒ ते इद्विप्रा॑ ईळते सु॒म्नमि॒ष्टये॑ ॥",
     "iast": "ghṛ̱tena̱ dyāvā̭pṛthi̱vī a̱bhīvṛ̭te ghṛta̱śriyā̭ ghṛta̱pṛcā̭ ghṛtā̱vṛdhā̭ |\nu̱rvī pṛ̱thvī ho̭tṛ̱vūryḙ pu̱rohi̭te̱ te idviprā̭ īḻate su̱mnami̱ṣṭayḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 60,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अस॑मातिं नि॒तोश॑नं त्वे॒षं नि॑य॒यिनं॒ रथ॑म् ।\nभ॒जेर॑थस्य॒ सत्प॑तिम् ॥",
     "iast": "asa̭mātiṃ ni̱tośa̭naṃ tve̱ṣaṃ ni̭ya̱yina̱ṃ ratha̭m |\nbha̱jera̭thasya̱ satpa̭tim ||",

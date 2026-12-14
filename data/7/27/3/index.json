@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 27,
+        "mantra": 3
+    },
     "number": 3,
     "text": "इन्द्रो॒ राजा॒ जग॑तश्चर्षणी॒नामधि॒ क्षमि॒ विषु॑रूपं॒ यदस्ति॑ ।\nततो॑ ददाति दा॒शुषे॒ वसू॑नि॒ चोद॒द्राध॒ उप॑स्तुतश्चिद॒र्वाक् ॥",
     "iast": "indro̱ rājā̱ jaga̭taścarṣaṇī̱nāmadhi̱ kṣami̱ viṣṷrūpa̱ṃ yadasti̭ |\ntato̭ dadāti dā̱śuṣe̱ vasṷ̄ni̱ coda̱drādha̱ upa̭stutaścida̱rvāk ||",

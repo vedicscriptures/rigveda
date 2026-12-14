@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 87,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उ॒वाच॑ मे॒ वरु॑णो॒ मेधि॑राय॒ त्रिः स॒प्त नामाघ्न्या॑ बिभर्ति ।\nवि॒द्वान्प॒दस्य॒ गुह्या॒ न वो॑चद्यु॒गाय॒ विप्र॒ उप॑राय॒ शिक्ष॑न् ॥",
     "iast": "u̱vāca̭ me̱ varṷṇo̱ medhi̭rāya̱ triḥ sa̱pta nāmāghnyā̭ bibharti |\nvi̱dvānpa̱dasya̱ guhyā̱ na vo̭cadyu̱gāya̱ vipra̱ upa̭rāya̱ śikṣa̭n ||",

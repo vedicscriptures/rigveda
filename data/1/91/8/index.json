@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 91,
+        "mantra": 8
+    },
     "number": 8,
     "text": "त्वं न॑ः सोम वि॒श्वतो॒ रक्षा॑ राजन्नघाय॒तः ।\nन रि॑ष्ये॒त्त्वाव॑त॒ः सखा॑ ॥",
     "iast": "tvaṃ na̭ḥ soma vi̱śvato̱ rakṣā̭ rājannaghāya̱taḥ |\nna ri̭ṣye̱ttvāva̭ta̱ḥ sakhā̭ ||",

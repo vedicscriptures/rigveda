@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 9,
+        "mantra": 3
+    },
     "number": 3,
     "text": "मत्स्वा॑ सुशिप्र म॒न्दिभि॒ः स्तोमे॑भिर्विश्वचर्षणे ।\nसचै॒षु सव॑ने॒ष्वा ॥",
     "iast": "matsvā̭ suśipra ma̱ndibhi̱ḥ stomḙbhirviśvacarṣaṇe |\nsacai̱ṣu sava̭ne̱ṣvā ||",

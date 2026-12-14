@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 29
+    },
     "number": 29,
     "text": "य॒दा ते॒ मारु॑ती॒र्विश॒स्तुभ्य॑मिन्द्र नियेमि॒रे ।\nआदित्ते॒ विश्वा॒ भुव॑नानि येमिरे ॥",
     "iast": "ya̱dā te̱ mārṷtī̱rviśa̱stubhya̭mindra niyemi̱re |\nāditte̱ viśvā̱ bhuva̭nāni yemire ||",

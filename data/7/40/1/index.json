@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 40,
+        "mantra": 1
+    },
     "number": 1,
     "text": "ओ श्रु॒ष्टिर्वि॑द॒थ्या॒३॒॑ समे॑तु॒ प्रति॒ स्तोमं॑ दधीमहि तु॒राणा॑म् ।\nयद॒द्य दे॒वः स॑वि॒ता सु॒वाति॒ स्यामा॑स्य र॒त्निनो॑ विभा॒गे ॥",
     "iast": "o śru̱ṣṭirvi̭da̱thyā̱3̱̭ samḙtu̱ prati̱ stoma̭ṃ dadhīmahi tu̱rāṇā̭m |\nyada̱dya de̱vaḥ sa̭vi̱tā su̱vāti̱ syāmā̭sya ra̱tnino̭ vibhā̱ge ||",

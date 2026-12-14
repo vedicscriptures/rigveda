@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 157,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यु॒वं ह॑ स्थो भि॒षजा॑ भेष॒जेभि॒रथो॑ ह स्थो र॒थ्या॒३॒॑ राथ्ये॑भिः ।\nअथो॑ ह क्ष॒त्रमधि॑ धत्थ उग्रा॒ यो वां॑ ह॒विष्मा॒न्मन॑सा द॒दाश॑ ॥",
     "iast": "yu̱vaṃ ha̭ stho bhi̱ṣajā̭ bheṣa̱jebhi̱ratho̭ ha stho ra̱thyā̱3̱̭ rāthyḙbhiḥ |\natho̭ ha kṣa̱tramadhi̭ dhattha ugrā̱ yo vā̭ṃ ha̱viṣmā̱nmana̭sā da̱dāśa̭ ||",

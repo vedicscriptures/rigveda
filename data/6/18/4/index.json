@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 18,
+        "mantra": 4
+    },
     "number": 4,
     "text": "सदिद्धि ते॑ तुविजा॒तस्य॒ मन्ये॒ सह॑ः सहिष्ठ तुर॒तस्तु॒रस्य॑ ।\nउ॒ग्रमु॒ग्रस्य॑ त॒वस॒स्तवी॒योऽर॑ध्रस्य रध्र॒तुरो॑ बभूव ॥",
     "iast": "sadiddhi tḙ tuvijā̱tasya̱ manye̱ saha̭ḥ sahiṣṭha tura̱tastu̱rasya̭ |\nu̱gramu̱grasya̭ ta̱vasa̱stavī̱yo'ra̭dhrasya radhra̱turo̭ babhūva ||",

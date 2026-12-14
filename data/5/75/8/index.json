@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 75,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अ॒स्मिन्य॒ज्ञे अ॑दाभ्या जरि॒तारं॑ शुभस्पती ।\nअ॒व॒स्युम॑श्विना यु॒वं गृ॒णन्त॒मुप॑ भूषथो॒ माध्वी॒ मम॑ श्रुतं॒ हव॑म् ॥",
     "iast": "a̱sminya̱jñe a̭dābhyā jari̱tāra̭ṃ śubhaspatī |\na̱va̱syuma̭śvinā yu̱vaṃ gṛ̱ṇanta̱mupa̭ bhūṣatho̱ mādhvī̱ mama̭ śruta̱ṃ hava̭m ||",

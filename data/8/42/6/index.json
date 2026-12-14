@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 42,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ए॒वा वा॑मह्व ऊ॒तये॒ यथाहु॑वन्त॒ मेधि॑राः ।\nनास॑त्या॒ सोम॑पीतये॒ नभ॑न्तामन्य॒के स॑मे ॥",
     "iast": "e̱vā vā̭mahva ū̱taye̱ yathāhṷvanta̱ medhi̭rāḥ |\nnāsa̭tyā̱ soma̭pītaye̱ nabha̭ntāmanya̱ke sa̭me ||",

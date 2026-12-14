@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 21
+    },
     "number": 21,
     "text": "पु॒रु॒त्रा हि स॒दृङ्ङसि॒ विशो॒ विश्वा॒ अनु॑ प्र॒भुः ।\nस॒मत्सु॑ त्वा हवामहे ॥",
     "iast": "pu̱ru̱trā hi sa̱dṛṅṅasi̱ viśo̱ viśvā̱ anṷ pra̱bhuḥ |\nsa̱matsṷ tvā havāmahe ||",

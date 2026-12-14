@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 23,
+        "mantra": 27
+    },
     "number": 27,
     "text": "वंस्वा॑ नो॒ वार्या॑ पु॒रु वंस्व॑ रा॒यः पु॑रु॒स्पृह॑ः ।\nसु॒वीर्य॑स्य प्र॒जाव॑तो॒ यश॑स्वतः ॥",
     "iast": "vaṃsvā̭ no̱ vāryā̭ pu̱ru vaṃsva̭ rā̱yaḥ pṷru̱spṛha̭ḥ |\nsu̱vīrya̭sya pra̱jāva̭to̱ yaśa̭svataḥ ||",

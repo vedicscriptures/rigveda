@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 15
+    },
     "number": 15,
     "text": "परि॒ प्र सो॑म ते॒ रसोऽस॑र्जि क॒लशे॑ सु॒तः ।\nश्ये॒नो न त॒क्तो अ॑र्षति ॥",
     "iast": "pari̱ pra so̭ma te̱ raso'sa̭rji ka̱laśḙ su̱taḥ |\nśye̱no na ta̱kto a̭rṣati ||",

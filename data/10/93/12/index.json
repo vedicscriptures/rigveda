@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 93,
+        "mantra": 12
+    },
     "number": 12,
     "text": "ए॒तं मे॒ स्तोमं॑ त॒ना न सूर्ये॑ द्यु॒तद्या॑मानं वावृधन्त नृ॒णाम् ।\nसं॒वन॑नं॒ नाश्व्यं॒ तष्टे॒वान॑पच्युतम् ॥",
     "iast": "e̱taṃ me̱ stoma̭ṃ ta̱nā na sūryḙ dyu̱tadyā̭mānaṃ vāvṛdhanta nṛ̱ṇām |\nsa̱ṃvana̭na̱ṃ nāśvya̱ṃ taṣṭe̱vāna̭pacyutam ||",

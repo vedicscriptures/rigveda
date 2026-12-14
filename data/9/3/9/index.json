@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 3,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ए॒ष प्र॒त्नेन॒ जन्म॑ना दे॒वो दे॒वेभ्य॑ः सु॒तः ।\nहरि॑ः प॒वित्रे॑ अर्षति ॥",
     "iast": "e̱ṣa pra̱tnena̱ janma̭nā de̱vo de̱vebhya̭ḥ su̱taḥ |\nhari̭ḥ pa̱vitrḙ arṣati ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 71,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आ दक्षि॑णा सृज्यते शु॒ष्म्या॒३॒॑सदं॒ वेति॑ द्रु॒हो र॒क्षस॑ः पाति॒ जागृ॑विः ।\nहरि॑रोप॒शं कृ॑णुते॒ नभ॒स्पय॑ उप॒स्तिरे॑ च॒म्वो॒३॒॑र्ब्रह्म॑ नि॒र्णिजे॑ ॥",
     "iast": "ā dakṣi̭ṇā sṛjyate śu̱ṣmyā̱3̱̭sada̱ṃ veti̭ dru̱ho ra̱kṣasa̭ḥ pāti̱ jāgṛ̭viḥ |\nhari̭ropa̱śaṃ kṛ̭ṇute̱ nabha̱spaya̭ upa̱stirḙ ca̱mvo̱3̱̭rbrahma̭ ni̱rṇijḙ ||",

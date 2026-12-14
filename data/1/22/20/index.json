@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 20
+    },
     "number": 20,
     "text": "तद्विष्णो॑ः पर॒मं प॒दं सदा॑ पश्यन्ति सू॒रय॑ः ।\nदि॒वी॑व॒ चक्षु॒रात॑तम् ॥",
     "iast": "tadviṣṇo̭ḥ para̱maṃ pa̱daṃ sadā̭ paśyanti sū̱raya̭ḥ |\ndi̱vī̭va̱ cakṣu̱rāta̭tam ||",

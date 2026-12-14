@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 70,
+        "mantra": 4
+    },
     "number": 4,
     "text": "मा कस्या॑द्भुतक्रतू य॒क्षं भु॑जेमा त॒नूभि॑ः ।\nमा शेष॑सा॒ मा तन॑सा ॥",
     "iast": "mā kasyā̭dbhutakratū ya̱kṣaṃ bhṷjemā ta̱nūbhi̭ḥ |\nmā śeṣa̭sā̱ mā tana̭sā ||",

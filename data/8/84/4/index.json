@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 84,
+        "mantra": 4
+    },
     "number": 4,
     "text": "कया॑ ते अग्ने अङ्गिर॒ ऊर्जो॑ नपा॒दुप॑स्तुतिम् ।\nवरा॑य देव म॒न्यवे॑ ॥",
     "iast": "kayā̭ te agne aṅgira̱ ūrjo̭ napā̱dupa̭stutim |\nvarā̭ya deva ma̱nyavḙ ||",

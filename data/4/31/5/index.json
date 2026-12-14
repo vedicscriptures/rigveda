@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 31,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्र॒वता॒ हि क्रतू॑ना॒मा हा॑ प॒देव॒ गच्छ॑सि ।\nअभ॑क्षि॒ सूर्ये॒ सचा॑ ॥",
     "iast": "pra̱vatā̱ hi kratṷ̄nā̱mā hā̭ pa̱deva̱ gaccha̭si |\nabha̭kṣi̱ sūrye̱ sacā̭ ||",

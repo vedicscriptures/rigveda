@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 43,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒ञ्जन्ति॒ यं प्र॒थय॑न्तो॒ न विप्रा॑ व॒पाव॑न्तं॒ नाग्निना॒ तप॑न्तः ।\nपि॒तुर्न पु॒त्र उ॒पसि॒ प्रेष्ठ॒ आ घ॒र्मो अ॒ग्निमृ॒तय॑न्नसादि ॥",
     "iast": "a̱ñjanti̱ yaṃ pra̱thaya̭nto̱ na viprā̭ va̱pāva̭nta̱ṃ nāgninā̱ tapa̭ntaḥ |\npi̱turna pu̱tra u̱pasi̱ preṣṭha̱ ā gha̱rmo a̱gnimṛ̱taya̭nnasādi ||",

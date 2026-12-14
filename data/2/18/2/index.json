@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 18,
+        "mantra": 2
+    },
     "number": 2,
     "text": "सास्मा॒ अरं॑ प्रथ॒मं स द्वि॒तीय॑मु॒तो तृ॒तीयं॒ मनु॑ष॒ः स होता॑ ।\nअ॒न्यस्या॒ गर्भ॑म॒न्य ऊ॑ जनन्त॒ सो अ॒न्येभि॑ः सचते॒ जेन्यो॒ वृषा॑ ॥",
     "iast": "sāsmā̱ ara̭ṃ pratha̱maṃ sa dvi̱tīya̭mu̱to tṛ̱tīya̱ṃ manṷṣa̱ḥ sa hotā̭ |\na̱nyasyā̱ garbha̭ma̱nya ṷ̄ jananta̱ so a̱nyebhi̭ḥ sacate̱ jenyo̱ vṛṣā̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 66,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ता न॑ः स्ति॒पा त॑नू॒पा वरु॑ण जरितॄ॒णाम् ।\nमित्र॑ सा॒धय॑तं॒ धिय॑ः ॥",
     "iast": "tā na̭ḥ sti̱pā ta̭nū̱pā varṷṇa jaritṝ̱ṇām |\nmitra̭ sā̱dhaya̭ta̱ṃ dhiya̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 39
+    },
     "number": 39,
     "text": "य उ॒ग्र इ॑व शर्य॒हा ति॒ग्मशृ॑ङ्गो॒ न वंस॑गः ।\nअग्ने॒ पुरो॑ रु॒रोजि॑थ ॥",
     "iast": "ya u̱gra i̭va śarya̱hā ti̱gmaśṛ̭ṅgo̱ na vaṃsa̭gaḥ |\nagne̱ puro̭ ru̱roji̭tha ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 27,
+        "mantra": 15
+    },
     "number": 15,
     "text": "वृष॑णं त्वा व॒यं वृ॑ष॒न्वृष॑ण॒ः समि॑धीमहि ।\nअग्ने॒ दीद्य॑तं बृ॒हत् ॥",
     "iast": "vṛṣa̭ṇaṃ tvā va̱yaṃ vṛ̭ṣa̱nvṛṣa̭ṇa̱ḥ sami̭dhīmahi |\nagne̱ dīdya̭taṃ bṛ̱hat ||",

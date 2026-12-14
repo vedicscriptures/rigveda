@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 29
+    },
     "number": 29,
     "text": "धीरो॒ ह्यस्य॑द्म॒सद्विप्रो॒ न जागृ॑वि॒ः सदा॑ ।\nअग्ने॑ दी॒दय॑सि॒ द्यवि॑ ॥",
     "iast": "dhīro̱ hyasya̭dma̱sadvipro̱ na jāgṛ̭vi̱ḥ sadā̭ |\nagnḙ dī̱daya̭si̱ dyavi̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 37,
+        "mantra": 8
+    },
     "number": 8,
     "text": "महि॒ ज्योति॒र्बिभ्र॑तं त्वा विचक्षण॒ भास्व॑न्तं॒ चक्षु॑षेचक्षुषे॒ मय॑ः ।\nआ॒रोह॑न्तं बृह॒तः पाज॑स॒स्परि॑ व॒यं जी॒वाः प्रति॑ पश्येम सूर्य ॥",
     "iast": "mahi̱ jyoti̱rbibhra̭taṃ tvā vicakṣaṇa̱ bhāsva̭nta̱ṃ cakṣṷṣecakṣuṣe̱ maya̭ḥ |\nā̱roha̭ntaṃ bṛha̱taḥ pāja̭sa̱spari̭ va̱yaṃ jī̱vāḥ prati̭ paśyema sūrya ||",

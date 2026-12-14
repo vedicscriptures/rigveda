@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 53,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तिष्ठा॒ सु कं॑ मघव॒न्मा परा॑ गा॒ः सोम॑स्य॒ नु त्वा॒ सुषु॑तस्य यक्षि ।\nपि॒तुर्न पु॒त्रः सिच॒मा र॑भे त॒ इन्द्र॒ स्वादि॑ष्ठया गि॒रा श॑चीवः ॥",
     "iast": "tiṣṭhā̱ su ka̭ṃ maghava̱nmā parā̭ gā̱ḥ soma̭sya̱ nu tvā̱ suṣṷtasya yakṣi |\npi̱turna pu̱traḥ sica̱mā ra̭bhe ta̱ indra̱ svādi̭ṣṭhayā gi̱rā śa̭cīvaḥ ||",

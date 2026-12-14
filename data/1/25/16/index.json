@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 16
+    },
     "number": 16,
     "text": "परा॑ मे यन्ति धी॒तयो॒ गावो॒ न गव्यू॑ती॒रनु॑ ।\nइ॒च्छन्ती॑रुरु॒चक्ष॑सम् ॥",
     "iast": "parā̭ me yanti dhī̱tayo̱ gāvo̱ na gavyṷ̄tī̱ranṷ |\ni̱cchantī̭ruru̱cakṣa̭sam ||",

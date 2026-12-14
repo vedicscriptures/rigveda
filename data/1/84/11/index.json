@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 11
+    },
     "number": 11,
     "text": "ता अ॑स्य पृशना॒युव॒ः सोमं॑ श्रीणन्ति॒ पृश्न॑यः ।\nप्रि॒या इन्द्र॑स्य धे॒नवो॒ वज्रं॑ हिन्वन्ति॒ साय॑कं॒ वस्वी॒रनु॑ स्व॒राज्य॑म् ॥",
     "iast": "tā a̭sya pṛśanā̱yuva̱ḥ soma̭ṃ śrīṇanti̱ pṛśna̭yaḥ |\npri̱yā indra̭sya dhe̱navo̱ vajra̭ṃ hinvanti̱ sāya̭ka̱ṃ vasvī̱ranṷ sva̱rājya̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 102,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यो गर्भ॒मोष॑धीनां॒ गवां॑ कृ॒णोत्यर्व॑ताम् ।\nप॒र्जन्य॑ः पुरु॒षीणा॑म् ॥",
     "iast": "yo garbha̱moṣa̭dhīnā̱ṃ gavā̭ṃ kṛ̱ṇotyarva̭tām |\npa̱rjanya̭ḥ puru̱ṣīṇā̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 51,
+        "mantra": 14
+    },
     "number": 14,
     "text": "स्व॒स्ति मि॑त्रावरुणा स्व॒स्ति प॑थ्ये रेवति ।\nस्व॒स्ति न॒ इन्द्र॑श्चा॒ग्निश्च॑ स्व॒स्ति नो॑ अदिते कृधि ॥",
     "iast": "sva̱sti mi̭trāvaruṇā sva̱sti pa̭thye revati |\nsva̱sti na̱ indra̭ścā̱gniśca̭ sva̱sti no̭ adite kṛdhi ||",

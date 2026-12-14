@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 24
+    },
     "number": 24,
     "text": "वि॒शां राजा॑न॒मद्भु॑त॒मध्य॑क्षं॒ धर्म॑णामि॒मम् ।\nअ॒ग्निमी॑ळे॒ स उ॑ श्रवत् ॥",
     "iast": "vi̱śāṃ rājā̭na̱madbhṷta̱madhya̭kṣa̱ṃ dharma̭ṇāmi̱mam |\na̱gnimī̭ḻe̱ sa ṷ śravat ||",

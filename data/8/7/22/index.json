@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 22
+    },
     "number": 22,
     "text": "समु॒ त्ये म॑ह॒तीर॒पः सं क्षो॒णी समु॒ सूर्य॑म् ।\nसं वज्रं॑ पर्व॒शो द॑धुः ॥",
     "iast": "samu̱ tye ma̭ha̱tīra̱paḥ saṃ kṣo̱ṇī samu̱ sūrya̭m |\nsaṃ vajra̭ṃ parva̱śo da̭dhuḥ ||",

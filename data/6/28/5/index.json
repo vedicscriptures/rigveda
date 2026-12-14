@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 28,
+        "mantra": 5
+    },
     "number": 5,
     "text": "गावो॒ भगो॒ गाव॒ इन्द्रो॑ मे अच्छा॒न्गाव॒ः सोम॑स्य प्रथ॒मस्य॑ भ॒क्षः ।\nइ॒मा या गाव॒ः स ज॑नास॒ इन्द्र॑ इ॒च्छामीद्धृ॒दा मन॑सा चि॒दिन्द्र॑म् ॥",
     "iast": "gāvo̱ bhago̱ gāva̱ indro̭ me acchā̱ngāva̱ḥ soma̭sya pratha̱masya̭ bha̱kṣaḥ |\ni̱mā yā gāva̱ḥ sa ja̭nāsa̱ indra̭ i̱cchāmīddhṛ̱dā mana̭sā ci̱dindra̭m ||",

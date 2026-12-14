@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 16,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तं सु॑ष्टु॒त्या वि॑वासे ज्येष्ठ॒राजं॒ भरे॑ कृ॒त्नुम् ।\nम॒हो वा॒जिनं॑ स॒निभ्य॑ः ॥",
     "iast": "taṃ sṷṣṭu̱tyā vi̭vāse jyeṣṭha̱rāja̱ṃ bharḙ kṛ̱tnum |\nma̱ho vā̱jina̭ṃ sa̱nibhya̭ḥ ||",

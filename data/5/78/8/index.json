@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 78,
+        "mantra": 8
+    },
     "number": 8,
     "text": "यथा॒ वातो॒ यथा॒ वनं॒ यथा॑ समु॒द्र एज॑ति ।\nए॒वा त्वं द॑शमास्य स॒हावे॑हि ज॒रायु॑णा ॥",
     "iast": "yathā̱ vāto̱ yathā̱ vana̱ṃ yathā̭ samu̱dra eja̭ti |\ne̱vā tvaṃ da̭śamāsya sa̱hāvḙhi ja̱rāyṷṇā ||",

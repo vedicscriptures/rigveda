@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 13
+    },
     "number": 13,
     "text": "ए॒ष स्य परि॑ षिच्यते मर्मृ॒ज्यमा॑न आ॒युभि॑ः ।\nउ॒रु॒गा॒यः क॒विक्र॑तुः ॥",
     "iast": "e̱ṣa sya pari̭ ṣicyate marmṛ̱jyamā̭na ā̱yubhi̭ḥ |\nu̱ru̱gā̱yaḥ ka̱vikra̭tuḥ ||",

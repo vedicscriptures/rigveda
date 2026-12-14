@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 41,
+        "mantra": 19
+    },
     "number": 19,
     "text": "प्रेतां॑ य॒ज्ञस्य॑ श॒म्भुवा॑ यु॒वामिदा वृ॑णीमहे ।\nअ॒ग्निं च॑ हव्य॒वाह॑नम् ॥",
     "iast": "pretā̭ṃ ya̱jñasya̭ śa̱mbhuvā̭ yu̱vāmidā vṛ̭ṇīmahe |\na̱gniṃ ca̭ havya̱vāha̭nam ||",

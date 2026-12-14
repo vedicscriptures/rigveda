@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 21
+    },
     "number": 21,
     "text": "अग्ने॒ पव॑स्व॒ स्वपा॑ अ॒स्मे वर्च॑ः सु॒वीर्य॑म् ।\nदध॑द्र॒यिं मयि॒ पोष॑म् ॥",
     "iast": "agne̱ pava̭sva̱ svapā̭ a̱sme varca̭ḥ su̱vīrya̭m |\ndadha̭dra̱yiṃ mayi̱ poṣa̭m ||",

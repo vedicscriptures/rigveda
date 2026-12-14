@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 10,
+        "mantra": 12
+    },
     "number": 12,
     "text": "परि॑ त्वा गिर्वणो॒ गिर॑ इ॒मा भ॑वन्तु वि॒श्वत॑ः ।\nवृ॒द्धायु॒मनु॒ वृद्ध॑यो॒ जुष्टा॑ भवन्तु॒ जुष्ट॑यः ॥",
     "iast": "pari̭ tvā girvaṇo̱ gira̭ i̱mā bha̭vantu vi̱śvata̭ḥ |\nvṛ̱ddhāyu̱manu̱ vṛddha̭yo̱ juṣṭā̭ bhavantu̱ juṣṭa̭yaḥ ||",

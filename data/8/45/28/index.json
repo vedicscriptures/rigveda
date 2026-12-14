@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 28
+    },
     "number": 28,
     "text": "त॒रणिं॑ वो॒ जना॑नां त्र॒दं वाज॑स्य॒ गोम॑तः ।\nस॒मा॒नमु॒ प्र शं॑सिषम् ॥",
     "iast": "ta̱raṇi̭ṃ vo̱ janā̭nāṃ tra̱daṃ vāja̭sya̱ goma̭taḥ |\nsa̱mā̱namu̱ pra śa̭ṃsiṣam ||",

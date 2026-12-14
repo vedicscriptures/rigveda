@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 16,
+        "mantra": 9
+    },
     "number": 9,
     "text": "तम॒र्केभि॒स्तं साम॑भि॒स्तं गा॑य॒त्रैश्च॑र्ष॒णय॑ः ।\nइन्द्रं॑ वर्धन्ति क्षि॒तय॑ः ॥",
     "iast": "tama̱rkebhi̱staṃ sāma̭bhi̱staṃ gā̭ya̱traiśca̭rṣa̱ṇaya̭ḥ |\nindra̭ṃ vardhanti kṣi̱taya̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 38
+    },
     "number": 38,
     "text": "गा॒थश्र॑वसं॒ सत्प॑तिं॒ श्रव॑स्कामं पुरु॒त्मान॑म् ।\nकण्वा॑सो गा॒त वा॒जिन॑म् ॥",
     "iast": "gā̱thaśra̭vasa̱ṃ satpa̭ti̱ṃ śrava̭skāmaṃ puru̱tmāna̭m |\nkaṇvā̭so gā̱ta vā̱jina̭m ||",

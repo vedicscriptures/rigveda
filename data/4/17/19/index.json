@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 17,
+        "mantra": 19
+    },
     "number": 19,
     "text": "स्तु॒त इन्द्रो॑ म॒घवा॒ यद्ध॑ वृ॒त्रा भूरी॒ण्येको॑ अप्र॒तीनि॑ हन्ति ।\nअ॒स्य प्रि॒यो ज॑रि॒ता यस्य॒ शर्म॒न्नकि॑र्दे॒वा वा॒रय॑न्ते॒ न मर्ता॑ः ॥",
     "iast": "stu̱ta indro̭ ma̱ghavā̱ yaddha̭ vṛ̱trā bhūrī̱ṇyeko̭ apra̱tīni̭ hanti |\na̱sya pri̱yo ja̭ri̱tā yasya̱ śarma̱nnaki̭rde̱vā vā̱raya̭nte̱ na martā̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 17,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स॒त्रा सोमा॑ अभवन्नस्य॒ विश्वे॑ स॒त्रा मदा॑सो बृह॒तो मदि॑ष्ठाः ।\nस॒त्राभ॑वो॒ वसु॑पति॒र्वसू॑नां॒ दत्रे॒ विश्वा॑ अधिथा इन्द्र कृ॒ष्टीः ॥",
     "iast": "sa̱trā somā̭ abhavannasya̱ viśvḙ sa̱trā madā̭so bṛha̱to madi̭ṣṭhāḥ |\nsa̱trābha̭vo̱ vasṷpati̱rvasṷ̄nā̱ṃ datre̱ viśvā̭ adhithā indra kṛ̱ṣṭīḥ ||",

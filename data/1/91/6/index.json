@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 91,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वं च॑ सोम नो॒ वशो॑ जी॒वातुं॒ न म॑रामहे ।\nप्रि॒यस्तो॑त्रो॒ वन॒स्पति॑ः ॥",
     "iast": "tvaṃ ca̭ soma no̱ vaśo̭ jī̱vātu̱ṃ na ma̭rāmahe |\npri̱yasto̭tro̱ vana̱spati̭ḥ ||",

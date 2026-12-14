@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 14,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अच्छा॑ नो मित्रमहो देव दे॒वानग्ने॒ वोच॑ः सुम॒तिं रोद॑स्योः ।\nवी॒हि स्व॒स्तिं सु॑क्षि॒तिं दि॒वो नॄन्द्वि॒षो अंहां॑सि दुरि॒ता त॑रेम॒ ता त॑रेम॒ तवाव॑सा तरेम ॥",
     "iast": "acchā̭ no mitramaho deva de̱vānagne̱ voca̭ḥ suma̱tiṃ roda̭syoḥ |\nvī̱hi sva̱stiṃ sṷkṣi̱tiṃ di̱vo nṝndvi̱ṣo aṃhā̭ṃsi duri̱tā ta̭rema̱ tā ta̭rema̱ tavāva̭sā tarema ||",

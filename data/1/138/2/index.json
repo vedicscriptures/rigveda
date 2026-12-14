@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 138,
+        "mantra": 2
+    },
     "number": 2,
     "text": "प्र हि त्वा॑ पूषन्नजि॒रं न याम॑नि॒ स्तोमे॑भिः कृ॒ण्व ऋ॒णवो॒ यथा॒ मृध॒ उष्ट्रो॒ न पी॑परो॒ मृध॑ः ।\nहु॒वे यत्त्वा॑ मयो॒भुवं॑ दे॒वं स॒ख्याय॒ मर्त्य॑ः ।\nअ॒स्माक॑माङ्गू॒षान्द्यु॒म्निन॑स्कृधि॒ वाजे॑षु द्यु॒म्निन॑स्कृधि ॥",
     "iast": "pra hi tvā̭ pūṣannaji̱raṃ na yāma̭ni̱ stomḙbhiḥ kṛ̱ṇva ṛ̱ṇavo̱ yathā̱ mṛdha̱ uṣṭro̱ na pī̭paro̱ mṛdha̭ḥ |\nhu̱ve yattvā̭ mayo̱bhuva̭ṃ de̱vaṃ sa̱khyāya̱ martya̭ḥ |\na̱smāka̭māṅgū̱ṣāndyu̱mnina̭skṛdhi̱ vājḙṣu dyu̱mnina̭skṛdhi ||",

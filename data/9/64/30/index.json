@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 30
+    },
     "number": 30,
     "text": "ऋ॒धक्सो॑म स्व॒स्तये॑ संजग्मा॒नो दि॒वः क॒विः ।\nपव॑स्व॒ सूर्यो॑ दृ॒शे ॥",
     "iast": "ṛ̱dhakso̭ma sva̱stayḙ saṃjagmā̱no di̱vaḥ ka̱viḥ |\npava̭sva̱ sūryo̭ dṛ̱śe ||",

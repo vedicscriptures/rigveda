@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 2
+    },
     "number": 2,
     "text": "नव॒ यो न॑व॒तिं पुरो॑ बि॒भेद॑ बा॒ह्वो॑जसा ।\nअहिं॑ च वृत्र॒हाव॑धीत् ॥",
     "iast": "nava̱ yo na̭va̱tiṃ puro̭ bi̱bheda̭ bā̱hvo̭jasā |\nahi̭ṃ ca vṛtra̱hāva̭dhīt ||",

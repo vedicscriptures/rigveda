@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 17,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पू॒षेमा आशा॒ अनु॑ वेद॒ सर्वा॒ः सो अ॒स्माँ अभ॑यतमेन नेषत् ।\nस्व॒स्ति॒दा आघृ॑णि॒ः सर्व॑वी॒रोऽप्र॑युच्छन्पु॒र ए॑तु प्रजा॒नन् ॥",
     "iast": "pū̱ṣemā āśā̱ anṷ veda̱ sarvā̱ḥ so a̱smām̐ abha̭yatamena neṣat |\nsva̱sti̱dā āghṛ̭ṇi̱ḥ sarva̭vī̱ro'pra̭yucchanpu̱ra ḙtu prajā̱nan ||",

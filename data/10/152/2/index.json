@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 152,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स्व॒स्ति॒दा वि॒शस्पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी ।\nवृषेन्द्र॑ः पु॒र ए॑तु नः सोम॒पा अ॑भयंक॒रः ॥",
     "iast": "sva̱sti̱dā vi̱śaspati̭rvṛtra̱hā vi̭mṛ̱dho va̱śī |\nvṛṣendra̭ḥ pu̱ra ḙtu naḥ soma̱pā a̭bhayaṃka̱raḥ ||",

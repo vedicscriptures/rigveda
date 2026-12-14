@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 10,
+        "mantra": 11
+    },
     "number": 11,
     "text": "आ तू न॑ इन्द्र कौशिक मन्दसा॒नः सु॒तं पि॑ब ।\nनव्य॒मायु॒ः प्र सू ति॑र कृ॒धी स॑हस्र॒सामृषि॑म् ॥",
     "iast": "ā tū na̭ indra kauśika mandasā̱naḥ su̱taṃ pi̭ba |\nnavya̱māyu̱ḥ pra sū ti̭ra kṛ̱dhī sa̭hasra̱sāmṛṣi̭m ||",

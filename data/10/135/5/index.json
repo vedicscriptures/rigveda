@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 135,
+        "mantra": 5
+    },
     "number": 5,
     "text": "कः कु॑मा॒रम॑जनय॒द्रथं॒ को निर॑वर्तयत् ।\nकः स्वि॒त्तद॒द्य नो॑ ब्रूयादनु॒देयी॒ यथाभ॑वत् ॥",
     "iast": "kaḥ kṷmā̱rama̭janaya̱dratha̱ṃ ko nira̭vartayat |\nkaḥ svi̱ttada̱dya no̭ brūyādanu̱deyī̱ yathābha̭vat ||",

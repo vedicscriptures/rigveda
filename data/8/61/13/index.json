@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 61,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यत॑ इन्द्र॒ भया॑महे॒ ततो॑ नो॒ अभ॑यं कृधि ।\nमघ॑वञ्छ॒ग्धि तव॒ तन्न॑ ऊ॒तिभि॒र्वि द्विषो॒ वि मृधो॑ जहि ॥",
     "iast": "yata̭ indra̱ bhayā̭mahe̱ tato̭ no̱ abha̭yaṃ kṛdhi |\nmagha̭vañcha̱gdhi tava̱ tanna̭ ū̱tibhi̱rvi dviṣo̱ vi mṛdho̭ jahi ||",

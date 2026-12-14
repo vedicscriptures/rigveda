@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 180,
+        "mantra": 3
+    },
     "number": 3,
     "text": "इन्द्र॑ क्ष॒त्रम॒भि वा॒ममोजोऽजा॑यथा वृषभ चर्षणी॒नाम् ।\nअपा॑नुदो॒ जन॑ममित्र॒यन्त॑मु॒रुं दे॒वेभ्यो॑ अकृणोरु लो॒कम् ॥",
     "iast": "indra̭ kṣa̱trama̱bhi vā̱mamojo'jā̭yathā vṛṣabha carṣaṇī̱nām |\napā̭nudo̱ jana̭mamitra̱yanta̭mu̱ruṃ de̱vebhyo̭ akṛṇoru lo̱kam ||",

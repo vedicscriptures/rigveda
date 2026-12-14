@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 28
+    },
     "number": 28,
     "text": "अ॒यम॑ग्ने॒ त्वे अपि॑ जरि॒ता भू॑तु सन्त्य ।\nतस्मै॑ पावक मृळय ॥",
     "iast": "a̱yama̭gne̱ tve api̭ jari̱tā bhṷ̄tu santya |\ntasmai̭ pāvaka mṛḻaya ||",

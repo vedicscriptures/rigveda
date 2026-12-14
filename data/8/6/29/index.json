@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 29
+    },
     "number": 29,
     "text": "अत॑ः समु॒द्रमु॒द्वत॑श्चिकि॒त्वाँ अव॑ पश्यति ।\nयतो॑ विपा॒न एज॑ति ॥",
     "iast": "ata̭ḥ samu̱dramu̱dvata̭ściki̱tvām̐ ava̭ paśyati |\nyato̭ vipā̱na eja̭ti ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 10
+    },
     "number": 10,
     "text": "परी॒तो वा॒यवे॑ सु॒तं गिर॒ इन्द्रा॑य मत्स॒रम् ।\nअव्यो॒ वारे॑षु सिञ्चत ॥",
     "iast": "parī̱to vā̱yavḙ su̱taṃ gira̱ indrā̭ya matsa̱ram |\navyo̱ vārḙṣu siñcata ||",

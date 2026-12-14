@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 132,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यु॒वं तमि॑न्द्रापर्वता पुरो॒युधा॒ यो न॑ः पृत॒न्यादप॒ तंत॒मिद्ध॑तं॒ वज्रे॑ण॒ तंत॒मिद्ध॑तम् ।\nदू॒रे च॒त्ताय॑ च्छन्त्स॒द्गह॑नं॒ यदिन॑क्षत् ।\nअ॒स्माकं॒ शत्रू॒न्परि॑ शूर वि॒श्वतो॑ द॒र्मा द॑र्षीष्ट वि॒श्वत॑ः ॥",
     "iast": "yu̱vaṃ tami̭ndrāparvatā puro̱yudhā̱ yo na̭ḥ pṛta̱nyādapa̱ taṃta̱middha̭ta̱ṃ vajrḙṇa̱ taṃta̱middha̭tam |\ndū̱re ca̱ttāya̭ cchantsa̱dgaha̭na̱ṃ yadina̭kṣat |\na̱smāka̱ṃ śatrū̱npari̭ śūra vi̱śvato̭ da̱rmā da̭rṣīṣṭa vi̱śvata̭ḥ ||",

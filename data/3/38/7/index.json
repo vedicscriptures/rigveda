@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 38,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तदिन्न्व॑स्य वृष॒भस्य॑ धे॒नोरा नाम॑भिर्ममिरे॒ सक्म्यं॒ गोः ।\nअ॒न्यद॑न्यदसु॒र्यं१॒॑ वसा॑ना॒ नि मा॒यिनो॑ ममिरे रू॒पम॑स्मिन् ॥",
     "iast": "tadinnva̭sya vṛṣa̱bhasya̭ dhe̱norā nāma̭bhirmamire̱ sakmya̱ṃ goḥ |\na̱nyada̭nyadasu̱ryaṃ1̱̭ vasā̭nā̱ ni mā̱yino̭ mamire rū̱pama̭smin ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 35,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यदि॑न्द्र ते॒ चत॑स्रो॒ यच्छू॑र॒ सन्ति॑ ति॒स्रः ।\nयद्वा॒ पञ्च॑ क्षिती॒नामव॒स्तत्सु न॒ आ भ॑र ॥",
     "iast": "yadi̭ndra te̱ cata̭sro̱ yacchṷ̄ra̱ santi̭ ti̱sraḥ |\nyadvā̱ pañca̭ kṣitī̱nāmava̱statsu na̱ ā bha̭ra ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 19
+    },
     "number": 19,
     "text": "आग्निर॑गामि॒ भार॑तो वृत्र॒हा पु॑रु॒चेत॑नः ।\nदिवो॑दासस्य॒ सत्प॑तिः ॥",
     "iast": "āgnira̭gāmi̱ bhāra̭to vṛtra̱hā pṷru̱ceta̭naḥ |\ndivo̭dāsasya̱ satpa̭tiḥ ||",

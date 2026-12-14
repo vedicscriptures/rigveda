@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 97,
+        "mantra": 13
+    },
     "number": 13,
     "text": "तमिन्द्रं॑ जोहवीमि म॒घवा॑नमु॒ग्रं स॒त्रा दधा॑न॒मप्र॑तिष्कुतं॒ शवां॑सि ।\nमंहि॑ष्ठो गी॒र्भिरा च॑ य॒ज्ञियो॑ व॒वर्त॑द्रा॒ये नो॒ विश्वा॑ सु॒पथा॑ कृणोतु व॒ज्री ॥",
     "iast": "tamindra̭ṃ johavīmi ma̱ghavā̭namu̱graṃ sa̱trā dadhā̭na̱mapra̭tiṣkuta̱ṃ śavā̭ṃsi |\nmaṃhi̭ṣṭho gī̱rbhirā ca̭ ya̱jñiyo̭ va̱varta̭drā̱ye no̱ viśvā̭ su̱pathā̭ kṛṇotu va̱jrī ||",

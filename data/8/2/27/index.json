@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 27
+    },
     "number": 27,
     "text": "एह हरी॑ ब्रह्म॒युजा॑ श॒ग्मा व॑क्षत॒ः सखा॑यम् ।\nगी॒र्भिः श्रु॒तं गिर्व॑णसम् ॥",
     "iast": "eha harī̭ brahma̱yujā̭ śa̱gmā va̭kṣata̱ḥ sakhā̭yam |\ngī̱rbhiḥ śru̱taṃ girva̭ṇasam ||",

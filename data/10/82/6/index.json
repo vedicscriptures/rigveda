@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 82,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तमिद्गर्भं॑ प्रथ॒मं द॑ध्र॒ आपो॒ यत्र॑ दे॒वाः स॒मग॑च्छन्त॒ विश्वे॑ ।\nअ॒जस्य॒ नाभा॒वध्येक॒मर्पि॑तं॒ यस्मि॒न्विश्वा॑नि॒ भुव॑नानि त॒स्थुः ॥",
     "iast": "tamidgarbha̭ṃ pratha̱maṃ da̭dhra̱ āpo̱ yatra̭ de̱vāḥ sa̱maga̭cchanta̱ viśvḙ |\na̱jasya̱ nābhā̱vadhyeka̱marpi̭ta̱ṃ yasmi̱nviśvā̭ni̱ bhuva̭nāni ta̱sthuḥ ||",

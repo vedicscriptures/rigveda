@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 176,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यस्य॒ विश्वा॑नि॒ हस्त॑यो॒ः पञ्च॑ क्षिती॒नां वसु॑ ।\nस्पा॒शय॑स्व॒ यो अ॑स्म॒ध्रुग्दि॒व्येवा॒शनि॑र्जहि ॥",
     "iast": "yasya̱ viśvā̭ni̱ hasta̭yo̱ḥ pañca̭ kṣitī̱nāṃ vasṷ |\nspā̱śaya̭sva̱ yo a̭sma̱dhrugdi̱vyevā̱śani̭rjahi ||",

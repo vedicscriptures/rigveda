@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 8,
+        "mantra": 1
+    },
     "number": 1,
     "text": "ए॒ते सोमा॑ अ॒भि प्रि॒यमिन्द्र॑स्य॒ काम॑मक्षरन् ।\nवर्ध॑न्तो अस्य वी॒र्य॑म् ॥",
     "iast": "e̱te somā̭ a̱bhi pri̱yamindra̭sya̱ kāma̭makṣaran |\nvardha̭nto asya vī̱rya̭m ||",

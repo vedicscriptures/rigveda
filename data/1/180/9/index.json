@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 180,
+        "mantra": 9
+    },
     "number": 9,
     "text": "प्र यद्वहे॑थे महि॒ना रथ॑स्य॒ प्र स्य॑न्द्रा याथो॒ मनु॑षो॒ न होता॑ ।\nध॒त्तं सू॒रिभ्य॑ उ॒त वा॒ स्वश्व्यं॒ नास॑त्या रयि॒षाच॑ः स्याम ॥",
     "iast": "pra yadvahḙthe mahi̱nā ratha̭sya̱ pra sya̭ndrā yātho̱ manṷṣo̱ na hotā̭ |\ndha̱ttaṃ sū̱ribhya̭ u̱ta vā̱ svaśvya̱ṃ nāsa̭tyā rayi̱ṣāca̭ḥ syāma ||",

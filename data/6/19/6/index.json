@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 19,
+        "mantra": 6
+    },
     "number": 6,
     "text": "शवि॑ष्ठं न॒ आ भ॑र शूर॒ शव॒ ओजि॑ष्ठ॒मोजो॑ अभिभूत उ॒ग्रम् ।\nविश्वा॑ द्यु॒म्ना वृष्ण्या॒ मानु॑षाणाम॒स्मभ्यं॑ दा हरिवो माद॒यध्यै॑ ॥",
     "iast": "śavi̭ṣṭhaṃ na̱ ā bha̭ra śūra̱ śava̱ oji̭ṣṭha̱mojo̭ abhibhūta u̱gram |\nviśvā̭ dyu̱mnā vṛṣṇyā̱ mānṷṣāṇāma̱smabhya̭ṃ dā harivo māda̱yadhyai̭ ||",

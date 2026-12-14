@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 79,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यच्चि॒द्धि ते॑ ग॒णा इ॒मे छ॒दय॑न्ति म॒घत्त॑ये ।\nपरि॑ चि॒द्वष्ट॑यो दधु॒र्दद॑तो॒ राधो॒ अह्र॑यं॒ सुजा॑ते॒ अश्व॑सूनृते ॥",
     "iast": "yacci̱ddhi tḙ ga̱ṇā i̱me cha̱daya̭nti ma̱ghatta̭ye |\npari̭ ci̱dvaṣṭa̭yo dadhu̱rdada̭to̱ rādho̱ ahra̭ya̱ṃ sujā̭te̱ aśva̭sūnṛte ||",

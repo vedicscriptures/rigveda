@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 41,
+        "mantra": 7
+    },
     "number": 7,
     "text": "य आ॒स्वत्क॑ आ॒शये॒ विश्वा॑ जा॒तान्ये॑षाम् ।\nपरि॒ धामा॑नि॒ मर्मृ॑श॒द्वरु॑णस्य पु॒रो गये॒ विश्वे॑ दे॒वा अनु॑ व्र॒तं नभ॑न्तामन्य॒के स॑मे ॥",
     "iast": "ya ā̱svatka̭ ā̱śaye̱ viśvā̭ jā̱tānyḙṣām |\npari̱ dhāmā̭ni̱ marmṛ̭śa̱dvarṷṇasya pu̱ro gaye̱ viśvḙ de̱vā anṷ vra̱taṃ nabha̭ntāmanya̱ke sa̭me ||",

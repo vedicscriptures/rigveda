@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 72,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आ मि॒त्रे वरु॑णे व॒यं गी॒र्भिर्जु॑हुमो अत्रि॒वत् ।\nनि ब॒र्हिषि॑ सदतं॒ सोम॑पीतये ॥",
     "iast": "ā mi̱tre varṷṇe va̱yaṃ gī̱rbhirjṷhumo atri̱vat |\nni ba̱rhiṣi̭ sadata̱ṃ soma̭pītaye ||",

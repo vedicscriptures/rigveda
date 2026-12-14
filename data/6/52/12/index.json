@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 52,
+        "mantra": 12
+    },
     "number": 12,
     "text": "इ॒मं नो॑ अग्ने अध्व॒रं होत॑र्वयुन॒शो य॑ज ।\nचि॒कि॒त्वान्दैव्यं॒ जन॑म् ॥",
     "iast": "i̱maṃ no̭ agne adhva̱raṃ hota̭rvayuna̱śo ya̭ja |\nci̱ki̱tvāndaivya̱ṃ jana̭m ||",

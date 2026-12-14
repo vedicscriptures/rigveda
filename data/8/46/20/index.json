@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 20
+    },
     "number": 20,
     "text": "सनि॑त॒ः सुस॑नित॒रुग्र॒ चित्र॒ चेति॑ष्ठ॒ सूनृ॑त ।\nप्रा॒सहा॑ सम्रा॒ट् सहु॑रिं॒ सह॑न्तं भु॒ज्युं वाजे॑षु॒ पूर्व्य॑म् ॥",
     "iast": "sani̭ta̱ḥ susa̭nita̱rugra̱ citra̱ ceti̭ṣṭha̱ sūnṛ̭ta |\nprā̱sahā̭ samrā̱ṭ sahṷri̱ṃ saha̭ntaṃ bhu̱jyuṃ vājḙṣu̱ pūrvya̭m ||",

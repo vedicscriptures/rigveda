@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 77,
+        "mantra": 7
+    },
     "number": 7,
     "text": "श॒तब्र॑ध्न॒ इषु॒स्तव॑ स॒हस्र॑पर्ण॒ एक॒ इत् ।\nयमि॑न्द्र चकृ॒षे युज॑म् ॥",
     "iast": "śa̱tabra̭dhna̱ iṣu̱stava̭ sa̱hasra̭parṇa̱ eka̱ it |\nyami̭ndra cakṛ̱ṣe yuja̭m ||",

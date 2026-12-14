@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 68,
+        "mantra": 10
+    },
     "number": 10,
     "text": "वि राय॑ और्णो॒द्दुर॑ः पुरु॒क्षुः पि॒पेश॒ नाकं॒ स्तृभि॒र्दमू॑नाः ॥",
     "iast": "vi rāya̭ aurṇo̱ddura̭ḥ puru̱kṣuḥ pi̱peśa̱ nāka̱ṃ stṛbhi̱rdamṷ̄nāḥ ||",

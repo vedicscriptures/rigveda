@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 108,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यस्य॑ ते पी॒त्वा वृ॑ष॒भो वृ॑षा॒यते॒ऽस्य पी॒ता स्व॒र्विद॑ः ।\nस सु॒प्रके॑तो अ॒भ्य॑क्रमी॒दिषोऽच्छा॒ वाजं॒ नैत॑शः ॥",
     "iast": "yasya̭ te pī̱tvā vṛ̭ṣa̱bho vṛ̭ṣā̱yate̱'sya pī̱tā sva̱rvida̭ḥ |\nsa su̱prakḙto a̱bhya̭kramī̱diṣo'cchā̱ vāja̱ṃ naita̭śaḥ ||",

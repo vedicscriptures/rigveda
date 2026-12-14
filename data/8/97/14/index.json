@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 97,
+        "mantra": 14
+    },
     "number": 14,
     "text": "त्वं पुर॑ इन्द्र चि॒किदे॑ना॒ व्योज॑सा शविष्ठ शक्र नाश॒यध्यै॑ ।\nत्वद्विश्वा॑नि॒ भुव॑नानि वज्रि॒न्द्यावा॑ रेजेते पृथि॒वी च॑ भी॒षा ॥",
     "iast": "tvaṃ pura̭ indra ci̱kidḙnā̱ vyoja̭sā śaviṣṭha śakra nāśa̱yadhyai̭ |\ntvadviśvā̭ni̱ bhuva̭nāni vajri̱ndyāvā̭ rejete pṛthi̱vī ca̭ bhī̱ṣā ||",

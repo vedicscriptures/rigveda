@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 20
+    },
     "number": 20,
     "text": "मा ते॒ राधां॑सि॒ मा त॑ ऊ॒तयो॑ वसो॒ऽस्मान्कदा॑ च॒ना द॑भन् ।\nविश्वा॑ च न उपमिमी॒हि मा॑नुष॒ वसू॑नि चर्ष॒णिभ्य॒ आ ॥",
     "iast": "mā te̱ rādhā̭ṃsi̱ mā ta̭ ū̱tayo̭ vaso̱'smānkadā̭ ca̱nā da̭bhan |\nviśvā̭ ca na upamimī̱hi mā̭nuṣa̱ vasṷ̄ni carṣa̱ṇibhya̱ ā ||",

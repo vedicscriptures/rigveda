@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 1
+    },
     "number": 1,
     "text": "त्वम॑ग्ने य॒ज्ञानां॒ होता॒ विश्वे॑षां हि॒तः ।\nदे॒वेभि॒र्मानु॑षे॒ जने॑ ॥",
     "iast": "tvama̭gne ya̱jñānā̱ṃ hotā̱ viśvḙṣāṃ hi̱taḥ |\nde̱vebhi̱rmānṷṣe̱ janḙ ||",

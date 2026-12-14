@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 20,
+        "mantra": 6
+    },
     "number": 6,
     "text": "गि॒रिर्न यः स्वत॑वाँ ऋ॒ष्व इन्द्र॑ः स॒नादे॒व सह॑से जा॒त उ॒ग्रः ।\nआद॑र्ता॒ वज्रं॒ स्थवि॑रं॒ न भी॒म उ॒द्नेव॒ कोशं॒ वसु॑ना॒ न्यृ॑ष्टम् ॥",
     "iast": "gi̱rirna yaḥ svata̭vām̐ ṛ̱ṣva indra̭ḥ sa̱nāde̱va saha̭se jā̱ta u̱graḥ |\nāda̭rtā̱ vajra̱ṃ sthavi̭ra̱ṃ na bhī̱ma u̱dneva̱ kośa̱ṃ vasṷnā̱ nyṛ̭ṣṭam ||",

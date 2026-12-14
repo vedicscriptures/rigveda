@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 39,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यदि॑न्द्र चित्र मे॒हनास्ति॒ त्वादा॑तमद्रिवः ।\nराध॒स्तन्नो॑ विदद्वस उभयाह॒स्त्या भ॑र ॥",
     "iast": "yadi̭ndra citra me̱hanāsti̱ tvādā̭tamadrivaḥ |\nrādha̱stanno̭ vidadvasa ubhayāha̱styā bha̭ra ||",

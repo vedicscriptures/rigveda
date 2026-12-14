@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तव॑ शु॒क्रासो॑ अ॒र्चयो॑ दि॒वस्पृ॒ष्ठे वि त॑न्वते ।\nप॒वित्रं॑ सोम॒ धाम॑भिः ॥",
     "iast": "tava̭ śu̱krāso̭ a̱rcayo̭ di̱vaspṛ̱ṣṭhe vi ta̭nvate |\npa̱vitra̭ṃ soma̱ dhāma̭bhiḥ ||",

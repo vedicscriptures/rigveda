@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 16,
+        "mantra": 1
+    },
     "number": 1,
     "text": "बृ॒हद्वयो॒ हि भा॒नवेऽर्चा॑ दे॒वाया॒ग्नये॑ ।\nयं मि॒त्रं न प्रश॑स्तिभि॒र्मर्ता॑सो दधि॒रे पु॒रः ॥",
     "iast": "bṛ̱hadvayo̱ hi bhā̱nave'rcā̭ de̱vāyā̱gnayḙ |\nyaṃ mi̱traṃ na praśa̭stibhi̱rmartā̭so dadhi̱re pu̱raḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 96,
+        "mantra": 21
+    },
     "number": 21,
     "text": "स वृ॑त्र॒हेन्द्र॑ ऋभु॒क्षाः स॒द्यो ज॑ज्ञा॒नो हव्यो॑ बभूव ।\nकृ॒ण्वन्नपां॑सि॒ नर्या॑ पु॒रूणि॒ सोमो॒ न पी॒तो हव्य॒ः सखि॑भ्यः ॥",
     "iast": "sa vṛ̭tra̱hendra̭ ṛbhu̱kṣāḥ sa̱dyo ja̭jñā̱no havyo̭ babhūva |\nkṛ̱ṇvannapā̭ṃsi̱ naryā̭ pu̱rūṇi̱ somo̱ na pī̱to havya̱ḥ sakhi̭bhyaḥ ||",

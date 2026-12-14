@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 18
+    },
     "number": 18,
     "text": "अ॒स्माक॑म॒द्य वा॑म॒यं स्तोमो॒ वाहि॑ष्ठो॒ अन्त॑मः ।\nयु॒वाभ्यां॑ भूत्वश्विना ॥",
     "iast": "a̱smāka̭ma̱dya vā̭ma̱yaṃ stomo̱ vāhi̭ṣṭho̱ anta̭maḥ |\nyu̱vābhyā̭ṃ bhūtvaśvinā ||",

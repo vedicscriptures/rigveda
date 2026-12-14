@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 35,
+        "mantra": 5
+    },
     "number": 5,
     "text": "त्वं तमि॑न्द्र॒ मर्त्य॑ममित्र॒यन्त॑मद्रिवः ।\nस॒र्व॒र॒था श॑तक्रतो॒ नि या॑हि शवसस्पते ॥",
     "iast": "tvaṃ tami̭ndra̱ martya̭mamitra̱yanta̭madrivaḥ |\nsa̱rva̱ra̱thā śa̭takrato̱ ni yā̭hi śavasaspate ||",

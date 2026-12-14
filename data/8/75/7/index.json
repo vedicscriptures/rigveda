@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 75,
+        "mantra": 7
+    },
     "number": 7,
     "text": "कमु॑ ष्विदस्य॒ सेन॑या॒ग्नेरपा॑कचक्षसः ।\nप॒णिं गोषु॑ स्तरामहे ॥",
     "iast": "kamṷ ṣvidasya̱ sena̭yā̱gnerapā̭kacakṣasaḥ |\npa̱ṇiṃ goṣṷ starāmahe ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 41,
+        "mantra": 1
+    },
     "number": 1,
     "text": "को नु वां॑ मित्रावरुणावृता॒यन्दि॒वो वा॑ म॒हः पार्थि॑वस्य वा॒ दे ।\nऋ॒तस्य॑ वा॒ सद॑सि॒ त्रासी॑थां नो यज्ञाय॒ते वा॑ पशु॒षो न वाजा॑न् ॥",
     "iast": "ko nu vā̭ṃ mitrāvaruṇāvṛtā̱yandi̱vo vā̭ ma̱haḥ pārthi̭vasya vā̱ de |\nṛ̱tasya̭ vā̱ sada̭si̱ trāsī̭thāṃ no yajñāya̱te vā̭ paśu̱ṣo na vājā̭n ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 21,
+        "mantra": 2
+    },
     "number": 2,
     "text": "प्र॒वृ॒ण्वन्तो॑ अभि॒युज॒ः सुष्व॑ये वरिवो॒विद॑ः ।\nस्व॒यं स्तो॒त्रे व॑य॒स्कृत॑ः ॥",
     "iast": "pra̱vṛ̱ṇvanto̭ abhi̱yuja̱ḥ suṣva̭ye varivo̱vida̭ḥ |\nsva̱yaṃ sto̱tre va̭ya̱skṛta̭ḥ ||",

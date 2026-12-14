@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 52,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अश्वे॑व चि॒त्रारु॑षी मा॒ता गवा॑मृ॒ताव॑री ।\nसखा॑भूद॒श्विनो॑रु॒षाः ॥",
     "iast": "aśvḙva ci̱trārṷṣī mā̱tā gavā̭mṛ̱tāva̭rī |\nsakhā̭bhūda̱śvino̭ru̱ṣāḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 8
+    },
     "number": 8,
     "text": "यदि॑ प्रवृद्ध सत्पते स॒हस्रं॑ महि॒षाँ अघ॑ः ।\nआदित्त॑ इन्द्रि॒यं महि॒ प्र वा॑वृधे ॥",
     "iast": "yadi̭ pravṛddha satpate sa̱hasra̭ṃ mahi̱ṣām̐ agha̭ḥ |\nāditta̭ indri̱yaṃ mahi̱ pra vā̭vṛdhe ||",

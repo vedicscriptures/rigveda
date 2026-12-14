@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 29
+    },
     "number": 29,
     "text": "तुभ्यं॒ घेत्ते जना॑ इ॒मे विश्वा॑ः सुक्षि॒तय॒ः पृथ॑क् ।\nधा॒सिं हि॑न्व॒न्त्यत्त॑वे ॥",
     "iast": "tubhya̱ṃ ghette janā̭ i̱me viśvā̭ḥ sukṣi̱taya̱ḥ pṛtha̭k |\ndhā̱siṃ hi̭nva̱ntyatta̭ve ||",

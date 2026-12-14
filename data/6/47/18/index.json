@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 47,
+        "mantra": 18
+    },
     "number": 18,
     "text": "रू॒पंरू॑पं॒ प्रति॑रूपो बभूव॒ तद॑स्य रू॒पं प्र॑ति॒चक्ष॑णाय ।\nइन्द्रो॑ मा॒याभि॑ः पुरु॒रूप॑ ईयते यु॒क्ता ह्य॑स्य॒ हर॑यः श॒ता दश॑ ॥",
     "iast": "rū̱paṃrṷ̄pa̱ṃ prati̭rūpo babhūva̱ tada̭sya rū̱paṃ pra̭ti̱cakṣa̭ṇāya |\nindro̭ mā̱yābhi̭ḥ puru̱rūpa̭ īyate yu̱ktā hya̭sya̱ hara̭yaḥ śa̱tā daśa̭ ||",

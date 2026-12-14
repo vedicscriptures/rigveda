@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 23
+    },
     "number": 23,
     "text": "सु॒वीरा॑सो व॒यं धना॒ जये॑म सोम मीढ्वः ।\nपु॒ना॒नो व॑र्ध नो॒ गिर॑ः ॥",
     "iast": "su̱vīrā̭so va̱yaṃ dhanā̱ jayḙma soma mīḍhvaḥ |\npu̱nā̱no va̭rdha no̱ gira̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 127,
+        "mantra": 8
+    },
     "number": 8,
     "text": "विश्वा॑सां त्वा वि॒शां पतिं॑ हवामहे॒ सर्वा॑सां समा॒नं दम्प॑तिं भु॒जे स॒त्यगि॑र्वाहसं भु॒जे ।\nअति॑थिं॒ मानु॑षाणां पि॒तुर्न यस्या॑स॒या ।\nअ॒मी च॒ विश्वे॑ अ॒मृता॑स॒ आ वयो॑ ह॒व्या दे॒वेष्वा वय॑ः ॥",
     "iast": "viśvā̭sāṃ tvā vi̱śāṃ pati̭ṃ havāmahe̱ sarvā̭sāṃ samā̱naṃ dampa̭tiṃ bhu̱je sa̱tyagi̭rvāhasaṃ bhu̱je |\nati̭thi̱ṃ mānṷṣāṇāṃ pi̱turna yasyā̭sa̱yā |\na̱mī ca̱ viśvḙ a̱mṛtā̭sa̱ ā vayo̭ ha̱vyā de̱veṣvā vaya̭ḥ ||",

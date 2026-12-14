@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 18
+    },
     "number": 18,
     "text": "त्रीणि॑ प॒दा वि च॑क्रमे॒ विष्णु॑र्गो॒पा अदा॑भ्यः ।\nअतो॒ धर्मा॑णि धा॒रय॑न् ॥",
     "iast": "trīṇi̭ pa̱dā vi ca̭krame̱ viṣṇṷrgo̱pā adā̭bhyaḥ |\nato̱ dharmā̭ṇi dhā̱raya̭n ||",

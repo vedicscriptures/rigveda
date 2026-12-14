@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 68,
+        "mantra": 7
+    },
     "number": 7,
     "text": "बृह॒स्पति॒रम॑त॒ हि त्यदा॑सां॒ नाम॑ स्व॒रीणां॒ सद॑ने॒ गुहा॒ यत् ।\nआ॒ण्डेव॑ भि॒त्त्वा श॑कु॒नस्य॒ गर्भ॒मुदु॒स्रिया॒ः पर्व॑तस्य॒ त्मना॑जत् ॥",
     "iast": "bṛha̱spati̱rama̭ta̱ hi tyadā̭sā̱ṃ nāma̭ sva̱rīṇā̱ṃ sada̭ne̱ guhā̱ yat |\nā̱ṇḍeva̭ bhi̱ttvā śa̭ku̱nasya̱ garbha̱mudu̱sriyā̱ḥ parva̭tasya̱ tmanā̭jat ||",

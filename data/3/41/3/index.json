@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 41,
+        "mantra": 3
+    },
     "number": 3,
     "text": "इ॒मा ब्रह्म॑ ब्रह्मवाहः क्रि॒यन्त॒ आ ब॒र्हिः सी॑द ।\nवी॒हि शू॑र पुरो॒ळाश॑म् ॥",
     "iast": "i̱mā brahma̭ brahmavāhaḥ kri̱yanta̱ ā ba̱rhiḥ sī̭da |\nvī̱hi śṷ̄ra puro̱ḻāśa̭m ||",

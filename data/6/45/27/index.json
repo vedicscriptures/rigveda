@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 27
+    },
     "number": 27,
     "text": "स म॑न्दस्वा॒ ह्यन्ध॑सो॒ राध॑से त॒न्वा॑ म॒हे ।\nन स्तो॒तारं॑ नि॒दे क॑रः ॥",
     "iast": "sa ma̭ndasvā̱ hyandha̭so̱ rādha̭se ta̱nvā̭ ma̱he |\nna sto̱tāra̭ṃ ni̱de ka̭raḥ ||",

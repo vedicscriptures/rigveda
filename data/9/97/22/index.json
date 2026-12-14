@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 22
+    },
     "number": 22,
     "text": "तक्ष॒द्यदी॒ मन॑सो॒ वेन॑तो॒ वाग्ज्येष्ठ॑स्य वा॒ धर्म॑णि॒ क्षोरनी॑के ।\nआदी॑माय॒न्वर॒मा वा॑वशा॒ना जुष्टं॒ पतिं॑ क॒लशे॒ गाव॒ इन्दु॑म् ॥",
     "iast": "takṣa̱dyadī̱ mana̭so̱ vena̭to̱ vāgjyeṣṭha̭sya vā̱ dharma̭ṇi̱ kṣoranī̭ke |\nādī̭māya̱nvara̱mā vā̭vaśā̱nā juṣṭa̱ṃ pati̭ṃ ka̱laśe̱ gāva̱ indṷm ||",

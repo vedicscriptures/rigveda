@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 75,
+        "mantra": 15
+    },
     "number": 15,
     "text": "पर॑स्या॒ अधि॑ सं॒वतोऽव॑राँ अ॒भ्या त॑र ।\nयत्रा॒हमस्मि॒ ताँ अ॑व ॥",
     "iast": "para̭syā̱ adhi̭ sa̱ṃvato'va̭rām̐ a̱bhyā ta̭ra |\nyatrā̱hamasmi̱ tām̐ a̭va ||",

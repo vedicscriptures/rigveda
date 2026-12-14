@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 3
+    },
     "number": 3,
     "text": "सं यन्मदा॑य शु॒ष्मिण॑ ए॒ना ह्य॑स्यो॒दरे॑ ।\nस॒मु॒द्रो न व्यचो॑ द॒धे ॥",
     "iast": "saṃ yanmadā̭ya śu̱ṣmiṇa̭ e̱nā hya̭syo̱darḙ |\nsa̱mu̱dro na vyaco̭ da̱dhe ||",

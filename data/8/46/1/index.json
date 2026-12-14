@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 1
+    },
     "number": 1,
     "text": "त्वाव॑तः पुरूवसो व॒यमि॑न्द्र प्रणेतः ।\nस्मसि॑ स्थातर्हरीणाम् ॥",
     "iast": "tvāva̭taḥ purūvaso va̱yami̭ndra praṇetaḥ |\nsmasi̭ sthātarharīṇām ||",

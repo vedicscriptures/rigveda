@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उ॒त त्या ह॒रितो॒ दश॒ सूरो॑ अयुक्त॒ यात॑वे ।\nइन्दु॒रिन्द्र॒ इति॑ ब्रु॒वन् ॥",
     "iast": "u̱ta tyā ha̱rito̱ daśa̱ sūro̭ ayukta̱ yāta̭ve |\nindu̱rindra̱ iti̭ bru̱van ||",

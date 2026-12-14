@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 7
+    },
     "number": 7,
     "text": "य एक॒ इद्वि॒दय॑ते॒ वसु॒ मर्ता॑य दा॒शुषे॑ ।\nईशा॑नो॒ अप्र॑तिष्कुत॒ इन्द्रो॑ अ॒ङ्ग ॥",
     "iast": "ya eka̱ idvi̱daya̭te̱ vasu̱ martā̭ya dā̱śuṣḙ |\nīśā̭no̱ apra̭tiṣkuta̱ indro̭ a̱ṅga ||",

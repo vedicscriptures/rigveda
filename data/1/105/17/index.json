@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 105,
+        "mantra": 17
+    },
     "number": 17,
     "text": "त्रि॒तः कूपेऽव॑हितो दे॒वान्ह॑वत ऊ॒तये॑ ।\nतच्छु॑श्राव॒ बृह॒स्पति॑ः कृ॒ण्वन्नं॑हूर॒णादु॒रु वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥",
     "iast": "tri̱taḥ kūpe'va̭hito de̱vānha̭vata ū̱tayḙ |\ntacchṷśrāva̱ bṛha̱spati̭ḥ kṛ̱ṇvanna̭ṃhūra̱ṇādu̱ru vi̱ttaṃ mḙ a̱sya ro̭dasī ||",

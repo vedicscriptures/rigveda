@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 14,
+        "mantra": 8
+    },
     "number": 8,
     "text": "परि॑ दि॒व्यानि॒ मर्मृ॑श॒द्विश्वा॑नि सोम॒ पार्थि॑वा ।\nवसू॑नि याह्यस्म॒युः ॥",
     "iast": "pari̭ di̱vyāni̱ marmṛ̭śa̱dviśvā̭ni soma̱ pārthi̭vā |\nvasṷ̄ni yāhyasma̱yuḥ ||",

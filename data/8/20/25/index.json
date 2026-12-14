@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 20,
+        "mantra": 25
+    },
     "number": 25,
     "text": "यत्सिन्धौ॒ यदसि॑क्न्यां॒ यत्स॑मु॒द्रेषु॑ मरुतः सुबर्हिषः ।\nयत्पर्व॑तेषु भेष॒जम् ॥",
     "iast": "yatsindhau̱ yadasi̭knyā̱ṃ yatsa̭mu̱dreṣṷ marutaḥ subarhiṣaḥ |\nyatparva̭teṣu bheṣa̱jam ||",

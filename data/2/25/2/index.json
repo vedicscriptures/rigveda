@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 25,
+        "mantra": 2
+    },
     "number": 2,
     "text": "वी॒रेभि॑र्वी॒रान्व॑नवद्वनुष्य॒तो गोभी॑ र॒यिं प॑प्रथ॒द्बोध॑ति॒ त्मना॑ ।\nतो॒कं च॒ तस्य॒ तन॑यं च वर्धते॒ यंयं॒ युजं॑ कृणु॒ते ब्रह्म॑ण॒स्पति॑ः ॥",
     "iast": "vī̱rebhi̭rvī̱rānva̭navadvanuṣya̱to gobhī̭ ra̱yiṃ pa̭pratha̱dbodha̭ti̱ tmanā̭ |\nto̱kaṃ ca̱ tasya̱ tana̭yaṃ ca vardhate̱ yaṃya̱ṃ yuja̭ṃ kṛṇu̱te brahma̭ṇa̱spati̭ḥ ||",

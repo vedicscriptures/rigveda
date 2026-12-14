@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 33,
+        "mantra": 3
+    },
     "number": 3,
     "text": "मूषो॒ न शि॒श्ना व्य॑दन्ति मा॒ध्य॑ः स्तो॒तारं॑ ते शतक्रतो ।\nस॒कृत्सु नो॑ मघवन्निन्द्र मृळ॒याधा॑ पि॒तेव॑ नो भव ॥",
     "iast": "mūṣo̱ na śi̱śnā vya̭danti mā̱dhya̭ḥ sto̱tāra̭ṃ te śatakrato |\nsa̱kṛtsu no̭ maghavannindra mṛḻa̱yādhā̭ pi̱teva̭ no bhava ||",

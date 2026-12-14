@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 83,
+        "mantra": 9
+    },
     "number": 9,
     "text": "यत्प॑र्जन्य॒ कनि॑क्रदत्स्त॒नय॒न्हंसि॑ दु॒ष्कृत॑ः ।\nप्रती॒दं विश्वं॑ मोदते॒ यत्किं च॑ पृथि॒व्यामधि॑ ॥",
     "iast": "yatpa̭rjanya̱ kani̭kradatsta̱naya̱nhaṃsi̭ du̱ṣkṛta̭ḥ |\npratī̱daṃ viśva̭ṃ modate̱ yatkiṃ ca̭ pṛthi̱vyāmadhi̭ ||",

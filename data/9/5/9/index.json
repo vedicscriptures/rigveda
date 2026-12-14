@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 5,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्वष्टा॑रमग्र॒जां गो॒पां पु॑रो॒यावा॑न॒मा हु॑वे ।\nइन्दु॒रिन्द्रो॒ वृषा॒ हरि॒ः पव॑मानः प्र॒जाप॑तिः ॥",
     "iast": "tvaṣṭā̭ramagra̱jāṃ go̱pāṃ pṷro̱yāvā̭na̱mā hṷve |\nindu̱rindro̱ vṛṣā̱ hari̱ḥ pava̭mānaḥ pra̱jāpa̭tiḥ ||",

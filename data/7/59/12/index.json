@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 59,
+        "mantra": 12
+    },
     "number": 12,
     "text": "त्र्य॑म्बकं यजामहे सु॒गन्धिं॑ पुष्टि॒वर्ध॑नम् ।\nउ॒र्वा॒रु॒कमि॑व॒ बन्ध॑नान्मृ॒त्योर्मु॑क्षीय॒ मामृता॑त् ॥",
     "iast": "trya̭mbakaṃ yajāmahe su̱gandhi̭ṃ puṣṭi̱vardha̭nam |\nu̱rvā̱ru̱kami̭va̱ bandha̭nānmṛ̱tyormṷkṣīya̱ māmṛtā̭t ||",

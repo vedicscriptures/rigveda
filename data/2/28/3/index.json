@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 28,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तव॑ स्याम पुरु॒वीर॑स्य॒ शर्म॑न्नुरु॒शंस॑स्य वरुण प्रणेतः ।\nयू॒यं न॑ः पुत्रा अदितेरदब्धा अ॒भि क्ष॑मध्वं॒ युज्या॑य देवाः ॥",
     "iast": "tava̭ syāma puru̱vīra̭sya̱ śarma̭nnuru̱śaṃsa̭sya varuṇa praṇetaḥ |\nyū̱yaṃ na̭ḥ putrā aditeradabdhā a̱bhi kṣa̭madhva̱ṃ yujyā̭ya devāḥ ||",

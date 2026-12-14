@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 17
+    },
     "number": 17,
     "text": "सं नु वो॑चावहै॒ पुन॒र्यतो॑ मे॒ मध्वाभृ॑तम् ।\nहोते॑व॒ क्षद॑से प्रि॒यम् ॥",
     "iast": "saṃ nu vo̭cāvahai̱ puna̱ryato̭ me̱ madhvābhṛ̭tam |\nhotḙva̱ kṣada̭se pri̱yam ||",

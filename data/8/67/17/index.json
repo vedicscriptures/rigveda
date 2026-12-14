@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 17
+    },
     "number": 17,
     "text": "शश्व॑न्तं॒ हि प्र॑चेतसः प्रति॒यन्तं॑ चि॒देन॑सः ।\nदेवा॑ः कृणु॒थ जी॒वसे॑ ॥",
     "iast": "śaśva̭nta̱ṃ hi pra̭cetasaḥ prati̱yanta̭ṃ ci̱dena̭saḥ |\ndevā̭ḥ kṛṇu̱tha jī̱vasḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 40,
+        "mantra": 2
+    },
     "number": 2,
     "text": "त्वामिद्धि स॑हसस्पुत्र॒ मर्त्य॑ उपब्रू॒ते धने॑ हि॒ते ।\nसु॒वीर्यं॑ मरुत॒ आ स्वश्व्यं॒ दधी॑त॒ यो व॑ आच॒के ॥",
     "iast": "tvāmiddhi sa̭hasasputra̱ martya̭ upabrū̱te dhanḙ hi̱te |\nsu̱vīrya̭ṃ maruta̱ ā svaśvya̱ṃ dadhī̭ta̱ yo va̭ āca̱ke ||",

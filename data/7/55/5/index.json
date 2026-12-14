@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 55,
+        "mantra": 5
+    },
     "number": 5,
     "text": "सस्तु॑ मा॒ता सस्तु॑ पि॒ता सस्तु॒ श्वा सस्तु॑ वि॒श्पति॑ः ।\nस॒सन्तु॒ सर्वे॑ ज्ञा॒तय॒ः सस्त्व॒यम॒भितो॒ जन॑ः ॥",
     "iast": "sastṷ mā̱tā sastṷ pi̱tā sastu̱ śvā sastṷ vi̱śpati̭ḥ |\nsa̱santu̱ sarvḙ jñā̱taya̱ḥ sastva̱yama̱bhito̱ jana̭ḥ ||",

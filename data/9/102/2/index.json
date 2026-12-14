@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 102,
+        "mantra": 2
+    },
     "number": 2,
     "text": "उप॑ त्रि॒तस्य॑ पा॒ष्यो॒३॒॑रभ॑क्त॒ यद्गुहा॑ प॒दम् ।\nय॒ज्ञस्य॑ स॒प्त धाम॑भि॒रध॑ प्रि॒यम् ॥",
     "iast": "upa̭ tri̱tasya̭ pā̱ṣyo̱3̱̭rabha̭kta̱ yadguhā̭ pa̱dam |\nya̱jñasya̭ sa̱pta dhāma̭bhi̱radha̭ pri̱yam ||",

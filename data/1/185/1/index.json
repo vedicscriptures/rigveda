@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 185,
+        "mantra": 1
+    },
     "number": 1,
     "text": "क॒त॒रा पूर्वा॑ कत॒राप॑रा॒योः क॒था जा॒ते क॑वय॒ः को वि वे॑द ।\nविश्वं॒ त्मना॑ बिभृतो॒ यद्ध॒ नाम॒ वि व॑र्तेते॒ अह॑नी च॒क्रिये॑व ॥",
     "iast": "ka̱ta̱rā pūrvā̭ kata̱rāpa̭rā̱yoḥ ka̱thā jā̱te ka̭vaya̱ḥ ko vi vḙda |\nviśva̱ṃ tmanā̭ bibhṛto̱ yaddha̱ nāma̱ vi va̭rtete̱ aha̭nī ca̱kriyḙva ||",

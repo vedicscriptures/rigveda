@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 60,
+        "mantra": 11
+    },
     "number": 11,
     "text": "आ नो॑ अग्ने वयो॒वृधं॑ र॒यिं पा॑वक॒ शंस्य॑म् ।\nरास्वा॑ च न उपमाते पुरु॒स्पृहं॒ सुनी॑ती॒ स्वय॑शस्तरम् ॥",
     "iast": "ā no̭ agne vayo̱vṛdha̭ṃ ra̱yiṃ pā̭vaka̱ śaṃsya̭m |\nrāsvā̭ ca na upamāte puru̱spṛha̱ṃ sunī̭tī̱ svaya̭śastaram ||",

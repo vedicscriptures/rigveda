@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 42,
+        "mantra": 4
+    },
     "number": 4,
     "text": "त्वं तस्य॑ द्वया॒विनो॒ऽघशं॑सस्य॒ कस्य॑ चित् ।\nप॒दाभि ति॑ष्ठ॒ तपु॑षिम् ॥",
     "iast": "tvaṃ tasya̭ dvayā̱vino̱'ghaśa̭ṃsasya̱ kasya̭ cit |\npa̱dābhi ti̭ṣṭha̱ tapṷṣim ||",

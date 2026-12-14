@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 71,
+        "mantra": 8
+    },
     "number": 8,
     "text": "आ यदि॒षे नृ॒पतिं॒ तेज॒ आन॒ट् छुचि॒ रेतो॒ निषि॑क्तं॒ द्यौर॒भीके॑ ।\nअ॒ग्निः शर्ध॑मनव॒द्यं युवा॑नं स्वा॒ध्यं॑ जनयत्सू॒दय॑च्च ॥",
     "iast": "ā yadi̱ṣe nṛ̱pati̱ṃ teja̱ āna̱ṭ chuci̱ reto̱ niṣi̭kta̱ṃ dyaura̱bhīkḙ |\na̱gniḥ śardha̭manava̱dyaṃ yuvā̭naṃ svā̱dhya̭ṃ janayatsū̱daya̭cca ||",

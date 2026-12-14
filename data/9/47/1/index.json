@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 47,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒या सोम॑ः सुकृ॒त्यया॑ म॒हश्चि॑द॒भ्य॑वर्धत ।\nम॒न्दा॒न उद्वृ॑षायते ॥",
     "iast": "a̱yā soma̭ḥ sukṛ̱tyayā̭ ma̱haści̭da̱bhya̭vardhata |\nma̱ndā̱na udvṛ̭ṣāyate ||",

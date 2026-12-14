@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 31,
+        "mantra": 11
+    },
     "number": 11,
     "text": "उ॒रु॒व्यच॑से म॒हिने॑ सुवृ॒क्तिमिन्द्रा॑य॒ ब्रह्म॑ जनयन्त॒ विप्रा॑ः ।\nतस्य॑ व्र॒तानि॒ न मि॑नन्ति॒ धीरा॑ः ॥",
     "iast": "u̱ru̱vyaca̭se ma̱hinḙ suvṛ̱ktimindrā̭ya̱ brahma̭ janayanta̱ viprā̭ḥ |\ntasya̭ vra̱tāni̱ na mi̭nanti̱ dhīrā̭ḥ ||",

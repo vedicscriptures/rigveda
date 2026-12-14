@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 19
+    },
     "number": 19,
     "text": "परि॒ वाजे॒ न वा॑ज॒युमव्यो॒ वारे॑षु सिञ्चत ।\nइन्द्रा॑य॒ मधु॑मत्तमम् ॥",
     "iast": "pari̱ vāje̱ na vā̭ja̱yumavyo̱ vārḙṣu siñcata |\nindrā̭ya̱ madhṷmattamam ||",

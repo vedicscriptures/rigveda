@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 12,
+        "mantra": 13
+    },
     "number": 13,
     "text": "द्यावा॑ चिदस्मै पृथि॒वी न॑मेते॒ शुष्मा॑च्चिदस्य॒ पर्व॑ता भयन्ते ।\nयः सो॑म॒पा नि॑चि॒तो वज्र॑बाहु॒र्यो वज्र॑हस्त॒ः स ज॑नास॒ इन्द्र॑ः ॥",
     "iast": "dyāvā̭ cidasmai pṛthi̱vī na̭mete̱ śuṣmā̭ccidasya̱ parva̭tā bhayante |\nyaḥ so̭ma̱pā ni̭ci̱to vajra̭bāhu̱ryo vajra̭hasta̱ḥ sa ja̭nāsa̱ indra̭ḥ ||",

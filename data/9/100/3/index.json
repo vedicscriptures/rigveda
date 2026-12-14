@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 100,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वं धियं॑ मनो॒युजं॑ सृ॒जा वृ॒ष्टिं न त॑न्य॒तुः ।\nत्वं वसू॑नि॒ पार्थि॑वा दि॒व्या च॑ सोम पुष्यसि ॥",
     "iast": "tvaṃ dhiya̭ṃ mano̱yuja̭ṃ sṛ̱jā vṛ̱ṣṭiṃ na ta̭nya̱tuḥ |\ntvaṃ vasṷ̄ni̱ pārthi̭vā di̱vyā ca̭ soma puṣyasi ||",

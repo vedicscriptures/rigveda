@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 9,
+        "mantra": 5
+    },
     "number": 5,
     "text": "सं चो॑दय चि॒त्रम॒र्वाग्राध॑ इन्द्र॒ वरे॑ण्यम् ।\nअस॒दित्ते॑ वि॒भु प्र॒भु ॥",
     "iast": "saṃ co̭daya ci̱trama̱rvāgrādha̭ indra̱ varḙṇyam |\nasa̱dittḙ vi̱bhu pra̱bhu ||",

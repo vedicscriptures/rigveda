@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 34
+    },
     "number": 34,
     "text": "रथं॑ वा॒मनु॑गायसं॒ य इ॒षा वर्त॑ते स॒ह ।\nन च॒क्रम॒भि बा॑धते ॥",
     "iast": "ratha̭ṃ vā̱manṷgāyasa̱ṃ ya i̱ṣā varta̭te sa̱ha |\nna ca̱krama̱bhi bā̭dhate ||",

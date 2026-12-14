@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 25,
+        "mantra": 1
+    },
     "number": 1,
     "text": "को अ॒द्य नर्यो॑ दे॒वका॑म उ॒शन्निन्द्र॑स्य स॒ख्यं जु॑जोष ।\nको वा॑ म॒हेऽव॑से॒ पार्या॑य॒ समि॑द्धे अ॒ग्नौ सु॒तसो॑म ईट्टे ॥",
     "iast": "ko a̱dya naryo̭ de̱vakā̭ma u̱śannindra̭sya sa̱khyaṃ jṷjoṣa |\nko vā̭ ma̱he'va̭se̱ pāryā̭ya̱ sami̭ddhe a̱gnau su̱taso̭ma īṭṭe ||",

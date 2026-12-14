@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 17,
+        "mantra": 2
+    },
     "number": 2,
     "text": "उ॒त द्वार॑ उश॒तीर्वि श्र॑यन्तामु॒त दे॒वाँ उ॑श॒त आ व॑हे॒ह ॥",
     "iast": "u̱ta dvāra̭ uśa̱tīrvi śra̭yantāmu̱ta de̱vām̐ ṷśa̱ta ā va̭he̱ha ||",

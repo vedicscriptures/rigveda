@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 86,
+        "mantra": 1
+    },
     "number": 1,
     "text": "धीरा॒ त्व॑स्य महि॒ना ज॒नूंषि॒ वि यस्त॒स्तम्भ॒ रोद॑सी चिदु॒र्वी ।\nप्र नाक॑मृ॒ष्वं नु॑नुदे बृ॒हन्तं॑ द्वि॒ता नक्ष॑त्रं प॒प्रथ॑च्च॒ भूम॑ ॥",
     "iast": "dhīrā̱ tva̭sya mahi̱nā ja̱nūṃṣi̱ vi yasta̱stambha̱ roda̭sī cidu̱rvī |\npra nāka̭mṛ̱ṣvaṃ nṷnude bṛ̱hanta̭ṃ dvi̱tā nakṣa̭traṃ pa̱pratha̭cca̱ bhūma̭ ||",

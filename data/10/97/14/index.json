@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 97,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अ॒न्या वो॑ अ॒न्याम॑वत्व॒न्यान्यस्या॒ उपा॑वत ।\nताः सर्वा॑ः संविदा॒ना इ॒दं मे॒ प्राव॑ता॒ वच॑ः ॥",
     "iast": "a̱nyā vo̭ a̱nyāma̭vatva̱nyānyasyā̱ upā̭vata |\ntāḥ sarvā̭ḥ saṃvidā̱nā i̱daṃ me̱ prāva̭tā̱ vaca̭ḥ ||",

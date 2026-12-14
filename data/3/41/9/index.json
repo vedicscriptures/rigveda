@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 41,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒र्वाञ्चं॑ त्वा सु॒खे रथे॒ वह॑तामिन्द्र के॒शिना॑ ।\nघृ॒तस्नू॑ ब॒र्हिरा॒सदे॑ ॥",
     "iast": "a̱rvāñca̭ṃ tvā su̱khe rathe̱ vaha̭tāmindra ke̱śinā̭ |\nghṛ̱tasnṷ̄ ba̱rhirā̱sadḙ ||",

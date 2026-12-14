@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 14,
+        "mantra": 1
+    },
     "number": 1,
     "text": "परि॒ प्रासि॑ष्यदत्क॒विः सिन्धो॑रू॒र्मावधि॑ श्रि॒तः ।\nका॒रं बिभ्र॑त्पुरु॒स्पृह॑म् ॥",
     "iast": "pari̱ prāsi̭ṣyadatka̱viḥ sindho̭rū̱rmāvadhi̭ śri̱taḥ |\nkā̱raṃ bibhra̭tpuru̱spṛha̭m ||",

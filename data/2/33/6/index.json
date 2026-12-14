@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 33,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उन्मा॑ ममन्द वृष॒भो म॒रुत्वा॒न्त्वक्षी॑यसा॒ वय॑सा॒ नाध॑मानम् ।\nघृणी॑व च्छा॒याम॑र॒पा अ॑शी॒या वि॑वासेयं रु॒द्रस्य॑ सु॒म्नम् ॥",
     "iast": "unmā̭ mamanda vṛṣa̱bho ma̱rutvā̱ntvakṣī̭yasā̱ vaya̭sā̱ nādha̭mānam |\nghṛṇī̭va cchā̱yāma̭ra̱pā a̭śī̱yā vi̭vāseyaṃ ru̱drasya̭ su̱mnam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 42
+    },
     "number": 42,
     "text": "आ जा॒तं जा॒तवे॑दसि प्रि॒यं शि॑शी॒ताति॑थिम् ।\nस्यो॒न आ गृ॒हप॑तिम् ॥",
     "iast": "ā jā̱taṃ jā̱tavḙdasi pri̱yaṃ śi̭śī̱tāti̭thim |\nsyo̱na ā gṛ̱hapa̭tim ||",

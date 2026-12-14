@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 4,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्वम॑ग्ने वनुष्य॒तो नि पा॑हि॒ त्वमु॑ नः सहसावन्नव॒द्यात् ।\nसं त्वा॑ ध्वस्म॒न्वद॒भ्ये॑तु॒ पाथ॒ः सं र॒यिः स्पृ॑ह॒याय्य॑ः सह॒स्री ॥",
     "iast": "tvama̭gne vanuṣya̱to ni pā̭hi̱ tvamṷ naḥ sahasāvannava̱dyāt |\nsaṃ tvā̭ dhvasma̱nvada̱bhyḙtu̱ pātha̱ḥ saṃ ra̱yiḥ spṛ̭ha̱yāyya̭ḥ saha̱srī ||",

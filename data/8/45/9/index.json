@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒स्माकं॒ सु रथं॑ पु॒र इन्द्र॑ः कृणोतु सा॒तये॑ ।\nन यं धूर्व॑न्ति धू॒र्तय॑ः ॥",
     "iast": "a̱smāka̱ṃ su ratha̭ṃ pu̱ra indra̭ḥ kṛṇotu sā̱tayḙ |\nna yaṃ dhūrva̭nti dhū̱rtaya̭ḥ ||",

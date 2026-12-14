@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 94,
+        "mantra": 12
+    },
     "number": 12,
     "text": "ताविद्दु॒ःशंसं॒ मर्त्यं॒ दुर्वि॑द्वांसं रक्ष॒स्विन॑म् ।\nआ॒भो॒गं हन्म॑ना हतमुद॒धिं हन्म॑ना हतम् ॥",
     "iast": "tāviddu̱ḥśaṃsa̱ṃ martya̱ṃ durvi̭dvāṃsaṃ rakṣa̱svina̭m |\nā̱bho̱gaṃ hanma̭nā hatamuda̱dhiṃ hanma̭nā hatam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 8
+    },
     "number": 8,
     "text": "न त्वा॑ वरन्ते अ॒न्यथा॒ यद्दित्स॑सि स्तु॒तो म॒घम् ।\nस्तो॒तृभ्य॑ इन्द्र गिर्वणः ॥",
     "iast": "na tvā̭ varante a̱nyathā̱ yadditsa̭si stu̱to ma̱gham |\nsto̱tṛbhya̭ indra girvaṇaḥ ||",

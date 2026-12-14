@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 148,
+        "mantra": 5
+    },
     "number": 5,
     "text": "न यं रि॒पवो॒ न रि॑ष॒ण्यवो॒ गर्भे॒ सन्तं॑ रेष॒णा रे॒षय॑न्ति ।\nअ॒न्धा अ॑प॒श्या न द॑भन्नभि॒ख्या नित्या॑स ईं प्रे॒तारो॑ अरक्षन् ॥",
     "iast": "na yaṃ ri̱pavo̱ na ri̭ṣa̱ṇyavo̱ garbhe̱ santa̭ṃ reṣa̱ṇā re̱ṣaya̭nti |\na̱ndhā a̭pa̱śyā na da̭bhannabhi̱khyā nityā̭sa īṃ pre̱tāro̭ arakṣan ||",

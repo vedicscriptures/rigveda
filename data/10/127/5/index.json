@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 127,
+        "mantra": 5
+    },
     "number": 5,
     "text": "नि ग्रामा॑सो अविक्षत॒ नि प॒द्वन्तो॒ नि प॒क्षिण॑ः ।\nनि श्ये॒नास॑श्चिद॒र्थिन॑ः ॥",
     "iast": "ni grāmā̭so avikṣata̱ ni pa̱dvanto̱ ni pa̱kṣiṇa̭ḥ |\nni śye̱nāsa̭ścida̱rthina̭ḥ ||",

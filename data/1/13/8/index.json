@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 13,
+        "mantra": 8
+    },
     "number": 8,
     "text": "ता सु॑जि॒ह्वा उप॑ ह्वये॒ होता॑रा॒ दैव्या॑ क॒वी ।\nय॒ज्ञं नो॑ यक्षतामि॒मम् ॥",
     "iast": "tā sṷji̱hvā upa̭ hvaye̱ hotā̭rā̱ daivyā̭ ka̱vī |\nya̱jñaṃ no̭ yakṣatāmi̱mam ||",

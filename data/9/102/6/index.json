@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 102,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यमी॒ गर्भ॑मृता॒वृधो॑ दृ॒शे चारु॒मजी॑जनन् ।\nक॒विं मंहि॑ष्ठमध्व॒रे पु॑रु॒स्पृह॑म् ॥",
     "iast": "yamī̱ garbha̭mṛtā̱vṛdho̭ dṛ̱śe cāru̱majī̭janan |\nka̱viṃ maṃhi̭ṣṭhamadhva̱re pṷru̱spṛha̭m ||",

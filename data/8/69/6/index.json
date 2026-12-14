@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 69,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इन्द्रा॑य॒ गाव॑ आ॒शिरं॑ दुदु॒ह्रे व॒ज्रिणे॒ मधु॑ ।\nयत्सी॑मुपह्व॒रे वि॒दत् ॥",
     "iast": "indrā̭ya̱ gāva̭ ā̱śira̭ṃ dudu̱hre va̱jriṇe̱ madhṷ |\nyatsī̭mupahva̱re vi̱dat ||",

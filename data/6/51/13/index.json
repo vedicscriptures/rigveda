@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 51,
+        "mantra": 13
+    },
     "number": 13,
     "text": "अप॒ त्यं वृ॑जि॒नं रि॒पुं स्ते॒नम॑ग्ने दुरा॒ध्य॑म् ।\nद॒वि॒ष्ठम॑स्य सत्पते कृ॒धी सु॒गम् ॥",
     "iast": "apa̱ tyaṃ vṛ̭ji̱naṃ ri̱puṃ ste̱nama̭gne durā̱dhya̭m |\nda̱vi̱ṣṭhama̭sya satpate kṛ̱dhī su̱gam ||",

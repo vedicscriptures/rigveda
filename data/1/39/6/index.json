@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 39,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उपो॒ रथे॑षु॒ पृष॑तीरयुग्ध्वं॒ प्रष्टि॑र्वहति॒ रोहि॑तः ।\nआ वो॒ यामा॑य पृथि॒वी चि॑दश्रो॒दबी॑भयन्त॒ मानु॑षाः ॥",
     "iast": "upo̱ rathḙṣu̱ pṛṣa̭tīrayugdhva̱ṃ praṣṭi̭rvahati̱ rohi̭taḥ |\nā vo̱ yāmā̭ya pṛthi̱vī ci̭daśro̱dabī̭bhayanta̱ mānṷṣāḥ ||",

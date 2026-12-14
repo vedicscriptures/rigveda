@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 26,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आ॒धीष॑माणाया॒ः पति॑ः शु॒चाया॑श्च शु॒चस्य॑ च ।\nवा॒सो॒वा॒योऽवी॑ना॒मा वासां॑सि॒ मर्मृ॑जत् ॥",
     "iast": "ā̱dhīṣa̭māṇāyā̱ḥ pati̭ḥ śu̱cāyā̭śca śu̱casya̭ ca |\nvā̱so̱vā̱yo'vī̭nā̱mā vāsā̭ṃsi̱ marmṛ̭jat ||",

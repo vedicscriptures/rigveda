@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 33
+    },
     "number": 33,
     "text": "यस्य॑ ते अग्ने अ॒न्ये अ॒ग्नय॑ उप॒क्षितो॑ व॒या इ॑व ।\nविपो॒ न द्यु॒म्ना नि यु॑वे॒ जना॑नां॒ तव॑ क्ष॒त्राणि॑ व॒र्धय॑न् ॥",
     "iast": "yasya̭ te agne a̱nye a̱gnaya̭ upa̱kṣito̭ va̱yā i̭va |\nvipo̱ na dyu̱mnā ni yṷve̱ janā̭nā̱ṃ tava̭ kṣa̱trāṇi̭ va̱rdhaya̭n ||",

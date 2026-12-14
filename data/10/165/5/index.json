@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 165,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ऋ॒चा क॒पोतं॑ नुदत प्र॒णोद॒मिषं॒ मद॑न्त॒ः परि॒ गां न॑यध्वम् ।\nसं॒यो॒पय॑न्तो दुरि॒तानि॒ विश्वा॑ हि॒त्वा न॒ ऊर्जं॒ प्र प॑ता॒त्पति॑ष्ठः ॥",
     "iast": "ṛ̱cā ka̱pota̭ṃ nudata pra̱ṇoda̱miṣa̱ṃ mada̭nta̱ḥ pari̱ gāṃ na̭yadhvam |\nsa̱ṃyo̱paya̭nto duri̱tāni̱ viśvā̭ hi̱tvā na̱ ūrja̱ṃ pra pa̭tā̱tpati̭ṣṭhaḥ ||",

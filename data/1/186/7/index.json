@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 186,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उ॒त न॑ ईं म॒तयोऽश्व॑योगा॒ः शिशुं॒ न गाव॒स्तरु॑णं रिहन्ति ।\nतमीं॒ गिरो॒ जन॑यो॒ न पत्नी॑ः सुर॒भिष्ट॑मं न॒रां न॑सन्त ॥",
     "iast": "u̱ta na̭ īṃ ma̱tayo'śva̭yogā̱ḥ śiśu̱ṃ na gāva̱starṷṇaṃ rihanti |\ntamī̱ṃ giro̱ jana̭yo̱ na patnī̭ḥ sura̱bhiṣṭa̭maṃ na̱rāṃ na̭santa ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 136,
+        "mantra": 1
+    },
     "number": 1,
     "text": "के॒श्य१॒॑ग्निं के॒शी वि॒षं के॒शी बि॑भर्ति॒ रोद॑सी ।\nके॒शी विश्वं॒ स्व॑र्दृ॒शे के॒शीदं ज्योति॑रुच्यते ॥",
     "iast": "ke̱śya1̱̭gniṃ ke̱śī vi̱ṣaṃ ke̱śī bi̭bharti̱ roda̭sī |\nke̱śī viśva̱ṃ sva̭rdṛ̱śe ke̱śīdaṃ jyoti̭rucyate ||",

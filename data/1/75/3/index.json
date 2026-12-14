@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 75,
+        "mantra": 3
+    },
     "number": 3,
     "text": "कस्ते॑ जा॒मिर्जना॑ना॒मग्ने॒ को दा॒श्व॑ध्वरः ।\nको ह॒ कस्मि॑न्नसि श्रि॒तः ॥",
     "iast": "kastḙ jā̱mirjanā̭nā̱magne̱ ko dā̱śva̭dhvaraḥ |\nko ha̱ kasmi̭nnasi śri̱taḥ ||",

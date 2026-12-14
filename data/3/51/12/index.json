@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 51,
+        "mantra": 12
+    },
     "number": 12,
     "text": "प्र ते॑ अश्नोतु कु॒क्ष्योः प्रेन्द्र॒ ब्रह्म॑णा॒ शिर॑ः ।\nप्र बा॒हू शू॑र॒ राध॑से ॥",
     "iast": "pra tḙ aśnotu ku̱kṣyoḥ prendra̱ brahma̭ṇā̱ śira̭ḥ |\npra bā̱hū śṷ̄ra̱ rādha̭se ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 43
+    },
     "number": 43,
     "text": "अग्ने॑ यु॒क्ष्वा हि ये तवाश्वा॑सो देव सा॒धव॑ः ।\nअरं॒ वह॑न्ति म॒न्यवे॑ ॥",
     "iast": "agnḙ yu̱kṣvā hi ye tavāśvā̭so deva sā̱dhava̭ḥ |\nara̱ṃ vaha̭nti ma̱nyavḙ ||",

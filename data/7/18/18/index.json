@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 18,
+        "mantra": 18
+    },
     "number": 18,
     "text": "शश्व॑न्तो॒ हि शत्र॑वो रार॒धुष्टे॑ भे॒दस्य॑ चि॒च्छर्ध॑तो विन्द॒ रन्धि॑म् ।\nमर्ताँ॒ एन॑ः स्तुव॒तो यः कृ॒णोति॑ ति॒ग्मं तस्मि॒न्नि ज॑हि॒ वज्र॑मिन्द्र ॥",
     "iast": "śaśva̭nto̱ hi śatra̭vo rāra̱dhuṣṭḙ bhe̱dasya̭ ci̱cchardha̭to vinda̱ randhi̭m |\nmartā̱m̐ ena̭ḥ stuva̱to yaḥ kṛ̱ṇoti̭ ti̱gmaṃ tasmi̱nni ja̭hi̱ vajra̭mindra ||",

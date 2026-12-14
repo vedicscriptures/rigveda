@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 61,
+        "mantra": 16
+    },
     "number": 16,
     "text": "ए॒वा ते॑ हारियोजना सुवृ॒क्तीन्द्र॒ ब्रह्मा॑णि॒ गोत॑मासो अक्रन् ।\nऐषु॑ वि॒श्वपे॑शसं॒ धियं॑ धाः प्रा॒तर्म॒क्षू धि॒याव॑सुर्जगम्यात् ॥",
     "iast": "e̱vā tḙ hāriyojanā suvṛ̱ktīndra̱ brahmā̭ṇi̱ gota̭māso akran |\naiṣṷ vi̱śvapḙśasa̱ṃ dhiya̭ṃ dhāḥ prā̱tarma̱kṣū dhi̱yāva̭surjagamyāt ||",

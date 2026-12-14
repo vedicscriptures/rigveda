@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 18,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अनु॒ द्यावा॑पृथि॒वी तत्त॒ ओजोऽम॑र्त्या जिहत इन्द्र दे॒वाः ।\nकृ॒ष्वा कृ॑त्नो॒ अकृ॑तं॒ यत्ते॒ अस्त्यु॒क्थं नवी॑यो जनयस्व य॒ज्ञैः ॥",
     "iast": "anu̱ dyāvā̭pṛthi̱vī tatta̱ ojo'ma̭rtyā jihata indra de̱vāḥ |\nkṛ̱ṣvā kṛ̭tno̱ akṛ̭ta̱ṃ yatte̱ astyu̱kthaṃ navī̭yo janayasva ya̱jñaiḥ ||",

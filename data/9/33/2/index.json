@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 33,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒भि द्रोणा॑नि ब॒भ्रव॑ः शु॒क्रा ऋ॒तस्य॒ धार॑या ।\nवाजं॒ गोम॑न्तमक्षरन् ॥",
     "iast": "a̱bhi droṇā̭ni ba̱bhrava̭ḥ śu̱krā ṛ̱tasya̱ dhāra̭yā |\nvāja̱ṃ goma̭ntamakṣaran ||",

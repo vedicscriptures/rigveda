@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 51,
+        "mantra": 11
+    },
     "number": 11,
     "text": "यस्ते॒ अनु॑ स्व॒धामस॑त्सु॒ते नि य॑च्छ त॒न्व॑म् ।\nस त्वा॑ ममत्तु सो॒म्यम् ॥",
     "iast": "yaste̱ anṷ sva̱dhāmasa̭tsu̱te ni ya̭ccha ta̱nva̭m |\nsa tvā̭ mamattu so̱myam ||",

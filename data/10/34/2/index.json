@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 34,
+        "mantra": 2
+    },
     "number": 2,
     "text": "न मा॑ मिमेथ॒ न जि॑हीळ ए॒षा शि॒वा सखि॑भ्य उ॒त मह्य॑मासीत् ।\nअ॒क्षस्या॒हमे॑कप॒रस्य॑ हे॒तोरनु॑व्रता॒मप॑ जा॒याम॑रोधम् ॥",
     "iast": "na mā̭ mimetha̱ na ji̭hīḻa e̱ṣā śi̱vā sakhi̭bhya u̱ta mahya̭māsīt |\na̱kṣasyā̱hamḙkapa̱rasya̭ he̱toranṷvratā̱mapa̭ jā̱yāma̭rodham ||",

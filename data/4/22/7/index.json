@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 22,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अत्राह॑ ते हरिव॒स्ता उ॑ दे॒वीरवो॑भिरिन्द्र स्तवन्त॒ स्वसा॑रः ।\nयत्सी॒मनु॒ प्र मु॒चो ब॑द्बधा॒ना दी॒र्घामनु॒ प्रसि॑तिं स्यन्द॒यध्यै॑ ॥",
     "iast": "atrāha̭ te hariva̱stā ṷ de̱vīravo̭bhirindra stavanta̱ svasā̭raḥ |\nyatsī̱manu̱ pra mu̱co ba̭dbadhā̱nā dī̱rghāmanu̱ prasi̭tiṃ syanda̱yadhyai̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 22
+    },
     "number": 22,
     "text": "इन्दु॒रिन्द्रा॑य तोशते॒ नि तो॑शते श्री॒णन्नु॒ग्रो रि॒णन्न॒पः ॥",
     "iast": "indu̱rindrā̭ya tośate̱ ni to̭śate śrī̱ṇannu̱gro ri̱ṇanna̱paḥ ||",

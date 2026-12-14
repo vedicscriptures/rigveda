@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 20
+    },
     "number": 20,
     "text": "त्वं विश्व॑स्य मेधिर दि॒वश्च॒ ग्मश्च॑ राजसि ।\nस याम॑नि॒ प्रति॑ श्रुधि ॥",
     "iast": "tvaṃ viśva̭sya medhira di̱vaśca̱ gmaśca̭ rājasi |\nsa yāma̭ni̱ prati̭ śrudhi ||",

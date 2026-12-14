@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 15,
+        "mantra": 11
+    },
     "number": 11,
     "text": "स नो॒ राधां॒स्या भ॒रेशा॑नः सहसो यहो ।\nभग॑श्च दातु॒ वार्य॑म् ॥",
     "iast": "sa no̱ rādhā̱ṃsyā bha̱reśā̭naḥ sahaso yaho |\nbhaga̭śca dātu̱ vārya̭m ||",

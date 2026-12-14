@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 118,
+        "mantra": 4
+    },
     "number": 4,
     "text": "घृ॒तेना॒ग्निः सम॑ज्यते॒ मधु॑प्रतीक॒ आहु॑तः ।\nरोच॑मानो वि॒भाव॑सुः ॥",
     "iast": "ghṛ̱tenā̱gniḥ sama̭jyate̱ madhṷpratīka̱ āhṷtaḥ |\nroca̭māno vi̱bhāva̭suḥ ||",

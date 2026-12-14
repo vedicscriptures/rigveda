@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 91,
+        "mantra": 11
+    },
     "number": 11,
     "text": "सोम॑ गी॒र्भिष्ट्वा॑ व॒यं व॒र्धया॑मो वचो॒विद॑ः ।\nसु॒मृ॒ळी॒को न॒ आ वि॑श ॥",
     "iast": "soma̭ gī̱rbhiṣṭvā̭ va̱yaṃ va̱rdhayā̭mo vaco̱vida̭ḥ |\nsu̱mṛ̱ḻī̱ko na̱ ā vi̭śa ||",

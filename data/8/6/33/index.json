@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 33
+    },
     "number": 33,
     "text": "उ॒त ब्र॑ह्म॒ण्या व॒यं तुभ्यं॑ प्रवृद्ध वज्रिवः ।\nविप्रा॑ अतक्ष्म जी॒वसे॑ ॥",
     "iast": "u̱ta bra̭hma̱ṇyā va̱yaṃ tubhya̭ṃ pravṛddha vajrivaḥ |\nviprā̭ atakṣma jī̱vasḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 18
+    },
     "number": 18,
     "text": "आ न॑ः सोम॒ सहो॒ जुवो॑ रू॒पं न वर्च॑से भर ।\nसु॒ष्वा॒णो दे॒ववी॑तये ॥",
     "iast": "ā na̭ḥ soma̱ saho̱ juvo̭ rū̱paṃ na varca̭se bhara |\nsu̱ṣvā̱ṇo de̱vavī̭taye ||",

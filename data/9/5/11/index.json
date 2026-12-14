@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 5,
+        "mantra": 11
+    },
     "number": 11,
     "text": "विश्वे॑ देवा॒ः स्वाहा॑कृतिं॒ पव॑मान॒स्या ग॑त ।\nवा॒युर्बृह॒स्पति॒ः सूर्यो॒ऽग्निरिन्द्र॑ः स॒जोष॑सः ॥",
     "iast": "viśvḙ devā̱ḥ svāhā̭kṛti̱ṃ pava̭māna̱syā ga̭ta |\nvā̱yurbṛha̱spati̱ḥ sūryo̱'gnirindra̭ḥ sa̱joṣa̭saḥ ||",

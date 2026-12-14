@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 37,
+        "mantra": 4
+    },
     "number": 4,
     "text": "न स राजा॑ व्यथते॒ यस्मि॒न्निन्द्र॑स्ती॒व्रं सोमं॒ पिब॑ति॒ गोस॑खायम् ।\nआ स॑त्व॒नैरज॑ति॒ हन्ति॑ वृ॒त्रं क्षेति॑ क्षि॒तीः सु॒भगो॒ नाम॒ पुष्य॑न् ॥",
     "iast": "na sa rājā̭ vyathate̱ yasmi̱nnindra̭stī̱vraṃ soma̱ṃ piba̭ti̱ gosa̭khāyam |\nā sa̭tva̱nairaja̭ti̱ hanti̭ vṛ̱traṃ kṣeti̭ kṣi̱tīḥ su̱bhago̱ nāma̱ puṣya̭n ||",

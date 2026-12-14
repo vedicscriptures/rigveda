@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 23
+    },
     "number": 23,
     "text": "ए॒वा नू॒नमुप॑ स्तुहि॒ वैय॑श्व दश॒मं नव॑म् ।\nसुवि॑द्वांसं च॒र्कृत्यं॑ च॒रणी॑नाम् ॥",
     "iast": "e̱vā nū̱namupa̭ stuhi̱ vaiya̭śva daśa̱maṃ nava̭m |\nsuvi̭dvāṃsaṃ ca̱rkṛtya̭ṃ ca̱raṇī̭nām ||",

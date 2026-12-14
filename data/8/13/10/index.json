@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 10
+    },
     "number": 10,
     "text": "स्तु॒हि श्रु॒तं वि॑प॒श्चितं॒ हरी॒ यस्य॑ प्रस॒क्षिणा॑ ।\nगन्ता॑रा दा॒शुषो॑ गृ॒हं न॑म॒स्विन॑ः ॥",
     "iast": "stu̱hi śru̱taṃ vi̭pa̱ścita̱ṃ harī̱ yasya̭ prasa̱kṣiṇā̭ |\ngantā̭rā dā̱śuṣo̭ gṛ̱haṃ na̭ma̱svina̭ḥ ||",

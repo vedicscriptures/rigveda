@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 83,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तपो॑ष्प॒वित्रं॒ वित॑तं दि॒वस्प॒दे शोच॑न्तो अस्य॒ तन्त॑वो॒ व्य॑स्थिरन् ।\nअव॑न्त्यस्य पवी॒तार॑मा॒शवो॑ दि॒वस्पृ॒ष्ठमधि॑ तिष्ठन्ति॒ चेत॑सा ॥",
     "iast": "tapo̭ṣpa̱vitra̱ṃ vita̭taṃ di̱vaspa̱de śoca̭nto asya̱ tanta̭vo̱ vya̭sthiran |\nava̭ntyasya pavī̱tāra̭mā̱śavo̭ di̱vaspṛ̱ṣṭhamadhi̭ tiṣṭhanti̱ ceta̭sā ||",

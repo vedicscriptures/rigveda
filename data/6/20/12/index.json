@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 20,
+        "mantra": 12
+    },
     "number": 12,
     "text": "त्वं धुनि॑रिन्द्र॒ धुनि॑मतीरृ॒णोर॒पः सी॒रा न स्रव॑न्तीः ।\nप्र यत्स॑मु॒द्रमति॑ शूर॒ पर्षि॑ पा॒रया॑ तु॒र्वशं॒ यदुं॑ स्व॒स्ति ॥",
     "iast": "tvaṃ dhuni̭rindra̱ dhuni̭matīrṛ̱ṇora̱paḥ sī̱rā na srava̭ntīḥ |\npra yatsa̭mu̱dramati̭ śūra̱ parṣi̭ pā̱rayā̭ tu̱rvaśa̱ṃ yadṷṃ sva̱sti ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 107,
+        "mantra": 22
+    },
     "number": 22,
     "text": "मृ॒जा॒नो वारे॒ पव॑मानो अ॒व्यये॒ वृषाव॑ चक्रदो॒ वने॑ ।\nदे॒वानां॑ सोम पवमान निष्कृ॒तं गोभि॑रञ्जा॒नो अ॑र्षसि ॥",
     "iast": "mṛ̱jā̱no vāre̱ pava̭māno a̱vyaye̱ vṛṣāva̭ cakrado̱ vanḙ |\nde̱vānā̭ṃ soma pavamāna niṣkṛ̱taṃ gobhi̭rañjā̱no a̭rṣasi ||",

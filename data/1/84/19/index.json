@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 19
+    },
     "number": 19,
     "text": "त्वम॒ङ्ग प्र शं॑सिषो दे॒वः श॑विष्ठ॒ मर्त्य॑म् ।\nन त्वद॒न्यो म॑घवन्नस्ति मर्डि॒तेन्द्र॒ ब्रवी॑मि ते॒ वच॑ः ॥",
     "iast": "tvama̱ṅga pra śa̭ṃsiṣo de̱vaḥ śa̭viṣṭha̱ martya̭m |\nna tvada̱nyo ma̭ghavannasti marḍi̱tendra̱ bravī̭mi te̱ vaca̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 9
+    },
     "number": 9,
     "text": "स नो॒ भगा॑य वा॒यवे॑ पू॒ष्णे प॑वस्व॒ मधु॑मान् ।\nचारु॑र्मि॒त्रे वरु॑णे च ॥",
     "iast": "sa no̱ bhagā̭ya vā̱yavḙ pū̱ṣṇe pa̭vasva̱ madhṷmān |\ncārṷrmi̱tre varṷṇe ca ||",

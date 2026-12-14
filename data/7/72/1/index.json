@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 72,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आ गोम॑ता नासत्या॒ रथे॒नाश्वा॑वता पुरुश्च॒न्द्रेण॑ यातम् ।\nअ॒भि वां॒ विश्वा॑ नि॒युत॑ः सचन्ते स्पा॒र्हया॑ श्रि॒या त॒न्वा॑ शुभा॒ना ॥",
     "iast": "ā goma̭tā nāsatyā̱ rathe̱nāśvā̭vatā puruśca̱ndreṇa̭ yātam |\na̱bhi vā̱ṃ viśvā̭ ni̱yuta̭ḥ sacante spā̱rhayā̭ śri̱yā ta̱nvā̭ śubhā̱nā ||",

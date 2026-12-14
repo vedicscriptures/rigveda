@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 98,
+        "mantra": 11
+    },
     "number": 11,
     "text": "त्वं हि न॑ः पि॒ता व॑सो॒ त्वं मा॒ता श॑तक्रतो ब॒भूवि॑थ ।\nअधा॑ ते सु॒म्नमी॑महे ॥",
     "iast": "tvaṃ hi na̭ḥ pi̱tā va̭so̱ tvaṃ mā̱tā śa̭takrato ba̱bhūvi̭tha |\nadhā̭ te su̱mnamī̭mahe ||",

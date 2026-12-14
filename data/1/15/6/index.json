@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 15,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यु॒वं दक्षं॑ धृतव्रत॒ मित्रा॑वरुण दू॒ळभ॑म् ।\nऋ॒तुना॑ य॒ज्ञमा॑शाथे ॥",
     "iast": "yu̱vaṃ dakṣa̭ṃ dhṛtavrata̱ mitrā̭varuṇa dū̱ḻabha̭m |\nṛ̱tunā̭ ya̱jñamā̭śāthe ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 183,
+        "mantra": 4
+    },
     "number": 4,
     "text": "मा वां॒ वृको॒ मा वृ॒कीरा द॑धर्षी॒न्मा परि॑ वर्क्तमु॒त माति॑ धक्तम् ।\nअ॒यं वां॑ भा॒गो निहि॑त इ॒यं गीर्दस्रा॑वि॒मे वां॑ नि॒धयो॒ मधू॑नाम् ॥",
     "iast": "mā vā̱ṃ vṛko̱ mā vṛ̱kīrā da̭dharṣī̱nmā pari̭ varktamu̱ta māti̭ dhaktam |\na̱yaṃ vā̭ṃ bhā̱go nihi̭ta i̱yaṃ gīrdasrā̭vi̱me vā̭ṃ ni̱dhayo̱ madhṷ̄nām ||",

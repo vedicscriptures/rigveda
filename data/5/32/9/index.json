@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 32,
+        "mantra": 9
+    },
     "number": 9,
     "text": "को अ॑स्य॒ शुष्मं॒ तवि॑षीं वरात॒ एको॒ धना॑ भरते॒ अप्र॑तीतः ।\nइ॒मे चि॑दस्य॒ ज्रय॑सो॒ नु दे॒वी इन्द्र॒स्यौज॑सो भि॒यसा॑ जिहाते ॥",
     "iast": "ko a̭sya̱ śuṣma̱ṃ tavi̭ṣīṃ varāta̱ eko̱ dhanā̭ bharate̱ apra̭tītaḥ |\ni̱me ci̭dasya̱ jraya̭so̱ nu de̱vī indra̱syauja̭so bhi̱yasā̭ jihāte ||",

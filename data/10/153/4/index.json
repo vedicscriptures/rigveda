@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 153,
+        "mantra": 4
+    },
     "number": 4,
     "text": "त्वमि॑न्द्र स॒जोष॑सम॒र्कं बि॑भर्षि बा॒ह्वोः ।\nवज्रं॒ शिशा॑न॒ ओज॑सा ॥",
     "iast": "tvami̭ndra sa̱joṣa̭sama̱rkaṃ bi̭bharṣi bā̱hvoḥ |\nvajra̱ṃ śiśā̭na̱ oja̭sā ||",

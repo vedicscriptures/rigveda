@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 5
+    },
     "number": 5,
     "text": "शुचि॑म॒र्कैर्बृह॒स्पति॑मध्व॒रेषु॑ नमस्यत ।\nअना॒म्योज॒ आ च॑के ॥",
     "iast": "śuci̭ma̱rkairbṛha̱spati̭madhva̱reṣṷ namasyata |\nanā̱myoja̱ ā ca̭ke ||",

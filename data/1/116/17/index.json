@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 116,
+        "mantra": 17
+    },
     "number": 17,
     "text": "आ वां॒ रथं॑ दुहि॒ता सूर्य॑स्य॒ कार्ष्मे॑वातिष्ठ॒दर्व॑ता॒ जय॑न्ती ।\nविश्वे॑ दे॒वा अन्व॑मन्यन्त हृ॒द्भिः समु॑ श्रि॒या ना॑सत्या सचेथे ॥",
     "iast": "ā vā̱ṃ ratha̭ṃ duhi̱tā sūrya̭sya̱ kārṣmḙvātiṣṭha̱darva̭tā̱ jaya̭ntī |\nviśvḙ de̱vā anva̭manyanta hṛ̱dbhiḥ samṷ śri̱yā nā̭satyā sacethe ||",

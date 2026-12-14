@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 33,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यस्य॑ मा ह॒रितो॒ रथे॑ ति॒स्रो वह॑न्ति साधु॒या ।\nस्तवै॑ स॒हस्र॑दक्षिणे ॥",
     "iast": "yasya̭ mā ha̱rito̱ rathḙ ti̱sro vaha̭nti sādhu̱yā |\nstavai̭ sa̱hasra̭dakṣiṇe ||",

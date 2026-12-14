@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 56,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इ॒मं च॑ नो ग॒वेष॑णं सा॒तये॑ सीषधो ग॒णम् ।\nआ॒रात्पू॑षन्नसि श्रु॒तः ॥",
     "iast": "i̱maṃ ca̭ no ga̱veṣa̭ṇaṃ sā̱tayḙ sīṣadho ga̱ṇam |\nā̱rātpṷ̄ṣannasi śru̱taḥ ||",

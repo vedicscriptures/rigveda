@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 14,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अ॒सु॒न्वामि॑न्द्र सं॒सदं॒ विषू॑चीं॒ व्य॑नाशयः ।\nसो॒म॒पा उत्त॑रो॒ भव॑न् ॥",
     "iast": "a̱su̱nvāmi̭ndra sa̱ṃsada̱ṃ viṣṷ̄cī̱ṃ vya̭nāśayaḥ |\nso̱ma̱pā utta̭ro̱ bhava̭n ||",

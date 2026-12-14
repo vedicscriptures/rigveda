@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 57
+    },
     "number": 57,
     "text": "इन्दुं॑ रिहन्ति महि॒षा अद॑ब्धाः प॒दे रे॑भन्ति क॒वयो॒ न गृध्रा॑ः ।\nहि॒न्वन्ति॒ धीरा॑ द॒शभि॒ः क्षिपा॑भि॒ः सम॑ञ्जते रू॒पम॒पां रसे॑न ॥",
     "iast": "indṷṃ rihanti mahi̱ṣā ada̭bdhāḥ pa̱de rḙbhanti ka̱vayo̱ na gṛdhrā̭ḥ |\nhi̱nvanti̱ dhīrā̭ da̱śabhi̱ḥ kṣipā̭bhi̱ḥ sama̭ñjate rū̱pama̱pāṃ rasḙna ||",

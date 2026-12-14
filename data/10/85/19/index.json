@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 19
+    },
     "number": 19,
     "text": "नवो॑नवो भवति॒ जाय॑मा॒नोऽह्नां॑ के॒तुरु॒षसा॑मे॒त्यग्र॑म् ।\nभा॒गं दे॒वेभ्यो॒ वि द॑धात्या॒यन्प्र च॒न्द्रमा॑स्तिरते दी॒र्घमायु॑ः ॥",
     "iast": "navo̭navo bhavati̱ jāya̭mā̱no'hnā̭ṃ ke̱turu̱ṣasā̭me̱tyagra̭m |\nbhā̱gaṃ de̱vebhyo̱ vi da̭dhātyā̱yanpra ca̱ndramā̭stirate dī̱rghamāyṷḥ ||",

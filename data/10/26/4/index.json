@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 26,
+        "mantra": 4
+    },
     "number": 4,
     "text": "मं॒सी॒महि॑ त्वा व॒यम॒स्माकं॑ देव पूषन् ।\nम॒ती॒नां च॒ साध॑नं॒ विप्रा॑णां चाध॒वम् ॥",
     "iast": "ma̱ṃsī̱mahi̭ tvā va̱yama̱smāka̭ṃ deva pūṣan |\nma̱tī̱nāṃ ca̱ sādha̭na̱ṃ viprā̭ṇāṃ cādha̱vam ||",

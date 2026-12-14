@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 76,
+        "mantra": 4
+    },
     "number": 4,
     "text": "विश्व॑स्य॒ राजा॑ पवते स्व॒र्दृश॑ ऋ॒तस्य॑ धी॒तिमृ॑षि॒षाळ॑वीवशत् ।\nयः सूर्य॒स्यासि॑रेण मृ॒ज्यते॑ पि॒ता म॑ती॒नामस॑मष्टकाव्यः ॥",
     "iast": "viśva̭sya̱ rājā̭ pavate sva̱rdṛśa̭ ṛ̱tasya̭ dhī̱timṛ̭ṣi̱ṣāḻa̭vīvaśat |\nyaḥ sūrya̱syāsi̭reṇa mṛ̱jyatḙ pi̱tā ma̭tī̱nāmasa̭maṣṭakāvyaḥ ||",

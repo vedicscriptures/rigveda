@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 23
+    },
     "number": 23,
     "text": "इ॒ष्टा होत्रा॑ असृक्ष॒तेन्द्रं॑ वृ॒धासो॑ अध्व॒रे ।\nअच्छा॑वभृ॒थमोज॑सा ॥",
     "iast": "i̱ṣṭā hotrā̭ asṛkṣa̱tendra̭ṃ vṛ̱dhāso̭ adhva̱re |\nacchā̭vabhṛ̱thamoja̭sā ||",

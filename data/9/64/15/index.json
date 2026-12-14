@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 15
+    },
     "number": 15,
     "text": "पु॒ना॒नो दे॒ववी॑तय॒ इन्द्र॑स्य याहि निष्कृ॒तम् ।\nद्यु॒ता॒नो वा॒जिभि॑र्य॒तः ॥",
     "iast": "pu̱nā̱no de̱vavī̭taya̱ indra̭sya yāhi niṣkṛ̱tam |\ndyu̱tā̱no vā̱jibhi̭rya̱taḥ ||",

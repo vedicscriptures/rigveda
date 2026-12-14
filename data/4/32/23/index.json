@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 23
+    },
     "number": 23,
     "text": "क॒नी॒न॒केव॑ विद्र॒धे नवे॑ द्रुप॒दे अ॑र्भ॒के ।\nब॒भ्रू यामे॑षु शोभेते ॥",
     "iast": "ka̱nī̱na̱keva̭ vidra̱dhe navḙ drupa̱de a̭rbha̱ke |\nba̱bhrū yāmḙṣu śobhete ||",

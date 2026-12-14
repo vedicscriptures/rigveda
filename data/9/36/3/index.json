@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 36,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स नो॒ ज्योतीं॑षि पूर्व्य॒ पव॑मान॒ वि रो॑चय ।\nक्रत्वे॒ दक्षा॑य नो हिनु ॥",
     "iast": "sa no̱ jyotī̭ṃṣi pūrvya̱ pava̭māna̱ vi ro̭caya |\nkratve̱ dakṣā̭ya no hinu ||",

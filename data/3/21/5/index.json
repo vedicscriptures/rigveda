@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 21,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ओजि॑ष्ठं ते मध्य॒तो मेद॒ उद्भृ॑तं॒ प्र ते॑ व॒यं द॑दामहे ।\nश्चोत॑न्ति ते वसो स्तो॒का अधि॑ त्व॒चि प्रति॒ तान्दे॑व॒शो वि॑हि ॥",
     "iast": "oji̭ṣṭhaṃ te madhya̱to meda̱ udbhṛ̭ta̱ṃ pra tḙ va̱yaṃ da̭dāmahe |\nścota̭nti te vaso sto̱kā adhi̭ tva̱ci prati̱ tāndḙva̱śo vi̭hi ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 14,
+        "mantra": 4
+    },
     "number": 4,
     "text": "न ते॑ व॒र्तास्ति॒ राध॑स॒ इन्द्र॑ दे॒वो न मर्त्य॑ः ।\nयद्दित्स॑सि स्तु॒तो म॒घम् ॥",
     "iast": "na tḙ va̱rtāsti̱ rādha̭sa̱ indra̭ de̱vo na martya̭ḥ |\nyadditsa̭si stu̱to ma̱gham ||",

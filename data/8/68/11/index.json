@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 68,
+        "mantra": 11
+    },
     "number": 11,
     "text": "यस्य॑ ते स्वा॒दु स॒ख्यं स्वा॒द्वी प्रणी॑तिरद्रिवः ।\nय॒ज्ञो वि॑तन्त॒साय्य॑ः ॥",
     "iast": "yasya̭ te svā̱du sa̱khyaṃ svā̱dvī praṇī̭tiradrivaḥ |\nya̱jño vi̭tanta̱sāyya̭ḥ ||",

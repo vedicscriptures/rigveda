@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 15
+    },
     "number": 15,
     "text": "यू॒यं मर्तं॑ विपन्यवः प्रणे॒तार॑ इ॒त्था धि॒या ।\nश्रोता॑रो॒ याम॑हूतिषु ॥",
     "iast": "yū̱yaṃ marta̭ṃ vipanyavaḥ praṇe̱tāra̭ i̱tthā dhi̱yā |\nśrotā̭ro̱ yāma̭hūtiṣu ||",

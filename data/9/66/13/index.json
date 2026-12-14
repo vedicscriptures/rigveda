@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 13
+    },
     "number": 13,
     "text": "प्र ण॑ इन्दो म॒हे रण॒ आपो॑ अर्षन्ति॒ सिन्ध॑वः ।\nयद्गोभि॑र्वासयि॒ष्यसे॑ ॥",
     "iast": "pra ṇa̭ indo ma̱he raṇa̱ āpo̭ arṣanti̱ sindha̭vaḥ |\nyadgobhi̭rvāsayi̱ṣyasḙ ||",

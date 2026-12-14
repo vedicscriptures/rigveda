@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 133,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒वर्म॒ह इ॑न्द्र दादृ॒हि श्रु॒धी न॑ः शु॒शोच॒ हि द्यौः क्षा न भी॒षाँ अ॑द्रिवो घृ॒णान्न भी॒षाँ अ॑द्रिवः ।\nशु॒ष्मिन्त॑मो॒ हि शु॒ष्मिभि॑र्व॒धैरु॒ग्रेभि॒रीय॑से ।\nअपू॑रुषघ्नो अप्रतीत शूर॒ सत्व॑भिस्त्रिस॒प्तैः शू॑र॒ सत्व॑भिः ॥",
     "iast": "a̱varma̱ha i̭ndra dādṛ̱hi śru̱dhī na̭ḥ śu̱śoca̱ hi dyauḥ kṣā na bhī̱ṣām̐ a̭drivo ghṛ̱ṇānna bhī̱ṣām̐ a̭drivaḥ |\nśu̱ṣminta̭mo̱ hi śu̱ṣmibhi̭rva̱dhairu̱grebhi̱rīya̭se |\napṷ̄ruṣaghno apratīta śūra̱ satva̭bhistrisa̱ptaiḥ śṷ̄ra̱ satva̭bhiḥ ||",

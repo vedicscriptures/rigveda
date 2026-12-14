@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 17,
+        "mantra": 2
+    },
     "number": 2,
     "text": "आ त्वा॑ ब्रह्म॒युजा॒ हरी॒ वह॑तामिन्द्र के॒शिना॑ ।\nउप॒ ब्रह्मा॑णि नः शृणु ॥",
     "iast": "ā tvā̭ brahma̱yujā̱ harī̱ vaha̭tāmindra ke̱śinā̭ |\nupa̱ brahmā̭ṇi naḥ śṛṇu ||",

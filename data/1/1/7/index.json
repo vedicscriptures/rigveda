@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 1,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उप॑ त्वाग्ने दि॒वेदि॑वे॒ दोषा॑वस्तर्धि॒या व॒यम् ।\nनमो॒ भर॑न्त॒ एम॑सि ॥",
     "iast": "upa̭ tvāgne di̱vedi̭ve̱ doṣā̭vastardhi̱yā va̱yam |\nnamo̱ bhara̭nta̱ ema̭si ||",

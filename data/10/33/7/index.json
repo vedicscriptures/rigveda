@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 33,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अधि॑ पुत्रोपमश्रवो॒ नपा॑न्मित्रातिथेरिहि ।\nपि॒तुष्टे॑ अस्मि वन्दि॒ता ॥",
     "iast": "adhi̭ putropamaśravo̱ napā̭nmitrātitherihi |\npi̱tuṣṭḙ asmi vandi̱tā ||",

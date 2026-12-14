@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 57,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इन्द्रा॒ नु पू॒षणा॑ व॒यं स॒ख्याय॑ स्व॒स्तये॑ ।\nहु॒वेम॒ वाज॑सातये ॥",
     "iast": "indrā̱ nu pū̱ṣaṇā̭ va̱yaṃ sa̱khyāya̭ sva̱stayḙ |\nhu̱vema̱ vāja̭sātaye ||",

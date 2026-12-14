@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 151,
+        "mantra": 9
+    },
     "number": 9,
     "text": "रे॒वद्वयो॑ दधाथे रे॒वदा॑शाथे॒ नरा॑ मा॒याभि॑रि॒तऊ॑ति॒ माहि॑नम् ।\nन वां॒ द्यावोऽह॑भि॒र्नोत सिन्ध॑वो॒ न दे॑व॒त्वं प॒णयो॒ नान॑शुर्म॒घम् ॥",
     "iast": "re̱vadvayo̭ dadhāthe re̱vadā̭śāthe̱ narā̭ mā̱yābhi̭ri̱taṷ̄ti̱ māhi̭nam |\nna vā̱ṃ dyāvo'ha̭bhi̱rnota sindha̭vo̱ na dḙva̱tvaṃ pa̱ṇayo̱ nāna̭śurma̱gham ||",

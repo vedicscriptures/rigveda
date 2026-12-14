@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 94,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मा कस्य॑ नो॒ अर॑रुषो धू॒र्तिः प्रण॒ङ्मर्त्य॑स्य ।\nइन्द्रा॑ग्नी॒ शर्म॑ यच्छतम् ॥",
     "iast": "mā kasya̭ no̱ ara̭ruṣo dhū̱rtiḥ praṇa̱ṅmartya̭sya |\nindrā̭gnī̱ śarma̭ yacchatam ||",

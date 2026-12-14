@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 19
+    },
     "number": 19,
     "text": "स्तो॒ता यत्ते॒ अनु॑व्रत उ॒क्थान्यृ॑तु॒था द॒धे ।\nशुचि॑ः पाव॒क उ॑च्यते॒ सो अद्भु॑तः ॥",
     "iast": "sto̱tā yatte̱ anṷvrata u̱kthānyṛ̭tu̱thā da̱dhe |\nśuci̭ḥ pāva̱ka ṷcyate̱ so adbhṷtaḥ ||",

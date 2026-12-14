@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 33
+    },
     "number": 33,
     "text": "भ॒रद्वा॑जाय स॒प्रथ॒ः शर्म॑ यच्छ सहन्त्य ।\nअग्ने॒ वरे॑ण्यं॒ वसु॑ ॥",
     "iast": "bha̱radvā̭jāya sa̱pratha̱ḥ śarma̭ yaccha sahantya |\nagne̱ varḙṇya̱ṃ vasṷ ||",

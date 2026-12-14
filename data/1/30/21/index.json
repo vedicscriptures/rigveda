@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 21
+    },
     "number": 21,
     "text": "व॒यं हि ते॒ अम॑न्म॒ह्यान्ता॒दा प॑रा॒कात् ।\nअश्वे॒ न चि॑त्रे अरुषि ॥",
     "iast": "va̱yaṃ hi te̱ ama̭nma̱hyāntā̱dā pa̭rā̱kāt |\naśve̱ na ci̭tre aruṣi ||",

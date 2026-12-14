@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 38,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यद्यू॒यं पृ॑श्निमातरो॒ मर्ता॑स॒ः स्यात॑न ।\nस्तो॒ता वो॑ अ॒मृत॑ः स्यात् ॥",
     "iast": "yadyū̱yaṃ pṛ̭śnimātaro̱ martā̭sa̱ḥ syāta̭na |\nsto̱tā vo̭ a̱mṛta̭ḥ syāt ||",

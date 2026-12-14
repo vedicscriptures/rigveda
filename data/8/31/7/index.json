@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 31,
+        "mantra": 7
+    },
     "number": 7,
     "text": "न दे॒वाना॒मपि॑ ह्नुतः सुम॒तिं न जु॑गुक्षतः ।\nश्रवो॑ बृ॒हद्वि॑वासतः ॥",
     "iast": "na de̱vānā̱mapi̭ hnutaḥ suma̱tiṃ na jṷgukṣataḥ |\nśravo̭ bṛ̱hadvi̭vāsataḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 139,
+        "mantra": 9
+    },
     "number": 9,
     "text": "द॒ध्यङ्ह॑ मे ज॒नुषं॒ पूर्वो॒ अङ्गि॑राः प्रि॒यमे॑ध॒ः कण्वो॒ अत्रि॒र्मनु॑र्विदु॒स्ते मे॒ पूर्वे॒ मनु॑र्विदुः ।\nतेषां॑ दे॒वेष्वाय॑तिर॒स्माकं॒ तेषु॒ नाभ॑यः ।\nतेषां॑ प॒देन॒ मह्या न॑मे गि॒रेन्द्रा॒ग्नी आ न॑मे गि॒रा ॥",
     "iast": "da̱dhyaṅha̭ me ja̱nuṣa̱ṃ pūrvo̱ aṅgi̭rāḥ pri̱yamḙdha̱ḥ kaṇvo̱ atri̱rmanṷrvidu̱ste me̱ pūrve̱ manṷrviduḥ |\nteṣā̭ṃ de̱veṣvāya̭tira̱smāka̱ṃ teṣu̱ nābha̭yaḥ |\nteṣā̭ṃ pa̱dena̱ mahyā na̭me gi̱rendrā̱gnī ā na̭me gi̱rā ||",

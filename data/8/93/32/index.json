@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 32
+    },
     "number": 32,
     "text": "द्वि॒ता यो वृ॑त्र॒हन्त॑मो वि॒द इन्द्र॑ः श॒तक्र॑तुः ।\nउप॑ नो॒ हरि॑भिः सु॒तम् ॥",
     "iast": "dvi̱tā yo vṛ̭tra̱hanta̭mo vi̱da indra̭ḥ śa̱takra̭tuḥ |\nupa̭ no̱ hari̭bhiḥ su̱tam ||",

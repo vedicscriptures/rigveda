@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 21
+    },
     "number": 21,
     "text": "अ॒ग्निः शुचि॑व्रततम॒ः शुचि॒र्विप्र॒ः शुचि॑ः क॒विः ।\nशुची॑ रोचत॒ आहु॑तः ॥",
     "iast": "a̱gniḥ śuci̭vratatama̱ḥ śuci̱rvipra̱ḥ śuci̭ḥ ka̱viḥ |\nśucī̭ rocata̱ āhṷtaḥ ||",

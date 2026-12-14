@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 3,
+        "mantra": 23
+    },
     "number": 23,
     "text": "यस्मा॑ अ॒न्ये दश॒ प्रति॒ धुरं॒ वह॑न्ति॒ वह्न॑यः ।\nअस्तं॒ वयो॒ न तुग्र्य॑म् ॥",
     "iast": "yasmā̭ a̱nye daśa̱ prati̱ dhura̱ṃ vaha̭nti̱ vahna̭yaḥ |\nasta̱ṃ vayo̱ na tugrya̭m ||",

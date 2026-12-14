@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 50,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अतो॑ न॒ आ नॄनति॑थी॒नत॒ः पत्नी॑र्दशस्यत ।\nआ॒रे विश्वं॑ पथे॒ष्ठां द्वि॒षो यु॑योतु॒ यूयु॑विः ॥",
     "iast": "ato̭ na̱ ā nṝnati̭thī̱nata̱ḥ patnī̭rdaśasyata |\nā̱re viśva̭ṃ pathe̱ṣṭhāṃ dvi̱ṣo yṷyotu̱ yūyṷviḥ ||",

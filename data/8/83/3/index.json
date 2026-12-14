@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 83,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अति॑ नो विष्पि॒ता पु॒रु नौ॒भिर॒पो न प॑र्षथ ।\nयू॒यमृ॒तस्य॑ रथ्यः ॥",
     "iast": "ati̭ no viṣpi̱tā pu̱ru nau̱bhira̱po na pa̭rṣatha |\nyū̱yamṛ̱tasya̭ rathyaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 24
+    },
     "number": 24,
     "text": "वेत्था॒ हि निरृ॑तीनां॒ वज्र॑हस्त परि॒वृज॑म् ।\nअह॑रहः शु॒न्ध्युः प॑रि॒पदा॑मिव ॥",
     "iast": "vetthā̱ hi nirṛ̭tīnā̱ṃ vajra̭hasta pari̱vṛja̭m |\naha̭rahaḥ śu̱ndhyuḥ pa̭ri̱padā̭miva ||",

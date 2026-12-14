@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 10
+    },
     "number": 10,
     "text": "वृषा॑ पवस्व॒ धार॑या म॒रुत्व॑ते च मत्स॒रः ।\nविश्वा॒ दधा॑न॒ ओज॑सा ॥",
     "iast": "vṛṣā̭ pavasva̱ dhāra̭yā ma̱rutva̭te ca matsa̱raḥ |\nviśvā̱ dadhā̭na̱ oja̭sā ||",

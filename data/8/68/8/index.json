@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 68,
+        "mantra": 8
+    },
     "number": 8,
     "text": "न यस्य॑ ते शवसान स॒ख्यमा॒नंश॒ मर्त्य॑ः ।\nनकि॒ः शवां॑सि ते नशत् ॥",
     "iast": "na yasya̭ te śavasāna sa̱khyamā̱naṃśa̱ martya̭ḥ |\nnaki̱ḥ śavā̭ṃsi te naśat ||",

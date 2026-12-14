@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 69,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अतीदु॑ श॒क्र ओ॑हत॒ इन्द्रो॒ विश्वा॒ अति॒ द्विष॑ः ।\nभि॒नत्क॒नीन॑ ओद॒नं प॒च्यमा॑नं प॒रो गि॒रा ॥",
     "iast": "atīdṷ śa̱kra o̭hata̱ indro̱ viśvā̱ ati̱ dviṣa̭ḥ |\nbhi̱natka̱nīna̭ oda̱naṃ pa̱cyamā̭naṃ pa̱ro gi̱rā ||",

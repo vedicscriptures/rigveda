@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 82,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अस्य॒ हि स्वय॑शस्तरं सवि॒तुः कच्च॒न प्रि॒यम् ।\nन मि॒नन्ति॑ स्व॒राज्य॑म् ॥",
     "iast": "asya̱ hi svaya̭śastaraṃ savi̱tuḥ kacca̱na pri̱yam |\nna mi̱nanti̭ sva̱rājya̭m ||",

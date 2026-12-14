@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 12,
+        "mantra": 5
+    },
     "number": 5,
     "text": "घृता॑हवन दीदिव॒ः प्रति॑ ष्म॒ रिष॑तो दह ।\nअग्ने॒ त्वं र॑क्ष॒स्विन॑ः ॥",
     "iast": "ghṛtā̭havana dīdiva̱ḥ prati̭ ṣma̱ riṣa̭to daha |\nagne̱ tvaṃ ra̭kṣa̱svina̭ḥ ||",

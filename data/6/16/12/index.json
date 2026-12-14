@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 12
+    },
     "number": 12,
     "text": "स न॑ः पृ॒थु श्र॒वाय्य॒मच्छा॑ देव विवाससि ।\nबृ॒हद॑ग्ने सु॒वीर्य॑म् ॥",
     "iast": "sa na̭ḥ pṛ̱thu śra̱vāyya̱macchā̭ deva vivāsasi |\nbṛ̱hada̭gne su̱vīrya̭m ||",

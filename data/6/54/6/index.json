@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 54,
+        "mantra": 6
+    },
     "number": 6,
     "text": "पूष॒न्ननु॒ प्र गा इ॑हि॒ यज॑मानस्य सुन्व॒तः ।\nअ॒स्माकं॑ स्तुव॒तामु॒त ॥",
     "iast": "pūṣa̱nnanu̱ pra gā i̭hi̱ yaja̭mānasya sunva̱taḥ |\na̱smāka̭ṃ stuva̱tāmu̱ta ||",

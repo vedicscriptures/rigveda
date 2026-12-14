@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 47,
+        "mantra": 7
+    },
     "number": 7,
     "text": "न तं ति॒ग्मं च॒न त्यजो॒ न द्रा॑सद॒भि तं गु॒रु ।\nयस्मा॑ उ॒ शर्म॑ स॒प्रथ॒ आदि॑त्यासो॒ अरा॑ध्वमने॒हसो॑ व ऊ॒तय॑ः सुऊ॒तयो॑ व ऊ॒तय॑ः ॥",
     "iast": "na taṃ ti̱gmaṃ ca̱na tyajo̱ na drā̭sada̱bhi taṃ gu̱ru |\nyasmā̭ u̱ śarma̭ sa̱pratha̱ ādi̭tyāso̱ arā̭dhvamane̱haso̭ va ū̱taya̭ḥ suū̱tayo̭ va ū̱taya̭ḥ ||",

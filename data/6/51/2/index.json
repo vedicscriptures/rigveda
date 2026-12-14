@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 51,
+        "mantra": 2
+    },
     "number": 2,
     "text": "वेद॒ यस्त्रीणि॑ वि॒दथा॑न्येषां दे॒वानां॒ जन्म॑ सनु॒तरा च॒ विप्र॑ः ।\nऋ॒जु मर्ते॑षु वृजि॒ना च॒ पश्य॑न्न॒भि च॑ष्टे॒ सूरो॑ अ॒र्य एवा॑न् ॥",
     "iast": "veda̱ yastrīṇi̭ vi̱dathā̭nyeṣāṃ de̱vānā̱ṃ janma̭ sanu̱tarā ca̱ vipra̭ḥ |\nṛ̱ju martḙṣu vṛji̱nā ca̱ paśya̭nna̱bhi ca̭ṣṭe̱ sūro̭ a̱rya evā̭n ||",

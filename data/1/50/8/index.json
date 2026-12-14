@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 50,
+        "mantra": 8
+    },
     "number": 8,
     "text": "स॒प्त त्वा॑ ह॒रितो॒ रथे॒ वह॑न्ति देव सूर्य ।\nशो॒चिष्के॑शं विचक्षण ॥",
     "iast": "sa̱pta tvā̭ ha̱rito̱ rathe̱ vaha̭nti deva sūrya |\nśo̱ciṣkḙśaṃ vicakṣaṇa ||",

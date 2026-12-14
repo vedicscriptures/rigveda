@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 40,
+        "mantra": 1
+    },
     "number": 1,
     "text": "सोमा॑पूषणा॒ जन॑ना रयी॒णां जन॑ना दि॒वो जन॑ना पृथि॒व्याः ।\nजा॒तौ विश्व॑स्य॒ भुव॑नस्य गो॒पौ दे॒वा अ॑कृण्वन्न॒मृत॑स्य॒ नाभि॑म् ॥",
     "iast": "somā̭pūṣaṇā̱ jana̭nā rayī̱ṇāṃ jana̭nā di̱vo jana̭nā pṛthi̱vyāḥ |\njā̱tau viśva̭sya̱ bhuva̭nasya go̱pau de̱vā a̭kṛṇvanna̱mṛta̭sya̱ nābhi̭m ||",

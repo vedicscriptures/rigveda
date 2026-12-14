@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 10,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्वं नो॑ अग्ने अङ्गिरः स्तु॒तः स्तवा॑न॒ आ भ॑र ।\nहोत॑र्विभ्वा॒सहं॑ र॒यिं स्तो॒तृभ्य॒ः स्तव॑से च न उ॒तैधि॑ पृ॒त्सु नो॑ वृ॒धे ॥",
     "iast": "tvaṃ no̭ agne aṅgiraḥ stu̱taḥ stavā̭na̱ ā bha̭ra |\nhota̭rvibhvā̱saha̭ṃ ra̱yiṃ sto̱tṛbhya̱ḥ stava̭se ca na u̱taidhi̭ pṛ̱tsu no̭ vṛ̱dhe ||",

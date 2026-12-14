@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 66,
+        "mantra": 6
+    },
     "number": 6,
     "text": "चि॒त्रो यदभ्रा॑ट् छ्वे॒तो न वि॒क्षु रथो॒ न रु॒क्मी त्वे॒षः स॒मत्सु॑ ॥",
     "iast": "ci̱tro yadabhrā̭ṭ chve̱to na vi̱kṣu ratho̱ na ru̱kmī tve̱ṣaḥ sa̱matsṷ ||",

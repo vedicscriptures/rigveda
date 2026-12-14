@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 31,
+        "mantra": 8
+    },
     "number": 8,
     "text": "तं त्वा॑ म॒रुत्व॑ती॒ परि॒ भुव॒द्वाणी॑ स॒याव॑री ।\nनक्ष॑माणा स॒ह द्युभि॑ः ॥",
     "iast": "taṃ tvā̭ ma̱rutva̭tī̱ pari̱ bhuva̱dvāṇī̭ sa̱yāva̭rī |\nnakṣa̭māṇā sa̱ha dyubhi̭ḥ ||",

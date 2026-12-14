@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 12,
+        "mantra": 3
+    },
     "number": 3,
     "text": "म॒द॒च्युत्क्षे॑ति॒ साद॑ने॒ सिन्धो॑रू॒र्मा वि॑प॒श्चित् ।\nसोमो॑ गौ॒री अधि॑ श्रि॒तः ॥",
     "iast": "ma̱da̱cyutkṣḙti̱ sāda̭ne̱ sindho̭rū̱rmā vi̭pa̱ścit |\nsomo̭ gau̱rī adhi̭ śri̱taḥ ||",

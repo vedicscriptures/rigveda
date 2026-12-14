@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 17
+    },
     "number": 17,
     "text": "उ॒त त्वा॑ग्ने॒ मम॒ स्तुतो॑ वा॒श्राय॑ प्रति॒हर्य॑ते ।\nगो॒ष्ठं गाव॑ इवाशत ॥",
     "iast": "u̱ta tvā̭gne̱ mama̱ stuto̭ vā̱śrāya̭ prati̱harya̭te |\ngo̱ṣṭhaṃ gāva̭ ivāśata ||",

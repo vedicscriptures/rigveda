@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 56,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तं गू॒र्तयो॑ नेम॒न्निष॒ः परी॑णसः समु॒द्रं न सं॒चर॑णे सनि॒ष्यव॑ः ।\nपतिं॒ दक्ष॑स्य वि॒दथ॑स्य॒ नू सहो॑ गि॒रिं न वे॒ना अधि॑ रोह॒ तेज॑सा ॥",
     "iast": "taṃ gū̱rtayo̭ nema̱nniṣa̱ḥ parī̭ṇasaḥ samu̱draṃ na sa̱ṃcara̭ṇe sani̱ṣyava̭ḥ |\npati̱ṃ dakṣa̭sya vi̱datha̭sya̱ nū saho̭ gi̱riṃ na ve̱nā adhi̭ roha̱ teja̭sā ||",

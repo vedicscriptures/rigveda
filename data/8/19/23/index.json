@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 23
+    },
     "number": 23,
     "text": "यदी॑ घृ॒तेभि॒राहु॑तो॒ वाशी॑म॒ग्निर्भर॑त॒ उच्चाव॑ च ।\nअसु॑र इव नि॒र्णिज॑म् ॥",
     "iast": "yadī̭ ghṛ̱tebhi̱rāhṷto̱ vāśī̭ma̱gnirbhara̭ta̱ uccāva̭ ca |\nasṷra iva ni̱rṇija̭m ||",

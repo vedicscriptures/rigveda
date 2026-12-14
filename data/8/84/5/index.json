@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 84,
+        "mantra": 5
+    },
     "number": 5,
     "text": "दाशे॑म॒ कस्य॒ मन॑सा य॒ज्ञस्य॑ सहसो यहो ।\nकदु॑ वोच इ॒दं नम॑ः ॥",
     "iast": "dāśḙma̱ kasya̱ mana̭sā ya̱jñasya̭ sahaso yaho |\nkadṷ voca i̱daṃ nama̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 43,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यः शु॒क्र इ॑व॒ सूर्यो॒ हिर॑ण्यमिव॒ रोच॑ते ।\nश्रेष्ठो॑ दे॒वानां॒ वसु॑ः ॥",
     "iast": "yaḥ śu̱kra i̭va̱ sūryo̱ hira̭ṇyamiva̱ roca̭te |\nśreṣṭho̭ de̱vānā̱ṃ vasṷḥ ||",

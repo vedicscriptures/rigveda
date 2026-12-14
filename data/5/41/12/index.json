@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 41,
+        "mantra": 12
+    },
     "number": 12,
     "text": "शृ॒णोतु॑ न ऊ॒र्जां पति॒र्गिर॒ः स नभ॒स्तरी॑याँ इषि॒रः परि॑ज्मा ।\nशृ॒ण्वन्त्वाप॒ः पुरो॒ न शु॒भ्राः परि॒ स्रुचो॑ बबृहा॒णस्याद्रे॑ः ॥",
     "iast": "śṛ̱ṇotṷ na ū̱rjāṃ pati̱rgira̱ḥ sa nabha̱starī̭yām̐ iṣi̱raḥ pari̭jmā |\nśṛ̱ṇvantvāpa̱ḥ puro̱ na śu̱bhrāḥ pari̱ sruco̭ babṛhā̱ṇasyādrḙḥ ||",

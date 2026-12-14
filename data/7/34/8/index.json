@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 8
+    },
     "number": 8,
     "text": "ह्वया॑मि दे॒वाँ अया॑तुरग्ने॒ साध॑न्नृ॒तेन॒ धियं॑ दधामि ॥",
     "iast": "hvayā̭mi de̱vām̐ ayā̭turagne̱ sādha̭nnṛ̱tena̱ dhiya̭ṃ dadhāmi ||",

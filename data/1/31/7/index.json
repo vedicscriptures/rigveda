@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 31,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्वं तम॑ग्ने अमृत॒त्व उ॑त्त॒मे मर्तं॑ दधासि॒ श्रव॑से दि॒वेदि॑वे ।\nयस्ता॑तृषा॒ण उ॒भया॑य॒ जन्म॑ने॒ मय॑ः कृ॒णोषि॒ प्रय॒ आ च॑ सू॒रये॑ ॥",
     "iast": "tvaṃ tama̭gne amṛta̱tva ṷtta̱me marta̭ṃ dadhāsi̱ śrava̭se di̱vedi̭ve |\nyastā̭tṛṣā̱ṇa u̱bhayā̭ya̱ janma̭ne̱ maya̭ḥ kṛ̱ṇoṣi̱ praya̱ ā ca̭ sū̱rayḙ ||",

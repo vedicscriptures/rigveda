@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 180,
+        "mantra": 6
+    },
     "number": 6,
     "text": "नि यद्यु॒वेथे॑ नि॒युत॑ः सुदानू॒ उप॑ स्व॒धाभि॑ः सृजथ॒ः पुरं॑धिम् ।\nप्रेष॒द्वेष॒द्वातो॒ न सू॒रिरा म॒हे द॑दे सुव्र॒तो न वाज॑म् ॥",
     "iast": "ni yadyu̱vethḙ ni̱yuta̭ḥ sudānū̱ upa̭ sva̱dhābhi̭ḥ sṛjatha̱ḥ pura̭ṃdhim |\npreṣa̱dveṣa̱dvāto̱ na sū̱rirā ma̱he da̭de suvra̱to na vāja̭m ||",

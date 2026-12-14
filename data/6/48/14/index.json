@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 48,
+        "mantra": 14
+    },
     "number": 14,
     "text": "तं व॒ इन्द्रं॒ न सु॒क्रतुं॒ वरु॑णमिव मा॒यिन॑म् ।\nअ॒र्य॒मणं॒ न म॒न्द्रं सृ॒प्रभो॑जसं॒ विष्णुं॒ न स्तु॑ष आ॒दिशे॑ ॥",
     "iast": "taṃ va̱ indra̱ṃ na su̱kratu̱ṃ varṷṇamiva mā̱yina̭m |\na̱rya̱maṇa̱ṃ na ma̱ndraṃ sṛ̱prabho̭jasa̱ṃ viṣṇu̱ṃ na stṷṣa ā̱diśḙ ||",

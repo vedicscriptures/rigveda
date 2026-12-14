@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 39,
+        "mantra": 8
+    },
     "number": 8,
     "text": "ज्योति॑र्य॒ज्ञाय॒ रोद॑सी॒ अनु॑ ष्यादा॒रे स्या॑म दुरि॒तस्य॒ भूरे॑ः ।\nभूरि॑ चि॒द्धि तु॑ज॒तो मर्त्य॑स्य सुपा॒रासो॑ वसवो ब॒र्हणा॑वत् ॥",
     "iast": "jyoti̭rya̱jñāya̱ roda̭sī̱ anṷ ṣyādā̱re syā̭ma duri̱tasya̱ bhūrḙḥ |\nbhūri̭ ci̱ddhi tṷja̱to martya̭sya supā̱rāso̭ vasavo ba̱rhaṇā̭vat ||",

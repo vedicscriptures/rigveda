@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 21,
+        "mantra": 4
+    },
     "number": 4,
     "text": "व॒यं हि त्वा॒ बन्धु॑मन्तमब॒न्धवो॒ विप्रा॑स इन्द्र येमि॒म ।\nया ते॒ धामा॑नि वृषभ॒ तेभि॒रा ग॑हि॒ विश्वे॑भि॒ः सोम॑पीतये ॥",
     "iast": "va̱yaṃ hi tvā̱ bandhṷmantamaba̱ndhavo̱ viprā̭sa indra yemi̱ma |\nyā te̱ dhāmā̭ni vṛṣabha̱ tebhi̱rā ga̭hi̱ viśvḙbhi̱ḥ soma̭pītaye ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 107,
+        "mantra": 5
+    },
     "number": 5,
     "text": "दक्षि॑णावान्प्रथ॒मो हू॒त ए॑ति॒ दक्षि॑णावान्ग्राम॒णीरग्र॑मेति ।\nतमे॒व म॑न्ये नृ॒पतिं॒ जना॑नां॒ यः प्र॑थ॒मो दक्षि॑णामावि॒वाय॑ ॥",
     "iast": "dakṣi̭ṇāvānpratha̱mo hū̱ta ḙti̱ dakṣi̭ṇāvāngrāma̱ṇīragra̭meti |\ntame̱va ma̭nye nṛ̱pati̱ṃ janā̭nā̱ṃ yaḥ pra̭tha̱mo dakṣi̭ṇāmāvi̱vāya̭ ||",

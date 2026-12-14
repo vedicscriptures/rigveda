@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 162,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यस्ते॒ हन्ति॑ प॒तय॑न्तं निष॒त्स्नुं यः स॑रीसृ॒पम् ।\nजा॒तं यस्ते॒ जिघां॑सति॒ तमि॒तो ना॑शयामसि ॥",
     "iast": "yaste̱ hanti̭ pa̱taya̭ntaṃ niṣa̱tsnuṃ yaḥ sa̭rīsṛ̱pam |\njā̱taṃ yaste̱ jighā̭ṃsati̱ tami̱to nā̭śayāmasi ||",

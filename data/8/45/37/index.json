@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 37
+    },
     "number": 37,
     "text": "को नु म॑र्या॒ अमि॑थित॒ः सखा॒ सखा॑यमब्रवीत् ।\nज॒हा को अ॒स्मदी॑षते ॥",
     "iast": "ko nu ma̭ryā̱ ami̭thita̱ḥ sakhā̱ sakhā̭yamabravīt |\nja̱hā ko a̱smadī̭ṣate ||",

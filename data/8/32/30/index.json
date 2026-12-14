@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 32,
+        "mantra": 30
+    },
     "number": 30,
     "text": "अ॒र्वाञ्चं॑ त्वा पुरुष्टुत प्रि॒यमे॑धस्तुता॒ हरी॑ ।\nसो॒म॒पेया॑य वक्षतः ॥",
     "iast": "a̱rvāñca̭ṃ tvā puruṣṭuta pri̱yamḙdhastutā̱ harī̭ |\nso̱ma̱peyā̭ya vakṣataḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 7,
+        "mantra": 5
+    },
     "number": 5,
     "text": "जा॒नन्ति॒ वृष्णो॑ अरु॒षस्य॒ शेव॑मु॒त ब्र॒ध्नस्य॒ शास॑ने रणन्ति ।\nदि॒वो॒रुच॑ः सु॒रुचो॒ रोच॑माना॒ इळा॒ येषां॒ गण्या॒ माहि॑ना॒ गीः ॥",
     "iast": "jā̱nanti̱ vṛṣṇo̭ aru̱ṣasya̱ śeva̭mu̱ta bra̱dhnasya̱ śāsa̭ne raṇanti |\ndi̱vo̱ruca̭ḥ su̱ruco̱ roca̭mānā̱ iḻā̱ yeṣā̱ṃ gaṇyā̱ māhi̭nā̱ gīḥ ||",

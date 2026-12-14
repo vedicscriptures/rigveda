@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 41,
+        "mantra": 5
+    },
     "number": 5,
     "text": "म॒तय॑ः सोम॒पामु॒रुं रि॒हन्ति॒ शव॑स॒स्पति॑म् ।\nइन्द्रं॑ व॒त्सं न मा॒तर॑ः ॥",
     "iast": "ma̱taya̭ḥ soma̱pāmu̱ruṃ ri̱hanti̱ śava̭sa̱spati̭m |\nindra̭ṃ va̱tsaṃ na mā̱tara̭ḥ ||",

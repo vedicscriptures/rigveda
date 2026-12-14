@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 41
+    },
     "number": 41,
     "text": "म॒हत्तत्सोमो॑ महि॒षश्च॑कारा॒पां यद्गर्भोऽवृ॑णीत दे॒वान् ।\nअद॑धा॒दिन्द्रे॒ पव॑मान॒ ओजोऽज॑नय॒त्सूर्ये॒ ज्योति॒रिन्दु॑ः ॥",
     "iast": "ma̱hattatsomo̭ mahi̱ṣaśca̭kārā̱pāṃ yadgarbho'vṛ̭ṇīta de̱vān |\nada̭dhā̱dindre̱ pava̭māna̱ ojo'ja̭naya̱tsūrye̱ jyoti̱rindṷḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 25
+    },
     "number": 25,
     "text": "यथा॑ चि॒त्कण्व॒माव॑तं प्रि॒यमे॑धमुपस्तु॒तम् ।\nअत्रिं॑ शि॒ञ्जार॑मश्विना ॥",
     "iast": "yathā̭ ci̱tkaṇva̱māva̭taṃ pri̱yamḙdhamupastu̱tam |\natri̭ṃ śi̱ñjāra̭maśvinā ||",

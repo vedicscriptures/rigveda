@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 42,
+        "mantra": 2
+    },
     "number": 2,
     "text": "एमे॑नं प्र॒त्येत॑न॒ सोमे॑भिः सोम॒पात॑मम् ।\nअम॑त्रेभिरृजी॒षिण॒मिन्द्रं॑ सु॒तेभि॒रिन्दु॑भिः ॥",
     "iast": "emḙnaṃ pra̱tyeta̭na̱ somḙbhiḥ soma̱pāta̭mam |\nama̭trebhirṛjī̱ṣiṇa̱mindra̭ṃ su̱tebhi̱rindṷbhiḥ ||",

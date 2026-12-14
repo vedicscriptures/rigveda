@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 16,
+        "mantra": 3
+    },
     "number": 3,
     "text": "उद॑स्य शो॒चिर॑स्थादा॒जुह्वा॑नस्य मी॒ळ्हुष॑ः ।\nउद्धू॒मासो॑ अरु॒षासो॑ दिवि॒स्पृश॒ः सम॒ग्निमि॑न्धते॒ नर॑ः ॥",
     "iast": "uda̭sya śo̱cira̭sthādā̱juhvā̭nasya mī̱ḻhuṣa̭ḥ |\nuddhū̱māso̭ aru̱ṣāso̭ divi̱spṛśa̱ḥ sama̱gnimi̭ndhate̱ nara̭ḥ ||",

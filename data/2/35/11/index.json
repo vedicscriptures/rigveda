@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 35,
+        "mantra": 11
+    },
     "number": 11,
     "text": "तद॒स्यानी॑कमु॒त चारु॒ नामा॑पी॒च्यं॑ वर्धते॒ नप्तु॑र॒पाम् ।\nयमि॒न्धते॑ युव॒तय॒ः समि॒त्था हिर॑ण्यवर्णं घृ॒तमन्न॑मस्य ॥",
     "iast": "tada̱syānī̭kamu̱ta cāru̱ nāmā̭pī̱cya̭ṃ vardhate̱ naptṷra̱pām |\nyami̱ndhatḙ yuva̱taya̱ḥ sami̱tthā hira̭ṇyavarṇaṃ ghṛ̱tamanna̭masya ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 69,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒भि प्र गोप॑तिं गि॒रेन्द्र॑मर्च॒ यथा॑ वि॒दे ।\nसू॒नुं स॒त्यस्य॒ सत्प॑तिम् ॥",
     "iast": "a̱bhi pra gopa̭tiṃ gi̱rendra̭marca̱ yathā̭ vi̱de |\nsū̱nuṃ sa̱tyasya̱ satpa̭tim ||",

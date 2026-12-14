@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 73,
+        "mantra": 2
+    },
     "number": 2,
     "text": "न्यु॑ प्रि॒यो मनु॑षः सादि॒ होता॒ नास॑त्या॒ यो यज॑ते॒ वन्द॑ते च ।\nअ॒श्नी॒तं मध्वो॑ अश्विना उपा॒क आ वां॑ वोचे वि॒दथे॑षु॒ प्रय॑स्वान् ॥",
     "iast": "nyṷ pri̱yo manṷṣaḥ sādi̱ hotā̱ nāsa̭tyā̱ yo yaja̭te̱ vanda̭te ca |\na̱śnī̱taṃ madhvo̭ aśvinā upā̱ka ā vā̭ṃ voce vi̱dathḙṣu̱ praya̭svān ||",

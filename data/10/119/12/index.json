@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 119,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अ॒हम॑स्मि महाम॒हो॑ऽभिन॒भ्यमुदी॑षितः ।\nकु॒वित्सोम॒स्यापा॒मिति॑ ॥",
     "iast": "a̱hama̭smi mahāma̱ho̭'bhina̱bhyamudī̭ṣitaḥ |\nku̱vitsoma̱syāpā̱miti̭ ||",

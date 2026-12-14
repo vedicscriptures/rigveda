@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 1
+    },
     "number": 1,
     "text": "के ष्ठा॑ नर॒ः श्रेष्ठ॑तमा॒ य एक॑एक आय॒य ।\nप॒र॒मस्या॑ः परा॒वत॑ः ॥",
     "iast": "ke ṣṭhā̭ nara̱ḥ śreṣṭha̭tamā̱ ya eka̭eka āya̱ya |\npa̱ra̱masyā̭ḥ parā̱vata̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 81,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ए॒ते त॑ इन्द्र ज॒न्तवो॒ विश्वं॑ पुष्यन्ति॒ वार्य॑म् ।\nअ॒न्तर्हि ख्यो जना॑नाम॒र्यो वेदो॒ अदा॑शुषां॒ तेषां॑ नो॒ वेद॒ आ भ॑र ॥",
     "iast": "e̱te ta̭ indra ja̱ntavo̱ viśva̭ṃ puṣyanti̱ vārya̭m |\na̱ntarhi khyo janā̭nāma̱ryo vedo̱ adā̭śuṣā̱ṃ teṣā̭ṃ no̱ veda̱ ā bha̭ra ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 190,
+        "mantra": 1
+    },
     "number": 1,
     "text": "ऋ॒तं च॑ स॒त्यं चा॒भी॑द्धा॒त्तप॒सोऽध्य॑जायत ।\nततो॒ रात्र्य॑जायत॒ तत॑ः समु॒द्रो अ॑र्ण॒वः ॥",
     "iast": "ṛ̱taṃ ca̭ sa̱tyaṃ cā̱bhī̭ddhā̱ttapa̱so'dhya̭jāyata |\ntato̱ rātrya̭jāyata̱ tata̭ḥ samu̱dro a̭rṇa̱vaḥ ||",

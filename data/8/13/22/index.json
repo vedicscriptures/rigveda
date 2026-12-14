@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 22
+    },
     "number": 22,
     "text": "क॒दा त॑ इन्द्र गिर्वणः स्तो॒ता भ॑वाति॒ शंत॑मः ।\nक॒दा नो॒ गव्ये॒ अश्व्ये॒ वसौ॑ दधः ॥",
     "iast": "ka̱dā ta̭ indra girvaṇaḥ sto̱tā bha̭vāti̱ śaṃta̭maḥ |\nka̱dā no̱ gavye̱ aśvye̱ vasaṷ dadhaḥ ||",

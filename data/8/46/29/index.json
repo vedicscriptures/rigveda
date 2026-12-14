@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 29
+    },
     "number": 29,
     "text": "अध॑ प्रि॒यमि॑षि॒राय॑ ष॒ष्टिं स॒हस्रा॑सनम् ।\nअश्वा॑ना॒मिन्न वृष्णा॑म् ॥",
     "iast": "adha̭ pri̱yami̭ṣi̱rāya̭ ṣa̱ṣṭiṃ sa̱hasrā̭sanam |\naśvā̭nā̱minna vṛṣṇā̭m ||",

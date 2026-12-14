@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 37
+    },
     "number": 37,
     "text": "यज॑ध्वैनं प्रियमेधा॒ इन्द्रं॑ स॒त्राचा॒ मन॑सा ।\nयो भूत्सोमै॑ः स॒त्यम॑द्वा ॥",
     "iast": "yaja̭dhvainaṃ priyamedhā̱ indra̭ṃ sa̱trācā̱ mana̭sā |\nyo bhūtsomai̭ḥ sa̱tyama̭dvā ||",

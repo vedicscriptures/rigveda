@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 36,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स वह्नि॑ः सोम॒ जागृ॑वि॒ः पव॑स्व देव॒वीरति॑ ।\nअ॒भि कोशं॑ मधु॒श्चुत॑म् ॥",
     "iast": "sa vahni̭ḥ soma̱ jāgṛ̭vi̱ḥ pava̭sva deva̱vīrati̭ |\na̱bhi kośa̭ṃ madhu̱ścuta̭m ||",

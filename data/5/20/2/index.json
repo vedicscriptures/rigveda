@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 20,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ये अ॑ग्ने॒ नेरय॑न्ति ते वृ॒द्धा उ॒ग्रस्य॒ शव॑सः ।\nअप॒ द्वेषो॒ अप॒ ह्वरो॒ऽन्यव्र॑तस्य सश्चिरे ॥",
     "iast": "ye a̭gne̱ neraya̭nti te vṛ̱ddhā u̱grasya̱ śava̭saḥ |\napa̱ dveṣo̱ apa̱ hvaro̱'nyavra̭tasya saścire ||",

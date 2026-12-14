@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 69,
+        "mantra": 4
+    },
     "number": 4,
     "text": "या ध॒र्तारा॒ रज॑सो रोच॒नस्यो॒तादि॒त्या दि॒व्या पार्थि॑वस्य ।\nन वां॑ दे॒वा अ॒मृता॒ आ मि॑नन्ति व्र॒तानि॑ मित्रावरुणा ध्रु॒वाणि॑ ॥",
     "iast": "yā dha̱rtārā̱ raja̭so roca̱nasyo̱tādi̱tyā di̱vyā pārthi̭vasya |\nna vā̭ṃ de̱vā a̱mṛtā̱ ā mi̭nanti vra̱tāni̭ mitrāvaruṇā dhru̱vāṇi̭ ||",

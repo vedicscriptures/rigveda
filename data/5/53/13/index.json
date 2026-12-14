@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 53,
+        "mantra": 13
+    },
     "number": 13,
     "text": "येन॑ तो॒काय॒ तन॑याय धा॒न्यं१॒॑ बीजं॒ वह॑ध्वे॒ अक्षि॑तम् ।\nअ॒स्मभ्यं॒ तद्ध॑त्तन॒ यद्व॒ ईम॑हे॒ राधो॑ वि॒श्वायु॒ सौभ॑गम् ॥",
     "iast": "yena̭ to̱kāya̱ tana̭yāya dhā̱nyaṃ1̱̭ bīja̱ṃ vaha̭dhve̱ akṣi̭tam |\na̱smabhya̱ṃ taddha̭ttana̱ yadva̱ īma̭he̱ rādho̭ vi̱śvāyu̱ saubha̭gam ||",

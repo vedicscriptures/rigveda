@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 15,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒यं यः सृञ्ज॑ये पु॒रो दै॑ववा॒ते स॑मि॒ध्यते॑ ।\nद्यु॒माँ अ॑मित्र॒दम्भ॑नः ॥",
     "iast": "a̱yaṃ yaḥ sṛñja̭ye pu̱ro dai̭vavā̱te sa̭mi̱dhyatḙ |\ndyu̱mām̐ a̭mitra̱dambha̭naḥ ||",

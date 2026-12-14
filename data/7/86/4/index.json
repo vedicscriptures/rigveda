@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 86,
+        "mantra": 4
+    },
     "number": 4,
     "text": "किमाग॑ आस वरुण॒ ज्येष्ठं॒ यत्स्तो॒तारं॒ जिघां॑ससि॒ सखा॑यम् ।\nप्र तन्मे॑ वोचो दूळभ स्वधा॒वोऽव॑ त्वाने॒ना नम॑सा तु॒र इ॑याम् ॥",
     "iast": "kimāga̭ āsa varuṇa̱ jyeṣṭha̱ṃ yatsto̱tāra̱ṃ jighā̭ṃsasi̱ sakhā̭yam |\npra tanmḙ voco dūḻabha svadhā̱vo'va̭ tvāne̱nā nama̭sā tu̱ra i̭yām ||",

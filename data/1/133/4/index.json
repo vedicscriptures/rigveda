@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 133,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यासां॑ ति॒स्रः प॑ञ्चा॒शतो॑ऽभिव्ल॒ङ्गैर॒पाव॑पः ।\nतत्सु ते॑ मनायति त॒कत्सु ते॑ मनायति ॥",
     "iast": "yāsā̭ṃ ti̱sraḥ pa̭ñcā̱śato̭'bhivla̱ṅgaira̱pāva̭paḥ |\ntatsu tḙ manāyati ta̱katsu tḙ manāyati ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 68,
+        "mantra": 1
+    },
     "number": 1,
     "text": "श्री॒णन्नुप॑ स्था॒द्दिवं॑ भुर॒ण्युः स्था॒तुश्च॒रथ॑म॒क्तून्व्यू॑र्णोत् ॥",
     "iast": "śrī̱ṇannupa̭ sthā̱ddiva̭ṃ bhura̱ṇyuḥ sthā̱tuśca̱ratha̭ma̱ktūnvyṷ̄rṇot ||",

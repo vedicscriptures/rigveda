@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 51,
+        "mantra": 8
+    },
     "number": 8,
     "text": "ता आ च॑रन्ति सम॒ना पु॒रस्ता॑त्समा॒नत॑ः सम॒ना प॑प्रथा॒नाः ।\nऋ॒तस्य॑ दे॒वीः सद॑सो बुधा॒ना गवां॒ न सर्गा॑ उ॒षसो॑ जरन्ते ॥",
     "iast": "tā ā ca̭ranti sama̱nā pu̱rastā̭tsamā̱nata̭ḥ sama̱nā pa̭prathā̱nāḥ |\nṛ̱tasya̭ de̱vīḥ sada̭so budhā̱nā gavā̱ṃ na sargā̭ u̱ṣaso̭ jarante ||",

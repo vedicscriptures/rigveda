@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 9,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒प्सु मे॒ सोमो॑ अब्रवीद॒न्तर्विश्वा॑नि भेष॒जा ।\nअ॒ग्निं च॑ वि॒श्वश॑म्भुवम् ॥",
     "iast": "a̱psu me̱ somo̭ abravīda̱ntarviśvā̭ni bheṣa̱jā |\na̱gniṃ ca̭ vi̱śvaśa̭mbhuvam ||",

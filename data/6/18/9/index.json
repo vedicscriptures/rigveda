@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 18,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उ॒दाव॑ता॒ त्वक्ष॑सा॒ पन्य॑सा च वृत्र॒हत्या॑य॒ रथ॑मिन्द्र तिष्ठ ।\nधि॒ष्व वज्रं॒ हस्त॒ आ द॑क्षिण॒त्राभि प्र म॑न्द पुरुदत्र मा॒याः ॥",
     "iast": "u̱dāva̭tā̱ tvakṣa̭sā̱ panya̭sā ca vṛtra̱hatyā̭ya̱ ratha̭mindra tiṣṭha |\ndhi̱ṣva vajra̱ṃ hasta̱ ā da̭kṣiṇa̱trābhi pra ma̭nda purudatra mā̱yāḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 14,
+        "mantra": 2
+    },
     "number": 2,
     "text": "शिक्षे॑यमस्मै॒ दित्से॑यं॒ शची॑पते मनी॒षिणे॑ ।\nयद॒हं गोप॑ति॒ः स्याम् ॥",
     "iast": "śikṣḙyamasmai̱ ditsḙya̱ṃ śacī̭pate manī̱ṣiṇḙ |\nyada̱haṃ gopa̭ti̱ḥ syām ||",

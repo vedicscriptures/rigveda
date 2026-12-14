@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 2
+    },
     "number": 2,
     "text": "इष॒मूर्जं॑ च पिन्वस॒ इन्द्रा॑य मत्स॒रिन्त॑मः ।\nच॒मूष्वा नि षी॑दसि ॥",
     "iast": "iṣa̱mūrja̭ṃ ca pinvasa̱ indrā̭ya matsa̱rinta̭maḥ |\nca̱mūṣvā ni ṣī̭dasi ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 39,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒ग्निस्त्रीणि॑ त्रि॒धातू॒न्या क्षे॑ति वि॒दथा॑ क॒विः ।\nस त्रीँरे॑काद॒शाँ इ॒ह यक्ष॑च्च पि॒प्रय॑च्च नो॒ विप्रो॑ दू॒तः परि॑ष्कृतो॒ नभ॑न्तामन्य॒के स॑मे ॥",
     "iast": "a̱gnistrīṇi̭ tri̱dhātū̱nyā kṣḙti vi̱dathā̭ ka̱viḥ |\nsa trīm̐rḙkāda̱śām̐ i̱ha yakṣa̭cca pi̱praya̭cca no̱ vipro̭ dū̱taḥ pari̭ṣkṛto̱ nabha̭ntāmanya̱ke sa̭me ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 80,
+        "mantra": 1
+    },
     "number": 1,
     "text": "सोम॑स्य॒ धारा॑ पवते नृ॒चक्ष॑स ऋ॒तेन॑ दे॒वान्ह॑वते दि॒वस्परि॑ ।\nबृह॒स्पते॑ र॒वथे॑ना॒ वि दि॑द्युते समु॒द्रासो॒ न सव॑नानि विव्यचुः ॥",
     "iast": "soma̭sya̱ dhārā̭ pavate nṛ̱cakṣa̭sa ṛ̱tena̭ de̱vānha̭vate di̱vaspari̭ |\nbṛha̱spatḙ ra̱vathḙnā̱ vi di̭dyute samu̱drāso̱ na sava̭nāni vivyacuḥ ||",

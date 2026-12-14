@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 50,
+        "mantra": 5
+    },
     "number": 5,
     "text": "आ न॒ः सोमे॑ स्वध्व॒र इ॑या॒नो अत्यो॒ न तो॑शते ।\nयं ते॑ स्वदाव॒न्स्वद॑न्ति गू॒र्तय॑ः पौ॒रे छ॑न्दयसे॒ हव॑म् ॥",
     "iast": "ā na̱ḥ somḙ svadhva̱ra i̭yā̱no atyo̱ na to̭śate |\nyaṃ tḙ svadāva̱nsvada̭nti gū̱rtaya̭ḥ pau̱re cha̭ndayase̱ hava̭m ||",

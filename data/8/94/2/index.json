@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 94,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यस्या॑ दे॒वा उ॒पस्थे॑ व्र॒ता विश्वे॑ धा॒रय॑न्ते ।\nसूर्या॒मासा॑ दृ॒शे कम् ॥",
     "iast": "yasyā̭ de̱vā u̱pasthḙ vra̱tā viśvḙ dhā̱raya̭nte |\nsūryā̱māsā̭ dṛ̱śe kam ||",

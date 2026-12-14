@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 20,
+        "mantra": 5
+    },
     "number": 5,
     "text": "द॒धि॒क्राम॒ग्निमु॒षसं॑ च दे॒वीं बृह॒स्पतिं॑ सवि॒तारं॑ च दे॒वम् ।\nअ॒श्विना॑ मि॒त्रावरु॑णा॒ भगं॑ च॒ वसू॑न्रु॒द्राँ आ॑दि॒त्याँ इ॒ह हु॑वे ॥",
     "iast": "da̱dhi̱krāma̱gnimu̱ṣasa̭ṃ ca de̱vīṃ bṛha̱spati̭ṃ savi̱tāra̭ṃ ca de̱vam |\na̱śvinā̭ mi̱trāvarṷṇā̱ bhaga̭ṃ ca̱ vasṷ̄nru̱drām̐ ā̭di̱tyām̐ i̱ha hṷve ||",

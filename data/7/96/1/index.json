@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 96,
+        "mantra": 1
+    },
     "number": 1,
     "text": "बृ॒हदु॑ गायिषे॒ वचो॑ऽसु॒र्या॑ न॒दीना॑म् ।\nसर॑स्वती॒मिन्म॑हया सुवृ॒क्तिभि॒ः स्तोमै॑र्वसिष्ठ॒ रोद॑सी ॥",
     "iast": "bṛ̱hadṷ gāyiṣe̱ vaco̭'su̱ryā̭ na̱dīnā̭m |\nsara̭svatī̱minma̭hayā suvṛ̱ktibhi̱ḥ stomai̭rvasiṣṭha̱ roda̭sī ||",

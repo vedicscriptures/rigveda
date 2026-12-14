@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 70,
+        "mantra": 3
+    },
     "number": 3,
     "text": "गर्भो॒ यो अ॒पां गर्भो॒ वना॑नां॒ गर्भ॑श्च स्था॒तां गर्भ॑श्च॒रथा॑म् ॥",
     "iast": "garbho̱ yo a̱pāṃ garbho̱ vanā̭nā̱ṃ garbha̭śca sthā̱tāṃ garbha̭śca̱rathā̭m ||",

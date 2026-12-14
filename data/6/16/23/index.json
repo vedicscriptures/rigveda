@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 23
+    },
     "number": 23,
     "text": "स हि यो मानु॑षा यु॒गा सीद॒द्धोता॑ क॒विक्र॑तुः ।\nदू॒तश्च॑ हव्य॒वाह॑नः ॥",
     "iast": "sa hi yo mānṷṣā yu̱gā sīda̱ddhotā̭ ka̱vikra̭tuḥ |\ndū̱taśca̭ havya̱vāha̭naḥ ||",

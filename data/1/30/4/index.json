@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒यमु॑ ते॒ सम॑तसि क॒पोत॑ इव गर्भ॒धिम् ।\nवच॒स्तच्चि॑न्न ओहसे ॥",
     "iast": "a̱yamṷ te̱ sama̭tasi ka̱pota̭ iva garbha̱dhim |\nvaca̱stacci̭nna ohase ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 73,
+        "mantra": 4
+    },
     "number": 4,
     "text": "कुह॑ स्थ॒ः कुह॑ जग्मथु॒ः कुह॑ श्ये॒नेव॑ पेतथुः ।\nअन्ति॒ षद्भू॑तु वा॒मव॑ः ॥",
     "iast": "kuha̭ stha̱ḥ kuha̭ jagmathu̱ḥ kuha̭ śye̱neva̭ petathuḥ |\nanti̱ ṣadbhṷ̄tu vā̱mava̭ḥ ||",

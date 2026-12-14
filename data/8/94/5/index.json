@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 94,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पिब॑न्ति मि॒त्रो अ॑र्य॒मा तना॑ पू॒तस्य॒ वरु॑णः ।\nत्रि॒ष॒ध॒स्थस्य॒ जाव॑तः ॥",
     "iast": "piba̭nti mi̱tro a̭rya̱mā tanā̭ pū̱tasya̱ varṷṇaḥ |\ntri̱ṣa̱dha̱sthasya̱ jāva̭taḥ ||",

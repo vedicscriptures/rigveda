@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 14
+    },
     "number": 14,
     "text": "तमु॑ त्वा द॒ध्यङ्ङृषि॑ः पु॒त्र ई॑धे॒ अथ॑र्वणः ।\nवृ॒त्र॒हणं॑ पुरंद॒रम् ॥",
     "iast": "tamṷ tvā da̱dhyaṅṅṛṣi̭ḥ pu̱tra ī̭dhe̱ atha̭rvaṇaḥ |\nvṛ̱tra̱haṇa̭ṃ puraṃda̱ram ||",

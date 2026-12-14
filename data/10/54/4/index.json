@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 54,
+        "mantra": 4
+    },
     "number": 4,
     "text": "च॒त्वारि॑ ते असु॒र्या॑णि॒ नामादा॑भ्यानि महि॒षस्य॑ सन्ति ।\nत्वम॒ङ्ग तानि॒ विश्वा॑नि वित्से॒ येभि॒ः कर्मा॑णि मघवञ्च॒कर्थ॑ ॥",
     "iast": "ca̱tvāri̭ te asu̱ryā̭ṇi̱ nāmādā̭bhyāni mahi̱ṣasya̭ santi |\ntvama̱ṅga tāni̱ viśvā̭ni vitse̱ yebhi̱ḥ karmā̭ṇi maghavañca̱kartha̭ ||",

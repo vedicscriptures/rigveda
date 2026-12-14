@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 107,
+        "mantra": 18
+    },
     "number": 18,
     "text": "पु॒ना॒नश्च॒मू ज॒नय॑न्म॒तिं क॒विः सोमो॑ दे॒वेषु॑ रण्यति ।\nअ॒पो वसा॑न॒ः परि॒ गोभि॒रुत्त॑र॒ः सीद॒न्वने॑ष्वव्यत ॥",
     "iast": "pu̱nā̱naśca̱mū ja̱naya̭nma̱tiṃ ka̱viḥ somo̭ de̱veṣṷ raṇyati |\na̱po vasā̭na̱ḥ pari̱ gobhi̱rutta̭ra̱ḥ sīda̱nvanḙṣvavyata ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 50,
+        "mantra": 7
+    },
     "number": 7,
     "text": "स इद्राजा॒ प्रति॑जन्यानि॒ विश्वा॒ शुष्मे॑ण तस्थाव॒भि वी॒र्ये॑ण ।\nबृह॒स्पतिं॒ यः सुभृ॑तं बि॒भर्ति॑ वल्गू॒यति॒ वन्द॑ते पूर्व॒भाज॑म् ॥",
     "iast": "sa idrājā̱ prati̭janyāni̱ viśvā̱ śuṣmḙṇa tasthāva̱bhi vī̱ryḙṇa |\nbṛha̱spati̱ṃ yaḥ subhṛ̭taṃ bi̱bharti̭ valgū̱yati̱ vanda̭te pūrva̱bhāja̭m ||",

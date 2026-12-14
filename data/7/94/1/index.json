@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 94,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इ॒यं वा॑म॒स्य मन्म॑न॒ इन्द्रा॑ग्नी पू॒र्व्यस्तु॑तिः ।\nअ॒भ्राद्वृ॒ष्टिरि॑वाजनि ॥",
     "iast": "i̱yaṃ vā̭ma̱sya manma̭na̱ indrā̭gnī pū̱rvyastṷtiḥ |\na̱bhrādvṛ̱ṣṭiri̭vājani ||",

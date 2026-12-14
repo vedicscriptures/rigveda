@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 18,
+        "mantra": 7
+    },
     "number": 7,
     "text": "मम॒ ब्रह्मे॑न्द्र या॒ह्यच्छा॒ विश्वा॒ हरी॑ धु॒रि धि॑ष्वा॒ रथ॑स्य ।\nपु॒रु॒त्रा हि वि॒हव्यो॑ ब॒भूथा॒स्मिञ्छू॑र॒ सव॑ने मादयस्व ॥",
     "iast": "mama̱ brahmḙndra yā̱hyacchā̱ viśvā̱ harī̭ dhu̱ri dhi̭ṣvā̱ ratha̭sya |\npu̱ru̱trā hi vi̱havyo̭ ba̱bhūthā̱smiñchṷ̄ra̱ sava̭ne mādayasva ||",

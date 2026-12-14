@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 15,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उप॑ त्वा सा॒तये॒ नरो॒ विप्रा॑सो यन्ति धी॒तिभि॑ः ।\nउपाक्ष॑रा सह॒स्रिणी॑ ॥",
     "iast": "upa̭ tvā sā̱taye̱ naro̱ viprā̭so yanti dhī̱tibhi̭ḥ |\nupākṣa̭rā saha̱sriṇī̭ ||",

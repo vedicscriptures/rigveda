@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 30
+    },
     "number": 30,
     "text": "यः कृ॒न्तदिद्वि यो॒न्यं त्रि॒शोका॑य गि॒रिं पृ॒थुम् ।\nगोभ्यो॑ गा॒तुं निरे॑तवे ॥",
     "iast": "yaḥ kṛ̱ntadidvi yo̱nyaṃ tri̱śokā̭ya gi̱riṃ pṛ̱thum |\ngobhyo̭ gā̱tuṃ nirḙtave ||",

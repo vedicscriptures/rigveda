@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 33
+    },
     "number": 33,
     "text": "यस्मि॒न्विश्वा॑श्चर्ष॒णय॑ उ॒त च्यौ॒त्ना ज्रयां॑सि च ।\nअनु॒ घेन्म॒न्दी म॒घोन॑ः ॥",
     "iast": "yasmi̱nviśvā̭ścarṣa̱ṇaya̭ u̱ta cyau̱tnā jrayā̭ṃsi ca |\nanu̱ ghenma̱ndī ma̱ghona̭ḥ ||",

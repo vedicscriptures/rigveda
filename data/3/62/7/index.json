@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 7
+    },
     "number": 7,
     "text": "इ॒यं ते॑ पूषन्नाघृणे सुष्टु॒तिर्दे॑व॒ नव्य॑सी ।\nअ॒स्माभि॒स्तुभ्यं॑ शस्यते ॥",
     "iast": "i̱yaṃ tḙ pūṣannāghṛṇe suṣṭu̱tirdḙva̱ navya̭sī |\na̱smābhi̱stubhya̭ṃ śasyate ||",

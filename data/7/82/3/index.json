@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 82,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अन्व॒पां खान्य॑तृन्त॒मोज॒सा सूर्य॑मैरयतं दि॒वि प्र॒भुम् ।\nइन्द्रा॑वरुणा॒ मदे॑ अस्य मा॒यिनोऽपि॑न्वतम॒पित॒ः पिन्व॑तं॒ धिय॑ः ॥",
     "iast": "anva̱pāṃ khānya̭tṛnta̱moja̱sā sūrya̭mairayataṃ di̱vi pra̱bhum |\nindrā̭varuṇā̱ madḙ asya mā̱yino'pi̭nvatama̱pita̱ḥ pinva̭ta̱ṃ dhiya̭ḥ ||",

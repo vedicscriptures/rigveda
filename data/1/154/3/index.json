@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 154,
+        "mantra": 3
+    },
     "number": 3,
     "text": "प्र विष्ण॑वे शू॒षमे॑तु॒ मन्म॑ गिरि॒क्षित॑ उरुगा॒याय॒ वृष्णे॑ ।\nय इ॒दं दी॒र्घं प्रय॑तं स॒धस्थ॒मेको॑ विम॒मे त्रि॒भिरित्प॒देभि॑ः ॥",
     "iast": "pra viṣṇa̭ve śū̱ṣamḙtu̱ manma̭ giri̱kṣita̭ urugā̱yāya̱ vṛṣṇḙ |\nya i̱daṃ dī̱rghaṃ praya̭taṃ sa̱dhastha̱meko̭ vima̱me tri̱bhiritpa̱debhi̭ḥ ||",

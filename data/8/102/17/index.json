@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 17
+    },
     "number": 17,
     "text": "तं त्वा॑जनन्त मा॒तर॑ः क॒विं दे॒वासो॑ अङ्गिरः ।\nह॒व्य॒वाह॒मम॑र्त्यम् ॥",
     "iast": "taṃ tvā̭jananta mā̱tara̭ḥ ka̱viṃ de̱vāso̭ aṅgiraḥ |\nha̱vya̱vāha̱mama̭rtyam ||",

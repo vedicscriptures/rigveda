@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 68,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ता न॑ः शक्तं॒ पार्थि॑वस्य म॒हो रा॒यो दि॒व्यस्य॑ ।\nमहि॑ वां क्ष॒त्रं दे॒वेषु॑ ॥",
     "iast": "tā na̭ḥ śakta̱ṃ pārthi̭vasya ma̱ho rā̱yo di̱vyasya̭ |\nmahi̭ vāṃ kṣa̱traṃ de̱veṣṷ ||",

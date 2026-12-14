@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 154,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ये चि॒त्पूर्व॑ ऋत॒साप॑ ऋ॒तावा॑न ऋता॒वृध॑ः ।\nपि॒तॄन्तप॑स्वतो यम॒ ताँश्चि॑दे॒वापि॑ गच्छतात् ॥",
     "iast": "ye ci̱tpūrva̭ ṛta̱sāpa̭ ṛ̱tāvā̭na ṛtā̱vṛdha̭ḥ |\npi̱tṝntapa̭svato yama̱ tām̐ści̭de̱vāpi̭ gacchatāt ||",

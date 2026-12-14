@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 81,
+        "mantra": 2
+    },
     "number": 2,
     "text": "वि॒द्मा हि त्वा॑ तुविकू॒र्मिं तु॒विदे॑ष्णं तु॒वीम॑घम् ।\nतु॒वि॒मा॒त्रमवो॑भिः ॥",
     "iast": "vi̱dmā hi tvā̭ tuvikū̱rmiṃ tu̱vidḙṣṇaṃ tu̱vīma̭gham |\ntu̱vi̱mā̱tramavo̭bhiḥ ||",

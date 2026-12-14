@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 15
+    },
     "number": 15,
     "text": "पिब॑न्त्यस्य॒ विश्वे॑ दे॒वासो॒ गोभि॑ः श्री॒तस्य॒ नृभि॑ः सु॒तस्य॑ ॥",
     "iast": "piba̭ntyasya̱ viśvḙ de̱vāso̱ gobhi̭ḥ śrī̱tasya̱ nṛbhi̭ḥ su̱tasya̭ ||",

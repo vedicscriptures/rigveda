@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 53,
+        "mantra": 5
+    },
     "number": 5,
     "text": "परा॑ याहि मघव॒न्ना च॑ या॒हीन्द्र॑ भ्रातरुभ॒यत्रा॑ ते॒ अर्थ॑म् ।\nयत्रा॒ रथ॑स्य बृह॒तो नि॒धानं॑ वि॒मोच॑नं वा॒जिनो॒ रास॑भस्य ॥",
     "iast": "parā̭ yāhi maghava̱nnā ca̭ yā̱hīndra̭ bhrātarubha̱yatrā̭ te̱ artha̭m |\nyatrā̱ ratha̭sya bṛha̱to ni̱dhāna̭ṃ vi̱moca̭naṃ vā̱jino̱ rāsa̭bhasya ||",

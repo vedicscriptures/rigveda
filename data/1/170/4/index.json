@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 170,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अरं॑ कृण्वन्तु॒ वेदिं॒ सम॒ग्निमि॑न्धतां पु॒रः ।\nतत्रा॒मृत॑स्य॒ चेत॑नं य॒ज्ञं ते॑ तनवावहै ॥",
     "iast": "ara̭ṃ kṛṇvantu̱ vedi̱ṃ sama̱gnimi̭ndhatāṃ pu̱raḥ |\ntatrā̱mṛta̭sya̱ ceta̭naṃ ya̱jñaṃ tḙ tanavāvahai ||",

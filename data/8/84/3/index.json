@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 84,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वं य॑विष्ठ दा॒शुषो॒ नॄँः पा॑हि शृणु॒धी गिर॑ः ।\nरक्षा॑ तो॒कमु॒त त्मना॑ ॥",
     "iast": "tvaṃ ya̭viṣṭha dā̱śuṣo̱ nṝm̐ḥ pā̭hi śṛṇu̱dhī gira̭ḥ |\nrakṣā̭ to̱kamu̱ta tmanā̭ ||",

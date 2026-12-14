@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 88,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒यं सोम॑ इन्द्र॒ तुभ्यं॑ सुन्वे॒ तुभ्यं॑ पवते॒ त्वम॑स्य पाहि ।\nत्वं ह॒ यं च॑कृ॒षे त्वं व॑वृ॒ष इन्दुं॒ मदा॑य॒ युज्या॑य॒ सोम॑म् ॥",
     "iast": "a̱yaṃ soma̭ indra̱ tubhya̭ṃ sunve̱ tubhya̭ṃ pavate̱ tvama̭sya pāhi |\ntvaṃ ha̱ yaṃ ca̭kṛ̱ṣe tvaṃ va̭vṛ̱ṣa indu̱ṃ madā̭ya̱ yujyā̭ya̱ soma̭m ||",

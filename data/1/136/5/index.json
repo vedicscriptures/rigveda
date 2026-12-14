@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 136,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यो मि॒त्राय॒ वरु॑णा॒यावि॑ध॒ज्जनो॑ऽन॒र्वाणं॒ तं परि॑ पातो॒ अंह॑सो दा॒श्वांसं॒ मर्त॒मंह॑सः ।\nतम॑र्य॒माभि र॑क्षत्यृजू॒यन्त॒मनु॑ व्र॒तम् ।\nउ॒क्थैर्य ए॑नोः परि॒भूष॑ति व्र॒तं स्तोमै॑रा॒भूष॑ति व्र॒तम् ॥",
     "iast": "yo mi̱trāya̱ varṷṇā̱yāvi̭dha̱jjano̭'na̱rvāṇa̱ṃ taṃ pari̭ pāto̱ aṃha̭so dā̱śvāṃsa̱ṃ marta̱maṃha̭saḥ |\ntama̭rya̱mābhi ra̭kṣatyṛjū̱yanta̱manṷ vra̱tam |\nu̱kthairya ḙnoḥ pari̱bhūṣa̭ti vra̱taṃ stomai̭rā̱bhūṣa̭ti vra̱tam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 89,
+        "mantra": 3
+    },
     "number": 3,
     "text": "सिं॒हं न॑सन्त॒ मध्वो॑ अ॒यासं॒ हरि॑मरु॒षं दि॒वो अ॒स्य पति॑म् ।\nशूरो॑ यु॒त्सु प्र॑थ॒मः पृ॑च्छते॒ गा अस्य॒ चक्ष॑सा॒ परि॑ पात्यु॒क्षा ॥",
     "iast": "si̱ṃhaṃ na̭santa̱ madhvo̭ a̱yāsa̱ṃ hari̭maru̱ṣaṃ di̱vo a̱sya pati̭m |\nśūro̭ yu̱tsu pra̭tha̱maḥ pṛ̭cchate̱ gā asya̱ cakṣa̭sā̱ pari̭ pātyu̱kṣā ||",

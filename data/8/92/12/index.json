@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 12
+    },
     "number": 12,
     "text": "व॒यमु॑ त्वा शतक्रतो॒ गावो॒ न यव॑से॒ष्वा ।\nउ॒क्थेषु॑ रणयामसि ॥",
     "iast": "va̱yamṷ tvā śatakrato̱ gāvo̱ na yava̭se̱ṣvā |\nu̱ktheṣṷ raṇayāmasi ||",

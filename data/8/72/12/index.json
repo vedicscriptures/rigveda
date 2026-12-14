@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 72,
+        "mantra": 12
+    },
     "number": 12,
     "text": "गाव॒ उपा॑वताव॒तं म॒ही य॒ज्ञस्य॑ र॒प्सुदा॑ ।\nउ॒भा कर्णा॑ हिर॒ण्यया॑ ॥",
     "iast": "gāva̱ upā̭vatāva̱taṃ ma̱hī ya̱jñasya̭ ra̱psudā̭ |\nu̱bhā karṇā̭ hira̱ṇyayā̭ ||",

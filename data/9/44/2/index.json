@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 44,
+        "mantra": 2
+    },
     "number": 2,
     "text": "म॒ती जु॒ष्टो धि॒या हि॒तः सोमो॑ हिन्वे परा॒वति॑ ।\nविप्र॑स्य॒ धार॑या क॒विः ॥",
     "iast": "ma̱tī ju̱ṣṭo dhi̱yā hi̱taḥ somo̭ hinve parā̱vati̭ |\nvipra̭sya̱ dhāra̭yā ka̱viḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 55,
+        "mantra": 7
+    },
     "number": 7,
     "text": "स॒हस्र॑शृङ्गो वृष॒भो यः स॑मु॒द्रादु॒दाच॑रत् ।\nतेना॑ सह॒स्ये॑ना व॒यं नि जना॑न्स्वापयामसि ॥",
     "iast": "sa̱hasra̭śṛṅgo vṛṣa̱bho yaḥ sa̭mu̱drādu̱dāca̭rat |\ntenā̭ saha̱syḙnā va̱yaṃ ni janā̭nsvāpayāmasi ||",

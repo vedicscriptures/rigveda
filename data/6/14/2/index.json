@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 14,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒ग्निरिद्धि प्रचे॑ता अ॒ग्निर्वे॒धस्त॑म॒ ऋषि॑ः ।\nअ॒ग्निं होता॑रमीळते य॒ज्ञेषु॒ मनु॑षो॒ विश॑ः ॥",
     "iast": "a̱gniriddhi pracḙtā a̱gnirve̱dhasta̭ma̱ ṛṣi̭ḥ |\na̱gniṃ hotā̭ramīḻate ya̱jñeṣu̱ manṷṣo̱ viśa̭ḥ ||",

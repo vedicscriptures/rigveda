@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 26,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तं गावो॑ अ॒भ्य॑नूषत स॒हस्र॑धार॒मक्षि॑तम् ।\nइन्दुं॑ ध॒र्तार॒मा दि॒वः ॥",
     "iast": "taṃ gāvo̭ a̱bhya̭nūṣata sa̱hasra̭dhāra̱makṣi̭tam |\nindṷṃ dha̱rtāra̱mā di̱vaḥ ||",

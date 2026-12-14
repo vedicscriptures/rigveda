@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 7,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तु॒ञ्जेतु॑ञ्जे॒ य उत्त॑रे॒ स्तोमा॒ इन्द्र॑स्य व॒ज्रिण॑ः ।\nन वि॑न्धे अस्य सुष्टु॒तिम् ॥",
     "iast": "tu̱ñjetṷñje̱ ya utta̭re̱ stomā̱ indra̭sya va̱jriṇa̭ḥ |\nna vi̭ndhe asya suṣṭu̱tim ||",

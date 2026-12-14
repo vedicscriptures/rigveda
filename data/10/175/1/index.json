@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 175,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र वो॑ ग्रावाणः सवि॒ता दे॒वः सु॑वतु॒ धर्म॑णा ।\nधू॒र्षु यु॑ज्यध्वं सुनु॒त ॥",
     "iast": "pra vo̭ grāvāṇaḥ savi̱tā de̱vaḥ sṷvatu̱ dharma̭ṇā |\ndhū̱rṣu yṷjyadhvaṃ sunu̱ta ||",

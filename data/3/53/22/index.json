@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 53,
+        "mantra": 22
+    },
     "number": 22,
     "text": "प॒र॒शुं चि॒द्वि त॑पति शिम्ब॒लं चि॒द्वि वृ॑श्चति ।\nउ॒खा चि॑दिन्द्र॒ येष॑न्ती॒ प्रय॑स्ता॒ फेन॑मस्यति ॥",
     "iast": "pa̱ra̱śuṃ ci̱dvi ta̭pati śimba̱laṃ ci̱dvi vṛ̭ścati |\nu̱khā ci̭dindra̱ yeṣa̭ntī̱ praya̭stā̱ phena̭masyati ||",

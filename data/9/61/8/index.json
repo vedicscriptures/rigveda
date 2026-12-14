@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 8
+    },
     "number": 8,
     "text": "समिन्द्रे॑णो॒त वा॒युना॑ सु॒त ए॑ति प॒वित्र॒ आ ।\nसं सूर्य॑स्य र॒श्मिभि॑ः ॥",
     "iast": "samindrḙṇo̱ta vā̱yunā̭ su̱ta ḙti pa̱vitra̱ ā |\nsaṃ sūrya̭sya ra̱śmibhi̭ḥ ||",

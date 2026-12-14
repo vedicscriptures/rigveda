@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 129,
+        "mantra": 5
+    },
     "number": 5,
     "text": "नि षू न॒माति॑मतिं॒ कय॑स्य चि॒त्तेजि॑ष्ठाभिर॒रणि॑भि॒र्नोतिभि॑रु॒ग्राभि॑रुग्रो॒तिभि॑ः ।\nनेषि॑ णो॒ यथा॑ पु॒राने॒नाः शू॑र॒ मन्य॑से ।\nविश्वा॑नि पू॒रोरप॑ पर्षि॒ वह्नि॑रा॒सा वह्नि॑र्नो॒ अच्छ॑ ॥",
     "iast": "ni ṣū na̱māti̭mati̱ṃ kaya̭sya ci̱tteji̭ṣṭhābhira̱raṇi̭bhi̱rnotibhi̭ru̱grābhi̭rugro̱tibhi̭ḥ |\nneṣi̭ ṇo̱ yathā̭ pu̱rāne̱nāḥ śṷ̄ra̱ manya̭se |\nviśvā̭ni pū̱rorapa̭ parṣi̱ vahni̭rā̱sā vahni̭rno̱ accha̭ ||",

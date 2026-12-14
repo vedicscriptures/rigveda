@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 43
+    },
     "number": 43,
     "text": "अ॒ञ्जते॒ व्य॑ञ्जते॒ सम॑ञ्जते॒ क्रतुं॑ रिहन्ति॒ मधु॑ना॒भ्य॑ञ्जते ।\nसिन्धो॑रुच्छ्वा॒से प॒तय॑न्तमु॒क्षणं॑ हिरण्यपा॒वाः प॒शुमा॑सु गृभ्णते ॥",
     "iast": "a̱ñjate̱ vya̭ñjate̱ sama̭ñjate̱ kratṷṃ rihanti̱ madhṷnā̱bhya̭ñjate |\nsindho̭rucchvā̱se pa̱taya̭ntamu̱kṣaṇa̭ṃ hiraṇyapā̱vāḥ pa̱śumā̭su gṛbhṇate ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 11
+    },
     "number": 11,
     "text": "तं ते॑ सो॒तारो॒ रसं॒ मदा॑य पु॒नन्ति॒ सोमं॑ म॒हे द्यु॒म्नाय॑ ॥",
     "iast": "taṃ tḙ so̱tāro̱ rasa̱ṃ madā̭ya pu̱nanti̱ soma̭ṃ ma̱he dyu̱mnāya̭ ||",

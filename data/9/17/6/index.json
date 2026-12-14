@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 17,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒भि विप्रा॑ अनूषत मू॒र्धन्य॒ज्ञस्य॑ का॒रव॑ः ।\nदधा॑ना॒श्चक्ष॑सि प्रि॒यम् ॥",
     "iast": "a̱bhi viprā̭ anūṣata mū̱rdhanya̱jñasya̭ kā̱rava̭ḥ |\ndadhā̭nā̱ścakṣa̭si pri̱yam ||",

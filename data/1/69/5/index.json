@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 69,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पु॒त्रो न जा॒तो र॒ण्वो दु॑रो॒णे वा॒जी न प्री॒तो विशो॒ वि ता॑रीत् ॥",
     "iast": "pu̱tro na jā̱to ra̱ṇvo dṷro̱ṇe vā̱jī na prī̱to viśo̱ vi tā̭rīt ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 103,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तदि॑न्द्र॒ प्रेव॑ वी॒र्यं॑ चकर्थ॒ यत्स॒सन्तं॒ वज्रे॒णाबो॑ध॒योऽहि॑म् ।\nअनु॑ त्वा॒ पत्नी॑र्हृषि॒तं वय॑श्च॒ विश्वे॑ दे॒वासो॑ अमद॒न्ननु॑ त्वा ॥",
     "iast": "tadi̭ndra̱ preva̭ vī̱rya̭ṃ cakartha̱ yatsa̱santa̱ṃ vajre̱ṇābo̭dha̱yo'hi̭m |\nanṷ tvā̱ patnī̭rhṛṣi̱taṃ vaya̭śca̱ viśvḙ de̱vāso̭ amada̱nnanṷ tvā ||",

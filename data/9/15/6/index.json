@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 15,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ए॒ष वसू॑नि पिब्द॒ना परु॑षा ययि॒वाँ अति॑ ।\nअव॒ शादे॑षु गच्छति ॥",
     "iast": "e̱ṣa vasṷ̄ni pibda̱nā parṷṣā yayi̱vām̐ ati̭ |\nava̱ śādḙṣu gacchati ||",

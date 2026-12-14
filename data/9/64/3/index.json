@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अश्वो॒ न च॑क्रदो॒ वृषा॒ सं गा इ॑न्दो॒ समर्व॑तः ।\nवि नो॑ रा॒ये दुरो॑ वृधि ॥",
     "iast": "aśvo̱ na ca̭krado̱ vṛṣā̱ saṃ gā i̭ndo̱ samarva̭taḥ |\nvi no̭ rā̱ye duro̭ vṛdhi ||",

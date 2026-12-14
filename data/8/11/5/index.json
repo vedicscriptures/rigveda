@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 11,
+        "mantra": 5
+    },
     "number": 5,
     "text": "मर्ता॒ अम॑र्त्यस्य ते॒ भूरि॒ नाम॑ मनामहे ।\nविप्रा॑सो जा॒तवे॑दसः ॥",
     "iast": "martā̱ ama̭rtyasya te̱ bhūri̱ nāma̭ manāmahe |\nviprā̭so jā̱tavḙdasaḥ ||",

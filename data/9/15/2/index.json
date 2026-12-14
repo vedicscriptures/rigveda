@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 15,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ए॒ष पु॒रू धि॑यायते बृह॒ते दे॒वता॑तये ।\nयत्रा॒मृता॑स॒ आस॑ते ॥",
     "iast": "e̱ṣa pu̱rū dhi̭yāyate bṛha̱te de̱vatā̭taye |\nyatrā̱mṛtā̭sa̱ āsa̭te ||",

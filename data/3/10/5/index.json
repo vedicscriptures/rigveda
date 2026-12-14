@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 10,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्र होत्रे॑ पू॒र्व्यं वचो॒ऽग्नये॑ भरता बृ॒हत् ।\nवि॒पां ज्योतीं॑षि॒ बिभ्र॑ते॒ न वे॒धसे॑ ॥",
     "iast": "pra hotrḙ pū̱rvyaṃ vaco̱'gnayḙ bharatā bṛ̱hat |\nvi̱pāṃ jyotī̭ṃṣi̱ bibhra̭te̱ na ve̱dhasḙ ||",

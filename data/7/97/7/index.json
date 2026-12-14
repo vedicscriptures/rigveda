@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 97,
+        "mantra": 7
+    },
     "number": 7,
     "text": "स हि शुचि॑ः श॒तप॑त्र॒ः स शु॒न्ध्युर्हिर॑ण्यवाशीरिषि॒रः स्व॒र्षाः ।\nबृह॒स्पति॒ः स स्वा॑वे॒श ऋ॒ष्वः पु॒रू सखि॑भ्य आसु॒तिं करि॑ष्ठः ॥",
     "iast": "sa hi śuci̭ḥ śa̱tapa̭tra̱ḥ sa śu̱ndhyurhira̭ṇyavāśīriṣi̱raḥ sva̱rṣāḥ |\nbṛha̱spati̱ḥ sa svā̭ve̱śa ṛ̱ṣvaḥ pu̱rū sakhi̭bhya āsu̱tiṃ kari̭ṣṭhaḥ ||",

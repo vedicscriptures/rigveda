@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 4,
+        "mantra": 17
+    },
     "number": 17,
     "text": "वेमि॑ त्वा पूषन्नृ॒ञ्जसे॒ वेमि॒ स्तोत॑व आघृणे ।\nन तस्य॑ वे॒म्यर॑णं॒ हि तद्व॑सो स्तु॒षे प॒ज्राय॒ साम्ने॑ ॥",
     "iast": "vemi̭ tvā pūṣannṛ̱ñjase̱ vemi̱ stota̭va āghṛṇe |\nna tasya̭ ve̱myara̭ṇa̱ṃ hi tadva̭so stu̱ṣe pa̱jrāya̱ sāmnḙ ||",

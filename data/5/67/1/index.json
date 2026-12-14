@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 67,
+        "mantra": 1
+    },
     "number": 1,
     "text": "बळि॒त्था दे॑व निष्कृ॒तमादि॑त्या यज॒तं बृ॒हत् ।\nवरु॑ण॒ मित्रार्य॑म॒न्वर्षि॑ष्ठं क्ष॒त्रमा॑शाथे ॥",
     "iast": "baḻi̱tthā dḙva niṣkṛ̱tamādi̭tyā yaja̱taṃ bṛ̱hat |\nvarṷṇa̱ mitrārya̭ma̱nvarṣi̭ṣṭhaṃ kṣa̱tramā̭śāthe ||",

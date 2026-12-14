@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 23,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यद्वा उ॑ वि॒श्पति॑ः शि॒तः सुप्री॑तो॒ मनु॑षो वि॒शि ।\nविश्वेद॒ग्निः प्रति॒ रक्षां॑सि सेधति ॥",
     "iast": "yadvā ṷ vi̱śpati̭ḥ śi̱taḥ suprī̭to̱ manṷṣo vi̱śi |\nviśveda̱gniḥ prati̱ rakṣā̭ṃsi sedhati ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 83,
+        "mantra": 4
+    },
     "number": 4,
     "text": "आदङ्गि॑राः प्रथ॒मं द॑धिरे॒ वय॑ इ॒द्धाग्न॑य॒ः शम्या॒ ये सु॑कृ॒त्यया॑ ।\nसर्वं॑ प॒णेः सम॑विन्दन्त॒ भोज॑न॒मश्वा॑वन्तं॒ गोम॑न्त॒मा प॒शुं नर॑ः ॥",
     "iast": "ādaṅgi̭rāḥ pratha̱maṃ da̭dhire̱ vaya̭ i̱ddhāgna̭ya̱ḥ śamyā̱ ye sṷkṛ̱tyayā̭ |\nsarva̭ṃ pa̱ṇeḥ sama̭vindanta̱ bhoja̭na̱maśvā̭vanta̱ṃ goma̭nta̱mā pa̱śuṃ nara̭ḥ ||",

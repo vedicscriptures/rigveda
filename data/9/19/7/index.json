@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 19,
+        "mantra": 7
+    },
     "number": 7,
     "text": "नि शत्रो॑ः सोम॒ वृष्ण्यं॒ नि शुष्मं॒ नि वय॑स्तिर ।\nदू॒रे वा॑ स॒तो अन्ति॑ वा ॥",
     "iast": "ni śatro̭ḥ soma̱ vṛṣṇya̱ṃ ni śuṣma̱ṃ ni vaya̭stira |\ndū̱re vā̭ sa̱to anti̭ vā ||",

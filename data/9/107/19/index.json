@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 107,
+        "mantra": 19
+    },
     "number": 19,
     "text": "तवा॒हं सो॑म रारण स॒ख्य इ॑न्दो दि॒वेदि॑वे ।\nपु॒रूणि॑ बभ्रो॒ नि च॑रन्ति॒ मामव॑ परि॒धीँरति॒ ताँ इ॑हि ॥",
     "iast": "tavā̱haṃ so̭ma rāraṇa sa̱khya i̭ndo di̱vedi̭ve |\npu̱rūṇi̭ babhro̱ ni ca̭ranti̱ māmava̭ pari̱dhīm̐rati̱ tām̐ i̭hi ||",

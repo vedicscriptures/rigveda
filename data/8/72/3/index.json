@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 72,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒न्तरि॑च्छन्ति॒ तं जने॑ रु॒द्रं प॒रो म॑नी॒षया॑ ।\nगृ॒भ्णन्ति॑ जि॒ह्वया॑ स॒सम् ॥",
     "iast": "a̱ntari̭cchanti̱ taṃ janḙ ru̱draṃ pa̱ro ma̭nī̱ṣayā̭ |\ngṛ̱bhṇanti̭ ji̱hvayā̭ sa̱sam ||",

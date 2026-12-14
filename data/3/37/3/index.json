@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 37,
+        "mantra": 3
+    },
     "number": 3,
     "text": "नामा॑नि ते शतक्रतो॒ विश्वा॑भिर्गी॒र्भिरी॑महे ।\nइन्द्रा॑भिमाति॒षाह्ये॑ ॥",
     "iast": "nāmā̭ni te śatakrato̱ viśvā̭bhirgī̱rbhirī̭mahe |\nindrā̭bhimāti̱ṣāhyḙ ||",

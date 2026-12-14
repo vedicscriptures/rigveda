@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 70,
+        "mantra": 10
+    },
     "number": 10,
     "text": "त्वं न॑ इन्द्र ऋत॒युस्त्वा॒निदो॒ नि तृ॑म्पसि ।\nमध्ये॑ वसिष्व तुविनृम्णो॒र्वोर्नि दा॒सं शि॑श्नथो॒ हथै॑ः ॥",
     "iast": "tvaṃ na̭ indra ṛta̱yustvā̱nido̱ ni tṛ̭mpasi |\nmadhyḙ vasiṣva tuvinṛmṇo̱rvorni dā̱saṃ śi̭śnatho̱ hathai̭ḥ ||",

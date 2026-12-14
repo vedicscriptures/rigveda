@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 53,
+        "mantra": 15
+    },
     "number": 15,
     "text": "सु॒दे॒वः स॑महासति सु॒वीरो॑ नरो मरुत॒ः स मर्त्य॑ः ।\nयं त्राय॑ध्वे॒ स्याम॒ ते ॥",
     "iast": "su̱de̱vaḥ sa̭mahāsati su̱vīro̭ naro maruta̱ḥ sa martya̭ḥ |\nyaṃ trāya̭dhve̱ syāma̱ te ||",

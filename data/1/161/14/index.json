@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 161,
+        "mantra": 14
+    },
     "number": 14,
     "text": "दि॒वा या॑न्ति म॒रुतो॒ भूम्या॒ग्निर॒यं वातो॑ अ॒न्तरि॑क्षेण याति ।\nअ॒द्भिर्या॑ति॒ वरु॑णः समु॒द्रैर्यु॒ष्माँ इ॒च्छन्त॑ः शवसो नपातः ॥",
     "iast": "di̱vā yā̭nti ma̱ruto̱ bhūmyā̱gnira̱yaṃ vāto̭ a̱ntari̭kṣeṇa yāti |\na̱dbhiryā̭ti̱ varṷṇaḥ samu̱drairyu̱ṣmām̐ i̱cchanta̭ḥ śavaso napātaḥ ||",

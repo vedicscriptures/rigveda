@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 55,
+        "mantra": 5
+    },
     "number": 5,
     "text": "वि॒धुं द॑द्रा॒णं सम॑ने बहू॒नां युवा॑नं॒ सन्तं॑ पलि॒तो ज॑गार ।\nदे॒वस्य॑ पश्य॒ काव्यं॑ महि॒त्वाद्या म॒मार॒ स ह्यः समा॑न ॥",
     "iast": "vi̱dhuṃ da̭drā̱ṇaṃ sama̭ne bahū̱nāṃ yuvā̭na̱ṃ santa̭ṃ pali̱to ja̭gāra |\nde̱vasya̭ paśya̱ kāvya̭ṃ mahi̱tvādyā ma̱māra̱ sa hyaḥ samā̭na ||",

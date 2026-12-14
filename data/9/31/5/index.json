@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 31,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तुभ्यं॒ गावो॑ घृ॒तं पयो॒ बभ्रो॑ दुदु॒ह्रे अक्षि॑तम् ।\nवर्षि॑ष्ठे॒ अधि॒ सान॑वि ॥",
     "iast": "tubhya̱ṃ gāvo̭ ghṛ̱taṃ payo̱ babhro̭ dudu̱hre akṣi̭tam |\nvarṣi̭ṣṭhe̱ adhi̱ sāna̭vi ||",

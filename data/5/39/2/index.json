@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 39,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यन्मन्य॑से॒ वरे॑ण्य॒मिन्द्र॑ द्यु॒क्षं तदा भ॑र ।\nवि॒द्याम॒ तस्य॑ ते व॒यमकू॑पारस्य दा॒वने॑ ॥",
     "iast": "yanmanya̭se̱ varḙṇya̱mindra̭ dyu̱kṣaṃ tadā bha̭ra |\nvi̱dyāma̱ tasya̭ te va̱yamakṷ̄pārasya dā̱vanḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 56,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यामं॒ येष्ठा॑ः शु॒भा शोभि॑ष्ठाः श्रि॒या सम्मि॑श्ला॒ ओजो॑भिरु॒ग्राः ॥",
     "iast": "yāma̱ṃ yeṣṭhā̭ḥ śu̱bhā śobhi̭ṣṭhāḥ śri̱yā sammi̭ślā̱ ojo̭bhiru̱grāḥ ||",

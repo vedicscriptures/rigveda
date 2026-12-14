@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 88,
+        "mantra": 18
+    },
     "number": 18,
     "text": "कत्य॒ग्नय॒ः कति॒ सूर्या॑स॒ः कत्यु॒षास॒ः कत्यु॑ स्वि॒दाप॑ः ।\nनोप॒स्पिजं॑ वः पितरो वदामि पृ॒च्छामि॑ वः कवयो वि॒द्मने॒ कम् ॥",
     "iast": "katya̱gnaya̱ḥ kati̱ sūryā̭sa̱ḥ katyu̱ṣāsa̱ḥ katyṷ svi̱dāpa̭ḥ |\nnopa̱spija̭ṃ vaḥ pitaro vadāmi pṛ̱cchāmi̭ vaḥ kavayo vi̱dmane̱ kam ||",

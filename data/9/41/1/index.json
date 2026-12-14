@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 41,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र ये गावो॒ न भूर्ण॑यस्त्वे॒षा अ॒यासो॒ अक्र॑मुः ।\nघ्नन्त॑ः कृ॒ष्णामप॒ त्वच॑म् ॥",
     "iast": "pra ye gāvo̱ na bhūrṇa̭yastve̱ṣā a̱yāso̱ akra̭muḥ |\nghnanta̭ḥ kṛ̱ṣṇāmapa̱ tvaca̭m ||",

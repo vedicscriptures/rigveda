@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 5
+    },
     "number": 5,
     "text": "नू॒नं तदि॑न्द्र दद्धि नो॒ यत्त्वा॑ सु॒न्वन्त॒ ईम॑हे ।\nर॒यिं न॑श्चि॒त्रमा भ॑रा स्व॒र्विद॑म् ॥",
     "iast": "nū̱naṃ tadi̭ndra daddhi no̱ yattvā̭ su̱nvanta̱ īma̭he |\nra̱yiṃ na̭ści̱tramā bha̭rā sva̱rvida̭m ||",

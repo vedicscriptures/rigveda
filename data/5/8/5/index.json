@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 8,
+        "mantra": 5
+    },
     "number": 5,
     "text": "त्वम॑ग्ने पुरु॒रूपो॑ वि॒शेवि॑शे॒ वयो॑ दधासि प्र॒त्नथा॑ पुरुष्टुत ।\nपु॒रूण्यन्ना॒ सह॑सा॒ वि रा॑जसि॒ त्विषि॒ः सा ते॑ तित्विषा॒णस्य॒ नाधृषे॑ ॥",
     "iast": "tvama̭gne puru̱rūpo̭ vi̱śevi̭śe̱ vayo̭ dadhāsi pra̱tnathā̭ puruṣṭuta |\npu̱rūṇyannā̱ saha̭sā̱ vi rā̭jasi̱ tviṣi̱ḥ sā tḙ titviṣā̱ṇasya̱ nādhṛṣḙ ||",

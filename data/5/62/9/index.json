@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 62,
+        "mantra": 9
+    },
     "number": 9,
     "text": "यद्बंहि॑ष्ठं॒ नाति॒विधे॑ सुदानू॒ अच्छि॑द्रं॒ शर्म॑ भुवनस्य गोपा ।\nतेन॑ नो मित्रावरुणावविष्टं॒ सिषा॑सन्तो जिगी॒वांस॑ः स्याम ॥",
     "iast": "yadbaṃhi̭ṣṭha̱ṃ nāti̱vidhḙ sudānū̱ acchi̭dra̱ṃ śarma̭ bhuvanasya gopā |\ntena̭ no mitrāvaruṇāvaviṣṭa̱ṃ siṣā̭santo jigī̱vāṃsa̭ḥ syāma ||",

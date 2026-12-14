@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 40,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒यं हि ने॒ता वरु॑ण ऋ॒तस्य॑ मि॒त्रो राजा॑नो अर्य॒मापो॒ धुः ।\nसु॒हवा॑ दे॒व्यदि॑तिरन॒र्वा ते नो॒ अंहो॒ अति॑ पर्ष॒न्नरि॑ष्टान् ॥",
     "iast": "a̱yaṃ hi ne̱tā varṷṇa ṛ̱tasya̭ mi̱tro rājā̭no arya̱māpo̱ dhuḥ |\nsu̱havā̭ de̱vyadi̭tirana̱rvā te no̱ aṃho̱ ati̭ parṣa̱nnari̭ṣṭān ||",

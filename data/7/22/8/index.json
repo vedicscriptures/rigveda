@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 22,
+        "mantra": 8
+    },
     "number": 8,
     "text": "नू चि॒न्नु ते॒ मन्य॑मानस्य द॒स्मोद॑श्नुवन्ति महि॒मान॑मुग्र ।\nन वी॒र्य॑मिन्द्र ते॒ न राध॑ः ॥",
     "iast": "nū ci̱nnu te̱ manya̭mānasya da̱smoda̭śnuvanti mahi̱māna̭mugra |\nna vī̱rya̭mindra te̱ na rādha̭ḥ ||",

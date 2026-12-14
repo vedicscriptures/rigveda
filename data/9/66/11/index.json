@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अच्छा॒ कोशं॑ मधु॒श्चुत॒मसृ॑ग्रं॒ वारे॑ अ॒व्यये॑ ।\nअवा॑वशन्त धी॒तय॑ः ॥",
     "iast": "acchā̱ kośa̭ṃ madhu̱ścuta̱masṛ̭gra̱ṃ vārḙ a̱vyayḙ |\navā̭vaśanta dhī̱taya̭ḥ ||",

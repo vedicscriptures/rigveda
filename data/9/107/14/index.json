@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 107,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अ॒भि सोमा॑स आ॒यव॒ः पव॑न्ते॒ मद्यं॒ मद॑म् ।\nस॒मु॒द्रस्याधि॑ वि॒ष्टपि॑ मनी॒षिणो॑ मत्स॒रास॑ः स्व॒र्विद॑ः ॥",
     "iast": "a̱bhi somā̭sa ā̱yava̱ḥ pava̭nte̱ madya̱ṃ mada̭m |\nsa̱mu̱drasyādhi̭ vi̱ṣṭapi̭ manī̱ṣiṇo̭ matsa̱rāsa̭ḥ sva̱rvida̭ḥ ||",

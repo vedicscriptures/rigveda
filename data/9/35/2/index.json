@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 35,
+        "mantra": 2
+    },
     "number": 2,
     "text": "इन्दो॑ समुद्रमीङ्खय॒ पव॑स्व विश्वमेजय ।\nरा॒यो ध॒र्ता न॒ ओज॑सा ॥",
     "iast": "indo̭ samudramīṅkhaya̱ pava̭sva viśvamejaya |\nrā̱yo dha̱rtā na̱ oja̭sā ||",

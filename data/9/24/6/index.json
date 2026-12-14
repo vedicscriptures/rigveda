@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 24,
+        "mantra": 6
+    },
     "number": 6,
     "text": "पव॑स्व वृत्रहन्तमो॒क्थेभि॑रनु॒माद्य॑ः ।\nशुचि॑ः पाव॒को अद्भु॑तः ॥",
     "iast": "pava̭sva vṛtrahantamo̱kthebhi̭ranu̱mādya̭ḥ |\nśuci̭ḥ pāva̱ko adbhṷtaḥ ||",

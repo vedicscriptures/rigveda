@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 32,
+        "mantra": 17
+    },
     "number": 17,
     "text": "त्वं विश्व॑स्य धन॒दा अ॑सि श्रु॒तो य ईं॒ भव॑न्त्या॒जय॑ः ।\nतवा॒यं विश्व॑ः पुरुहूत॒ पार्थि॑वोऽव॒स्युर्नाम॑ भिक्षते ॥",
     "iast": "tvaṃ viśva̭sya dhana̱dā a̭si śru̱to ya ī̱ṃ bhava̭ntyā̱jaya̭ḥ |\ntavā̱yaṃ viśva̭ḥ puruhūta̱ pārthi̭vo'va̱syurnāma̭ bhikṣate ||",

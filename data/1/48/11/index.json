@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 48,
+        "mantra": 11
+    },
     "number": 11,
     "text": "उषो॒ वाजं॒ हि वंस्व॒ यश्चि॒त्रो मानु॑षे॒ जने॑ ।\nतेना व॑ह सु॒कृतो॑ अध्व॒राँ उप॒ ये त्वा॑ गृ॒णन्ति॒ वह्न॑यः ॥",
     "iast": "uṣo̱ vāja̱ṃ hi vaṃsva̱ yaści̱tro mānṷṣe̱ janḙ |\ntenā va̭ha su̱kṛto̭ adhva̱rām̐ upa̱ ye tvā̭ gṛ̱ṇanti̱ vahna̭yaḥ ||",

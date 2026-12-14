@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 19
+    },
     "number": 19,
     "text": "न्य१॒॑घ्न्यस्य॑ मू॒र्धनि॑ च॒क्रं रथ॑स्य येमथुः ।\nपरि॒ द्याम॒न्यदी॑यते ॥",
     "iast": "nya1̱̭ghnyasya̭ mū̱rdhani̭ ca̱kraṃ ratha̭sya yemathuḥ |\npari̱ dyāma̱nyadī̭yate ||",

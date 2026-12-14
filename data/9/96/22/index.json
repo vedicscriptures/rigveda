@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 96,
+        "mantra": 22
+    },
     "number": 22,
     "text": "प्रास्य॒ धारा॑ बृह॒तीर॑सृग्रन्न॒क्तो गोभि॑ः क॒लशाँ॒ आ वि॑वेश ।\nसाम॑ कृ॒ण्वन्सा॑म॒न्यो॑ विप॒श्चित्क्रन्द॑न्नेत्य॒भि सख्यु॒र्न जा॒मिम् ॥",
     "iast": "prāsya̱ dhārā̭ bṛha̱tīra̭sṛgranna̱kto gobhi̭ḥ ka̱laśā̱m̐ ā vi̭veśa |\nsāma̭ kṛ̱ṇvansā̭ma̱nyo̭ vipa̱ścitkranda̭nnetya̱bhi sakhyu̱rna jā̱mim ||",

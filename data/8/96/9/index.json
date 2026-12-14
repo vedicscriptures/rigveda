@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 96,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ति॒ग्ममायु॑धं म॒रुता॒मनी॑कं॒ कस्त॑ इन्द्र॒ प्रति॒ वज्रं॑ दधर्ष ।\nअ॒ना॒यु॒धासो॒ असु॑रा अदे॒वाश्च॒क्रेण॒ ताँ अप॑ वप ऋजीषिन् ॥",
     "iast": "ti̱gmamāyṷdhaṃ ma̱rutā̱manī̭ka̱ṃ kasta̭ indra̱ prati̱ vajra̭ṃ dadharṣa |\na̱nā̱yu̱dhāso̱ asṷrā ade̱vāśca̱kreṇa̱ tām̐ apa̭ vapa ṛjīṣin ||",

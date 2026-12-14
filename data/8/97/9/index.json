@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 97,
+        "mantra": 9
+    },
     "number": 9,
     "text": "न त्वा॑ दे॒वास॑ आशत॒ न मर्त्या॑सो अद्रिवः ।\nविश्वा॑ जा॒तानि॒ शव॑साभि॒भूर॑सि॒ न त्वा॑ दे॒वास॑ आशत ॥",
     "iast": "na tvā̭ de̱vāsa̭ āśata̱ na martyā̭so adrivaḥ |\nviśvā̭ jā̱tāni̱ śava̭sābhi̱bhūra̭si̱ na tvā̭ de̱vāsa̭ āśata ||",

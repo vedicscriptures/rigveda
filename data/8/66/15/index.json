@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 66,
+        "mantra": 15
+    },
     "number": 15,
     "text": "सोम॒ इद्व॑ः सु॒तो अ॑स्तु॒ कल॑यो॒ मा बि॑भीतन ।\nअपेदे॒ष ध्व॒स्माय॑ति स्व॒यं घै॒षो अपा॑यति ॥",
     "iast": "soma̱ idva̭ḥ su̱to a̭stu̱ kala̭yo̱ mā bi̭bhītana |\napede̱ṣa dhva̱smāya̭ti sva̱yaṃ ghai̱ṣo apā̭yati ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 85,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अत्यं॑ मृजन्ति क॒लशे॒ दश॒ क्षिप॒ः प्र विप्रा॑णां म॒तयो॒ वाच॑ ईरते ।\nपव॑माना अ॒भ्य॑र्षन्ति सुष्टु॒तिमेन्द्रं॑ विशन्ति मदि॒रास॒ इन्द॑वः ॥",
     "iast": "atya̭ṃ mṛjanti ka̱laśe̱ daśa̱ kṣipa̱ḥ pra viprā̭ṇāṃ ma̱tayo̱ vāca̭ īrate |\npava̭mānā a̱bhya̭rṣanti suṣṭu̱timendra̭ṃ viśanti madi̱rāsa̱ inda̭vaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 4,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यथा॑ गौ॒रो अ॒पा कृ॒तं तृष्य॒न्नेत्यवेरि॑णम् ।\nआ॒पि॒त्वे न॑ः प्रपि॒त्वे तूय॒मा ग॑हि॒ कण्वे॑षु॒ सु सचा॒ पिब॑ ॥",
     "iast": "yathā̭ gau̱ro a̱pā kṛ̱taṃ tṛṣya̱nnetyaveri̭ṇam |\nā̱pi̱tve na̭ḥ prapi̱tve tūya̱mā ga̭hi̱ kaṇvḙṣu̱ su sacā̱ piba̭ ||",

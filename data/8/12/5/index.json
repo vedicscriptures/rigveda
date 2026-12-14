@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इ॒मं जु॑षस्व गिर्वणः समु॒द्र इ॑व पिन्वते ।\nइन्द्र॒ विश्वा॑भिरू॒तिभि॑र्व॒वक्षि॑थ ॥",
     "iast": "i̱maṃ jṷṣasva girvaṇaḥ samu̱dra i̭va pinvate |\nindra̱ viśvā̭bhirū̱tibhi̭rva̱vakṣi̭tha ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 13
+    },
     "number": 13,
     "text": "यच्चि॒द्धि शश्व॑ता॒मसीन्द्र॒ साधा॑रण॒स्त्वम् ।\nतं त्वा॑ व॒यं ह॑वामहे ॥",
     "iast": "yacci̱ddhi śaśva̭tā̱masīndra̱ sādhā̭raṇa̱stvam |\ntaṃ tvā̭ va̱yaṃ ha̭vāmahe ||",

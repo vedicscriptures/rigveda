@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 15,
+        "mantra": 5
+    },
     "number": 5,
     "text": "वाजो॒ नु ते॒ शव॑सस्पा॒त्वन्त॑मु॒रुं दोघं॑ ध॒रुणं॑ देव रा॒यः ।\nप॒दं न ता॒युर्गुहा॒ दधा॑नो म॒हो रा॒ये चि॒तय॒न्नत्रि॑मस्पः ॥",
     "iast": "vājo̱ nu te̱ śava̭saspā̱tvanta̭mu̱ruṃ dogha̭ṃ dha̱ruṇa̭ṃ deva rā̱yaḥ |\npa̱daṃ na tā̱yurguhā̱ dadhā̭no ma̱ho rā̱ye ci̱taya̱nnatri̭maspaḥ ||",

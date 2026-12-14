@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 147,
+        "mantra": 5
+    },
     "number": 5,
     "text": "त्वं शर्धा॑य महि॒ना गृ॑णा॒न उ॒रु कृ॑धि मघवञ्छ॒ग्धि रा॒यः ।\nत्वं नो॑ मि॒त्रो वरु॑णो॒ न मा॒यी पि॒त्वो न द॑स्म दयसे विभ॒क्ता ॥",
     "iast": "tvaṃ śardhā̭ya mahi̱nā gṛ̭ṇā̱na u̱ru kṛ̭dhi maghavañcha̱gdhi rā̱yaḥ |\ntvaṃ no̭ mi̱tro varṷṇo̱ na mā̱yī pi̱tvo na da̭sma dayase vibha̱ktā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 3
+    },
     "number": 3,
     "text": "सु॒त इन्द्रा॑य॒ विष्ण॑वे॒ सोम॑ः क॒लशे॑ अक्षरत् ।\nमधु॑माँ अस्तु वा॒यवे॑ ॥",
     "iast": "su̱ta indrā̭ya̱ viṣṇa̭ve̱ soma̭ḥ ka̱laśḙ akṣarat |\nmadhṷmām̐ astu vā̱yavḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 169,
+        "mantra": 7
+    },
     "number": 7,
     "text": "प्रति॑ घो॒राणा॒मेता॑नाम॒यासां॑ म॒रुतां॑ शृण्व आय॒तामु॑प॒ब्दिः ।\nये मर्त्यं॑ पृतना॒यन्त॒मूमै॑रृणा॒वानं॒ न प॒तय॑न्त॒ सर्गै॑ः ॥",
     "iast": "prati̭ gho̱rāṇā̱metā̭nāma̱yāsā̭ṃ ma̱rutā̭ṃ śṛṇva āya̱tāmṷpa̱bdiḥ |\nye martya̭ṃ pṛtanā̱yanta̱mūmai̭rṛṇā̱vāna̱ṃ na pa̱taya̭nta̱ sargai̭ḥ ||",

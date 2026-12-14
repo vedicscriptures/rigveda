@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 70,
+        "mantra": 7
+    },
     "number": 7,
     "text": "वर्धा॒न्यं पू॒र्वीः क्ष॒पो विरू॑पाः स्था॒तुश्च॒ रथ॑मृ॒तप्र॑वीतम् ॥",
     "iast": "vardhā̱nyaṃ pū̱rvīḥ kṣa̱po virṷ̄pāḥ sthā̱tuśca̱ ratha̭mṛ̱tapra̭vītam ||",

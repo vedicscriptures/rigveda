@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 38,
+        "mantra": 4
+    },
     "number": 4,
     "text": "जु॒षेथां॑ य॒ज्ञमि॒ष्टये॑ सु॒तं सोमं॑ सधस्तुती ।\nइन्द्रा॑ग्नी॒ आ ग॑तं नरा ॥",
     "iast": "ju̱ṣethā̭ṃ ya̱jñami̱ṣṭayḙ su̱taṃ soma̭ṃ sadhastutī |\nindrā̭gnī̱ ā ga̭taṃ narā ||",

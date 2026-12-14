@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 16
+    },
     "number": 16,
     "text": "म॒हाँ अ॑सि सोम॒ ज्येष्ठ॑ उ॒ग्राणा॑मिन्द॒ ओजि॑ष्ठः ।\nयुध्वा॒ सञ्छश्व॑ज्जिगेथ ॥",
     "iast": "ma̱hām̐ a̭si soma̱ jyeṣṭha̭ u̱grāṇā̭minda̱ oji̭ṣṭhaḥ |\nyudhvā̱ sañchaśva̭jjigetha ||",

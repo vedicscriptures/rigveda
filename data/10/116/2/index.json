@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 116,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒स्य पि॑ब क्षु॒मत॒ः प्रस्थि॑त॒स्येन्द्र॒ सोम॑स्य॒ वर॒मा सु॒तस्य॑ ।\nस्व॒स्ति॒दा मन॑सा मादयस्वार्वाची॒नो रे॒वते॒ सौभ॑गाय ॥",
     "iast": "a̱sya pi̭ba kṣu̱mata̱ḥ prasthi̭ta̱syendra̱ soma̭sya̱ vara̱mā su̱tasya̭ |\nsva̱sti̱dā mana̭sā mādayasvārvācī̱no re̱vate̱ saubha̭gāya ||",

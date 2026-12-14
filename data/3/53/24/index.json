@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 53,
+        "mantra": 24
+    },
     "number": 24,
     "text": "इ॒म इ॑न्द्र भर॒तस्य॑ पु॒त्रा अ॑पपि॒त्वं चि॑कितु॒र्न प्र॑पि॒त्वम् ।\nहि॒न्वन्त्यश्व॒मर॑णं॒ न नित्यं॒ ज्या॑वाजं॒ परि॑ णयन्त्या॒जौ ॥",
     "iast": "i̱ma i̭ndra bhara̱tasya̭ pu̱trā a̭papi̱tvaṃ ci̭kitu̱rna pra̭pi̱tvam |\nhi̱nvantyaśva̱mara̭ṇa̱ṃ na nitya̱ṃ jyā̭vāja̱ṃ pari̭ ṇayantyā̱jau ||",

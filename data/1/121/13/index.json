@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 121,
+        "mantra": 13
+    },
     "number": 13,
     "text": "त्वं सूरो॑ ह॒रितो॑ रामयो॒ नॄन्भर॑च्च॒क्रमेत॑शो॒ नायमि॑न्द्र ।\nप्रास्य॑ पा॒रं न॑व॒तिं ना॒व्या॑ना॒मपि॑ क॒र्तम॑वर्त॒योऽय॑ज्यून् ॥",
     "iast": "tvaṃ sūro̭ ha̱rito̭ rāmayo̱ nṝnbhara̭cca̱krameta̭śo̱ nāyami̭ndra |\nprāsya̭ pā̱raṃ na̭va̱tiṃ nā̱vyā̭nā̱mapi̭ ka̱rtama̭varta̱yo'ya̭jyūn ||",

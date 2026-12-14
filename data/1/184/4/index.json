@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 184,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒स्मे सा वां॑ माध्वी रा॒तिर॑स्तु॒ स्तोमं॑ हिनोतं मा॒न्यस्य॑ का॒रोः ।\nअनु॒ यद्वां॑ श्रव॒स्या॑ सुदानू सु॒वीर्या॑य चर्ष॒णयो॒ मद॑न्ति ॥",
     "iast": "a̱sme sā vā̭ṃ mādhvī rā̱tira̭stu̱ stoma̭ṃ hinotaṃ mā̱nyasya̭ kā̱roḥ |\nanu̱ yadvā̭ṃ śrava̱syā̭ sudānū su̱vīryā̭ya carṣa̱ṇayo̱ mada̭nti ||",

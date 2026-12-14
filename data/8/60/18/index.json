@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 60,
+        "mantra": 18
+    },
     "number": 18,
     "text": "केते॑न॒ शर्म॑न्सचते सुषा॒मण्यग्ने॒ तुभ्यं॑ चिकि॒त्वना॑ ।\nइ॒ष॒ण्यया॑ नः पुरु॒रूप॒मा भ॑र॒ वाजं॒ नेदि॑ष्ठमू॒तये॑ ॥",
     "iast": "ketḙna̱ śarma̭nsacate suṣā̱maṇyagne̱ tubhya̭ṃ ciki̱tvanā̭ |\ni̱ṣa̱ṇyayā̭ naḥ puru̱rūpa̱mā bha̭ra̱ vāja̱ṃ nedi̭ṣṭhamū̱tayḙ ||",

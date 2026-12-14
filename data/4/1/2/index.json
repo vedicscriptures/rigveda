@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 1,
+        "mantra": 2
+    },
     "number": 2,
     "text": "स भ्रात॑रं॒ वरु॑णमग्न॒ आ व॑वृत्स्व दे॒वाँ अच्छा॑ सुम॒ती य॒ज्ञव॑नसं॒ ज्येष्ठं॑ य॒ज्ञव॑नसम् ।\nऋ॒तावा॑नमादि॒त्यं च॑र्षणी॒धृतं॒ राजा॑नं चर्षणी॒धृत॑म् ॥",
     "iast": "sa bhrāta̭ra̱ṃ varṷṇamagna̱ ā va̭vṛtsva de̱vām̐ acchā̭ suma̱tī ya̱jñava̭nasa̱ṃ jyeṣṭha̭ṃ ya̱jñava̭nasam |\nṛ̱tāvā̭namādi̱tyaṃ ca̭rṣaṇī̱dhṛta̱ṃ rājā̭naṃ carṣaṇī̱dhṛta̭m ||",

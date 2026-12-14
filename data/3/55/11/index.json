@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 55,
+        "mantra": 11
+    },
     "number": 11,
     "text": "नाना॑ चक्राते य॒म्या॒३॒॑ वपूं॑षि॒ तयो॑र॒न्यद्रोच॑ते कृ॒ष्णम॒न्यत् ।\nश्यावी॑ च॒ यदरु॑षी च॒ स्वसा॑रौ म॒हद्दे॒वाना॑मसुर॒त्वमेक॑म् ॥",
     "iast": "nānā̭ cakrāte ya̱myā̱3̱̭ vapṷ̄ṃṣi̱ tayo̭ra̱nyadroca̭te kṛ̱ṣṇama̱nyat |\nśyāvī̭ ca̱ yadarṷṣī ca̱ svasā̭rau ma̱hadde̱vānā̭masura̱tvameka̭m ||",

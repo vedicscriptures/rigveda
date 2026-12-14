@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 48,
+        "mantra": 16
+    },
     "number": 16,
     "text": "आ मा॑ पूष॒न्नुप॑ द्रव॒ शंसि॑षं॒ नु ते॑ अपिक॒र्ण आ॑घृणे ।\nअ॒घा अ॒र्यो अरा॑तयः ॥",
     "iast": "ā mā̭ pūṣa̱nnupa̭ drava̱ śaṃsi̭ṣa̱ṃ nu tḙ apika̱rṇa ā̭ghṛṇe |\na̱ghā a̱ryo arā̭tayaḥ ||",

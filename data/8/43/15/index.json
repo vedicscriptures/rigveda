@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 15
+    },
     "number": 15,
     "text": "स त्वं विप्रा॑य दा॒शुषे॑ र॒यिं दे॑हि सह॒स्रिण॑म् ।\nअग्ने॑ वी॒रव॑ती॒मिष॑म् ॥",
     "iast": "sa tvaṃ viprā̭ya dā̱śuṣḙ ra̱yiṃ dḙhi saha̱sriṇa̭m |\nagnḙ vī̱rava̭tī̱miṣa̭m ||",

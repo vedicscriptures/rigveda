@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 33
+    },
     "number": 33,
     "text": "त्वामिद्धि त्वा॒यवो॑ऽनु॒नोनु॑वत॒श्चरा॑न् ।\nसखा॑य इन्द्र का॒रव॑ः ॥",
     "iast": "tvāmiddhi tvā̱yavo̭'nu̱nonṷvata̱ścarā̭n |\nsakhā̭ya indra kā̱rava̭ḥ ||",

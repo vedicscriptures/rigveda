@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 21
+    },
     "number": 21,
     "text": "स प्र॑त्न॒वन्नवी॑य॒साग्ने॑ द्यु॒म्नेन॑ सं॒यता॑ ।\nबृ॒हत्त॑तन्थ भा॒नुना॑ ॥",
     "iast": "sa pra̭tna̱vannavī̭ya̱sāgnḙ dyu̱mnena̭ sa̱ṃyatā̭ |\nbṛ̱hatta̭tantha bhā̱nunā̭ ||",

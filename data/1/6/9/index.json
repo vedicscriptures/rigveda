@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 6,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अत॑ः परिज्म॒न्ना ग॑हि दि॒वो वा॑ रोच॒नादधि॑ ।\nसम॑स्मिन्नृञ्जते॒ गिर॑ः ॥",
     "iast": "ata̭ḥ parijma̱nnā ga̭hi di̱vo vā̭ roca̱nādadhi̭ |\nsama̭sminnṛñjate̱ gira̭ḥ ||",

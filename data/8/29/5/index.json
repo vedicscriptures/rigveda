@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 29,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ति॒ग्ममेको॑ बिभर्ति॒ हस्त॒ आयु॑धं॒ शुचि॑रु॒ग्रो जला॑षभेषजः ॥",
     "iast": "ti̱gmameko̭ bibharti̱ hasta̱ āyṷdha̱ṃ śuci̭ru̱gro jalā̭ṣabheṣajaḥ ||",

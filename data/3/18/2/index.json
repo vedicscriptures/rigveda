@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 18,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तपो॒ ष्व॑ग्ने॒ अन्त॑राँ अ॒मित्रा॒न्तपा॒ शंस॒मर॑रुष॒ः पर॑स्य ।\nतपो॑ वसो चिकिता॒नो अ॒चित्ता॒न्वि ते॑ तिष्ठन्ताम॒जरा॑ अ॒यास॑ः ॥",
     "iast": "tapo̱ ṣva̭gne̱ anta̭rām̐ a̱mitrā̱ntapā̱ śaṃsa̱mara̭ruṣa̱ḥ para̭sya |\ntapo̭ vaso cikitā̱no a̱cittā̱nvi tḙ tiṣṭhantāma̱jarā̭ a̱yāsa̭ḥ ||",

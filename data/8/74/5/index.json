@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 74,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒मृतं॑ जा॒तवे॑दसं ति॒रस्तमां॑सि दर्श॒तम् ।\nघृ॒ताह॑वन॒मीड्य॑म् ॥",
     "iast": "a̱mṛta̭ṃ jā̱tavḙdasaṃ ti̱rastamā̭ṃsi darśa̱tam |\nghṛ̱tāha̭vana̱mīḍya̭m ||",

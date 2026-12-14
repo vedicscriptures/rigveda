@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 28
+    },
     "number": 28,
     "text": "यद॑ग्ने दिवि॒जा अस्य॑प्सु॒जा वा॑ सहस्कृत ।\nतं त्वा॑ गी॒र्भिर्ह॑वामहे ॥",
     "iast": "yada̭gne divi̱jā asya̭psu̱jā vā̭ sahaskṛta |\ntaṃ tvā̭ gī̱rbhirha̭vāmahe ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 2,
+        "mantra": 8
+    },
     "number": 8,
     "text": "तं त्वा॒ मदा॑य॒ घृष्व॑य उ लोककृ॒त्नुमी॑महे ।\nतव॒ प्रश॑स्तयो म॒हीः ॥",
     "iast": "taṃ tvā̱ madā̭ya̱ ghṛṣva̭ya u lokakṛ̱tnumī̭mahe |\ntava̱ praśa̭stayo ma̱hīḥ ||",

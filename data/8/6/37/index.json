@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 37
+    },
     "number": 37,
     "text": "त्वामिद्वृ॑त्रहन्तम॒ जना॑सो वृ॒क्तब॑र्हिषः ।\nहव॑न्ते॒ वाज॑सातये ॥",
     "iast": "tvāmidvṛ̭trahantama̱ janā̭so vṛ̱ktaba̭rhiṣaḥ |\nhava̭nte̱ vāja̭sātaye ||",

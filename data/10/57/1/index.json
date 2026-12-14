@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 57,
+        "mantra": 1
+    },
     "number": 1,
     "text": "मा प्र गा॑म प॒थो व॒यं मा य॒ज्ञादि॑न्द्र सो॒मिन॑ः ।\nमान्तः स्थु॑र्नो॒ अरा॑तयः ॥",
     "iast": "mā pra gā̭ma pa̱tho va̱yaṃ mā ya̱jñādi̭ndra so̱mina̭ḥ |\nmāntaḥ sthṷrno̱ arā̭tayaḥ ||",

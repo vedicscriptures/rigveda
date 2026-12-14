@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 24,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यश्चि॒द्धि त॑ इ॒त्था भग॑ः शशमा॒नः पु॒रा नि॒दः ।\nअ॒द्वे॒षो हस्त॑योर्द॒धे ॥",
     "iast": "yaści̱ddhi ta̭ i̱tthā bhaga̭ḥ śaśamā̱naḥ pu̱rā ni̱daḥ |\na̱dve̱ṣo hasta̭yorda̱dhe ||",

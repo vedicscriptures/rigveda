@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 23,
+        "mantra": 14
+    },
     "number": 14,
     "text": "पू॒षा राजा॑न॒माघृ॑णि॒रप॑गूळ्हं॒ गुहा॑ हि॒तम् ।\nअवि॑न्दच्चि॒त्रब॑र्हिषम् ॥",
     "iast": "pū̱ṣā rājā̭na̱māghṛ̭ṇi̱rapa̭gūḻha̱ṃ guhā̭ hi̱tam |\navi̭ndacci̱traba̭rhiṣam ||",

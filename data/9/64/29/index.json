@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 29
+    },
     "number": 29,
     "text": "हि॒न्वा॒नो हे॒तृभि॑र्य॒त आ वाजं॑ वा॒ज्य॑क्रमीत् ।\nसीद॑न्तो व॒नुषो॑ यथा ॥",
     "iast": "hi̱nvā̱no he̱tṛbhi̭rya̱ta ā vāja̭ṃ vā̱jya̭kramīt |\nsīda̭nto va̱nuṣo̭ yathā ||",

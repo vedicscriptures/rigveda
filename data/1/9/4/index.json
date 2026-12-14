@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 9,
+        "mantra": 4
+    },
     "number": 4,
     "text": "असृ॑ग्रमिन्द्र ते॒ गिर॒ः प्रति॒ त्वामुद॑हासत ।\nअजो॑षा वृष॒भं पति॑म् ॥",
     "iast": "asṛ̭gramindra te̱ gira̱ḥ prati̱ tvāmuda̭hāsata |\najo̭ṣā vṛṣa̱bhaṃ pati̭m ||",

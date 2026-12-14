@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 95,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्रीणि॒ जाना॒ परि॑ भूषन्त्यस्य समु॒द्र एकं॑ दि॒व्येक॑म॒प्सु ।\nपूर्वा॒मनु॒ प्र दिशं॒ पार्थि॑वानामृ॒तून्प्र॒शास॒द्वि द॑धावनु॒ष्ठु ॥",
     "iast": "trīṇi̱ jānā̱ pari̭ bhūṣantyasya samu̱dra eka̭ṃ di̱vyeka̭ma̱psu |\npūrvā̱manu̱ pra diśa̱ṃ pārthi̭vānāmṛ̱tūnpra̱śāsa̱dvi da̭dhāvanu̱ṣṭhu ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 134,
+        "mantra": 2
+    },
     "number": 2,
     "text": "मन्द॑न्तु त्वा म॒न्दिनो॑ वाय॒विन्द॑वो॒ऽस्मत्क्रा॒णास॒ः सुकृ॑ता अ॒भिद्य॑वो॒ गोभि॑ः क्रा॒णा अ॒भिद्य॑वः ।\nयद्ध॑ क्रा॒णा इ॒रध्यै॒ दक्षं॒ सच॑न्त ऊ॒तय॑ः ।\nस॒ध्री॒ची॒ना नि॒युतो॑ दा॒वने॒ धिय॒ उप॑ ब्रुवत ईं॒ धिय॑ः ॥",
     "iast": "manda̭ntu tvā ma̱ndino̭ vāya̱vinda̭vo̱'smatkrā̱ṇāsa̱ḥ sukṛ̭tā a̱bhidya̭vo̱ gobhi̭ḥ krā̱ṇā a̱bhidya̭vaḥ |\nyaddha̭ krā̱ṇā i̱radhyai̱ dakṣa̱ṃ saca̭nta ū̱taya̭ḥ |\nsa̱dhrī̱cī̱nā ni̱yuto̭ dā̱vane̱ dhiya̱ upa̭ bruvata ī̱ṃ dhiya̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 94,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उ॒तो न्व॑स्य॒ जोष॒माँ इन्द्र॑ः सु॒तस्य॒ गोम॑तः ।\nप्रा॒तर्होते॑व मत्सति ॥",
     "iast": "u̱to nva̭sya̱ joṣa̱mām̐ indra̭ḥ su̱tasya̱ goma̭taḥ |\nprā̱tarhotḙva matsati ||",

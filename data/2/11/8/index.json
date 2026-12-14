@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 11,
+        "mantra": 8
+    },
     "number": 8,
     "text": "नि पर्व॑तः सा॒द्यप्र॑युच्छ॒न्सं मा॒तृभि॑र्वावशा॒नो अ॑क्रान् ।\nदू॒रे पा॒रे वाणीं॑ व॒र्धय॑न्त॒ इन्द्रे॑षितां ध॒मनिं॑ पप्रथ॒न्नि ॥",
     "iast": "ni parva̭taḥ sā̱dyapra̭yuccha̱nsaṃ mā̱tṛbhi̭rvāvaśā̱no a̭krān |\ndū̱re pā̱re vāṇī̭ṃ va̱rdhaya̭nta̱ indrḙṣitāṃ dha̱mani̭ṃ papratha̱nni ||",

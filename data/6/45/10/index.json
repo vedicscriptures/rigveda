@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 10
+    },
     "number": 10,
     "text": "तमु॑ त्वा सत्य सोमपा॒ इन्द्र॑ वाजानां पते ।\nअहू॑महि श्रव॒स्यव॑ः ॥",
     "iast": "tamṷ tvā satya somapā̱ indra̭ vājānāṃ pate |\nahṷ̄mahi śrava̱syava̭ḥ ||",

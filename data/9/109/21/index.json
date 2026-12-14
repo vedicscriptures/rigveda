@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 21
+    },
     "number": 21,
     "text": "दे॒वेभ्य॑स्त्वा॒ वृथा॒ पाज॑से॒ऽपो वसा॑नं॒ हरिं॑ मृजन्ति ॥",
     "iast": "de̱vebhya̭stvā̱ vṛthā̱ pāja̭se̱'po vasā̭na̱ṃ hari̭ṃ mṛjanti ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 69,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इषु॒र्न धन्व॒न्प्रति॑ धीयते म॒तिर्व॒त्सो न मा॒तुरुप॑ स॒र्ज्यूध॑नि ।\nउ॒रुधा॑रेव दुहे॒ अग्र॑ आय॒त्यस्य॑ व्र॒तेष्वपि॒ सोम॑ इष्यते ॥",
     "iast": "iṣu̱rna dhanva̱nprati̭ dhīyate ma̱tirva̱tso na mā̱turupa̭ sa̱rjyūdha̭ni |\nu̱rudhā̭reva duhe̱ agra̭ āya̱tyasya̭ vra̱teṣvapi̱ soma̭ iṣyate ||",

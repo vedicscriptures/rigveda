@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 26,
+        "mantra": 12
+    },
     "number": 12,
     "text": "यु॒वाद॑त्तस्य धिष्ण्या यु॒वानी॑तस्य सू॒रिभि॑ः ।\nअह॑रहर्वृषण॒ मह्यं॑ शिक्षतम् ॥",
     "iast": "yu̱vāda̭ttasya dhiṣṇyā yu̱vānī̭tasya sū̱ribhi̭ḥ |\naha̭raharvṛṣaṇa̱ mahya̭ṃ śikṣatam ||",

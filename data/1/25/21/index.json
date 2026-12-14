@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 21
+    },
     "number": 21,
     "text": "उदु॑त्त॒मं मु॑मुग्धि नो॒ वि पाशं॑ मध्य॒मं चृ॑त ।\nअवा॑ध॒मानि॑ जी॒वसे॑ ॥",
     "iast": "udṷtta̱maṃ mṷmugdhi no̱ vi pāśa̭ṃ madhya̱maṃ cṛ̭ta |\navā̭dha̱māni̭ jī̱vasḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 10
+    },
     "number": 10,
     "text": "तत्स॑वि॒तुर्वरे॑ण्यं॒ भर्गो॑ दे॒वस्य॑ धीमहि ।\nधियो॒ यो न॑ः प्रचो॒दया॑त् ॥",
     "iast": "tatsa̭vi̱turvarḙṇya̱ṃ bhargo̭ de̱vasya̭ dhīmahi |\ndhiyo̱ yo na̭ḥ praco̱dayā̭t ||",

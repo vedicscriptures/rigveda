@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 34
+    },
     "number": 34,
     "text": "अ॒भि कण्वा॑ अनूष॒तापो॒ न प्र॒वता॑ य॒तीः ।\nइन्द्रं॒ वन॑न्वती म॒तिः ॥",
     "iast": "a̱bhi kaṇvā̭ anūṣa̱tāpo̱ na pra̱vatā̭ ya̱tīḥ |\nindra̱ṃ vana̭nvatī ma̱tiḥ ||",

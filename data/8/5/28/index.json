@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 28
+    },
     "number": 28,
     "text": "रथं॒ हिर॑ण्यवन्धुरं॒ हिर॑ण्याभीशुमश्विना ।\nआ हि स्थाथो॑ दिवि॒स्पृश॑म् ॥",
     "iast": "ratha̱ṃ hira̭ṇyavandhura̱ṃ hira̭ṇyābhīśumaśvinā |\nā hi sthātho̭ divi̱spṛśa̭m ||",

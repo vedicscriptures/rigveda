@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 64,
+        "mantra": 10
+    },
     "number": 10,
     "text": "अ॒यं ते॒ मानु॑षे॒ जने॒ सोम॑ः पू॒रुषु॑ सूयते ।\nतस्येहि॒ प्र द्र॑वा॒ पिब॑ ॥",
     "iast": "a̱yaṃ te̱ mānṷṣe̱ jane̱ soma̭ḥ pū̱ruṣṷ sūyate |\ntasyehi̱ pra dra̭vā̱ piba̭ ||",

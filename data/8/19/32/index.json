@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 32
+    },
     "number": 32,
     "text": "तमाग॑न्म॒ सोभ॑रयः स॒हस्र॑मुष्कं स्वभि॒ष्टिमव॑से ।\nस॒म्राजं॒ त्रास॑दस्यवम् ॥",
     "iast": "tamāga̭nma̱ sobha̭rayaḥ sa̱hasra̭muṣkaṃ svabhi̱ṣṭimava̭se |\nsa̱mrāja̱ṃ trāsa̭dasyavam ||",

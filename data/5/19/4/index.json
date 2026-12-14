@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 19,
+        "mantra": 4
+    },
     "number": 4,
     "text": "प्रि॒यं दु॒ग्धं न काम्य॒मजा॑मि जा॒म्योः सचा॑ ।\nघ॒र्मो न वाज॑जठ॒रोऽद॑ब्ध॒ः शश्व॑तो॒ दभ॑ः ॥",
     "iast": "pri̱yaṃ du̱gdhaṃ na kāmya̱majā̭mi jā̱myoḥ sacā̭ |\ngha̱rmo na vāja̭jaṭha̱ro'da̭bdha̱ḥ śaśva̭to̱ dabha̭ḥ ||",

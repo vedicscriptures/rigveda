@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 46,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इन्द्र॒ ज्येष्ठं॑ न॒ आ भ॑रँ॒ ओजि॑ष्ठं॒ पपु॑रि॒ श्रव॑ः ।\nयेने॒मे चि॑त्र वज्रहस्त॒ रोद॑सी॒ ओभे सु॑शिप्र॒ प्राः ॥",
     "iast": "indra̱ jyeṣṭha̭ṃ na̱ ā bha̭ra̱m̐ oji̭ṣṭha̱ṃ papṷri̱ śrava̭ḥ |\nyene̱me ci̭tra vajrahasta̱ roda̭sī̱ obhe sṷśipra̱ prāḥ ||",

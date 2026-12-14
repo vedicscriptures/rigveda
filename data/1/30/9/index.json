@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अनु॑ प्र॒त्नस्यौक॑सो हु॒वे तु॑विप्र॒तिं नर॑म् ।\nयं ते॒ पूर्वं॑ पि॒ता हु॒वे ॥",
     "iast": "anṷ pra̱tnasyauka̭so hu̱ve tṷvipra̱tiṃ nara̭m |\nyaṃ te̱ pūrva̭ṃ pi̱tā hu̱ve ||",

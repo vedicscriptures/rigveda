@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 136,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र सु ज्येष्ठं॑ निचि॒राभ्यां॑ बृ॒हन्नमो॑ ह॒व्यं म॒तिं भ॑रता मृळ॒यद्भ्यां॒ स्वादि॑ष्ठं मृळ॒यद्भ्या॑म् ।\nता स॒म्राजा॑ घृ॒तासु॑ती य॒ज्ञेय॑ज्ञ॒ उप॑स्तुता ।\nअथै॑नोः क्ष॒त्रं न कुत॑श्च॒नाधृषे॑ देव॒त्वं नू चि॑दा॒धृषे॑ ॥",
     "iast": "pra su jyeṣṭha̭ṃ nici̱rābhyā̭ṃ bṛ̱hannamo̭ ha̱vyaṃ ma̱tiṃ bha̭ratā mṛḻa̱yadbhyā̱ṃ svādi̭ṣṭhaṃ mṛḻa̱yadbhyā̭m |\ntā sa̱mrājā̭ ghṛ̱tāsṷtī ya̱jñeya̭jña̱ upa̭stutā |\nathai̭noḥ kṣa̱traṃ na kuta̭śca̱nādhṛṣḙ deva̱tvaṃ nū ci̭dā̱dhṛṣḙ ||",

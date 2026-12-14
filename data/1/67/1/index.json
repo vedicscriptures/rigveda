@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 67,
+        "mantra": 1
+    },
     "number": 1,
     "text": "वने॑षु जा॒युर्मर्ते॑षु मि॒त्रो वृ॑णी॒ते श्रु॒ष्टिं राजे॑वाजु॒र्यम् ॥",
     "iast": "vanḙṣu jā̱yurmartḙṣu mi̱tro vṛ̭ṇī̱te śru̱ṣṭiṃ rājḙvāju̱ryam ||",

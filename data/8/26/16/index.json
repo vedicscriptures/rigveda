@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 26,
+        "mantra": 16
+    },
     "number": 16,
     "text": "वाहि॑ष्ठो वां॒ हवा॑नां॒ स्तोमो॑ दू॒तो हु॑वन्नरा ।\nयु॒वाभ्यां॑ भूत्वश्विना ॥",
     "iast": "vāhi̭ṣṭho vā̱ṃ havā̭nā̱ṃ stomo̭ dū̱to hṷvannarā |\nyu̱vābhyā̭ṃ bhūtvaśvinā ||",

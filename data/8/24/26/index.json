@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 26
+    },
     "number": 26,
     "text": "तमु॑ त्वा नू॒नमी॑महे॒ नव्यं॑ दंसिष्ठ॒ सन्य॑से ।\nस त्वं नो॒ विश्वा॑ अ॒भिमा॑तीः स॒क्षणि॑ः ॥",
     "iast": "tamṷ tvā nū̱namī̭mahe̱ navya̭ṃ daṃsiṣṭha̱ sanya̭se |\nsa tvaṃ no̱ viśvā̭ a̱bhimā̭tīḥ sa̱kṣaṇi̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 9,
+        "mantra": 9
+    },
     "number": 9,
     "text": "वसो॒रिन्द्रं॒ वसु॑पतिं गी॒र्भिर्गृ॒णन्त॑ ऋ॒ग्मिय॑म् ।\nहोम॒ गन्ता॑रमू॒तये॑ ॥",
     "iast": "vaso̱rindra̱ṃ vasṷpatiṃ gī̱rbhirgṛ̱ṇanta̭ ṛ̱gmiya̭m |\nhoma̱ gantā̭ramū̱tayḙ ||",

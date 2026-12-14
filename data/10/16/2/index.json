@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 16,
+        "mantra": 2
+    },
     "number": 2,
     "text": "शृ॒तं य॒दा कर॑सि जातवे॒दोऽथे॑मेनं॒ परि॑ दत्तात्पि॒तृभ्य॑ः ।\nय॒दा गच्छा॒त्यसु॑नीतिमे॒तामथा॑ दे॒वानां॑ वश॒नीर्भ॑वाति ॥",
     "iast": "śṛ̱taṃ ya̱dā kara̭si jātave̱do'thḙmena̱ṃ pari̭ dattātpi̱tṛbhya̭ḥ |\nya̱dā gacchā̱tyasṷnītime̱tāmathā̭ de̱vānā̭ṃ vaśa̱nīrbha̭vāti ||",

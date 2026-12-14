@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 18,
+        "mantra": 3
+    },
     "number": 3,
     "text": "मा न॒ः शंसो॒ अर॑रुषो धू॒र्तिः प्रण॒ङ्मर्त्य॑स्य ।\nरक्षा॑ णो ब्रह्मणस्पते ॥",
     "iast": "mā na̱ḥ śaṃso̱ ara̭ruṣo dhū̱rtiḥ praṇa̱ṅmartya̭sya |\nrakṣā̭ ṇo brahmaṇaspate ||",

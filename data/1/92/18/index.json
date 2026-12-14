@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 92,
+        "mantra": 18
+    },
     "number": 18,
     "text": "एह दे॒वा म॑यो॒भुवा॑ द॒स्रा हिर॑ण्यवर्तनी ।\nउ॒ष॒र्बुधो॑ वहन्तु॒ सोम॑पीतये ॥",
     "iast": "eha de̱vā ma̭yo̱bhuvā̭ da̱srā hira̭ṇyavartanī |\nu̱ṣa̱rbudho̭ vahantu̱ soma̭pītaye ||",

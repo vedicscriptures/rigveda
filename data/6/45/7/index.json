@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 7
+    },
     "number": 7,
     "text": "ब्र॒ह्माणं॒ ब्रह्म॑वाहसं गी॒र्भिः सखा॑यमृ॒ग्मिय॑म् ।\nगां न दो॒हसे॑ हुवे ॥",
     "iast": "bra̱hmāṇa̱ṃ brahma̭vāhasaṃ gī̱rbhiḥ sakhā̭yamṛ̱gmiya̭m |\ngāṃ na do̱hasḙ huve ||",

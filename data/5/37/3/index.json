@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 37,
+        "mantra": 3
+    },
     "number": 3,
     "text": "व॒धूरि॒यं पति॑मि॒च्छन्त्ये॑ति॒ य ईं॒ वहा॑ते॒ महि॑षीमिषि॒राम् ।\nआस्य॑ श्रवस्या॒द्रथ॒ आ च॑ घोषात्पु॒रू स॒हस्रा॒ परि॑ वर्तयाते ॥",
     "iast": "va̱dhūri̱yaṃ pati̭mi̱cchantyḙti̱ ya ī̱ṃ vahā̭te̱ mahi̭ṣīmiṣi̱rām |\nāsya̭ śravasyā̱dratha̱ ā ca̭ ghoṣātpu̱rū sa̱hasrā̱ pari̭ vartayāte ||",

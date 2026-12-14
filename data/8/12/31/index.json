@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 31
+    },
     "number": 31,
     "text": "इ॒मां त॑ इन्द्र सुष्टु॒तिं विप्र॑ इयर्ति धी॒तिभि॑ः ।\nजा॒मिं प॒देव॒ पिप्र॑तीं॒ प्राध्व॒रे ॥",
     "iast": "i̱māṃ ta̭ indra suṣṭu̱tiṃ vipra̭ iyarti dhī̱tibhi̭ḥ |\njā̱miṃ pa̱deva̱ pipra̭tī̱ṃ prādhva̱re ||",

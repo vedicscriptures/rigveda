@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 25,
+        "mantra": 5
+    },
     "number": 5,
     "text": "न॒हि त्वा॒ शूरो॒ न तु॒रो न धृ॒ष्णुर्न त्वा॑ यो॒धो मन्य॑मानो यु॒योध॑ ।\nइन्द्र॒ नकि॑ष्ट्वा॒ प्रत्य॑स्त्येषां॒ विश्वा॑ जा॒तान्य॒भ्य॑सि॒ तानि॑ ॥",
     "iast": "na̱hi tvā̱ śūro̱ na tu̱ro na dhṛ̱ṣṇurna tvā̭ yo̱dho manya̭māno yu̱yodha̭ |\nindra̱ naki̭ṣṭvā̱ pratya̭styeṣā̱ṃ viśvā̭ jā̱tānya̱bhya̭si̱ tāni̭ ||",

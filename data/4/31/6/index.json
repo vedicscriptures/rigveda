@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 31,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सं यत्त॑ इन्द्र म॒न्यव॒ः सं च॒क्राणि॑ दधन्वि॒रे ।\nअध॒ त्वे अध॒ सूर्ये॑ ॥",
     "iast": "saṃ yatta̭ indra ma̱nyava̱ḥ saṃ ca̱krāṇi̭ dadhanvi̱re |\nadha̱ tve adha̱ sūryḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 110,
+        "mantra": 1
+    },
     "number": 1,
     "text": "समि॑द्धो अ॒द्य मनु॑षो दुरो॒णे दे॒वो दे॒वान्य॑जसि जातवेदः ।\nआ च॒ वह॑ मित्रमहश्चिकि॒त्वान्त्वं दू॒तः क॒विर॑सि॒ प्रचे॑ताः ॥",
     "iast": "sami̭ddho a̱dya manṷṣo duro̱ṇe de̱vo de̱vānya̭jasi jātavedaḥ |\nā ca̱ vaha̭ mitramahaściki̱tvāntvaṃ dū̱taḥ ka̱vira̭si̱ pracḙtāḥ ||",

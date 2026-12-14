@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 170,
+        "mantra": 2
+    },
     "number": 2,
     "text": "किं न॑ इन्द्र जिघांससि॒ भ्रात॑रो म॒रुत॒स्तव॑ ।\nतेभि॑ः कल्पस्व साधु॒या मा न॑ः स॒मर॑णे वधीः ॥",
     "iast": "kiṃ na̭ indra jighāṃsasi̱ bhrāta̭ro ma̱ruta̱stava̭ |\ntebhi̭ḥ kalpasva sādhu̱yā mā na̭ḥ sa̱mara̭ṇe vadhīḥ ||",

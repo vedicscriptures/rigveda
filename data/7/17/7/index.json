@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 17,
+        "mantra": 7
+    },
     "number": 7,
     "text": "ते ते॑ दे॒वाय॒ दाश॑तः स्याम म॒हो नो॒ रत्ना॒ वि द॑ध इया॒नः ॥",
     "iast": "te tḙ de̱vāya̱ dāśa̭taḥ syāma ma̱ho no̱ ratnā̱ vi da̭dha iyā̱naḥ ||",

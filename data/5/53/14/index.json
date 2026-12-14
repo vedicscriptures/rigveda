@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 53,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अती॑याम नि॒दस्ति॒रः स्व॒स्तिभि॑र्हि॒त्वाव॒द्यमरा॑तीः ।\nवृ॒ष्ट्वी शं योराप॑ उ॒स्रि भे॑ष॒जं स्याम॑ मरुतः स॒ह ॥",
     "iast": "atī̭yāma ni̱dasti̱raḥ sva̱stibhi̭rhi̱tvāva̱dyamarā̭tīḥ |\nvṛ̱ṣṭvī śaṃ yorāpa̭ u̱sri bhḙṣa̱jaṃ syāma̭ marutaḥ sa̱ha ||",

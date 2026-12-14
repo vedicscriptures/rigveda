@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 188,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तनू॑नपादृ॒तं य॒ते मध्वा॑ य॒ज्ञः सम॑ज्यते ।\nदध॑त्सह॒स्रिणी॒रिष॑ः ॥",
     "iast": "tanṷ̄napādṛ̱taṃ ya̱te madhvā̭ ya̱jñaḥ sama̭jyate |\ndadha̭tsaha̱sriṇī̱riṣa̭ḥ ||",

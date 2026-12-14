@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 14
+    },
     "number": 14,
     "text": "न यं दिप्स॑न्ति दि॒प्सवो॒ न द्रुह्वा॑णो॒ जना॑नाम् ।\nन दे॒वम॒भिमा॑तयः ॥",
     "iast": "na yaṃ dipsa̭nti di̱psavo̱ na druhvā̭ṇo̱ janā̭nām |\nna de̱vama̱bhimā̭tayaḥ ||",

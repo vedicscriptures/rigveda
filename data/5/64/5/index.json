@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 64,
+        "mantra": 5
+    },
     "number": 5,
     "text": "आ नो॑ मित्र सुदी॒तिभि॒र्वरु॑णश्च स॒धस्थ॒ आ ।\nस्वे क्षये॑ म॒घोनां॒ सखी॑नां च वृ॒धसे॑ ॥",
     "iast": "ā no̭ mitra sudī̱tibhi̱rvarṷṇaśca sa̱dhastha̱ ā |\nsve kṣayḙ ma̱ghonā̱ṃ sakhī̭nāṃ ca vṛ̱dhasḙ ||",

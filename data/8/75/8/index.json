@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 75,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मा नो॑ दे॒वानां॒ विश॑ः प्रस्ना॒तीरि॑वो॒स्राः ।\nकृ॒शं न हा॑सु॒रघ्न्या॑ः ॥",
     "iast": "mā no̭ de̱vānā̱ṃ viśa̭ḥ prasnā̱tīri̭vo̱srāḥ |\nkṛ̱śaṃ na hā̭su̱raghnyā̭ḥ ||",

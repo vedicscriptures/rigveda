@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 75,
+        "mantra": 10
+    },
     "number": 10,
     "text": "नम॑स्ते अग्न॒ ओज॑से गृ॒णन्ति॑ देव कृ॒ष्टय॑ः ।\nअमै॑र॒मित्र॑मर्दय ॥",
     "iast": "nama̭ste agna̱ oja̭se gṛ̱ṇanti̭ deva kṛ̱ṣṭaya̭ḥ |\namai̭ra̱mitra̭mardaya ||",

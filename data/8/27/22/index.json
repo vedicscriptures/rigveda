@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 27,
+        "mantra": 22
+    },
     "number": 22,
     "text": "व॒यं तद्व॑ः सम्राज॒ आ वृ॑णीमहे पु॒त्रो न ब॑हु॒पाय्य॑म् ।\nअ॒श्याम॒ तदा॑दित्या॒ जुह्व॑तो ह॒विर्येन॒ वस्यो॒ऽनशा॑महै ॥",
     "iast": "va̱yaṃ tadva̭ḥ samrāja̱ ā vṛ̭ṇīmahe pu̱tro na ba̭hu̱pāyya̭m |\na̱śyāma̱ tadā̭dityā̱ juhva̭to ha̱viryena̱ vasyo̱'naśā̭mahai ||",

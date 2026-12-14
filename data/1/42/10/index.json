@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 42,
+        "mantra": 10
+    },
     "number": 10,
     "text": "न पू॒षणं॑ मेथामसि सू॒क्तैर॒भि गृ॑णीमसि ।\nवसू॑नि द॒स्ममी॑महे ॥",
     "iast": "na pū̱ṣaṇa̭ṃ methāmasi sū̱ktaira̱bhi gṛ̭ṇīmasi |\nvasṷ̄ni da̱smamī̭mahe ||",

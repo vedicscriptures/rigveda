@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 36,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तं स॒ध्रीची॑रू॒तयो॒ वृष्ण्या॑नि॒ पौंस्या॑नि नि॒युत॑ः सश्चु॒रिन्द्र॑म् ।\nस॒मु॒द्रं न सिन्ध॑व उ॒क्थशु॑ष्मा उरु॒व्यच॑सं॒ गिर॒ आ वि॑शन्ति ॥",
     "iast": "taṃ sa̱dhrīcī̭rū̱tayo̱ vṛṣṇyā̭ni̱ pauṃsyā̭ni ni̱yuta̭ḥ saścu̱rindra̭m |\nsa̱mu̱draṃ na sindha̭va u̱kthaśṷṣmā uru̱vyaca̭sa̱ṃ gira̱ ā vi̭śanti ||",

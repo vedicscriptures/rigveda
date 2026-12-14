@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 36
+    },
     "number": 36,
     "text": "मा सख्यु॒ः शून॒मा वि॑दे॒ मा पु॒त्रस्य॑ प्रभूवसो ।\nआ॒वृत्व॑द्भूतु ते॒ मन॑ः ॥",
     "iast": "mā sakhyu̱ḥ śūna̱mā vi̭de̱ mā pu̱trasya̭ prabhūvaso |\nā̱vṛtva̭dbhūtu te̱ mana̭ḥ ||",

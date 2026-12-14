@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 16
+    },
     "number": 16,
     "text": "पव॑मानो अजीजनद्दि॒वश्चि॒त्रं न त॑न्य॒तुम् ।\nज्योति॑र्वैश्वान॒रं बृ॒हत् ॥",
     "iast": "pava̭māno ajījanaddi̱vaści̱traṃ na ta̭nya̱tum |\njyoti̭rvaiśvāna̱raṃ bṛ̱hat ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 92,
+        "mantra": 4
+    },
     "number": 4,
     "text": "तव॒ त्ये सो॑म पवमान नि॒ण्ये विश्वे॑ दे॒वास्त्रय॑ एकाद॒शास॑ः ।\nदश॑ स्व॒धाभि॒रधि॒ सानो॒ अव्ये॑ मृ॒जन्ति॑ त्वा न॒द्य॑ः स॒प्त य॒ह्वीः ॥",
     "iast": "tava̱ tye so̭ma pavamāna ni̱ṇye viśvḙ de̱vāstraya̭ ekāda̱śāsa̭ḥ |\ndaśa̭ sva̱dhābhi̱radhi̱ sāno̱ avyḙ mṛ̱janti̭ tvā na̱dya̭ḥ sa̱pta ya̱hvīḥ ||",

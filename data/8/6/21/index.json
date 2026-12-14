@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 21
+    },
     "number": 21,
     "text": "त्वामिच्छ॑वसस्पते॒ कण्वा॑ उ॒क्थेन॑ वावृधुः ।\nत्वां सु॒तास॒ इन्द॑वः ॥",
     "iast": "tvāmiccha̭vasaspate̱ kaṇvā̭ u̱kthena̭ vāvṛdhuḥ |\ntvāṃ su̱tāsa̱ inda̭vaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 33,
+        "mantra": 7
+    },
     "number": 7,
     "text": "क ईं॑ वेद सु॒ते सचा॒ पिब॑न्तं॒ कद्वयो॑ दधे ।\nअ॒यं यः पुरो॑ विभि॒नत्त्योज॑सा मन्दा॒नः शि॒प्र्यन्ध॑सः ॥",
     "iast": "ka ī̭ṃ veda su̱te sacā̱ piba̭nta̱ṃ kadvayo̭ dadhe |\na̱yaṃ yaḥ puro̭ vibhi̱nattyoja̭sā mandā̱naḥ śi̱pryandha̭saḥ ||",

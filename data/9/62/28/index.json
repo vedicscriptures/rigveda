@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 28
+    },
     "number": 28,
     "text": "प्र ते॑ दि॒वो न वृ॒ष्टयो॒ धारा॑ यन्त्यस॒श्चत॑ः ।\nअ॒भि शु॒क्रामु॑प॒स्तिर॑म् ॥",
     "iast": "pra tḙ di̱vo na vṛ̱ṣṭayo̱ dhārā̭ yantyasa̱ścata̭ḥ |\na̱bhi śu̱krāmṷpa̱stira̭m ||",

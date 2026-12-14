@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 30
+    },
     "number": 30,
     "text": "या ते॑ भी॒मान्यायु॑धा ति॒ग्मानि॒ सन्ति॒ धूर्व॑णे ।\nरक्षा॑ समस्य नो नि॒दः ॥",
     "iast": "yā tḙ bhī̱mānyāyṷdhā ti̱gmāni̱ santi̱ dhūrva̭ṇe |\nrakṣā̭ samasya no ni̱daḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 22
+    },
     "number": 22,
     "text": "प्र ते॑ ब॒भ्रू वि॑चक्षण॒ शंसा॑मि गोषणो नपात् ।\nमाभ्यां॒ गा अनु॑ शिश्रथः ॥",
     "iast": "pra tḙ ba̱bhrū vi̭cakṣaṇa̱ śaṃsā̭mi goṣaṇo napāt |\nmābhyā̱ṃ gā anṷ śiśrathaḥ ||",

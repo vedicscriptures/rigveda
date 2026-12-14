@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 31,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वं वर्मा॑सि स॒प्रथ॑ः पुरोयो॒धश्च॑ वृत्रहन् ।\nत्वया॒ प्रति॑ ब्रुवे यु॒जा ॥",
     "iast": "tvaṃ varmā̭si sa̱pratha̭ḥ puroyo̱dhaśca̭ vṛtrahan |\ntvayā̱ prati̭ bruve yu̱jā ||",

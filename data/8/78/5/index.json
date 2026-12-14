@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 78,
+        "mantra": 5
+    },
     "number": 5,
     "text": "नकी॒मिन्द्रो॒ निक॑र्तवे॒ न श॒क्रः परि॑शक्तवे ।\nविश्वं॑ शृणोति॒ पश्य॑ति ॥",
     "iast": "nakī̱mindro̱ nika̭rtave̱ na śa̱kraḥ pari̭śaktave |\nviśva̭ṃ śṛṇoti̱ paśya̭ti ||",

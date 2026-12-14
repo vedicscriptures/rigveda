@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 55,
+        "mantra": 7
+    },
     "number": 7,
     "text": "द्वि॒मा॒ता होता॑ वि॒दथे॑षु स॒म्राळन्वग्रं॒ चर॑ति॒ क्षेति॑ बु॒ध्नः ।\nप्र रण्या॑नि रण्य॒वाचो॑ भरन्ते म॒हद्दे॒वाना॑मसुर॒त्वमेक॑म् ॥",
     "iast": "dvi̱mā̱tā hotā̭ vi̱dathḙṣu sa̱mrāḻanvagra̱ṃ cara̭ti̱ kṣeti̭ bu̱dhnaḥ |\npra raṇyā̭ni raṇya̱vāco̭ bharante ma̱hadde̱vānā̭masura̱tvameka̭m ||",

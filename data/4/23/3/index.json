@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 23,
+        "mantra": 3
+    },
     "number": 3,
     "text": "क॒था शृ॑णोति हू॒यमा॑न॒मिन्द्र॑ः क॒था शृ॒ण्वन्नव॑सामस्य वेद ।\nका अ॑स्य पू॒र्वीरुप॑मातयो ह क॒थैन॑माहु॒ः पपु॑रिं जरि॒त्रे ॥",
     "iast": "ka̱thā śṛ̭ṇoti hū̱yamā̭na̱mindra̭ḥ ka̱thā śṛ̱ṇvannava̭sāmasya veda |\nkā a̭sya pū̱rvīrupa̭mātayo ha ka̱thaina̭māhu̱ḥ papṷriṃ jari̱tre ||",

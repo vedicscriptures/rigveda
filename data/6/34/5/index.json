@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 34,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अस्मा॑ ए॒तन्मह्या॑ङ्गू॒षम॑स्मा॒ इन्द्रा॑य स्तो॒त्रं म॒तिभि॑रवाचि ।\nअस॒द्यथा॑ मह॒ति वृ॑त्र॒तूर्य॒ इन्द्रो॑ वि॒श्वायु॑रवि॒ता वृ॒धश्च॑ ॥",
     "iast": "asmā̭ e̱tanmahyā̭ṅgū̱ṣama̭smā̱ indrā̭ya sto̱traṃ ma̱tibhi̭ravāci |\nasa̱dyathā̭ maha̱ti vṛ̭tra̱tūrya̱ indro̭ vi̱śvāyṷravi̱tā vṛ̱dhaśca̭ ||",

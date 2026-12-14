@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 6,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तं त्वा॑ गी॒र्भिर्गिर्व॑णसं द्रविण॒स्युं द्र॑विणोदः ।\nस॒प॒र्येम॑ सप॒र्यव॑ः ॥",
     "iast": "taṃ tvā̭ gī̱rbhirgirva̭ṇasaṃ draviṇa̱syuṃ dra̭viṇodaḥ |\nsa̱pa̱ryema̭ sapa̱ryava̭ḥ ||",

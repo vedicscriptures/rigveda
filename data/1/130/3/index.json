@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 130,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अवि॑न्दद्दि॒वो निहि॑तं॒ गुहा॑ नि॒धिं वेर्न गर्भं॒ परि॑वीत॒मश्म॑न्यन॒न्ते अ॒न्तरश्म॑नि ।\nव्र॒जं व॒ज्री गवा॑मिव॒ सिषा॑स॒न्नङ्गि॑रस्तमः ।\nअपा॑वृणो॒दिष॒ इन्द्र॒ः परी॑वृता॒ द्वार॒ इष॒ः परी॑वृताः ॥",
     "iast": "avi̭ndaddi̱vo nihi̭ta̱ṃ guhā̭ ni̱dhiṃ verna garbha̱ṃ pari̭vīta̱maśma̭nyana̱nte a̱ntaraśma̭ni |\nvra̱jaṃ va̱jrī gavā̭miva̱ siṣā̭sa̱nnaṅgi̭rastamaḥ |\napā̭vṛṇo̱diṣa̱ indra̱ḥ parī̭vṛtā̱ dvāra̱ iṣa̱ḥ parī̭vṛtāḥ ||",

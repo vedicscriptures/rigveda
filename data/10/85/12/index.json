@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 12
+    },
     "number": 12,
     "text": "शुची॑ ते च॒क्रे या॒त्या व्या॒नो अक्ष॒ आह॑तः ।\nअनो॑ मन॒स्मयं॑ सू॒र्यारो॑हत्प्रय॒ती पति॑म् ॥",
     "iast": "śucī̭ te ca̱kre yā̱tyā vyā̱no akṣa̱ āha̭taḥ |\nano̭ mana̱smaya̭ṃ sū̱ryāro̭hatpraya̱tī pati̭m ||",

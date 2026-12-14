@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 16
+    },
     "number": 16,
     "text": "एह्यू॒ षु ब्रवा॑णि॒ तेऽग्न॑ इ॒त्थेत॑रा॒ गिर॑ः ।\nए॒भिर्व॑र्धास॒ इन्दु॑भिः ॥",
     "iast": "ehyū̱ ṣu bravā̭ṇi̱ te'gna̭ i̱ttheta̭rā̱ gira̭ḥ |\ne̱bhirva̭rdhāsa̱ indṷbhiḥ ||",

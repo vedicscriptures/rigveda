@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 94,
+        "mantra": 7
+    },
     "number": 7,
     "text": "कद॑त्विषन्त सू॒रय॑स्ति॒र आप॑ इव॒ स्रिध॑ः ।\nअर्ष॑न्ति पू॒तद॑क्षसः ॥",
     "iast": "kada̭tviṣanta sū̱raya̭sti̱ra āpa̭ iva̱ sridha̭ḥ |\narṣa̭nti pū̱tada̭kṣasaḥ ||",

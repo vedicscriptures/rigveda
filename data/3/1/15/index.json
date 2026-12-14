@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 1,
+        "mantra": 15
+    },
     "number": 15,
     "text": "ईळे॑ च त्वा॒ यज॑मानो ह॒विर्भि॒रीळे॑ सखि॒त्वं सु॑म॒तिं निका॑मः ।\nदे॒वैरवो॑ मिमीहि॒ सं ज॑रि॒त्रे रक्षा॑ च नो॒ दम्ये॑भि॒रनी॑कैः ॥",
     "iast": "īḻḙ ca tvā̱ yaja̭māno ha̱virbhi̱rīḻḙ sakhi̱tvaṃ sṷma̱tiṃ nikā̭maḥ |\nde̱vairavo̭ mimīhi̱ saṃ ja̭ri̱tre rakṣā̭ ca no̱ damyḙbhi̱ranī̭kaiḥ ||",

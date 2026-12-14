@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 48,
+        "mantra": 14
+    },
     "number": 14,
     "text": "त्राता॑रो देवा॒ अधि॑ वोचता नो॒ मा नो॑ नि॒द्रा ई॑शत॒ मोत जल्पि॑ः ।\nव॒यं सोम॑स्य वि॒श्वह॑ प्रि॒यास॑ः सु॒वीरा॑सो वि॒दथ॒मा व॑देम ॥",
     "iast": "trātā̭ro devā̱ adhi̭ vocatā no̱ mā no̭ ni̱drā ī̭śata̱ mota jalpi̭ḥ |\nva̱yaṃ soma̭sya vi̱śvaha̭ pri̱yāsa̭ḥ su̱vīrā̭so vi̱datha̱mā va̭dema ||",

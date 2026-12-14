@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 43,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तं नो॒ विश्वा॑ अव॒स्युवो॒ गिर॑ः शुम्भन्ति पू॒र्वथा॑ ।\nइन्दु॒मिन्द्रा॑य पी॒तये॑ ॥",
     "iast": "taṃ no̱ viśvā̭ ava̱syuvo̱ gira̭ḥ śumbhanti pū̱rvathā̭ |\nindu̱mindrā̭ya pī̱tayḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 66,
+        "mantra": 15
+    },
     "number": 15,
     "text": "शी॒र्ष्णःशी॑र्ष्णो॒ जग॑तस्त॒स्थुष॒स्पतिं॑ स॒मया॒ विश्व॒मा रज॑ः ।\nस॒प्त स्वसा॑रः सुवि॒ताय॒ सूर्यं॒ वह॑न्ति ह॒रितो॒ रथे॑ ॥",
     "iast": "śī̱rṣṇaḥśī̭rṣṇo̱ jaga̭tasta̱sthuṣa̱spati̭ṃ sa̱mayā̱ viśva̱mā raja̭ḥ |\nsa̱pta svasā̭raḥ suvi̱tāya̱ sūrya̱ṃ vaha̭nti ha̱rito̱ rathḙ ||",

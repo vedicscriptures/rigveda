@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 32
+    },
     "number": 32,
     "text": "त्वयेदि॑न्द्र यु॒जा व॒यं प्रति॑ ब्रुवीमहि॒ स्पृध॑ः ।\nत्वम॒स्माकं॒ तव॑ स्मसि ॥",
     "iast": "tvayedi̭ndra yu̱jā va̱yaṃ prati̭ bruvīmahi̱ spṛdha̭ḥ |\ntvama̱smāka̱ṃ tava̭ smasi ||",

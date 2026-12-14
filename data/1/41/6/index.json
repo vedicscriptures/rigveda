@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 41,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स रत्नं॒ मर्त्यो॒ वसु॒ विश्वं॑ तो॒कमु॒त त्मना॑ ।\nअच्छा॑ गच्छ॒त्यस्तृ॑तः ॥",
     "iast": "sa ratna̱ṃ martyo̱ vasu̱ viśva̭ṃ to̱kamu̱ta tmanā̭ |\nacchā̭ gaccha̱tyastṛ̭taḥ ||",

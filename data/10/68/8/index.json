@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 68,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अश्नापि॑नद्धं॒ मधु॒ पर्य॑पश्य॒न्मत्स्यं॒ न दी॒न उ॒दनि॑ क्षि॒यन्त॑म् ।\nनिष्टज्ज॑भार चम॒सं न वृ॒क्षाद्बृह॒स्पति॑र्विर॒वेणा॑ वि॒कृत्य॑ ॥",
     "iast": "aśnāpi̭naddha̱ṃ madhu̱ parya̭paśya̱nmatsya̱ṃ na dī̱na u̱dani̭ kṣi̱yanta̭m |\nniṣṭajja̭bhāra cama̱saṃ na vṛ̱kṣādbṛha̱spati̭rvira̱veṇā̭ vi̱kṛtya̭ ||",

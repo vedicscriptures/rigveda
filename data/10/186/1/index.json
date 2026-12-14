@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 186,
+        "mantra": 1
+    },
     "number": 1,
     "text": "वात॒ आ वा॑तु भेष॒जं श॒म्भु म॑यो॒भु नो॑ हृ॒दे ।\nप्र ण॒ आयूं॑षि तारिषत् ॥",
     "iast": "vāta̱ ā vā̭tu bheṣa̱jaṃ śa̱mbhu ma̭yo̱bhu no̭ hṛ̱de |\npra ṇa̱ āyṷ̄ṃṣi tāriṣat ||",

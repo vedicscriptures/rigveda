@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 141,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒र्य॒मणं॒ बृह॒स्पति॒मिन्द्रं॒ दाना॑य चोदय ।\nवातं॒ विष्णुं॒ सर॑स्वतीं सवि॒तारं॑ च वा॒जिन॑म् ॥",
     "iast": "a̱rya̱maṇa̱ṃ bṛha̱spati̱mindra̱ṃ dānā̭ya codaya |\nvāta̱ṃ viṣṇu̱ṃ sara̭svatīṃ savi̱tāra̭ṃ ca vā̱jina̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 25,
+        "mantra": 13
+    },
     "number": 13,
     "text": "तद्वार्यं॑ वृणीमहे॒ वरि॑ष्ठं गोप॒यत्य॑म् ।\nमि॒त्रो यत्पान्ति॒ वरु॑णो॒ यद॑र्य॒मा ॥",
     "iast": "tadvārya̭ṃ vṛṇīmahe̱ vari̭ṣṭhaṃ gopa̱yatya̭m |\nmi̱tro yatpānti̱ varṷṇo̱ yada̭rya̱mā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 61,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वं दे॑वि सरस्व॒त्यवा॒ वाजे॑षु वाजिनि ।\nरदा॑ पू॒षेव॑ नः स॒निम् ॥",
     "iast": "tvaṃ dḙvi sarasva̱tyavā̱ vājḙṣu vājini |\nradā̭ pū̱ṣeva̭ naḥ sa̱nim ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 113,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यत्र॒ ज्योति॒रज॑स्रं॒ यस्मिँ॑ल्लो॒के स्व॑र्हि॒तम् ।\nतस्मि॒न्मां धे॑हि पवमाना॒मृते॑ लो॒के अक्षि॑त॒ इन्द्रा॑येन्दो॒ परि॑ स्रव ॥",
     "iast": "yatra̱ jyoti̱raja̭sra̱ṃ yasmi̭m̐llo̱ke sva̭rhi̱tam |\ntasmi̱nmāṃ dhḙhi pavamānā̱mṛtḙ lo̱ke akṣi̭ta̱ indrā̭yendo̱ pari̭ srava ||",

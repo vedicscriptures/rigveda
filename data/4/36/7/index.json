@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 36,
+        "mantra": 7
+    },
     "number": 7,
     "text": "श्रेष्ठं॑ व॒ः पेशो॒ अधि॑ धायि दर्श॒तं स्तोमो॑ वाजा ऋभव॒स्तं जु॑जुष्टन ।\nधीरा॑सो॒ हि ष्ठा क॒वयो॑ विप॒श्चित॒स्तान्व॑ ए॒ना ब्रह्म॒णा वे॑दयामसि ॥",
     "iast": "śreṣṭha̭ṃ va̱ḥ peśo̱ adhi̭ dhāyi darśa̱taṃ stomo̭ vājā ṛbhava̱staṃ jṷjuṣṭana |\ndhīrā̭so̱ hi ṣṭhā ka̱vayo̭ vipa̱ścita̱stānva̭ e̱nā brahma̱ṇā vḙdayāmasi ||",

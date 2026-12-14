@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 92,
+        "mantra": 12
+    },
     "number": 12,
     "text": "प॒शून्न चि॒त्रा सु॒भगा॑ प्रथा॒ना सिन्धु॒र्न क्षोद॑ उर्वि॒या व्य॑श्वैत् ।\nअमि॑नती॒ दैव्या॑नि व्र॒तानि॒ सूर्य॑स्य चेति र॒श्मिभि॑र्दृशा॒ना ॥",
     "iast": "pa̱śūnna ci̱trā su̱bhagā̭ prathā̱nā sindhu̱rna kṣoda̭ urvi̱yā vya̭śvait |\nami̭natī̱ daivyā̭ni vra̱tāni̱ sūrya̭sya ceti ra̱śmibhi̭rdṛśā̱nā ||",

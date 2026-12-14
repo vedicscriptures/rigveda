@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 185,
+        "mantra": 2
+    },
     "number": 2,
     "text": "भूरिं॒ द्वे अच॑रन्ती॒ चर॑न्तं प॒द्वन्तं॒ गर्भ॑म॒पदी॑ दधाते ।\nनित्यं॒ न सू॒नुं पि॒त्रोरु॒पस्थे॒ द्यावा॒ रक्ष॑तं पृथिवी नो॒ अभ्वा॑त् ॥",
     "iast": "bhūri̱ṃ dve aca̭rantī̱ cara̭ntaṃ pa̱dvanta̱ṃ garbha̭ma̱padī̭ dadhāte |\nnitya̱ṃ na sū̱nuṃ pi̱troru̱pasthe̱ dyāvā̱ rakṣa̭taṃ pṛthivī no̱ abhvā̭t ||",

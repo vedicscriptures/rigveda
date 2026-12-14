@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 23,
+        "mantra": 5
+    },
     "number": 5,
     "text": "क॒था कद॒स्या उ॒षसो॒ व्यु॑ष्टौ दे॒वो मर्त॑स्य स॒ख्यं जु॑जोष ।\nक॒था कद॑स्य स॒ख्यं सखि॑भ्यो॒ ये अ॑स्मि॒न्कामं॑ सु॒युजं॑ तत॒स्रे ॥",
     "iast": "ka̱thā kada̱syā u̱ṣaso̱ vyṷṣṭau de̱vo marta̭sya sa̱khyaṃ jṷjoṣa |\nka̱thā kada̭sya sa̱khyaṃ sakhi̭bhyo̱ ye a̭smi̱nkāma̭ṃ su̱yuja̭ṃ tata̱sre ||",

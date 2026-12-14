@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 158,
+        "mantra": 6
+    },
     "number": 6,
     "text": "दी॒र्घत॑मा मामते॒यो जु॑जु॒र्वान्द॑श॒मे यु॒गे ।\nअ॒पामर्थं॑ य॒तीनां॑ ब्र॒ह्मा भ॑वति॒ सार॑थिः ॥",
     "iast": "dī̱rghata̭mā māmate̱yo jṷju̱rvānda̭śa̱me yu̱ge |\na̱pāmartha̭ṃ ya̱tīnā̭ṃ bra̱hmā bha̭vati̱ sāra̭thiḥ ||",

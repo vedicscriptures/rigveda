@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 23,
+        "mantra": 18
+    },
     "number": 18,
     "text": "अ॒पो दे॒वीरुप॑ ह्वये॒ यत्र॒ गाव॒ः पिब॑न्ति नः ।\nसिन्धु॑भ्य॒ः कर्त्वं॑ ह॒विः ॥",
     "iast": "a̱po de̱vīrupa̭ hvaye̱ yatra̱ gāva̱ḥ piba̭nti naḥ |\nsindhṷbhya̱ḥ kartva̭ṃ ha̱viḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 70,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यद्द्याव॑ इन्द्र ते श॒तं श॒तं भूमी॑रु॒त स्युः ।\nन त्वा॑ वज्रिन्स॒हस्रं॒ सूर्या॒ अनु॒ न जा॒तम॑ष्ट॒ रोद॑सी ॥",
     "iast": "yaddyāva̭ indra te śa̱taṃ śa̱taṃ bhūmī̭ru̱ta syuḥ |\nna tvā̭ vajrinsa̱hasra̱ṃ sūryā̱ anu̱ na jā̱tama̭ṣṭa̱ roda̭sī ||",

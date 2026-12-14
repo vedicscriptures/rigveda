@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 63,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आ प॑वस्व सह॒स्रिणं॑ र॒यिं सो॑म सु॒वीर्य॑म् ।\nअ॒स्मे श्रवां॑सि धारय ॥",
     "iast": "ā pa̭vasva saha̱sriṇa̭ṃ ra̱yiṃ so̭ma su̱vīrya̭m |\na̱sme śravā̭ṃsi dhāraya ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 180,
+        "mantra": 5
+    },
     "number": 5,
     "text": "आ वां॑ दा॒नाय॑ ववृतीय दस्रा॒ गोरोहे॑ण तौ॒ग्र्यो न जिव्रि॑ः ।\nअ॒पः क्षो॒णी स॑चते॒ माहि॑ना वां जू॒र्णो वा॒मक्षु॒रंह॑सो यजत्रा ॥",
     "iast": "ā vā̭ṃ dā̱nāya̭ vavṛtīya dasrā̱ gorohḙṇa tau̱gryo na jivri̭ḥ |\na̱paḥ kṣo̱ṇī sa̭cate̱ māhi̭nā vāṃ jū̱rṇo vā̱makṣu̱raṃha̭so yajatrā ||",

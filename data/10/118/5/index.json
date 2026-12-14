@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 118,
+        "mantra": 5
+    },
     "number": 5,
     "text": "जर॑माण॒ः समि॑ध्यसे दे॒वेभ्यो॑ हव्यवाहन ।\nतं त्वा॑ हवन्त॒ मर्त्या॑ः ॥",
     "iast": "jara̭māṇa̱ḥ sami̭dhyase de̱vebhyo̭ havyavāhana |\ntaṃ tvā̭ havanta̱ martyā̭ḥ ||",

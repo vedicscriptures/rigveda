@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 33
+    },
     "number": 33,
     "text": "अध॒ स्या योष॑णा म॒ही प्र॑ती॒ची वश॑म॒श्व्यम् ।\nअधि॑रुक्मा॒ वि नी॑यते ॥",
     "iast": "adha̱ syā yoṣa̭ṇā ma̱hī pra̭tī̱cī vaśa̭ma̱śvyam |\nadhi̭rukmā̱ vi nī̭yate ||",

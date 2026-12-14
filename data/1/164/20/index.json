@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 164,
+        "mantra": 20
+    },
     "number": 20,
     "text": "द्वा सु॑प॒र्णा स॒युजा॒ सखा॑या समा॒नं वृ॒क्षं परि॑ षस्वजाते ।\nतयो॑र॒न्यः पिप्प॑लं स्वा॒द्वत्त्यन॑श्नन्न॒न्यो अ॒भि चा॑कशीति ॥",
     "iast": "dvā sṷpa̱rṇā sa̱yujā̱ sakhā̭yā samā̱naṃ vṛ̱kṣaṃ pari̭ ṣasvajāte |\ntayo̭ra̱nyaḥ pippa̭laṃ svā̱dvattyana̭śnanna̱nyo a̱bhi cā̭kaśīti ||",

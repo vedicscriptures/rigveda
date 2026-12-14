@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 56,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्र वां॒ महि॒ द्यवी॑ अ॒भ्युप॑स्तुतिं भरामहे ।\nशुची॒ उप॒ प्रश॑स्तये ॥",
     "iast": "pra vā̱ṃ mahi̱ dyavī̭ a̱bhyupa̭stutiṃ bharāmahe |\nśucī̱ upa̱ praśa̭staye ||",

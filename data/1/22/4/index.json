@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 22,
+        "mantra": 4
+    },
     "number": 4,
     "text": "न॒हि वा॒मस्ति॑ दूर॒के यत्रा॒ रथे॑न॒ गच्छ॑थः ।\nअश्वि॑ना सो॒मिनो॑ गृ॒हम् ॥",
     "iast": "na̱hi vā̱masti̭ dūra̱ke yatrā̱ rathḙna̱ gaccha̭thaḥ |\naśvi̭nā so̱mino̭ gṛ̱ham ||",

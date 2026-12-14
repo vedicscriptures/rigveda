@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 18
+    },
     "number": 18,
     "text": "यद्वासि॑ सुन्व॒तो वृ॒धो यज॑मानस्य सत्पते ।\nउ॒क्थे वा॒ यस्य॒ रण्य॑सि॒ समिन्दु॑भिः ॥",
     "iast": "yadvāsi̭ sunva̱to vṛ̱dho yaja̭mānasya satpate |\nu̱kthe vā̱ yasya̱ raṇya̭si̱ samindṷbhiḥ ||",

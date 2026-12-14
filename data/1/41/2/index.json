@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 41,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यं बा॒हुते॑व॒ पिप्र॑ति॒ पान्ति॒ मर्त्यं॑ रि॒षः ।\nअरि॑ष्ट॒ः सर्व॑ एधते ॥",
     "iast": "yaṃ bā̱hutḙva̱ pipra̭ti̱ pānti̱ martya̭ṃ ri̱ṣaḥ |\nari̭ṣṭa̱ḥ sarva̭ edhate ||",

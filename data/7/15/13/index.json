@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 15,
+        "mantra": 13
+    },
     "number": 13,
     "text": "अग्ने॒ रक्षा॑ णो॒ अंह॑स॒ः प्रति॑ ष्म देव॒ रीष॑तः ।\nतपि॑ष्ठैर॒जरो॑ दह ॥",
     "iast": "agne̱ rakṣā̭ ṇo̱ aṃha̭sa̱ḥ prati̭ ṣma deva̱ rīṣa̭taḥ |\ntapi̭ṣṭhaira̱jaro̭ daha ||",

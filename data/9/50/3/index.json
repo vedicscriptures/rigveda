@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 50,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अव्यो॒ वारे॒ परि॑ प्रि॒यं हरिं॑ हिन्व॒न्त्यद्रि॑भिः ।\nपव॑मानं मधु॒श्चुत॑म् ॥",
     "iast": "avyo̱ vāre̱ pari̭ pri̱yaṃ hari̭ṃ hinva̱ntyadri̭bhiḥ |\npava̭mānaṃ madhu̱ścuta̭m ||",

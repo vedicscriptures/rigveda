@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 38,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अनु॒ तन्नो॒ जास्पति॑र्मंसीष्ट॒ रत्नं॑ दे॒वस्य॑ सवि॒तुरि॑या॒नः ।\nभग॑मु॒ग्रोऽव॑से॒ जोह॑वीति॒ भग॒मनु॑ग्रो॒ अध॑ याति॒ रत्न॑म् ॥",
     "iast": "anu̱ tanno̱ jāspati̭rmaṃsīṣṭa̱ ratna̭ṃ de̱vasya̭ savi̱turi̭yā̱naḥ |\nbhaga̭mu̱gro'va̭se̱ joha̭vīti̱ bhaga̱manṷgro̱ adha̭ yāti̱ ratna̭m ||",

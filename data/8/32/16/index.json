@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 32,
+        "mantra": 16
+    },
     "number": 16,
     "text": "न नू॒नं ब्र॒ह्मणा॑मृ॒णं प्रा॑शू॒नाम॑स्ति सुन्व॒ताम् ।\nन सोमो॑ अप्र॒ता प॑पे ॥",
     "iast": "na nū̱naṃ bra̱hmaṇā̭mṛ̱ṇaṃ prā̭śū̱nāma̭sti sunva̱tām |\nna somo̭ apra̱tā pa̭pe ||",

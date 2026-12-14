@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 122,
+        "mantra": 14
+    },
     "number": 14,
     "text": "हिर॑ण्यकर्णं मणिग्रीव॒मर्ण॒स्तन्नो॒ विश्वे॑ वरिवस्यन्तु दे॒वाः ।\nअ॒र्यो गिर॑ः स॒द्य आ ज॒ग्मुषी॒रोस्राश्चा॑कन्तू॒भये॑ष्व॒स्मे ॥",
     "iast": "hira̭ṇyakarṇaṃ maṇigrīva̱marṇa̱stanno̱ viśvḙ varivasyantu de̱vāḥ |\na̱ryo gira̭ḥ sa̱dya ā ja̱gmuṣī̱rosrāścā̭kantū̱bhayḙṣva̱sme ||",

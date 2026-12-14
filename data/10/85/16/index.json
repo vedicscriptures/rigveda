@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 16
+    },
     "number": 16,
     "text": "द्वे ते॑ च॒क्रे सू॑र्ये ब्र॒ह्माण॑ ऋतु॒था वि॑दुः ।\nअथैकं॑ च॒क्रं यद्गुहा॒ तद॑द्धा॒तय॒ इद्वि॑दुः ॥",
     "iast": "dve tḙ ca̱kre sṷ̄rye bra̱hmāṇa̭ ṛtu̱thā vi̭duḥ |\nathaika̭ṃ ca̱kraṃ yadguhā̱ tada̭ddhā̱taya̱ idvi̭duḥ ||",

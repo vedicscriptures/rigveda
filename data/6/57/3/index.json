@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 57,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒जा अ॒न्यस्य॒ वह्न॑यो॒ हरी॑ अ॒न्यस्य॒ सम्भृ॑ता ।\nताभ्यां॑ वृ॒त्राणि॑ जिघ्नते ॥",
     "iast": "a̱jā a̱nyasya̱ vahna̭yo̱ harī̭ a̱nyasya̱ sambhṛ̭tā |\ntābhyā̭ṃ vṛ̱trāṇi̭ jighnate ||",

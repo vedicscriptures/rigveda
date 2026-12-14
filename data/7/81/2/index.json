@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 81,
+        "mantra": 2
+    },
     "number": 2,
     "text": "उदु॒स्रिया॑ः सृजते॒ सूर्य॒ः सचाँ॑ उ॒द्यन्नक्ष॑त्रमर्चि॒वत् ।\nतवेदु॑षो॒ व्युषि॒ सूर्य॑स्य च॒ सं भ॒क्तेन॑ गमेमहि ॥",
     "iast": "udu̱sriyā̭ḥ sṛjate̱ sūrya̱ḥ sacā̭m̐ u̱dyannakṣa̭tramarci̱vat |\ntavedṷṣo̱ vyuṣi̱ sūrya̭sya ca̱ saṃ bha̱ktena̭ gamemahi ||",

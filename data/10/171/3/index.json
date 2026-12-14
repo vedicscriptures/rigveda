@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 171,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वं त्यमि॑न्द्र॒ मर्त्य॑मास्त्रबु॒ध्नाय॑ वे॒न्यम् ।\nमुहु॑ः श्रथ्ना मन॒स्यवे॑ ॥",
     "iast": "tvaṃ tyami̭ndra̱ martya̭māstrabu̱dhnāya̭ ve̱nyam |\nmuhṷḥ śrathnā mana̱syavḙ ||",

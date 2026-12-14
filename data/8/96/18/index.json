@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 96,
+        "mantra": 18
+    },
     "number": 18,
     "text": "त्वं ह॒ त्यद्वृ॑षभ चर्षणी॒नां घ॒नो वृ॒त्राणां॑ तवि॒षो ब॑भूथ ।\nत्वं सिन्धूँ॑रसृजस्तस्तभा॒नान्त्वम॒पो अ॑जयो दा॒सप॑त्नीः ॥",
     "iast": "tvaṃ ha̱ tyadvṛ̭ṣabha carṣaṇī̱nāṃ gha̱no vṛ̱trāṇā̭ṃ tavi̱ṣo ba̭bhūtha |\ntvaṃ sindhṷ̄m̐rasṛjastastabhā̱nāntvama̱po a̭jayo dā̱sapa̭tnīḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 90,
+        "mantra": 11
+    },
     "number": 11,
     "text": "यत्पुरु॑षं॒ व्यद॑धुः कति॒धा व्य॑कल्पयन् ।\nमुखं॒ किम॑स्य॒ कौ बा॒हू का ऊ॒रू पादा॑ उच्येते ॥",
     "iast": "yatpurṷṣa̱ṃ vyada̭dhuḥ kati̱dhā vya̭kalpayan |\nmukha̱ṃ kima̭sya̱ kau bā̱hū kā ū̱rū pādā̭ ucyete ||",

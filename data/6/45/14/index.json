@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 14
+    },
     "number": 14,
     "text": "या त॑ ऊ॒तिर॑मित्रहन्म॒क्षूज॑वस्त॒मास॑ति ।\nतया॑ नो हिनुही॒ रथ॑म् ॥",
     "iast": "yā ta̭ ū̱tira̭mitrahanma̱kṣūja̭vasta̱māsa̭ti |\ntayā̭ no hinuhī̱ ratha̭m ||",

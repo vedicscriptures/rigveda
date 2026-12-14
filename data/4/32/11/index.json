@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 11
+    },
     "number": 11,
     "text": "ता ते॑ गृणन्ति वे॒धसो॒ यानि॑ च॒कर्थ॒ पौंस्या॑ ।\nसु॒तेष्वि॑न्द्र गिर्वणः ॥",
     "iast": "tā tḙ gṛṇanti ve̱dhaso̱ yāni̭ ca̱kartha̱ pauṃsyā̭ |\nsu̱teṣvi̭ndra girvaṇaḥ ||",

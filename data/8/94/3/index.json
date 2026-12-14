@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 94,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तत्सु नो॒ विश्वे॑ अ॒र्य आ सदा॑ गृणन्ति का॒रव॑ः ।\nम॒रुत॒ः सोम॑पीतये ॥",
     "iast": "tatsu no̱ viśvḙ a̱rya ā sadā̭ gṛṇanti kā̱rava̭ḥ |\nma̱ruta̱ḥ soma̭pītaye ||",

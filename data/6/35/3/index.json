@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 35,
+        "mantra": 3
+    },
     "number": 3,
     "text": "कर्हि॑ स्वि॒त्तदि॑न्द्र॒ यज्ज॑रि॒त्रे वि॒श्वप्सु॒ ब्रह्म॑ कृ॒णव॑ः शविष्ठ ।\nक॒दा धियो॒ न नि॒युतो॑ युवासे क॒दा गोम॑घा॒ हव॑नानि गच्छाः ॥",
     "iast": "karhi̭ svi̱ttadi̭ndra̱ yajja̭ri̱tre vi̱śvapsu̱ brahma̭ kṛ̱ṇava̭ḥ śaviṣṭha |\nka̱dā dhiyo̱ na ni̱yuto̭ yuvāse ka̱dā goma̭ghā̱ hava̭nāni gacchāḥ ||",

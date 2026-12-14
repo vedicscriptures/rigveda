@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 28,
+        "mantra": 5
+    },
     "number": 5,
     "text": "वि मच्छ्र॑थाय रश॒नामि॒वाग॑ ऋ॒ध्याम॑ ते वरुण॒ खामृ॒तस्य॑ ।\nमा तन्तु॑श्छेदि॒ वय॑तो॒ धियं॑ मे॒ मा मात्रा॑ शार्य॒पस॑ः पु॒र ऋ॒तोः ॥",
     "iast": "vi macchra̭thāya raśa̱nāmi̱vāga̭ ṛ̱dhyāma̭ te varuṇa̱ khāmṛ̱tasya̭ |\nmā tantṷśchedi̱ vaya̭to̱ dhiya̭ṃ me̱ mā mātrā̭ śārya̱pasa̭ḥ pu̱ra ṛ̱toḥ ||",

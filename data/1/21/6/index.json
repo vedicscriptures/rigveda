@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 21,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तेन॑ स॒त्येन॑ जागृत॒मधि॑ प्रचे॒तुने॑ प॒दे ।\nइन्द्रा॑ग्नी॒ शर्म॑ यच्छतम् ॥",
     "iast": "tena̭ sa̱tyena̭ jāgṛta̱madhi̭ prace̱tunḙ pa̱de |\nindrā̭gnī̱ śarma̭ yacchatam ||",

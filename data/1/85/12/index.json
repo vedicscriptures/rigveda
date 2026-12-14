@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 85,
+        "mantra": 12
+    },
     "number": 12,
     "text": "या व॒ः शर्म॑ शशमा॒नाय॒ सन्ति॑ त्रि॒धातू॑नि दा॒शुषे॑ यच्छ॒ताधि॑ ।\nअ॒स्मभ्यं॒ तानि॑ मरुतो॒ वि य॑न्त र॒यिं नो॑ धत्त वृषणः सु॒वीर॑म् ॥",
     "iast": "yā va̱ḥ śarma̭ śaśamā̱nāya̱ santi̭ tri̱dhātṷ̄ni dā̱śuṣḙ yaccha̱tādhi̭ |\na̱smabhya̱ṃ tāni̭ maruto̱ vi ya̭nta ra̱yiṃ no̭ dhatta vṛṣaṇaḥ su̱vīra̭m ||",

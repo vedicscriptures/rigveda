@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒भि प्र स्था॒ताहे॑व य॒ज्ञं याते॑व॒ पत्म॒न्त्मना॑ हिनोत ॥",
     "iast": "a̱bhi pra sthā̱tāhḙva ya̱jñaṃ yātḙva̱ patma̱ntmanā̭ hinota ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 53,
+        "mantra": 16
+    },
     "number": 16,
     "text": "स्तु॒हि भो॒जान्स्तु॑व॒तो अ॑स्य॒ याम॑नि॒ रण॒न्गावो॒ न यव॑से ।\nय॒तः पूर्वाँ॑ इव॒ सखीँ॒रनु॑ ह्वय गि॒रा गृ॑णीहि का॒मिन॑ः ॥",
     "iast": "stu̱hi bho̱jānstṷva̱to a̭sya̱ yāma̭ni̱ raṇa̱ngāvo̱ na yava̭se |\nya̱taḥ pūrvā̭m̐ iva̱ sakhī̱m̐ranṷ hvaya gi̱rā gṛ̭ṇīhi kā̱mina̭ḥ ||",

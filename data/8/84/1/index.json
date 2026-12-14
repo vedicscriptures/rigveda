@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 84,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्रेष्ठं॑ वो॒ अति॑थिं स्तु॒षे मि॒त्रमि॑व प्रि॒यम् ।\nअ॒ग्निं रथं॒ न वेद्य॑म् ॥",
     "iast": "preṣṭha̭ṃ vo̱ ati̭thiṃ stu̱ṣe mi̱trami̭va pri̱yam |\na̱gniṃ ratha̱ṃ na vedya̭m ||",

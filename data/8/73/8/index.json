@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 73,
+        "mantra": 8
+    },
     "number": 8,
     "text": "वरे॑थे अ॒ग्निमा॒तपो॒ वद॑ते व॒ल्ग्वत्र॑ये ।\nअन्ति॒ षद्भू॑तु वा॒मव॑ः ॥",
     "iast": "varḙthe a̱gnimā̱tapo̱ vada̭te va̱lgvatra̭ye |\nanti̱ ṣadbhṷ̄tu vā̱mava̭ḥ ||",

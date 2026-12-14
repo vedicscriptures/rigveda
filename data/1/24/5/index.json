@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 24,
+        "mantra": 5
+    },
     "number": 5,
     "text": "भग॑भक्तस्य ते व॒यमुद॑शेम॒ तवाव॑सा ।\nमू॒र्धानं॑ रा॒य आ॒रभे॑ ॥",
     "iast": "bhaga̭bhaktasya te va̱yamuda̭śema̱ tavāva̭sā |\nmū̱rdhāna̭ṃ rā̱ya ā̱rabhḙ ||",

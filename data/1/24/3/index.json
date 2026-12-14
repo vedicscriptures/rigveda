@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 24,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒भि त्वा॑ देव सवित॒रीशा॑नं॒ वार्या॑णाम् ।\nसदा॑वन्भा॒गमी॑महे ॥",
     "iast": "a̱bhi tvā̭ deva savita̱rīśā̭na̱ṃ vāryā̭ṇām |\nsadā̭vanbhā̱gamī̭mahe ||",

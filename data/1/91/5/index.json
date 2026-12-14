@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 91,
+        "mantra": 5
+    },
     "number": 5,
     "text": "त्वं सो॑मासि॒ सत्प॑ति॒स्त्वं राजो॒त वृ॑त्र॒हा ।\nत्वं भ॒द्रो अ॑सि॒ क्रतु॑ः ॥",
     "iast": "tvaṃ so̭māsi̱ satpa̭ti̱stvaṃ rājo̱ta vṛ̭tra̱hā |\ntvaṃ bha̱dro a̭si̱ kratṷḥ ||",

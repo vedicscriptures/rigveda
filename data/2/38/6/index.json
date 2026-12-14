@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 38,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स॒माव॑वर्ति॒ विष्ठि॑तो जिगी॒षुर्विश्वे॑षां॒ काम॒श्चर॑ताम॒माभू॑त् ।\nशश्वाँ॒ अपो॒ विकृ॑तं हि॒त्व्यागा॒दनु॑ व्र॒तं स॑वि॒तुर्दैव्य॑स्य ॥",
     "iast": "sa̱māva̭varti̱ viṣṭhi̭to jigī̱ṣurviśvḙṣā̱ṃ kāma̱ścara̭tāma̱mābhṷ̄t |\nśaśvā̱m̐ apo̱ vikṛ̭taṃ hi̱tvyāgā̱danṷ vra̱taṃ sa̭vi̱turdaivya̭sya ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 26
+    },
     "number": 26,
     "text": "यथो॒त कृत्व्ये॒ धनें॒ऽशुं गोष्व॒गस्त्य॑म् ।\nयथा॒ वाजे॑षु॒ सोभ॑रिम् ॥",
     "iast": "yatho̱ta kṛtvye̱ dhane̱ṃ'śuṃ goṣva̱gastya̭m |\nyathā̱ vājḙṣu̱ sobha̭rim ||",

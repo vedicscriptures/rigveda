@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 20,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अग्ने॒ भूरी॑णि॒ तव॑ जातवेदो॒ देव॑ स्वधावो॒ऽमृत॑स्य॒ नाम॑ ।\nयाश्च॑ मा॒या मा॒यिनां॑ विश्वमिन्व॒ त्वे पू॒र्वीः सं॑द॒धुः पृ॑ष्टबन्धो ॥",
     "iast": "agne̱ bhūrī̭ṇi̱ tava̭ jātavedo̱ deva̭ svadhāvo̱'mṛta̭sya̱ nāma̭ |\nyāśca̭ mā̱yā mā̱yinā̭ṃ viśvaminva̱ tve pū̱rvīḥ sa̭ṃda̱dhuḥ pṛ̭ṣṭabandho ||",

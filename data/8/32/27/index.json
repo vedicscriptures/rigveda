@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 32,
+        "mantra": 27
+    },
     "number": 27,
     "text": "प्र व॑ उ॒ग्राय॑ नि॒ष्टुरेऽषा॑ळ्हाय प्रस॒क्षिणे॑ ।\nदे॒वत्तं॒ ब्रह्म॑ गायत ॥",
     "iast": "pra va̭ u̱grāya̭ ni̱ṣṭure'ṣā̭ḻhāya prasa̱kṣiṇḙ |\nde̱vatta̱ṃ brahma̭ gāyata ||",

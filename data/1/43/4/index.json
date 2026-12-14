@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 43,
+        "mantra": 4
+    },
     "number": 4,
     "text": "गा॒थप॑तिं मे॒धप॑तिं रु॒द्रं जला॑षभेषजम् ।\nतच्छं॒योः सु॒म्नमी॑महे ॥",
     "iast": "gā̱thapa̭tiṃ me̱dhapa̭tiṃ ru̱draṃ jalā̭ṣabheṣajam |\ntaccha̱ṃyoḥ su̱mnamī̭mahe ||",

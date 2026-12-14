@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 87,
+        "mantra": 10
+    },
     "number": 10,
     "text": "नृ॒चक्षा॒ रक्ष॒ः परि॑ पश्य वि॒क्षु तस्य॒ त्रीणि॒ प्रति॑ शृणी॒ह्यग्रा॑ ।\nतस्या॑ग्ने पृ॒ष्टीर्हर॑सा शृणीहि त्रे॒धा मूलं॑ यातु॒धान॑स्य वृश्च ॥",
     "iast": "nṛ̱cakṣā̱ rakṣa̱ḥ pari̭ paśya vi̱kṣu tasya̱ trīṇi̱ prati̭ śṛṇī̱hyagrā̭ |\ntasyā̭gne pṛ̱ṣṭīrhara̭sā śṛṇīhi tre̱dhā mūla̭ṃ yātu̱dhāna̭sya vṛśca ||",

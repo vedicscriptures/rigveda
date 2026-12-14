@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 80,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अवा॑ नो वाज॒युं रथं॑ सु॒करं॑ ते॒ किमित्परि॑ ।\nअ॒स्मान्सु जि॒ग्युष॑स्कृधि ॥",
     "iast": "avā̭ no vāja̱yuṃ ratha̭ṃ su̱kara̭ṃ te̱ kimitpari̭ |\na̱smānsu ji̱gyuṣa̭skṛdhi ||",

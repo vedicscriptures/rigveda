@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 162,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यस्त्वा॒ स्वप्ने॑न॒ तम॑सा मोहयि॒त्वा नि॒पद्य॑ते ।\nप्र॒जां यस्ते॒ जिघां॑सति॒ तमि॒तो ना॑शयामसि ॥",
     "iast": "yastvā̱ svapnḙna̱ tama̭sā mohayi̱tvā ni̱padya̭te |\npra̱jāṃ yaste̱ jighā̭ṃsati̱ tami̱to nā̭śayāmasi ||",

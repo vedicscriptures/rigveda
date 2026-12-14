@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 15
+    },
     "number": 15,
     "text": "ए॒ताव॑तश्चिदेषां सु॒म्नं भि॑क्षेत॒ मर्त्य॑ः ।\nअदा॑भ्यस्य॒ मन्म॑भिः ॥",
     "iast": "e̱tāva̭taścideṣāṃ su̱mnaṃ bhi̭kṣeta̱ martya̭ḥ |\nadā̭bhyasya̱ manma̭bhiḥ ||",

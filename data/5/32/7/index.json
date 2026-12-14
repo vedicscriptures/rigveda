@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 32,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उद्यदिन्द्रो॑ मह॒ते दा॑न॒वाय॒ वध॒र्यमि॑ष्ट॒ सहो॒ अप्र॑तीतम् ।\nयदीं॒ वज्र॑स्य॒ प्रभृ॑तौ द॒दाभ॒ विश्व॑स्य ज॒न्तोर॑ध॒मं च॑कार ॥",
     "iast": "udyadindro̭ maha̱te dā̭na̱vāya̱ vadha̱ryami̭ṣṭa̱ saho̱ apra̭tītam |\nyadī̱ṃ vajra̭sya̱ prabhṛ̭tau da̱dābha̱ viśva̭sya ja̱ntora̭dha̱maṃ ca̭kāra ||",

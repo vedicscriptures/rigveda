@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 15
+    },
     "number": 15,
     "text": "यो अ॒ग्निं त॒न्वो॒३॒॑ दमे॑ दे॒वं मर्त॑ः सप॒र्यति॑ ।\nतस्मा॒ इद्दी॑दय॒द्वसु॑ ॥",
     "iast": "yo a̱gniṃ ta̱nvo̱3̱̭ damḙ de̱vaṃ marta̭ḥ sapa̱ryati̭ |\ntasmā̱ iddī̭daya̱dvasṷ ||",

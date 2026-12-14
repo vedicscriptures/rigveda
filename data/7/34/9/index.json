@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒भि वो॑ दे॒वीं धियं॑ दधिध्वं॒ प्र वो॑ देव॒त्रा वाचं॑ कृणुध्वम् ॥",
     "iast": "a̱bhi vo̭ de̱vīṃ dhiya̭ṃ dadhidhva̱ṃ pra vo̭ deva̱trā vāca̭ṃ kṛṇudhvam ||",

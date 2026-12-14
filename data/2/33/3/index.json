@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 33,
+        "mantra": 3
+    },
     "number": 3,
     "text": "श्रेष्ठो॑ जा॒तस्य॑ रुद्र श्रि॒यासि॑ त॒वस्त॑मस्त॒वसां॑ वज्रबाहो ।\nपर्षि॑ णः पा॒रमंह॑सः स्व॒स्ति विश्वा॑ अ॒भी॑ती॒ रप॑सो युयोधि ॥",
     "iast": "śreṣṭho̭ jā̱tasya̭ rudra śri̱yāsi̭ ta̱vasta̭masta̱vasā̭ṃ vajrabāho |\nparṣi̭ ṇaḥ pā̱ramaṃha̭saḥ sva̱sti viśvā̭ a̱bhī̭tī̱ rapa̭so yuyodhi ||",

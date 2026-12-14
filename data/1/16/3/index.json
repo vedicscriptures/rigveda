@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 16,
+        "mantra": 3
+    },
     "number": 3,
     "text": "इन्द्रं॑ प्रा॒तर्ह॑वामह॒ इन्द्रं॑ प्रय॒त्य॑ध्व॒रे ।\nइन्द्रं॒ सोम॑स्य पी॒तये॑ ॥",
     "iast": "indra̭ṃ prā̱tarha̭vāmaha̱ indra̭ṃ praya̱tya̭dhva̱re |\nindra̱ṃ soma̭sya pī̱tayḙ ||",

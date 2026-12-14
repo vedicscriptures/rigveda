@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 60,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ता हु॑वे॒ ययो॑रि॒दं प॒प्ने विश्वं॑ पु॒रा कृ॒तम् ।\nइ॒न्द्रा॒ग्नी न म॑र्धतः ॥",
     "iast": "tā hṷve̱ yayo̭ri̱daṃ pa̱pne viśva̭ṃ pu̱rā kṛ̱tam |\ni̱ndrā̱gnī na ma̭rdhataḥ ||",

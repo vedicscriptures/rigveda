@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 68,
+        "mantra": 7
+    },
     "number": 7,
     "text": "होता॒ निष॑त्तो॒ मनो॒रप॑त्ये॒ स चि॒न्न्वा॑सां॒ पती॑ रयी॒णाम् ॥",
     "iast": "hotā̱ niṣa̭tto̱ mano̱rapa̭tye̱ sa ci̱nnvā̭sā̱ṃ patī̭ rayī̱ṇām ||",

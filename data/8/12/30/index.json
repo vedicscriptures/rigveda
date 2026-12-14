@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 30
+    },
     "number": 30,
     "text": "य॒दा सूर्य॑म॒मुं दि॒वि शु॒क्रं ज्योति॒रधा॑रयः ।\nआदित्ते॒ विश्वा॒ भुव॑नानि येमिरे ॥",
     "iast": "ya̱dā sūrya̭ma̱muṃ di̱vi śu̱kraṃ jyoti̱radhā̭rayaḥ |\nāditte̱ viśvā̱ bhuva̭nāni yemire ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 21,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तुभ्यं॑ स्तो॒का घृ॑त॒श्चुतोऽग्ने॒ विप्रा॑य सन्त्य ।\nऋषि॒ः श्रेष्ठ॒ः समि॑ध्यसे य॒ज्ञस्य॑ प्रावि॒ता भ॑व ॥",
     "iast": "tubhya̭ṃ sto̱kā ghṛ̭ta̱ścuto'gne̱ viprā̭ya santya |\nṛṣi̱ḥ śreṣṭha̱ḥ sami̭dhyase ya̱jñasya̭ prāvi̱tā bha̭va ||",

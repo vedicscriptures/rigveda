@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 35
+    },
     "number": 35,
     "text": "बि॒भया॒ हि त्वाव॑त उ॒ग्राद॑भिप्रभ॒ङ्गिण॑ः ।\nद॒स्माद॒हमृ॑ती॒षह॑ः ॥",
     "iast": "bi̱bhayā̱ hi tvāva̭ta u̱grāda̭bhiprabha̱ṅgiṇa̭ḥ |\nda̱smāda̱hamṛ̭tī̱ṣaha̭ḥ ||",

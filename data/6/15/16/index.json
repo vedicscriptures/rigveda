@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 15,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अग्ने॒ विश्वे॑भिः स्वनीक दे॒वैरूर्णा॑वन्तं प्रथ॒मः सी॑द॒ योनि॑म् ।\nकु॒ला॒यिनं॑ घृ॒तव॑न्तं सवि॒त्रे य॒ज्ञं न॑य॒ यज॑मानाय सा॒धु ॥",
     "iast": "agne̱ viśvḙbhiḥ svanīka de̱vairūrṇā̭vantaṃ pratha̱maḥ sī̭da̱ yoni̭m |\nku̱lā̱yina̭ṃ ghṛ̱tava̭ntaṃ savi̱tre ya̱jñaṃ na̭ya̱ yaja̭mānāya sā̱dhu ||",

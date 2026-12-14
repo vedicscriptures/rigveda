@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 84,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अधा॒ त्वं हि न॒स्करो॒ विश्वा॑ अ॒स्मभ्यं॑ सुक्षि॒तीः ।\nवाज॑द्रविणसो॒ गिर॑ः ॥",
     "iast": "adhā̱ tvaṃ hi na̱skaro̱ viśvā̭ a̱smabhya̭ṃ sukṣi̱tīḥ |\nvāja̭draviṇaso̱ gira̭ḥ ||",

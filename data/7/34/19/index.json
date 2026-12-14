@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 19
+    },
     "number": 19,
     "text": "तप॑न्ति॒ शत्रुं॒ स्व१॒॑र्ण भूमा॑ म॒हासे॑नासो॒ अमे॑भिरेषाम् ॥",
     "iast": "tapa̭nti̱ śatru̱ṃ sva1̱̭rṇa bhūmā̭ ma̱hāsḙnāso̱ amḙbhireṣām ||",

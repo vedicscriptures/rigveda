@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 120,
+        "mantra": 6
+    },
     "number": 6,
     "text": "श्रु॒तं गा॑य॒त्रं तक॑वानस्या॒हं चि॒द्धि रि॒रेभा॑श्विना वाम् ।\nआक्षी शु॑भस्पती॒ दन् ॥",
     "iast": "śru̱taṃ gā̭ya̱traṃ taka̭vānasyā̱haṃ ci̱ddhi ri̱rebhā̭śvinā vām |\nākṣī śṷbhaspatī̱ dan ||",

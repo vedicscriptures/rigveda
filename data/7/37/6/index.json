@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 37,
+        "mantra": 6
+    },
     "number": 6,
     "text": "वा॒सय॑सीव वे॒धस॒स्त्वं न॑ः क॒दा न॑ इन्द्र॒ वच॑सो बुबोधः ।\nअस्तं॑ ता॒त्या धि॒या र॒यिं सु॒वीरं॑ पृ॒क्षो नो॒ अर्वा॒ न्यु॑हीत वा॒जी ॥",
     "iast": "vā̱saya̭sīva ve̱dhasa̱stvaṃ na̭ḥ ka̱dā na̭ indra̱ vaca̭so bubodhaḥ |\nasta̭ṃ tā̱tyā dhi̱yā ra̱yiṃ su̱vīra̭ṃ pṛ̱kṣo no̱ arvā̱ nyṷhīta vā̱jī ||",

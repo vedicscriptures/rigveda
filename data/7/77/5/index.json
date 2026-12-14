@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 77,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒स्मे श्रेष्ठे॑भिर्भा॒नुभि॒र्वि भा॒ह्युषो॑ देवि प्रति॒रन्ती॑ न॒ आयु॑ः ।\nइषं॑ च नो॒ दध॑ती विश्ववारे॒ गोम॒दश्वा॑व॒द्रथ॑वच्च॒ राध॑ः ॥",
     "iast": "a̱sme śreṣṭhḙbhirbhā̱nubhi̱rvi bhā̱hyuṣo̭ devi prati̱rantī̭ na̱ āyṷḥ |\niṣa̭ṃ ca no̱ dadha̭tī viśvavāre̱ goma̱daśvā̭va̱dratha̭vacca̱ rādha̭ḥ ||",

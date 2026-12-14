@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 3
+    },
     "number": 3,
     "text": "आ ति॑ष्ठ वृत्रह॒न्रथं॑ यु॒क्ता ते॒ ब्रह्म॑णा॒ हरी॑ ।\nअ॒र्वा॒चीनं॒ सु ते॒ मनो॒ ग्रावा॑ कृणोतु व॒ग्नुना॑ ॥",
     "iast": "ā ti̭ṣṭha vṛtraha̱nratha̭ṃ yu̱ktā te̱ brahma̭ṇā̱ harī̭ |\na̱rvā̱cīna̱ṃ su te̱ mano̱ grāvā̭ kṛṇotu va̱gnunā̭ ||",

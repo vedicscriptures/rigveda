@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 86,
+        "mantra": 6
+    },
     "number": 6,
     "text": "न स स्वो दक्षो॑ वरुण॒ ध्रुति॒ः सा सुरा॑ म॒न्युर्वि॒भीद॑को॒ अचि॑त्तिः ।\nअस्ति॒ ज्याया॒न्कनी॑यस उपा॒रे स्वप्न॑श्च॒नेदनृ॑तस्य प्रयो॒ता ॥",
     "iast": "na sa svo dakṣo̭ varuṇa̱ dhruti̱ḥ sā surā̭ ma̱nyurvi̱bhīda̭ko̱ aci̭ttiḥ |\nasti̱ jyāyā̱nkanī̭yasa upā̱re svapna̭śca̱nedanṛ̭tasya prayo̱tā ||",

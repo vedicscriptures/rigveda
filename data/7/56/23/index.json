@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 56,
+        "mantra": 23
+    },
     "number": 23,
     "text": "भूरि॑ चक्र मरुत॒ः पित्र्या॑ण्यु॒क्थानि॒ या व॑ः श॒स्यन्ते॑ पु॒रा चि॑त् ।\nम॒रुद्भि॑रु॒ग्रः पृत॑नासु॒ साळ्हा॑ म॒रुद्भि॒रित्सनि॑ता॒ वाज॒मर्वा॑ ॥",
     "iast": "bhūri̭ cakra maruta̱ḥ pitryā̭ṇyu̱kthāni̱ yā va̭ḥ śa̱syantḙ pu̱rā ci̭t |\nma̱rudbhi̭ru̱graḥ pṛta̭nāsu̱ sāḻhā̭ ma̱rudbhi̱ritsani̭tā̱ vāja̱marvā̭ ||",

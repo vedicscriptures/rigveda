@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 97,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यत्रौष॑धीः स॒मग्म॑त॒ राजा॑न॒ः समि॑ताविव ।\nविप्र॒ः स उ॑च्यते भि॒षग्र॑क्षो॒हामी॑व॒चात॑नः ॥",
     "iast": "yatrauṣa̭dhīḥ sa̱magma̭ta̱ rājā̭na̱ḥ sami̭tāviva |\nvipra̱ḥ sa ṷcyate bhi̱ṣagra̭kṣo̱hāmī̭va̱cāta̭naḥ ||",

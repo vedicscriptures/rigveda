@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 25
+    },
     "number": 25,
     "text": "अ॒भि व्र॒जं न त॑त्निषे॒ सूर॑ उपा॒कच॑क्षसम् ।\nयदि॑न्द्र मृ॒ळया॑सि नः ॥",
     "iast": "a̱bhi vra̱jaṃ na ta̭tniṣe̱ sūra̭ upā̱kaca̭kṣasam |\nyadi̭ndra mṛ̱ḻayā̭si naḥ ||",

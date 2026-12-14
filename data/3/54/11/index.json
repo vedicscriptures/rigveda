@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 54,
+        "mantra": 11
+    },
     "number": 11,
     "text": "हिर॑ण्यपाणिः सवि॒ता सु॑जि॒ह्वस्त्रिरा दि॒वो वि॒दथे॒ पत्य॑मानः ।\nदे॒वेषु॑ च सवित॒ः श्लोक॒मश्रे॒राद॒स्मभ्य॒मा सु॑व स॒र्वता॑तिम् ॥",
     "iast": "hira̭ṇyapāṇiḥ savi̱tā sṷji̱hvastrirā di̱vo vi̱dathe̱ patya̭mānaḥ |\nde̱veṣṷ ca savita̱ḥ śloka̱maśre̱rāda̱smabhya̱mā sṷva sa̱rvatā̭tim ||",

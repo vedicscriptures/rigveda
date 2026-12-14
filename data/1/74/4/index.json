@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 74,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यस्य॑ दू॒तो असि॒ क्षये॒ वेषि॑ ह॒व्यानि॑ वी॒तये॑ ।\nद॒स्मत्कृ॒णोष्य॑ध्व॒रम् ॥",
     "iast": "yasya̭ dū̱to asi̱ kṣaye̱ veṣi̭ ha̱vyāni̭ vī̱tayḙ |\nda̱smatkṛ̱ṇoṣya̭dhva̱ram ||",

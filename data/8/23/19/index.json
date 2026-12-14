@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 23,
+        "mantra": 19
+    },
     "number": 19,
     "text": "इ॒मं घा॑ वी॒रो अ॒मृतं॑ दू॒तं कृ॑ण्वीत॒ मर्त्य॑ः ।\nपा॒व॒कं कृ॒ष्णव॑र्तनिं॒ विहा॑यसम् ॥",
     "iast": "i̱maṃ ghā̭ vī̱ro a̱mṛta̭ṃ dū̱taṃ kṛ̭ṇvīta̱ martya̭ḥ |\npā̱va̱kaṃ kṛ̱ṣṇava̭rtani̱ṃ vihā̭yasam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आ त्वा॒ गोभि॑रिव व्र॒जं गी॒र्भिरृ॑णोम्यद्रिवः ।\nआ स्मा॒ कामं॑ जरि॒तुरा मन॑ः पृण ॥",
     "iast": "ā tvā̱ gobhi̭riva vra̱jaṃ gī̱rbhirṛ̭ṇomyadrivaḥ |\nā smā̱ kāma̭ṃ jari̱turā mana̭ḥ pṛṇa ||",

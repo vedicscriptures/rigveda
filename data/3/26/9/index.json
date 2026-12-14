@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 26,
+        "mantra": 9
+    },
     "number": 9,
     "text": "श॒तधा॑र॒मुत्स॒मक्षी॑यमाणं विप॒श्चितं॑ पि॒तरं॒ वक्त्वा॑नाम् ।\nमे॒ळिं मद॑न्तं पि॒त्रोरु॒पस्थे॒ तं रो॑दसी पिपृतं सत्य॒वाच॑म् ॥",
     "iast": "śa̱tadhā̭ra̱mutsa̱makṣī̭yamāṇaṃ vipa̱ścita̭ṃ pi̱tara̱ṃ vaktvā̭nām |\nme̱ḻiṃ mada̭ntaṃ pi̱troru̱pasthe̱ taṃ ro̭dasī pipṛtaṃ satya̱vāca̭m ||",

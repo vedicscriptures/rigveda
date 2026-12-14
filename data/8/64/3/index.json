@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 64,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वमी॑शिषे सु॒ताना॒मिन्द्र॒ त्वमसु॑तानाम् ।\nत्वं राजा॒ जना॑नाम् ॥",
     "iast": "tvamī̭śiṣe su̱tānā̱mindra̱ tvamasṷtānām |\ntvaṃ rājā̱ janā̭nām ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 37,
+        "mantra": 6
+    },
     "number": 6,
     "text": "जोष्य॑ग्ने स॒मिधं॒ जोष्याहु॑तिं॒ जोषि॒ ब्रह्म॒ जन्यं॒ जोषि॑ सुष्टु॒तिम् ।\nविश्वे॑भि॒र्विश्वाँ॑ ऋ॒तुना॑ वसो म॒ह उ॒शन्दे॒वाँ उ॑श॒तः पा॑यया ह॒विः ॥",
     "iast": "joṣya̭gne sa̱midha̱ṃ joṣyāhṷti̱ṃ joṣi̱ brahma̱ janya̱ṃ joṣi̭ suṣṭu̱tim |\nviśvḙbhi̱rviśvā̭m̐ ṛ̱tunā̭ vaso ma̱ha u̱śande̱vām̐ ṷśa̱taḥ pā̭yayā ha̱viḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 173,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ध्रु॒वं ध्रु॒वेण॑ ह॒विषा॒भि सोमं॑ मृशामसि ।\nअथो॑ त॒ इन्द्र॒ः केव॑ली॒र्विशो॑ बलि॒हृत॑स्करत् ॥",
     "iast": "dhru̱vaṃ dhru̱veṇa̭ ha̱viṣā̱bhi soma̭ṃ mṛśāmasi |\natho̭ ta̱ indra̱ḥ keva̭lī̱rviśo̭ bali̱hṛta̭skarat ||",

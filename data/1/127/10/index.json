@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 127,
+        "mantra": 10
+    },
     "number": 10,
     "text": "प्र वो॑ म॒हे सह॑सा॒ सह॑स्वत उष॒र्बुधे॑ पशु॒षे नाग्नये॒ स्तोमो॑ बभूत्व॒ग्नये॑ ।\nप्रति॒ यदीं॑ ह॒विष्मा॒न्विश्वा॑सु॒ क्षासु॒ जोगु॑वे ।\nअग्रे॑ रे॒भो न ज॑रत ऋषू॒णां जूर्णि॒र्होत॑ ऋषू॒णाम् ॥",
     "iast": "pra vo̭ ma̱he saha̭sā̱ saha̭svata uṣa̱rbudhḙ paśu̱ṣe nāgnaye̱ stomo̭ babhūtva̱gnayḙ |\nprati̱ yadī̭ṃ ha̱viṣmā̱nviśvā̭su̱ kṣāsu̱ jogṷve |\nagrḙ re̱bho na ja̭rata ṛṣū̱ṇāṃ jūrṇi̱rhota̭ ṛṣū̱ṇām ||",

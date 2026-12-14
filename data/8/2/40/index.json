@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 40
+    },
     "number": 40,
     "text": "इ॒त्था धीव॑न्तमद्रिवः का॒ण्वं मेध्या॑तिथिम् ।\nमे॒षो भू॒तो॒३॒॑ऽभि यन्नय॑ः ॥",
     "iast": "i̱tthā dhīva̭ntamadrivaḥ kā̱ṇvaṃ medhyā̭tithim |\nme̱ṣo bhū̱to̱3̱̭'bhi yannaya̭ḥ ||",

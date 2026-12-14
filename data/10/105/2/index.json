@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 105,
+        "mantra": 2
+    },
     "number": 2,
     "text": "हरी॒ यस्य॑ सु॒युजा॒ विव्र॑ता॒ वेरर्व॒न्तानु॒ शेपा॑ ।\nउ॒भा र॒जी न के॒शिना॒ पति॒र्दन् ॥",
     "iast": "harī̱ yasya̭ su̱yujā̱ vivra̭tā̱ verarva̱ntānu̱ śepā̭ |\nu̱bhā ra̱jī na ke̱śinā̱ pati̱rdan ||",

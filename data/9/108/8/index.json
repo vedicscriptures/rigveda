@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 108,
+        "mantra": 8
+    },
     "number": 8,
     "text": "स॒हस्र॑धारं वृष॒भं प॑यो॒वृधं॑ प्रि॒यं दे॒वाय॒ जन्म॑ने ।\nऋ॒तेन॒ य ऋ॒तजा॑तो विवावृ॒धे राजा॑ दे॒व ऋ॒तं बृ॒हत् ॥",
     "iast": "sa̱hasra̭dhāraṃ vṛṣa̱bhaṃ pa̭yo̱vṛdha̭ṃ pri̱yaṃ de̱vāya̱ janma̭ne |\nṛ̱tena̱ ya ṛ̱tajā̭to vivāvṛ̱dhe rājā̭ de̱va ṛ̱taṃ bṛ̱hat ||",

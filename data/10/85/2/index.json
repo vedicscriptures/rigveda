@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 85,
+        "mantra": 2
+    },
     "number": 2,
     "text": "सोमे॑नादि॒त्या ब॒लिन॒ः सोमे॑न पृथि॒वी म॒ही ।\nअथो॒ नक्ष॑त्राणामे॒षामु॒पस्थे॒ सोम॒ आहि॑तः ॥",
     "iast": "somḙnādi̱tyā ba̱lina̱ḥ somḙna pṛthi̱vī ma̱hī |\natho̱ nakṣa̭trāṇāme̱ṣāmu̱pasthe̱ soma̱ āhi̭taḥ ||",

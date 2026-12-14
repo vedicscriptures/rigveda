@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 57,
+        "mantra": 6
+    },
     "number": 6,
     "text": "व॒यं सो॑म व्र॒ते तव॒ मन॑स्त॒नूषु॒ बिभ्र॑तः ।\nप्र॒जाव॑न्तः सचेमहि ॥",
     "iast": "va̱yaṃ so̭ma vra̱te tava̱ mana̭sta̱nūṣu̱ bibhra̭taḥ |\npra̱jāva̭ntaḥ sacemahi ||",

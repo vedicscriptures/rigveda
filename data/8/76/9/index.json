@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 76,
+        "mantra": 9
+    },
     "number": 9,
     "text": "पिबेदि॑न्द्र म॒रुत्स॑खा सु॒तं सोमं॒ दिवि॑ष्टिषु ।\nवज्रं॒ शिशा॑न॒ ओज॑सा ॥",
     "iast": "pibedi̭ndra ma̱rutsa̭khā su̱taṃ soma̱ṃ divi̭ṣṭiṣu |\nvajra̱ṃ śiśā̭na̱ oja̭sā ||",

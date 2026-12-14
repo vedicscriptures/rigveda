@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 57,
+        "mantra": 2
+    },
     "number": 2,
     "text": "नि॒चे॒तारो॒ हि म॒रुतो॑ गृ॒णन्तं॑ प्रणे॒तारो॒ यज॑मानस्य॒ मन्म॑ ।\nअ॒स्माक॑म॒द्य वि॒दथे॑षु ब॒र्हिरा वी॒तये॑ सदत पिप्रिया॒णाः ॥",
     "iast": "ni̱ce̱tāro̱ hi ma̱ruto̭ gṛ̱ṇanta̭ṃ praṇe̱tāro̱ yaja̭mānasya̱ manma̭ |\na̱smāka̭ma̱dya vi̱dathḙṣu ba̱rhirā vī̱tayḙ sadata pipriyā̱ṇāḥ ||",

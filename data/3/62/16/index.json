@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 16
+    },
     "number": 16,
     "text": "आ नो॑ मित्रावरुणा घृ॒तैर्गव्यू॑तिमुक्षतम् ।\nमध्वा॒ रजां॑सि सुक्रतू ॥",
     "iast": "ā no̭ mitrāvaruṇā ghṛ̱tairgavyṷ̄timukṣatam |\nmadhvā̱ rajā̭ṃsi sukratū ||",

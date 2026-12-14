@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 25,
+        "mantra": 21
+    },
     "number": 21,
     "text": "तत्सूर्यं॒ रोद॑सी उ॒भे दो॒षा वस्तो॒रुप॑ ब्रुवे ।\nभो॒जेष्व॒स्माँ अ॒भ्युच्च॑रा॒ सदा॑ ॥",
     "iast": "tatsūrya̱ṃ roda̭sī u̱bhe do̱ṣā vasto̱rupa̭ bruve |\nbho̱jeṣva̱smām̐ a̱bhyucca̭rā̱ sadā̭ ||",

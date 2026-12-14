@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यत्रो॒त बा॑धि॒तेभ्य॑श्च॒क्रं कुत्सा॑य॒ युध्य॑ते ।\nमु॒षा॒य इ॑न्द्र॒ सूर्य॑म् ॥",
     "iast": "yatro̱ta bā̭dhi̱tebhya̭śca̱kraṃ kutsā̭ya̱ yudhya̭te |\nmu̱ṣā̱ya i̭ndra̱ sūrya̭m ||",

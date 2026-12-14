@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 162,
+        "mantra": 20
+    },
     "number": 20,
     "text": "मा त्वा॑ तपत्प्रि॒य आ॒त्मापि॒यन्तं॒ मा स्वधि॑तिस्त॒न्व१॒॑ आ ति॑ष्ठिपत्ते ।\nमा ते॑ गृ॒ध्नुर॑विश॒स्ताति॒हाय॑ छि॒द्रा गात्रा॑ण्य॒सिना॒ मिथू॑ कः ॥",
     "iast": "mā tvā̭ tapatpri̱ya ā̱tmāpi̱yanta̱ṃ mā svadhi̭tista̱nva1̱̭ ā ti̭ṣṭhipatte |\nmā tḙ gṛ̱dhnura̭viśa̱stāti̱hāya̭ chi̱drā gātrā̭ṇya̱sinā̱ mithṷ̄ kaḥ ||",

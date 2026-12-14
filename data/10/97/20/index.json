@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 97,
+        "mantra": 20
+    },
     "number": 20,
     "text": "मा वो॑ रिषत्खनि॒ता यस्मै॑ चा॒हं खना॑मि वः ।\nद्वि॒पच्चतु॑ष्पद॒स्माकं॒ सर्व॑मस्त्वनातु॒रम् ॥",
     "iast": "mā vo̭ riṣatkhani̱tā yasmai̭ cā̱haṃ khanā̭mi vaḥ |\ndvi̱paccatṷṣpada̱smāka̱ṃ sarva̭mastvanātu̱ram ||",

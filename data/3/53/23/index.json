@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 53,
+        "mantra": 23
+    },
     "number": 23,
     "text": "न साय॑कस्य चिकिते जनासो लो॒धं न॑यन्ति॒ पशु॒ मन्य॑मानाः ।\nनावा॑जिनं वा॒जिना॑ हासयन्ति॒ न ग॑र्द॒भं पु॒रो अश्वा॑न्नयन्ति ॥",
     "iast": "na sāya̭kasya cikite janāso lo̱dhaṃ na̭yanti̱ paśu̱ manya̭mānāḥ |\nnāvā̭jinaṃ vā̱jinā̭ hāsayanti̱ na ga̭rda̱bhaṃ pu̱ro aśvā̭nnayanti ||",

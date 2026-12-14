@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 27,
+        "mantra": 5
+    },
     "number": 5,
     "text": "आ नो॑ भज पर॒मेष्वा वाजे॑षु मध्य॒मेषु॑ ।\nशिक्षा॒ वस्वो॒ अन्त॑मस्य ॥",
     "iast": "ā no̭ bhaja para̱meṣvā vājḙṣu madhya̱meṣṷ |\nśikṣā̱ vasvo̱ anta̭masya ||",

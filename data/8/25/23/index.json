@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 25,
+        "mantra": 23
+    },
     "number": 23,
     "text": "ता मे॒ अश्व्या॑नां॒ हरी॑णां नि॒तोश॑ना ।\nउ॒तो नु कृत्व्या॑नां नृ॒वाह॑सा ॥",
     "iast": "tā me̱ aśvyā̭nā̱ṃ harī̭ṇāṃ ni̱tośa̭nā |\nu̱to nu kṛtvyā̭nāṃ nṛ̱vāha̭sā ||",

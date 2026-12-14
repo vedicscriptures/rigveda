@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 15,
+        "mantra": 7
+    },
     "number": 7,
     "text": "बोध॒द्यन्मा॒ हरि॑भ्यां कुमा॒रः सा॑हदे॒व्यः ।\nअच्छा॒ न हू॒त उद॑रम् ॥",
     "iast": "bodha̱dyanmā̱ hari̭bhyāṃ kumā̱raḥ sā̭hade̱vyaḥ |\nacchā̱ na hū̱ta uda̭ram ||",

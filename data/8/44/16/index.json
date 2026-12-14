@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अ॒ग्निर्मू॒र्धा दि॒वः क॒कुत्पति॑ः पृथि॒व्या अ॒यम् ।\nअ॒पां रेतां॑सि जिन्वति ॥",
     "iast": "a̱gnirmū̱rdhā di̱vaḥ ka̱kutpati̭ḥ pṛthi̱vyā a̱yam |\na̱pāṃ retā̭ṃsi jinvati ||",

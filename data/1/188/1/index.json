@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 188,
+        "mantra": 1
+    },
     "number": 1,
     "text": "समि॑द्धो अ॒द्य रा॑जसि दे॒वो दे॒वैः स॑हस्रजित् ।\nदू॒तो ह॒व्या क॒विर्व॑ह ॥",
     "iast": "sami̭ddho a̱dya rā̭jasi de̱vo de̱vaiḥ sa̭hasrajit |\ndū̱to ha̱vyā ka̱virva̭ha ||",

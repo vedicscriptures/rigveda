@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 66,
+        "mantra": 18
+    },
     "number": 18,
     "text": "दि॒वो धाम॑भिर्वरुण मि॒त्रश्चा या॑तम॒द्रुहा॑ ।\nपिब॑तं॒ सोम॑मातु॒जी ॥",
     "iast": "di̱vo dhāma̭bhirvaruṇa mi̱traścā yā̭tama̱druhā̭ |\npiba̭ta̱ṃ soma̭mātu̱jī ||",

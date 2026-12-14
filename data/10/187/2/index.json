@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 187,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यः पर॑स्याः परा॒वत॑स्ति॒रो धन्वा॑ति॒रोच॑ते ।\nस न॑ः पर्ष॒दति॒ द्विष॑ः ॥",
     "iast": "yaḥ para̭syāḥ parā̱vata̭sti̱ro dhanvā̭ti̱roca̭te |\nsa na̭ḥ parṣa̱dati̱ dviṣa̭ḥ ||",

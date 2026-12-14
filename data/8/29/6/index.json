@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 29,
+        "mantra": 6
+    },
     "number": 6,
     "text": "प॒थ एक॑ः पीपाय॒ तस्क॑रो यथाँ ए॒ष वे॑द निधी॒नाम् ॥",
     "iast": "pa̱tha eka̭ḥ pīpāya̱ taska̭ro yathām̐ e̱ṣa vḙda nidhī̱nām ||",

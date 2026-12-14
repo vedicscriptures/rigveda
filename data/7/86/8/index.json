@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 86,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अ॒यं सु तुभ्यं॑ वरुण स्वधावो हृ॒दि स्तोम॒ उप॑श्रितश्चिदस्तु ।\nशं न॒ः क्षेमे॒ शमु॒ योगे॑ नो अस्तु यू॒यं पा॑त स्व॒स्तिभि॒ः सदा॑ नः ॥",
     "iast": "a̱yaṃ su tubhya̭ṃ varuṇa svadhāvo hṛ̱di stoma̱ upa̭śritaścidastu |\nśaṃ na̱ḥ kṣeme̱ śamu̱ yogḙ no astu yū̱yaṃ pā̭ta sva̱stibhi̱ḥ sadā̭ naḥ ||",

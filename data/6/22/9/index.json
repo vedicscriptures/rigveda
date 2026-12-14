@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 22,
+        "mantra": 9
+    },
     "number": 9,
     "text": "भुवो॒ जन॑स्य दि॒व्यस्य॒ राजा॒ पार्थि॑वस्य॒ जग॑तस्त्वेषसंदृक् ।\nधि॒ष्व वज्रं॒ दक्षि॑ण इन्द्र॒ हस्ते॒ विश्वा॑ अजुर्य दयसे॒ वि मा॒याः ॥",
     "iast": "bhuvo̱ jana̭sya di̱vyasya̱ rājā̱ pārthi̭vasya̱ jaga̭tastveṣasaṃdṛk |\ndhi̱ṣva vajra̱ṃ dakṣi̭ṇa indra̱ haste̱ viśvā̭ ajurya dayase̱ vi mā̱yāḥ ||",

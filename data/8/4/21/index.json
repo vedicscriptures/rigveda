@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 4,
+        "mantra": 21
+    },
     "number": 21,
     "text": "वृ॒क्षाश्चि॑न्मे अभिपि॒त्वे अ॑रारणुः ।\nगां भ॑जन्त मे॒हनाश्वं॑ भजन्त मे॒हना॑ ॥",
     "iast": "vṛ̱kṣāści̭nme abhipi̱tve a̭rāraṇuḥ |\ngāṃ bha̭janta me̱hanāśva̭ṃ bhajanta me̱hanā̭ ||",

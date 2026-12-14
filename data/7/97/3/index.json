@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 97,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तमु॒ ज्येष्ठं॒ नम॑सा ह॒विर्भि॑ः सु॒शेवं॒ ब्रह्म॑ण॒स्पतिं॑ गृणीषे ।\nइन्द्रं॒ श्लोको॒ महि॒ दैव्य॑ः सिषक्तु॒ यो ब्रह्म॑णो दे॒वकृ॑तस्य॒ राजा॑ ॥",
     "iast": "tamu̱ jyeṣṭha̱ṃ nama̭sā ha̱virbhi̭ḥ su̱śeva̱ṃ brahma̭ṇa̱spati̭ṃ gṛṇīṣe |\nindra̱ṃ śloko̱ mahi̱ daivya̭ḥ siṣaktu̱ yo brahma̭ṇo de̱vakṛ̭tasya̱ rājā̭ ||",

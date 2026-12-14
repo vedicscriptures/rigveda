@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 90,
+        "mantra": 2
+    },
     "number": 2,
     "text": "त्वं दा॒ता प्र॑थ॒मो राध॑साम॒स्यसि॑ स॒त्य ई॑शान॒कृत् ।\nतु॒वि॒द्यु॒म्नस्य॒ युज्या वृ॑णीमहे पु॒त्रस्य॒ शव॑सो म॒हः ॥",
     "iast": "tvaṃ dā̱tā pra̭tha̱mo rādha̭sāma̱syasi̭ sa̱tya ī̭śāna̱kṛt |\ntu̱vi̱dyu̱mnasya̱ yujyā vṛ̭ṇīmahe pu̱trasya̱ śava̭so ma̱haḥ ||",

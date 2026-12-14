@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 109,
+        "mantra": 2
+    },
     "number": 2,
     "text": "सोमो॒ राजा॑ प्रथ॒मो ब्र॑ह्मजा॒यां पुन॒ः प्राय॑च्छ॒दहृ॑णीयमानः ।\nअ॒न्व॒र्ति॒ता वरु॑णो मि॒त्र आ॑सीद॒ग्निर्होता॑ हस्त॒गृह्या नि॑नाय ॥",
     "iast": "somo̱ rājā̭ pratha̱mo bra̭hmajā̱yāṃ puna̱ḥ prāya̭ccha̱dahṛ̭ṇīyamānaḥ |\na̱nva̱rti̱tā varṷṇo mi̱tra ā̭sīda̱gnirhotā̭ hasta̱gṛhyā ni̭nāya ||",

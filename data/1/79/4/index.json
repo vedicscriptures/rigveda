@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 79,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अग्ने॒ वाज॑स्य॒ गोम॑त॒ ईशा॑नः सहसो यहो ।\nअ॒स्मे धे॑हि जातवेदो॒ महि॒ श्रव॑ः ॥",
     "iast": "agne̱ vāja̭sya̱ goma̭ta̱ īśā̭naḥ sahaso yaho |\na̱sme dhḙhi jātavedo̱ mahi̱ śrava̭ḥ ||",

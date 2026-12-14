@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 26,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तं त्वा॑ हिन्वन्ति वे॒धस॒ः पव॑मान गिरा॒वृध॑म् ।\nइन्द॒विन्द्रा॑य मत्स॒रम् ॥",
     "iast": "taṃ tvā̭ hinvanti ve̱dhasa̱ḥ pava̭māna girā̱vṛdha̭m |\ninda̱vindrā̭ya matsa̱ram ||",

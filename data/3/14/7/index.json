@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 14,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तुभ्यं॑ दक्ष कविक्रतो॒ यानी॒मा देव॒ मर्ता॑सो अध्व॒रे अक॑र्म ।\nत्वं विश्व॑स्य सु॒रथ॑स्य बोधि॒ सर्वं॒ तद॑ग्ने अमृत स्वदे॒ह ॥",
     "iast": "tubhya̭ṃ dakṣa kavikrato̱ yānī̱mā deva̱ martā̭so adhva̱re aka̭rma |\ntvaṃ viśva̭sya su̱ratha̭sya bodhi̱ sarva̱ṃ tada̭gne amṛta svade̱ha ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 14,
+        "mantra": 14
+    },
     "number": 14,
     "text": "मा॒याभि॑रु॒त्सिसृ॑प्सत॒ इन्द्र॒ द्यामा॒रुरु॑क्षतः ।\nअव॒ दस्यूँ॑रधूनुथाः ॥",
     "iast": "mā̱yābhi̭ru̱tsisṛ̭psata̱ indra̱ dyāmā̱rurṷkṣataḥ |\nava̱ dasyṷ̄m̐radhūnuthāḥ ||",

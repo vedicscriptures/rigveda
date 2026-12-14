@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ए॒वामृता॑य म॒हे क्षया॑य॒ स शु॒क्रो अ॑र्ष दि॒व्यः पी॒यूष॑ः ॥",
     "iast": "e̱vāmṛtā̭ya ma̱he kṣayā̭ya̱ sa śu̱kro a̭rṣa di̱vyaḥ pī̱yūṣa̭ḥ ||",

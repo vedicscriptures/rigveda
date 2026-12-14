@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 63,
+        "mantra": 6
+    },
     "number": 6,
     "text": "इन्द्रे॒ विश्वा॑नि वी॒र्या॑ कृ॒तानि॒ कर्त्वा॑नि च ।\nयम॒र्का अ॑ध्व॒रं वि॒दुः ॥",
     "iast": "indre̱ viśvā̭ni vī̱ryā̭ kṛ̱tāni̱ kartvā̭ni ca |\nyama̱rkā a̭dhva̱raṃ vi̱duḥ ||",

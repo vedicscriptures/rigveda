@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 21
+    },
     "number": 21,
     "text": "अ॒यं पु॑ना॒न उ॒षसो॒ वि रो॑चयद॒यं सिन्धु॑भ्यो अभवदु लोक॒कृत् ।\nअ॒यं त्रिः स॒प्त दु॑दुहा॒न आ॒शिरं॒ सोमो॑ हृ॒दे प॑वते॒ चारु॑ मत्स॒रः ॥",
     "iast": "a̱yaṃ pṷnā̱na u̱ṣaso̱ vi ro̭cayada̱yaṃ sindhṷbhyo abhavadu loka̱kṛt |\na̱yaṃ triḥ sa̱pta dṷduhā̱na ā̱śira̱ṃ somo̭ hṛ̱de pa̭vate̱ cārṷ matsa̱raḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 96,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र से॑ना॒नीः शूरो॒ अग्रे॒ रथा॑नां ग॒व्यन्ने॑ति॒ हर्ष॑ते अस्य॒ सेना॑ ।\nभ॒द्रान्कृ॒ण्वन्नि॑न्द्रह॒वान्सखि॑भ्य॒ आ सोमो॒ वस्त्रा॑ रभ॒सानि॑ दत्ते ॥",
     "iast": "pra sḙnā̱nīḥ śūro̱ agre̱ rathā̭nāṃ ga̱vyannḙti̱ harṣa̭te asya̱ senā̭ |\nbha̱drānkṛ̱ṇvanni̭ndraha̱vānsakhi̭bhya̱ ā somo̱ vastrā̭ rabha̱sāni̭ datte ||",

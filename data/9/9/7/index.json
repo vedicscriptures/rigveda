@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 9,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अवा॒ कल्पे॑षु नः पुम॒स्तमां॑सि सोम॒ योध्या॑ ।\nतानि॑ पुनान जङ्घनः ॥",
     "iast": "avā̱ kalpḙṣu naḥ puma̱stamā̭ṃsi soma̱ yodhyā̭ |\ntāni̭ punāna jaṅghanaḥ ||",

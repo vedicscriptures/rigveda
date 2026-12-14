@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 145,
+        "mantra": 5
+    },
     "number": 5,
     "text": "अ॒हम॑स्मि॒ सह॑मा॒नाथ॒ त्वम॑सि सास॒हिः ।\nउ॒भे सह॑स्वती भू॒त्वी स॒पत्नीं॑ मे सहावहै ॥",
     "iast": "a̱hama̭smi̱ saha̭mā̱nātha̱ tvama̭si sāsa̱hiḥ |\nu̱bhe saha̭svatī bhū̱tvī sa̱patnī̭ṃ me sahāvahai ||",

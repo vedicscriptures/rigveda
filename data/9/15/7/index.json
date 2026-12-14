@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 15,
+        "mantra": 7
+    },
     "number": 7,
     "text": "ए॒तं मृ॑जन्ति॒ मर्ज्य॒मुप॒ द्रोणे॑ष्वा॒यव॑ः ।\nप्र॒च॒क्रा॒णं म॒हीरिष॑ः ॥",
     "iast": "e̱taṃ mṛ̭janti̱ marjya̱mupa̱ droṇḙṣvā̱yava̭ḥ |\npra̱ca̱krā̱ṇaṃ ma̱hīriṣa̭ḥ ||",

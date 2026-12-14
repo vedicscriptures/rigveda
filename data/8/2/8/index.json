@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 8
+    },
     "number": 8,
     "text": "त्रय॒ः कोशा॑सः श्चोतन्ति ति॒स्रश्च॒म्व१॒॑ः सुपू॑र्णाः ।\nस॒मा॒ने अधि॒ भार्म॑न् ॥",
     "iast": "traya̱ḥ kośā̭saḥ ścotanti ti̱sraśca̱mva1̱̭ḥ supṷ̄rṇāḥ |\nsa̱mā̱ne adhi̱ bhārma̭n ||",

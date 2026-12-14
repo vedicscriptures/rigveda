@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 26
+    },
     "number": 26,
     "text": "अपि॑बत्क॒द्रुव॑ः सु॒तमिन्द्र॑ः स॒हस्र॑बाह्वे ।\nअत्रा॑देदिष्ट॒ पौंस्य॑म् ॥",
     "iast": "api̭batka̱druva̭ḥ su̱tamindra̭ḥ sa̱hasra̭bāhve |\natrā̭dediṣṭa̱ pauṃsya̭m ||",

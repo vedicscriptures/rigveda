@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 29,
+        "mantra": 9
+    },
     "number": 9,
     "text": "सदो॒ द्वा च॑क्राते उप॒मा दि॒वि स॒म्राजा॑ स॒र्पिरा॑सुती ॥",
     "iast": "sado̱ dvā ca̭krāte upa̱mā di̱vi sa̱mrājā̭ sa̱rpirā̭sutī ||",

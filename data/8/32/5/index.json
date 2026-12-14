@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 32,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स गोरश्व॑स्य॒ वि व्र॒जं म॑न्दा॒नः सो॒म्येभ्य॑ः ।\nपुरं॒ न शू॑र दर्षसि ॥",
     "iast": "sa goraśva̭sya̱ vi vra̱jaṃ ma̭ndā̱naḥ so̱myebhya̭ḥ |\npura̱ṃ na śṷ̄ra darṣasi ||",

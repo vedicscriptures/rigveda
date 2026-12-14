@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 188,
+        "mantra": 7
+    },
     "number": 7,
     "text": "प्र॒थ॒मा हि सु॒वाच॑सा॒ होता॑रा॒ दैव्या॑ क॒वी ।\nय॒ज्ञं नो॑ यक्षतामि॒मम् ॥",
     "iast": "pra̱tha̱mā hi su̱vāca̭sā̱ hotā̭rā̱ daivyā̭ ka̱vī |\nya̱jñaṃ no̭ yakṣatāmi̱mam ||",

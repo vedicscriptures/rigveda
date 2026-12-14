@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 104,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मा नो॑ वधीरिन्द्र॒ मा परा॑ दा॒ मा न॑ः प्रि॒या भोज॑नानि॒ प्र मो॑षीः ।\nआ॒ण्डा मा नो॑ मघवञ्छक्र॒ निर्भे॒न्मा न॒ः पात्रा॑ भेत्स॒हजा॑नुषाणि ॥",
     "iast": "mā no̭ vadhīrindra̱ mā parā̭ dā̱ mā na̭ḥ pri̱yā bhoja̭nāni̱ pra mo̭ṣīḥ |\nā̱ṇḍā mā no̭ maghavañchakra̱ nirbhe̱nmā na̱ḥ pātrā̭ bhetsa̱hajā̭nuṣāṇi ||",

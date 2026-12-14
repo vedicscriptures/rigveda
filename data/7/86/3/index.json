@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 86,
+        "mantra": 3
+    },
     "number": 3,
     "text": "पृ॒च्छे तदेनो॑ वरुण दि॒दृक्षूपो॑ एमि चिकि॒तुषो॑ वि॒पृच्छ॑म् ।\nस॒मा॒नमिन्मे॑ क॒वय॑श्चिदाहुर॒यं ह॒ तुभ्यं॒ वरु॑णो हृणीते ॥",
     "iast": "pṛ̱cche tadeno̭ varuṇa di̱dṛkṣūpo̭ emi ciki̱tuṣo̭ vi̱pṛccha̭m |\nsa̱mā̱naminmḙ ka̱vaya̭ścidāhura̱yaṃ ha̱ tubhya̱ṃ varṷṇo hṛṇīte ||",

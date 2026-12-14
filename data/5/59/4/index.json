@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 59,
+        "mantra": 4
+    },
     "number": 4,
     "text": "को वो॑ म॒हान्ति॑ मह॒तामुद॑श्नव॒त्कस्काव्या॑ मरुत॒ः को ह॒ पौंस्या॑ ।\nयू॒यं ह॒ भूमिं॑ कि॒रणं॒ न रे॑जथ॒ प्र यद्भर॑ध्वे सुवि॒ताय॑ दा॒वने॑ ॥",
     "iast": "ko vo̭ ma̱hānti̭ maha̱tāmuda̭śnava̱tkaskāvyā̭ maruta̱ḥ ko ha̱ pauṃsyā̭ |\nyū̱yaṃ ha̱ bhūmi̭ṃ ki̱raṇa̱ṃ na rḙjatha̱ pra yadbhara̭dhve suvi̱tāya̭ dā̱vanḙ ||",

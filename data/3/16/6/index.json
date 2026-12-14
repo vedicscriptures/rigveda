@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 16,
+        "mantra": 6
+    },
     "number": 6,
     "text": "श॒ग्धि वाज॑स्य सुभग प्र॒जाव॒तोऽग्ने॑ बृह॒तो अ॑ध्व॒रे ।\nसं रा॒या भूय॑सा सृज मयो॒भुना॒ तुवि॑द्युम्न॒ यश॑स्वता ॥",
     "iast": "śa̱gdhi vāja̭sya subhaga pra̱jāva̱to'gnḙ bṛha̱to a̭dhva̱re |\nsaṃ rā̱yā bhūya̭sā sṛja mayo̱bhunā̱ tuvi̭dyumna̱ yaśa̭svatā ||",

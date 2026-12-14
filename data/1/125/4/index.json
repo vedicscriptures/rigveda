@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 125,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उप॑ क्षरन्ति॒ सिन्ध॑वो मयो॒भुव॑ ईजा॒नं च॑ य॒क्ष्यमा॑णं च धे॒नव॑ः ।\nपृ॒णन्तं॑ च॒ पपु॑रिं च श्रव॒स्यवो॑ घृ॒तस्य॒ धारा॒ उप॑ यन्ति वि॒श्वत॑ः ॥",
     "iast": "upa̭ kṣaranti̱ sindha̭vo mayo̱bhuva̭ ījā̱naṃ ca̭ ya̱kṣyamā̭ṇaṃ ca dhe̱nava̭ḥ |\npṛ̱ṇanta̭ṃ ca̱ papṷriṃ ca śrava̱syavo̭ ghṛ̱tasya̱ dhārā̱ upa̭ yanti vi̱śvata̭ḥ ||",

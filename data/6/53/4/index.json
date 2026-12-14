@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 53,
+        "mantra": 4
+    },
     "number": 4,
     "text": "वि प॒थो वाज॑सातये चिनु॒हि वि मृधो॑ जहि ।\nसाध॑न्तामुग्र नो॒ धिय॑ः ॥",
     "iast": "vi pa̱tho vāja̭sātaye cinu̱hi vi mṛdho̭ jahi |\nsādha̭ntāmugra no̱ dhiya̭ḥ ||",

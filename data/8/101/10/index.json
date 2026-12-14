@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 101,
+        "mantra": 10
+    },
     "number": 10,
     "text": "वेत्य॑ध्व॒र्युः प॒थिभी॒ रजि॑ष्ठै॒ः प्रति॑ ह॒व्यानि॑ वी॒तये॑ ।\nअधा॑ नियुत्व उ॒भय॑स्य नः पिब॒ शुचिं॒ सोमं॒ गवा॑शिरम् ॥",
     "iast": "vetya̭dhva̱ryuḥ pa̱thibhī̱ raji̭ṣṭhai̱ḥ prati̭ ha̱vyāni̭ vī̱tayḙ |\nadhā̭ niyutva u̱bhaya̭sya naḥ piba̱ śuci̱ṃ soma̱ṃ gavā̭śiram ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 16
+    },
     "number": 16,
     "text": "पु॒रो॒ळाशं॑ च नो॒ घसो॑ जो॒षया॑से॒ गिर॑श्च नः ।\nव॒धू॒युरि॑व॒ योष॑णाम् ॥",
     "iast": "pu̱ro̱ḻāśa̭ṃ ca no̱ ghaso̭ jo̱ṣayā̭se̱ gira̭śca naḥ |\nva̱dhū̱yuri̭va̱ yoṣa̭ṇām ||",

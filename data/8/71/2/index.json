@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 71,
+        "mantra": 2
+    },
     "number": 2,
     "text": "न॒हि म॒न्युः पौरु॑षेय॒ ईशे॒ हि व॑ः प्रियजात ।\nत्वमिद॑सि॒ क्षपा॑वान् ॥",
     "iast": "na̱hi ma̱nyuḥ paurṷṣeya̱ īśe̱ hi va̭ḥ priyajāta |\ntvamida̭si̱ kṣapā̭vān ||",

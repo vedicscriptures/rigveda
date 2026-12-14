@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 188,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्वष्टा॑ रू॒पाणि॒ हि प्र॒भुः प॒शून्विश्वा॑न्समान॒जे ।\nतेषां॑ नः स्फा॒तिमा य॑ज ॥",
     "iast": "tvaṣṭā̭ rū̱pāṇi̱ hi pra̱bhuḥ pa̱śūnviśvā̭nsamāna̱je |\nteṣā̭ṃ naḥ sphā̱timā ya̭ja ||",

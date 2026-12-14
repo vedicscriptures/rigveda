@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 3,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तव॑ श्रि॒ये म॒रुतो॑ मर्जयन्त॒ रुद्र॒ यत्ते॒ जनि॑म॒ चारु॑ चि॒त्रम् ।\nप॒दं यद्विष्णो॑रुप॒मं नि॒धायि॒ तेन॑ पासि॒ गुह्यं॒ नाम॒ गोना॑म् ॥",
     "iast": "tava̭ śri̱ye ma̱ruto̭ marjayanta̱ rudra̱ yatte̱ jani̭ma̱ cārṷ ci̱tram |\npa̱daṃ yadviṣṇo̭rupa̱maṃ ni̱dhāyi̱ tena̭ pāsi̱ guhya̱ṃ nāma̱ gonā̭m ||",

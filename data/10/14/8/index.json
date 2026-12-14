@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 14,
+        "mantra": 8
+    },
     "number": 8,
     "text": "सं ग॑च्छस्व पि॒तृभि॒ः सं य॒मेने॑ष्टापू॒र्तेन॑ पर॒मे व्यो॑मन् ।\nहि॒त्वाया॑व॒द्यं पुन॒रस्त॒मेहि॒ सं ग॑च्छस्व त॒न्वा॑ सु॒वर्चा॑ः ॥",
     "iast": "saṃ ga̭cchasva pi̱tṛbhi̱ḥ saṃ ya̱menḙṣṭāpū̱rtena̭ para̱me vyo̭man |\nhi̱tvāyā̭va̱dyaṃ puna̱rasta̱mehi̱ saṃ ga̭cchasva ta̱nvā̭ su̱varcā̭ḥ ||",

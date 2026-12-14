@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 43,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यो अत्य॑ इव मृ॒ज्यते॒ गोभि॒र्मदा॑य हर्य॒तः ।\nतं गी॒र्भिर्वा॑सयामसि ॥",
     "iast": "yo atya̭ iva mṛ̱jyate̱ gobhi̱rmadā̭ya harya̱taḥ |\ntaṃ gī̱rbhirvā̭sayāmasi ||",

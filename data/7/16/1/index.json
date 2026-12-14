@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 16,
+        "mantra": 1
+    },
     "number": 1,
     "text": "ए॒ना वो॑ अ॒ग्निं नम॑सो॒र्जो नपा॑त॒मा हु॑वे ।\nप्रि॒यं चेति॑ष्ठमर॒तिं स्व॑ध्व॒रं विश्व॑स्य दू॒तम॒मृत॑म् ॥",
     "iast": "e̱nā vo̭ a̱gniṃ nama̭so̱rjo napā̭ta̱mā hṷve |\npri̱yaṃ ceti̭ṣṭhamara̱tiṃ sva̭dhva̱raṃ viśva̭sya dū̱tama̱mṛta̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 40,
+        "mantra": 11
+    },
     "number": 11,
     "text": "न तस्य॑ विद्म॒ तदु॒ षु प्र वो॑चत॒ युवा॑ ह॒ यद्यु॑व॒त्याः क्षेति॒ योनि॑षु ।\nप्रि॒योस्रि॑यस्य वृष॒भस्य॑ रे॒तिनो॑ गृ॒हं ग॑मेमाश्विना॒ तदु॑श्मसि ॥",
     "iast": "na tasya̭ vidma̱ tadu̱ ṣu pra vo̭cata̱ yuvā̭ ha̱ yadyṷva̱tyāḥ kṣeti̱ yoni̭ṣu |\npri̱yosri̭yasya vṛṣa̱bhasya̭ re̱tino̭ gṛ̱haṃ ga̭memāśvinā̱ tadṷśmasi ||",

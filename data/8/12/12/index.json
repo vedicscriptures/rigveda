@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 12
+    },
     "number": 12,
     "text": "स॒निर्मि॒त्रस्य॑ पप्रथ॒ इन्द्र॒ः सोम॑स्य पी॒तये॑ ।\nप्राची॒ वाशी॑व सुन्व॒ते मिमी॑त॒ इत् ॥",
     "iast": "sa̱nirmi̱trasya̭ papratha̱ indra̱ḥ soma̭sya pī̱tayḙ |\nprācī̱ vāśī̭va sunva̱te mimī̭ta̱ it ||",

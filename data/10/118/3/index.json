@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 118,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स आहु॑तो॒ वि रो॑चते॒ऽग्निरी॒ळेन्यो॑ गि॒रा ।\nस्रु॒चा प्रती॑कमज्यते ॥",
     "iast": "sa āhṷto̱ vi ro̭cate̱'gnirī̱ḻenyo̭ gi̱rā |\nsru̱cā pratī̭kamajyate ||",

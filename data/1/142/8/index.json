@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 142,
+        "mantra": 8
+    },
     "number": 8,
     "text": "म॒न्द्रजि॑ह्वा जुगु॒र्वणी॒ होता॑रा॒ दैव्या॑ क॒वी ।\nय॒ज्ञं नो॑ यक्षतामि॒मं सि॒ध्रम॒द्य दि॑वि॒स्पृश॑म् ॥",
     "iast": "ma̱ndraji̭hvā jugu̱rvaṇī̱ hotā̭rā̱ daivyā̭ ka̱vī |\nya̱jñaṃ no̭ yakṣatāmi̱maṃ si̱dhrama̱dya di̭vi̱spṛśa̭m ||",

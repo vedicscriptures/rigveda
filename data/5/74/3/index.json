@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 74,
+        "mantra": 3
+    },
     "number": 3,
     "text": "कं या॑थ॒ः कं ह॑ गच्छथ॒ः कमच्छा॑ युञ्जाथे॒ रथ॑म् ।\nकस्य॒ ब्रह्मा॑णि रण्यथो व॒यं वा॑मुश्मसी॒ष्टये॑ ॥",
     "iast": "kaṃ yā̭tha̱ḥ kaṃ ha̭ gacchatha̱ḥ kamacchā̭ yuñjāthe̱ ratha̭m |\nkasya̱ brahmā̭ṇi raṇyatho va̱yaṃ vā̭muśmasī̱ṣṭayḙ ||",

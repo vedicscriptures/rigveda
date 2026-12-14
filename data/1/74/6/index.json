@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 74,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आ च॒ वहा॑सि॒ ताँ इ॒ह दे॒वाँ उप॒ प्रश॑स्तये ।\nह॒व्या सु॑श्चन्द्र वी॒तये॑ ॥",
     "iast": "ā ca̱ vahā̭si̱ tām̐ i̱ha de̱vām̐ upa̱ praśa̭staye |\nha̱vyā sṷścandra vī̱tayḙ ||",

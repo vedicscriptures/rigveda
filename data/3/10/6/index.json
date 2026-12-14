@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 10,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒ग्निं व॑र्धन्तु नो॒ गिरो॒ यतो॒ जाय॑त उ॒क्थ्य॑ः ।\nम॒हे वाजा॑य॒ द्रवि॑णाय दर्श॒तः ॥",
     "iast": "a̱gniṃ va̭rdhantu no̱ giro̱ yato̱ jāya̭ta u̱kthya̭ḥ |\nma̱he vājā̭ya̱ dravi̭ṇāya darśa̱taḥ ||",

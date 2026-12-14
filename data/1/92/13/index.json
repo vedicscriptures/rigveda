@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 92,
+        "mantra": 13
+    },
     "number": 13,
     "text": "उष॒स्तच्चि॒त्रमा भ॑रा॒स्मभ्यं॑ वाजिनीवति ।\nयेन॑ तो॒कं च॒ तन॑यं च॒ धाम॑हे ॥",
     "iast": "uṣa̱stacci̱tramā bha̭rā̱smabhya̭ṃ vājinīvati |\nyena̭ to̱kaṃ ca̱ tana̭yaṃ ca̱ dhāma̭he ||",

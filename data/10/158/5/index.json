@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 158,
+        "mantra": 5
+    },
     "number": 5,
     "text": "सु॒सं॒दृशं॑ त्वा व॒यं प्रति॑ पश्येम सूर्य ।\nवि प॑श्येम नृ॒चक्ष॑सः ॥",
     "iast": "su̱sa̱ṃdṛśa̭ṃ tvā va̱yaṃ prati̭ paśyema sūrya |\nvi pa̭śyema nṛ̱cakṣa̭saḥ ||",

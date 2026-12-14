@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 71,
+        "mantra": 9
+    },
     "number": 9,
     "text": "स नो॒ वस्व॒ उप॑ मा॒स्यूर्जो॑ नपा॒न्माहि॑नस्य ।\nसखे॑ वसो जरि॒तृभ्य॑ः ॥",
     "iast": "sa no̱ vasva̱ upa̭ mā̱syūrjo̭ napā̱nmāhi̭nasya |\nsakhḙ vaso jari̱tṛbhya̭ḥ ||",

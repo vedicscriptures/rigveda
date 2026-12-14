@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 18
+    },
     "number": 18,
     "text": "ग्र॒न्थिं न वि ष्य॑ ग्रथि॒तं पु॑ना॒न ऋ॒जुं च॑ गा॒तुं वृ॑जि॒नं च॑ सोम ।\nअत्यो॒ न क्र॑दो॒ हरि॒रा सृ॑जा॒नो मर्यो॑ देव धन्व प॒स्त्या॑वान् ॥",
     "iast": "gra̱nthiṃ na vi ṣya̭ grathi̱taṃ pṷnā̱na ṛ̱juṃ ca̭ gā̱tuṃ vṛ̭ji̱naṃ ca̭ soma |\natyo̱ na kra̭do̱ hari̱rā sṛ̭jā̱no maryo̭ deva dhanva pa̱styā̭vān ||",

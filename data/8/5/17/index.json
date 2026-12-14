@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 17
+    },
     "number": 17,
     "text": "जना॑सो वृ॒क्तब॑र्हिषो ह॒विष्म॑न्तो अरं॒कृत॑ः ।\nयु॒वां ह॑वन्ते अश्विना ॥",
     "iast": "janā̭so vṛ̱ktaba̭rhiṣo ha̱viṣma̭nto ara̱ṃkṛta̭ḥ |\nyu̱vāṃ ha̭vante aśvinā ||",

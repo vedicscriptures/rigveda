@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 51,
+        "mantra": 14
+    },
     "number": 14,
     "text": "ग्रावा॑णः सोम नो॒ हि कं॑ सखित्व॒नाय॑ वाव॒शुः ।\nज॒ही न्य१॒॑त्रिणं॑ प॒णिं वृको॒ हि षः ॥",
     "iast": "grāvā̭ṇaḥ soma no̱ hi ka̭ṃ sakhitva̱nāya̭ vāva̱śuḥ |\nja̱hī nya1̱̭triṇa̭ṃ pa̱ṇiṃ vṛko̱ hi ṣaḥ ||",

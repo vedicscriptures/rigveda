@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 18,
+        "mantra": 3
+    },
     "number": 3,
     "text": "हरी॒ नु कं॒ रथ॒ इन्द्र॑स्य योजमा॒यै सू॒क्तेन॒ वच॑सा॒ नवे॑न ।\nमो षु त्वामत्र॑ ब॒हवो॒ हि विप्रा॒ नि री॑रम॒न्यज॑मानासो अ॒न्ये ॥",
     "iast": "harī̱ nu ka̱ṃ ratha̱ indra̭sya yojamā̱yai sū̱ktena̱ vaca̭sā̱ navḙna |\nmo ṣu tvāmatra̭ ba̱havo̱ hi viprā̱ ni rī̭rama̱nyaja̭mānāso a̱nye ||",

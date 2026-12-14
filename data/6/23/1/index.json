@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 23,
+        "mantra": 1
+    },
     "number": 1,
     "text": "सु॒त इत्त्वं निमि॑श्ल इन्द्र॒ सोमे॒ स्तोमे॒ ब्रह्म॑णि श॒स्यमा॑न उ॒क्थे ।\nयद्वा॑ यु॒क्ताभ्यां॑ मघव॒न्हरि॑भ्यां॒ बिभ्र॒द्वज्रं॑ बा॒ह्वोरि॑न्द्र॒ यासि॑ ॥",
     "iast": "su̱ta ittvaṃ nimi̭śla indra̱ some̱ stome̱ brahma̭ṇi śa̱syamā̭na u̱kthe |\nyadvā̭ yu̱ktābhyā̭ṃ maghava̱nhari̭bhyā̱ṃ bibhra̱dvajra̭ṃ bā̱hvori̭ndra̱ yāsi̭ ||",

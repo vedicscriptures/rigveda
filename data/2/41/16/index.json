@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 41,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अम्बि॑तमे॒ नदी॑तमे॒ देवि॑तमे॒ सर॑स्वति ।\nअ॒प्र॒श॒स्ता इ॑व स्मसि॒ प्रश॑स्तिमम्ब नस्कृधि ॥",
     "iast": "ambi̭tame̱ nadī̭tame̱ devi̭tame̱ sara̭svati |\na̱pra̱śa̱stā i̭va smasi̱ praśa̭stimamba naskṛdhi ||",

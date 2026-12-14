@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 107,
+        "mantra": 20
+    },
     "number": 20,
     "text": "उ॒ताहं नक्त॑मु॒त सो॑म ते॒ दिवा॑ स॒ख्याय॑ बभ्र॒ ऊध॑नि ।\nघृ॒णा तप॑न्त॒मति॒ सूर्यं॑ प॒रः श॑कु॒ना इ॑व पप्तिम ॥",
     "iast": "u̱tāhaṃ nakta̭mu̱ta so̭ma te̱ divā̭ sa̱khyāya̭ babhra̱ ūdha̭ni |\nghṛ̱ṇā tapa̭nta̱mati̱ sūrya̭ṃ pa̱raḥ śa̭ku̱nā i̭va paptima ||",

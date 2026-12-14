@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 32,
+        "mantra": 2
+    },
     "number": 2,
     "text": "इ॒मे हि ते॑ ब्रह्म॒कृत॑ः सु॒ते सचा॒ मधौ॒ न मक्ष॒ आस॑ते ।\nइन्द्रे॒ कामं॑ जरि॒तारो॑ वसू॒यवो॒ रथे॒ न पाद॒मा द॑धुः ॥",
     "iast": "i̱me hi tḙ brahma̱kṛta̭ḥ su̱te sacā̱ madhau̱ na makṣa̱ āsa̭te |\nindre̱ kāma̭ṃ jari̱tāro̭ vasū̱yavo̱ rathe̱ na pāda̱mā da̭dhuḥ ||",

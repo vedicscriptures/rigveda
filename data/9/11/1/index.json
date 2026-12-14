@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 11,
+        "mantra": 1
+    },
     "number": 1,
     "text": "उपा॑स्मै गायता नर॒ः पव॑माना॒येन्द॑वे ।\nअ॒भि दे॒वाँ इय॑क्षते ॥",
     "iast": "upā̭smai gāyatā nara̱ḥ pava̭mānā̱yenda̭ve |\na̱bhi de̱vām̐ iya̭kṣate ||",

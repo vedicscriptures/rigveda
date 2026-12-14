@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्रति॑ त्वा शव॒सी व॑दद्गि॒रावप्सो॒ न यो॑धिषत् ।\nयस्ते॑ शत्रु॒त्वमा॑च॒के ॥",
     "iast": "prati̭ tvā śava̱sī va̭dadgi̱rāvapso̱ na yo̭dhiṣat |\nyastḙ śatru̱tvamā̭ca̱ke ||",

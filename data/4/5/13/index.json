@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 5,
+        "mantra": 13
+    },
     "number": 13,
     "text": "का म॒र्यादा॑ व॒युना॒ कद्ध॑ वा॒ममच्छा॑ गमेम र॒घवो॒ न वाज॑म् ।\nक॒दा नो॑ दे॒वीर॒मृत॑स्य॒ पत्नी॒ः सूरो॒ वर्णे॑न ततनन्नु॒षास॑ः ॥",
     "iast": "kā ma̱ryādā̭ va̱yunā̱ kaddha̭ vā̱mamacchā̭ gamema ra̱ghavo̱ na vāja̭m |\nka̱dā no̭ de̱vīra̱mṛta̭sya̱ patnī̱ḥ sūro̱ varṇḙna tatanannu̱ṣāsa̭ḥ ||",

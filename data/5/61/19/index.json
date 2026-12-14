@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 19
+    },
     "number": 19,
     "text": "ए॒ष क्षे॑ति॒ रथ॑वीतिर्म॒घवा॒ गोम॑ती॒रनु॑ ।\nपर्व॑ते॒ष्वप॑श्रितः ॥",
     "iast": "e̱ṣa kṣḙti̱ ratha̭vītirma̱ghavā̱ goma̭tī̱ranṷ |\nparva̭te̱ṣvapa̭śritaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 34
+    },
     "number": 34,
     "text": "ति॒स्रो वाच॑ ईरयति॒ प्र वह्नि॑रृ॒तस्य॑ धी॒तिं ब्रह्म॑णो मनी॒षाम् ।\nगावो॑ यन्ति॒ गोप॑तिं पृ॒च्छमा॑ना॒ः सोमं॑ यन्ति म॒तयो॑ वावशा॒नाः ॥",
     "iast": "ti̱sro vāca̭ īrayati̱ pra vahni̭rṛ̱tasya̭ dhī̱tiṃ brahma̭ṇo manī̱ṣām |\ngāvo̭ yanti̱ gopa̭tiṃ pṛ̱cchamā̭nā̱ḥ soma̭ṃ yanti ma̱tayo̭ vāvaśā̱nāḥ ||",

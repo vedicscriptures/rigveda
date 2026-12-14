@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 38,
+        "mantra": 8
+    },
     "number": 8,
     "text": "श्या॒वाश्व॑स्य सुन्व॒तोऽत्री॑णां शृणुतं॒ हव॑म् ।\nइन्द्रा॑ग्नी॒ सोम॑पीतये ॥",
     "iast": "śyā̱vāśva̭sya sunva̱to'trī̭ṇāṃ śṛṇuta̱ṃ hava̭m |\nindrā̭gnī̱ soma̭pītaye ||",

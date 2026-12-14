@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 11,
+        "mantra": 2
+    },
     "number": 2,
     "text": "य॒ज्ञस्य॑ के॒तुं प्र॑थ॒मं पु॒रोहि॑तम॒ग्निं नर॑स्त्रिषध॒स्थे समी॑धिरे ।\nइन्द्रे॑ण दे॒वैः स॒रथं॒ स ब॒र्हिषि॒ सीद॒न्नि होता॑ य॒जथा॑य सु॒क्रतु॑ः ॥",
     "iast": "ya̱jñasya̭ ke̱tuṃ pra̭tha̱maṃ pu̱rohi̭tama̱gniṃ nara̭striṣadha̱sthe samī̭dhire |\nindrḙṇa de̱vaiḥ sa̱ratha̱ṃ sa ba̱rhiṣi̱ sīda̱nni hotā̭ ya̱jathā̭ya su̱kratṷḥ ||",

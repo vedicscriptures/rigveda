@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 14,
+        "mantra": 3
+    },
     "number": 3,
     "text": "इ॒न्द्र॒वा॒यू बृह॒स्पतिं॑ मि॒त्राग्निं पू॒षणं॒ भग॑म् ।\nआ॒दि॒त्यान्मारु॑तं ग॒णम् ॥",
     "iast": "i̱ndra̱vā̱yū bṛha̱spati̭ṃ mi̱trāgniṃ pū̱ṣaṇa̱ṃ bhaga̭m |\nā̱di̱tyānmārṷtaṃ ga̱ṇam ||",

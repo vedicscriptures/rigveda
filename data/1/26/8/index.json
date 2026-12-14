@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 26,
+        "mantra": 8
+    },
     "number": 8,
     "text": "स्व॒ग्नयो॒ हि वार्यं॑ दे॒वासो॑ दधि॒रे च॑ नः ।\nस्व॒ग्नयो॑ मनामहे ॥",
     "iast": "sva̱gnayo̱ hi vārya̭ṃ de̱vāso̭ dadhi̱re ca̭ naḥ |\nsva̱gnayo̭ manāmahe ||",

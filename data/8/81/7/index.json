@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 81,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उप॑ क्रम॒स्वा भ॑र धृष॒ता धृ॑ष्णो॒ जना॑नाम् ।\nअदा॑शूष्टरस्य॒ वेद॑ः ॥",
     "iast": "upa̭ krama̱svā bha̭ra dhṛṣa̱tā dhṛ̭ṣṇo̱ janā̭nām |\nadā̭śūṣṭarasya̱ veda̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 52,
+        "mantra": 4
+    },
     "number": 4,
     "text": "पु॒रो॒ळाशं॑ सनश्रुत प्रातःसा॒वे जु॑षस्व नः ।\nइन्द्र॒ क्रतु॒र्हि ते॑ बृ॒हन् ॥",
     "iast": "pu̱ro̱ḻāśa̭ṃ sanaśruta prātaḥsā̱ve jṷṣasva naḥ |\nindra̱ kratu̱rhi tḙ bṛ̱han ||",

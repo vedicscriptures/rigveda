@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 13,
+        "mantra": 4
+    },
     "number": 4,
     "text": "त्वम॑ग्ने स॒प्रथा॑ असि॒ जुष्टो॒ होता॒ वरे॑ण्यः ।\nत्वया॑ य॒ज्ञं वि त॑न्वते ॥",
     "iast": "tvama̭gne sa̱prathā̭ asi̱ juṣṭo̱ hotā̱ varḙṇyaḥ |\ntvayā̭ ya̱jñaṃ vi ta̭nvate ||",

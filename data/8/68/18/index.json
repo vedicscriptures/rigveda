@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 68,
+        "mantra": 18
+    },
     "number": 18,
     "text": "ऐषु॑ चेत॒द्वृष॑ण्वत्य॒न्तरृ॒ज्रेष्वरु॑षी ।\nस्व॒भी॒शुः कशा॑वती ॥",
     "iast": "aiṣṷ ceta̱dvṛṣa̭ṇvatya̱ntarṛ̱jreṣvarṷṣī |\nsva̱bhī̱śuḥ kaśā̭vatī ||",

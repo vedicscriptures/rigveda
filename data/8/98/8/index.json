@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 98,
+        "mantra": 8
+    },
     "number": 8,
     "text": "वार्ण त्वा॑ य॒व्याभि॒र्वर्ध॑न्ति शूर॒ ब्रह्मा॑णि ।\nवा॒वृ॒ध्वांसं॑ चिदद्रिवो दि॒वेदि॑वे ॥",
     "iast": "vārṇa tvā̭ ya̱vyābhi̱rvardha̭nti śūra̱ brahmā̭ṇi |\nvā̱vṛ̱dhvāṃsa̭ṃ cidadrivo di̱vedi̭ve ||",

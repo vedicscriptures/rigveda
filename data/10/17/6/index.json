@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 17,
+        "mantra": 6
+    },
     "number": 6,
     "text": "प्रप॑थे प॒थाम॑जनिष्ट पू॒षा प्रप॑थे दि॒वः प्रप॑थे पृथि॒व्याः ।\nउ॒भे अ॒भि प्रि॒यत॑मे स॒धस्थे॒ आ च॒ परा॑ च चरति प्रजा॒नन् ॥",
     "iast": "prapa̭the pa̱thāma̭janiṣṭa pū̱ṣā prapa̭the di̱vaḥ prapa̭the pṛthi̱vyāḥ |\nu̱bhe a̱bhi pri̱yata̭me sa̱dhasthe̱ ā ca̱ parā̭ ca carati prajā̱nan ||",

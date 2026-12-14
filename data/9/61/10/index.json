@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 10
+    },
     "number": 10,
     "text": "उ॒च्चा ते॑ जा॒तमन्ध॑सो दि॒वि षद्भूम्या द॑दे ।\nउ॒ग्रं शर्म॒ महि॒ श्रव॑ः ॥",
     "iast": "u̱ccā tḙ jā̱tamandha̭so di̱vi ṣadbhūmyā da̭de |\nu̱graṃ śarma̱ mahi̱ śrava̭ḥ ||",

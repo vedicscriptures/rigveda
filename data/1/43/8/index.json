@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 43,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मा न॑ः सोमपरि॒बाधो॒ मारा॑तयो जुहुरन्त ।\nआ न॑ इन्दो॒ वाजे॑ भज ॥",
     "iast": "mā na̭ḥ somapari̱bādho̱ mārā̭tayo juhuranta |\nā na̭ indo̱ vājḙ bhaja ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 101,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अव्यो॒ वारे॑भिः पवते॒ सोमो॒ गव्ये॒ अधि॑ त्व॒चि ।\nकनि॑क्रद॒द्वृषा॒ हरि॒रिन्द्र॑स्या॒भ्ये॑ति निष्कृ॒तम् ॥",
     "iast": "avyo̱ vārḙbhiḥ pavate̱ somo̱ gavye̱ adhi̭ tva̱ci |\nkani̭krada̱dvṛṣā̱ hari̱rindra̭syā̱bhyḙti niṣkṛ̱tam ||",

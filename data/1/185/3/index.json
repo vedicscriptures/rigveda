@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 185,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒ने॒हो दा॒त्रमदि॑तेरन॒र्वं हु॒वे स्व॑र्वदव॒धं नम॑स्वत् ।\nतद्रो॑दसी जनयतं जरि॒त्रे द्यावा॒ रक्ष॑तं पृथिवी नो॒ अभ्वा॑त् ॥",
     "iast": "a̱ne̱ho dā̱tramadi̭terana̱rvaṃ hu̱ve sva̭rvadava̱dhaṃ nama̭svat |\ntadro̭dasī janayataṃ jari̱tre dyāvā̱ rakṣa̭taṃ pṛthivī no̱ abhvā̭t ||",

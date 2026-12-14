@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 31
+    },
     "number": 31,
     "text": "कण्वा॑स इन्द्र ते म॒तिं विश्वे॑ वर्धन्ति॒ पौंस्य॑म् ।\nउ॒तो श॑विष्ठ॒ वृष्ण्य॑म् ॥",
     "iast": "kaṇvā̭sa indra te ma̱tiṃ viśvḙ vardhanti̱ pauṃsya̭m |\nu̱to śa̭viṣṭha̱ vṛṣṇya̭m ||",

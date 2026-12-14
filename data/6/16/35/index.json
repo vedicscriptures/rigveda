@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 35
+    },
     "number": 35,
     "text": "गर्भे॑ मा॒तुः पि॒तुष्पि॒ता वि॑दिद्युता॒नो अ॒क्षरे॑ ।\nसीद॑न्नृ॒तस्य॒ योनि॒मा ॥",
     "iast": "garbhḙ mā̱tuḥ pi̱tuṣpi̱tā vi̭didyutā̱no a̱kṣarḙ |\nsīda̭nnṛ̱tasya̱ yoni̱mā ||",

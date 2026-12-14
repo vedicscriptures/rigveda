@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 49,
+        "mantra": 3
+    },
     "number": 3,
     "text": "वय॑श्चित्ते पत॒त्रिणो॑ द्वि॒पच्चतु॑ष्पदर्जुनि ।\nउष॒ः प्रार॑न्नृ॒तूँरनु॑ दि॒वो अन्ते॑भ्य॒स्परि॑ ॥",
     "iast": "vaya̭ścitte pata̱triṇo̭ dvi̱paccatṷṣpadarjuni |\nuṣa̱ḥ prāra̭nnṛ̱tūm̐ranṷ di̱vo antḙbhya̱spari̭ ||",

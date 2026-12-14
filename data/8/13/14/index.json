@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 14
+    },
     "number": 14,
     "text": "आ तू ग॑हि॒ प्र तु द्र॑व॒ मत्स्वा॑ सु॒तस्य॒ गोम॑तः ।\nतन्तुं॑ तनुष्व पू॒र्व्यं यथा॑ वि॒दे ॥",
     "iast": "ā tū ga̭hi̱ pra tu dra̭va̱ matsvā̭ su̱tasya̱ goma̭taḥ |\ntantṷṃ tanuṣva pū̱rvyaṃ yathā̭ vi̱de ||",

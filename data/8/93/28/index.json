@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 28
+    },
     "number": 28,
     "text": "भ॒द्रम्भ॑द्रं न॒ आ भ॒रेष॒मूर्जं॑ शतक्रतो ।\nयदि॑न्द्र मृ॒ळया॑सि नः ॥",
     "iast": "bha̱drambha̭draṃ na̱ ā bha̱reṣa̱mūrja̭ṃ śatakrato |\nyadi̭ndra mṛ̱ḻayā̭si naḥ ||",

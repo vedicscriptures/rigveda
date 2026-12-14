@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 149,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यत्रा॑ समु॒द्रः स्क॑भि॒तो व्यौन॒दपां॑ नपात्सवि॒ता तस्य॑ वेद ।\nअतो॒ भूरत॑ आ॒ उत्थि॑तं॒ रजोऽतो॒ द्यावा॑पृथि॒वी अ॑प्रथेताम् ॥",
     "iast": "yatrā̭ samu̱draḥ ska̭bhi̱to vyauna̱dapā̭ṃ napātsavi̱tā tasya̭ veda |\nato̱ bhūrata̭ ā̱ utthi̭ta̱ṃ rajo'to̱ dyāvā̭pṛthi̱vī a̭prathetām ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 114,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स॒प्त दिशो॒ नाना॑सूर्याः स॒प्त होता॑र ऋ॒त्विज॑ः ।\nदे॒वा आ॑दि॒त्या ये स॒प्त तेभि॑ः सोमा॒भि र॑क्ष न॒ इन्द्रा॑येन्दो॒ परि॑ स्रव ॥",
     "iast": "sa̱pta diśo̱ nānā̭sūryāḥ sa̱pta hotā̭ra ṛ̱tvija̭ḥ |\nde̱vā ā̭di̱tyā ye sa̱pta tebhi̭ḥ somā̱bhi ra̭kṣa na̱ indrā̭yendo̱ pari̭ srava ||",

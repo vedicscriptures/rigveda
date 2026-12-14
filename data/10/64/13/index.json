@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 64,
+        "mantra": 13
+    },
     "number": 13,
     "text": "कु॒विद॒ङ्ग प्रति॒ यथा॑ चिद॒स्य न॑ः सजा॒त्य॑स्य मरुतो॒ बुबो॑धथ ।\nनाभा॒ यत्र॑ प्रथ॒मं सं॒नसा॑महे॒ तत्र॑ जामि॒त्वमदि॑तिर्दधातु नः ॥",
     "iast": "ku̱vida̱ṅga prati̱ yathā̭ cida̱sya na̭ḥ sajā̱tya̭sya maruto̱ bubo̭dhatha |\nnābhā̱ yatra̭ pratha̱maṃ sa̱ṃnasā̭mahe̱ tatra̭ jāmi̱tvamadi̭tirdadhātu naḥ ||",

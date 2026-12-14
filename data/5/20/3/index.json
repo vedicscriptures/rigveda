@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 20,
+        "mantra": 3
+    },
     "number": 3,
     "text": "होता॑रं त्वा वृणीम॒हेऽग्ने॒ दक्ष॑स्य॒ साध॑नम् ।\nय॒ज्ञेषु॑ पू॒र्व्यं गि॒रा प्रय॑स्वन्तो हवामहे ॥",
     "iast": "hotā̭raṃ tvā vṛṇīma̱he'gne̱ dakṣa̭sya̱ sādha̭nam |\nya̱jñeṣṷ pū̱rvyaṃ gi̱rā praya̭svanto havāmahe ||",

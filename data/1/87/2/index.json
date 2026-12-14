@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 87,
+        "mantra": 2
+    },
     "number": 2,
     "text": "उ॒प॒ह्व॒रेषु॒ यदचि॑ध्वं य॒यिं वय॑ इव मरुत॒ः केन॑ चित्प॒था ।\nश्चोत॑न्ति॒ कोशा॒ उप॑ वो॒ रथे॒ष्वा घृ॒तमु॑क्षता॒ मधु॑वर्ण॒मर्च॑ते ॥",
     "iast": "u̱pa̱hva̱reṣu̱ yadaci̭dhvaṃ ya̱yiṃ vaya̭ iva maruta̱ḥ kena̭ citpa̱thā |\nścota̭nti̱ kośā̱ upa̭ vo̱ rathe̱ṣvā ghṛ̱tamṷkṣatā̱ madhṷvarṇa̱marca̭te ||",

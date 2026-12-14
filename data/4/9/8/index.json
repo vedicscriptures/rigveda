@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 9,
+        "mantra": 8
+    },
     "number": 8,
     "text": "परि॑ ते दू॒ळभो॒ रथो॒ऽस्माँ अ॑श्नोतु वि॒श्वत॑ः ।\nयेन॒ रक्ष॑सि दा॒शुष॑ः ॥",
     "iast": "pari̭ te dū̱ḻabho̱ ratho̱'smām̐ a̭śnotu vi̱śvata̭ḥ |\nyena̱ rakṣa̭si dā̱śuṣa̭ḥ ||",

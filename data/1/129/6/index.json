@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 129,
+        "mantra": 6
+    },
     "number": 6,
     "text": "प्र तद्वो॑चेयं॒ भव्या॒येन्द॑वे॒ हव्यो॒ न य इ॒षवा॒न्मन्म॒ रेज॑ति रक्षो॒हा मन्म॒ रेज॑ति ।\nस्व॒यं सो अ॒स्मदा नि॒दो व॒धैर॑जेत दुर्म॒तिम् ।\nअव॑ स्रवेद॒घशं॑सोऽवत॒रमव॑ क्षु॒द्रमि॑व स्रवेत् ॥",
     "iast": "pra tadvo̭ceya̱ṃ bhavyā̱yenda̭ve̱ havyo̱ na ya i̱ṣavā̱nmanma̱ reja̭ti rakṣo̱hā manma̱ reja̭ti |\nsva̱yaṃ so a̱smadā ni̱do va̱dhaira̭jeta durma̱tim |\nava̭ sraveda̱ghaśa̭ṃso'vata̱ramava̭ kṣu̱drami̭va sravet ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 19,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सना॒ ता त॑ इन्द्र॒ भोज॑नानि रा॒तह॑व्याय दा॒शुषे॑ सु॒दासे॑ ।\nवृष्णे॑ ते॒ हरी॒ वृष॑णा युनज्मि॒ व्यन्तु॒ ब्रह्मा॑णि पुरुशाक॒ वाज॑म् ॥",
     "iast": "sanā̱ tā ta̭ indra̱ bhoja̭nāni rā̱taha̭vyāya dā̱śuṣḙ su̱dāsḙ |\nvṛṣṇḙ te̱ harī̱ vṛṣa̭ṇā yunajmi̱ vyantu̱ brahmā̭ṇi puruśāka̱ vāja̭m ||",

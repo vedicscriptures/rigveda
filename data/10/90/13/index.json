@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 90,
+        "mantra": 13
+    },
     "number": 13,
     "text": "च॒न्द्रमा॒ मन॑सो जा॒तश्चक्षो॒ः सूर्यो॑ अजायत ।\nमुखा॒दिन्द्र॑श्चा॒ग्निश्च॑ प्रा॒णाद्वा॒युर॑जायत ॥",
     "iast": "ca̱ndramā̱ mana̭so jā̱taścakṣo̱ḥ sūryo̭ ajāyata |\nmukhā̱dindra̭ścā̱gniśca̭ prā̱ṇādvā̱yura̭jāyata ||",

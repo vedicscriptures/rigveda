@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒स्य प्रे॒षा हे॒मना॑ पू॒यमा॑नो दे॒वो दे॒वेभि॒ः सम॑पृक्त॒ रस॑म् ।\nसु॒तः प॒वित्रं॒ पर्ये॑ति॒ रेभ॑न्मि॒तेव॒ सद्म॑ पशु॒मान्ति॒ होता॑ ॥",
     "iast": "a̱sya pre̱ṣā he̱manā̭ pū̱yamā̭no de̱vo de̱vebhi̱ḥ sama̭pṛkta̱ rasa̭m |\nsu̱taḥ pa̱vitra̱ṃ paryḙti̱ rebha̭nmi̱teva̱ sadma̭ paśu̱mānti̱ hotā̭ ||",

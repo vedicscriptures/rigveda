@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 37,
+        "mantra": 8
+    },
     "number": 8,
     "text": "तं नो॑ वाजा ऋभुक्षण॒ इन्द्र॒ नास॑त्या र॒यिम् ।\nसमश्वं॑ चर्ष॒णिभ्य॒ आ पु॒रु श॑स्त म॒घत्त॑ये ॥",
     "iast": "taṃ no̭ vājā ṛbhukṣaṇa̱ indra̱ nāsa̭tyā ra̱yim |\nsamaśva̭ṃ carṣa̱ṇibhya̱ ā pu̱ru śa̭sta ma̱ghatta̭ye ||",

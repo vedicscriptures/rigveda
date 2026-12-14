@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 95,
+        "mantra": 12
+    },
     "number": 12,
     "text": "क॒दा सू॒नुः पि॒तरं॑ जा॒त इ॑च्छाच्च॒क्रन्नाश्रु॑ वर्तयद्विजा॒नन् ।\nको दम्प॑ती॒ सम॑नसा॒ वि यू॑यो॒दध॒ यद॒ग्निः श्वशु॑रेषु॒ दीद॑यत् ॥",
     "iast": "ka̱dā sū̱nuḥ pi̱tara̭ṃ jā̱ta i̭cchācca̱krannāśrṷ vartayadvijā̱nan |\nko dampa̭tī̱ sama̭nasā̱ vi yṷ̄yo̱dadha̱ yada̱gniḥ śvaśṷreṣu̱ dīda̭yat ||",

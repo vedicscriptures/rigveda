@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 27,
+        "mantra": 17
+    },
     "number": 17,
     "text": "माहं म॒घोनो॑ वरुण प्रि॒यस्य॑ भूरि॒दाव्न॒ आ वि॑दं॒ शून॑मा॒पेः ।\nमा रा॒यो रा॑जन्सु॒यमा॒दव॑ स्थां बृ॒हद्व॑देम वि॒दथे॑ सु॒वीरा॑ः ॥",
     "iast": "māhaṃ ma̱ghono̭ varuṇa pri̱yasya̭ bhūri̱dāvna̱ ā vi̭da̱ṃ śūna̭mā̱peḥ |\nmā rā̱yo rā̭jansu̱yamā̱dava̭ sthāṃ bṛ̱hadva̭dema vi̱dathḙ su̱vīrā̭ḥ ||",

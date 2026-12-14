@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 109,
+        "mantra": 12
+    },
     "number": 12,
     "text": "शिशुं॑ जज्ञा॒नं हरिं॑ मृजन्ति प॒वित्रे॒ सोमं॑ दे॒वेभ्य॒ इन्दु॑म् ॥",
     "iast": "śiśṷṃ jajñā̱naṃ hari̭ṃ mṛjanti pa̱vitre̱ soma̭ṃ de̱vebhya̱ indṷm ||",

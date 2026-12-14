@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 22
+    },
     "number": 22,
     "text": "प्र व॑ः सखायो अ॒ग्नये॒ स्तोमं॑ य॒ज्ञं च॑ धृष्णु॒या ।\nअर्च॒ गाय॑ च वे॒धसे॑ ॥",
     "iast": "pra va̭ḥ sakhāyo a̱gnaye̱ stoma̭ṃ ya̱jñaṃ ca̭ dhṛṣṇu̱yā |\narca̱ gāya̭ ca ve̱dhasḙ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 165,
+        "mantra": 13
+    },
     "number": 13,
     "text": "को न्वत्र॑ मरुतो मामहे व॒ः प्र या॑तन॒ सखीँ॒रच्छा॑ सखायः ।\nमन्मा॑नि चित्रा अपिवा॒तय॑न्त ए॒षां भू॑त॒ नवे॑दा म ऋ॒ताना॑म् ॥",
     "iast": "ko nvatra̭ maruto māmahe va̱ḥ pra yā̭tana̱ sakhī̱m̐racchā̭ sakhāyaḥ |\nmanmā̭ni citrā apivā̱taya̭nta e̱ṣāṃ bhṷ̄ta̱ navḙdā ma ṛ̱tānā̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 17
+    },
     "number": 17,
     "text": "न घे॑म॒न्यदा प॑पन॒ वज्रि॑न्न॒पसो॒ नवि॑ष्टौ ।\nतवेदु॒ स्तोमं॑ चिकेत ॥",
     "iast": "na ghḙma̱nyadā pa̭pana̱ vajri̭nna̱paso̱ navi̭ṣṭau |\ntavedu̱ stoma̭ṃ ciketa ||",

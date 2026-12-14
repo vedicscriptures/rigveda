@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 32
+    },
     "number": 32,
     "text": "द॒भ्रं चि॒द्धि त्वाव॑तः कृ॒तं शृ॒ण्वे अधि॒ क्षमि॑ ।\nजिगा॑त्विन्द्र ते॒ मन॑ः ॥",
     "iast": "da̱bhraṃ ci̱ddhi tvāva̭taḥ kṛ̱taṃ śṛ̱ṇve adhi̱ kṣami̭ |\njigā̭tvindra te̱ mana̭ḥ ||",

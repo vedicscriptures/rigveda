@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 26
+    },
     "number": 26,
     "text": "दू॒णाशं॑ स॒ख्यं तव॒ गौर॑सि वीर गव्य॒ते ।\nअश्वो॑ अश्वाय॒ते भ॑व ॥",
     "iast": "dū̱ṇāśa̭ṃ sa̱khyaṃ tava̱ gaura̭si vīra gavya̱te |\naśvo̭ aśvāya̱te bha̭va ||",

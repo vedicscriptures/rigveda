@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 1
+    },
     "number": 1,
     "text": "आ व॒ इन्द्रं॒ क्रिविं॑ यथा वाज॒यन्त॑ः श॒तक्र॑तुम् ।\nमंहि॑ष्ठं सिञ्च॒ इन्दु॑भिः ॥",
     "iast": "ā va̱ indra̱ṃ krivi̭ṃ yathā vāja̱yanta̭ḥ śa̱takra̭tum |\nmaṃhi̭ṣṭhaṃ siñca̱ indṷbhiḥ ||",

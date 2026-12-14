@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 44,
+        "mantra": 1
+    },
     "number": 1,
     "text": "द॒धि॒क्रां व॑ः प्रथ॒मम॒श्विनो॒षस॑म॒ग्निं समि॑द्धं॒ भग॑मू॒तये॑ हुवे ।\nइन्द्रं॒ विष्णुं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पति॑मादि॒त्यान्द्यावा॑पृथि॒वी अ॒पः स्व॑ः ॥",
     "iast": "da̱dhi̱krāṃ va̭ḥ pratha̱mama̱śvino̱ṣasa̭ma̱gniṃ sami̭ddha̱ṃ bhaga̭mū̱tayḙ huve |\nindra̱ṃ viṣṇṷṃ pū̱ṣaṇa̱ṃ brahma̭ṇa̱spati̭mādi̱tyāndyāvā̭pṛthi̱vī a̱paḥ sva̭ḥ ||",

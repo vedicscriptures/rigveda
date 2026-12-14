@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 5,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स घा॑ नो॒ योग॒ आ भु॑व॒त्स रा॒ये स पुरं॑ध्याम् ।\nगम॒द्वाजे॑भि॒रा स न॑ः ॥",
     "iast": "sa ghā̭ no̱ yoga̱ ā bhṷva̱tsa rā̱ye sa pura̭ṃdhyām |\ngama̱dvājḙbhi̱rā sa na̭ḥ ||",

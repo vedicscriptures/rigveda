@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 1,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यच्चि॒द्धि त्वा॒ जना॑ इ॒मे नाना॒ हव॑न्त ऊ॒तये॑ ।\nअ॒स्माकं॒ ब्रह्मे॒दमि॑न्द्र भूतु॒ तेऽहा॒ विश्वा॑ च॒ वर्ध॑नम् ॥",
     "iast": "yacci̱ddhi tvā̱ janā̭ i̱me nānā̱ hava̭nta ū̱tayḙ |\na̱smāka̱ṃ brahme̱dami̭ndra bhūtu̱ te'hā̱ viśvā̭ ca̱ vardha̭nam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 24,
+        "mantra": 29
+    },
     "number": 29,
     "text": "आ ना॒र्यस्य॒ दक्षि॑णा॒ व्य॑श्वाँ एतु सो॒मिन॑ः ।\nस्थू॒रं च॒ राध॑ः श॒तव॑त्स॒हस्र॑वत् ॥",
     "iast": "ā nā̱ryasya̱ dakṣi̭ṇā̱ vya̭śvām̐ etu so̱mina̭ḥ |\nsthū̱raṃ ca̱ rādha̭ḥ śa̱tava̭tsa̱hasra̭vat ||",

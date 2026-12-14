@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 119,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इति॒ वा इति॑ मे॒ मनो॒ गामश्वं॑ सनुया॒मिति॑ ।\nकु॒वित्सोम॒स्यापा॒मिति॑ ॥",
     "iast": "iti̱ vā iti̭ me̱ mano̱ gāmaśva̭ṃ sanuyā̱miti̭ |\nku̱vitsoma̱syāpā̱miti̭ ||",

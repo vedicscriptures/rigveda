@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 128,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒यं जा॑यत॒ मनु॑षो॒ धरी॑मणि॒ होता॒ यजि॑ष्ठ उ॒शिजा॒मनु॑ व्र॒तम॒ग्निः स्वमनु॑ व्र॒तम् ।\nवि॒श्वश्रु॑ष्टिः सखीय॒ते र॒यिरि॑व श्रवस्य॒ते ।\nअद॑ब्धो॒ होता॒ नि ष॑ददि॒ळस्प॒दे परि॑वीत इ॒ळस्प॒दे ॥",
     "iast": "a̱yaṃ jā̭yata̱ manṷṣo̱ dharī̭maṇi̱ hotā̱ yaji̭ṣṭha u̱śijā̱manṷ vra̱tama̱gniḥ svamanṷ vra̱tam |\nvi̱śvaśrṷṣṭiḥ sakhīya̱te ra̱yiri̭va śravasya̱te |\nada̭bdho̱ hotā̱ ni ṣa̭dadi̱ḻaspa̱de pari̭vīta i̱ḻaspa̱de ||",

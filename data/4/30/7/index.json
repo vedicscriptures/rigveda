@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 7
+    },
     "number": 7,
     "text": "किमादु॒तासि॑ वृत्रह॒न्मघ॑वन्मन्यु॒मत्त॑मः ।\nअत्राह॒ दानु॒माति॑रः ॥",
     "iast": "kimādu̱tāsi̭ vṛtraha̱nmagha̭vanmanyu̱matta̭maḥ |\natrāha̱ dānu̱māti̭raḥ ||",

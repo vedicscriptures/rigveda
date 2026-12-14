@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 18
+    },
     "number": 18,
     "text": "धि॒ष्व वज्रं॒ गभ॑स्त्यो रक्षो॒हत्या॑य वज्रिवः ।\nसा॒स॒ही॒ष्ठा अ॒भि स्पृध॑ः ॥",
     "iast": "dhi̱ṣva vajra̱ṃ gabha̭styo rakṣo̱hatyā̭ya vajrivaḥ |\nsā̱sa̱hī̱ṣṭhā a̱bhi spṛdha̭ḥ ||",

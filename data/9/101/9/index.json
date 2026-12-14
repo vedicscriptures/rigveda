@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 101,
+        "mantra": 9
+    },
     "number": 9,
     "text": "य ओजि॑ष्ठ॒स्तमा भ॑र॒ पव॑मान श्र॒वाय्य॑म् ।\nयः पञ्च॑ चर्ष॒णीर॒भि र॒यिं येन॒ वना॑महै ॥",
     "iast": "ya oji̭ṣṭha̱stamā bha̭ra̱ pava̭māna śra̱vāyya̭m |\nyaḥ pañca̭ carṣa̱ṇīra̱bhi ra̱yiṃ yena̱ vanā̭mahai ||",

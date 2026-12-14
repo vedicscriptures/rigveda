@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 148,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ऋ॒ष्वस्त्वमि॑न्द्र शूर जा॒तो दासी॒र्विश॒ः सूर्ये॑ण सह्याः ।\nगुहा॑ हि॒तं गुह्यं॑ गू॒ळ्हम॒प्सु बि॑भृ॒मसि॑ प्र॒स्रव॑णे॒ न सोम॑म् ॥",
     "iast": "ṛ̱ṣvastvami̭ndra śūra jā̱to dāsī̱rviśa̱ḥ sūryḙṇa sahyāḥ |\nguhā̭ hi̱taṃ guhya̭ṃ gū̱ḻhama̱psu bi̭bhṛ̱masi̭ pra̱srava̭ṇe̱ na soma̭m ||",

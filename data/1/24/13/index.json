@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 24,
+        "mantra": 13
+    },
     "number": 13,
     "text": "शुन॒ःशेपो॒ ह्यह्व॑द्गृभी॒तस्त्रि॒ष्वा॑दि॒त्यं द्रु॑प॒देषु॑ ब॒द्धः ।\nअवै॑नं॒ राजा॒ वरु॑णः ससृज्याद्वि॒द्वाँ अद॑ब्धो॒ वि मु॑मोक्तु॒ पाशा॑न् ॥",
     "iast": "śuna̱ḥśepo̱ hyahva̭dgṛbhī̱tastri̱ṣvā̭di̱tyaṃ drṷpa̱deṣṷ ba̱ddhaḥ |\navai̭na̱ṃ rājā̱ varṷṇaḥ sasṛjyādvi̱dvām̐ ada̭bdho̱ vi mṷmoktu̱ pāśā̭n ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 63,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒स्य वृष्णो॒ व्योद॑न उ॒रु क्र॑मिष्ट जी॒वसे॑ ।\nयवं॒ न प॒श्व आ द॑दे ॥",
     "iast": "a̱sya vṛṣṇo̱ vyoda̭na u̱ru kra̭miṣṭa jī̱vasḙ |\nyava̱ṃ na pa̱śva ā da̭de ||",

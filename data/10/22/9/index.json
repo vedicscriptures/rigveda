@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 22,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्वं न॑ इन्द्र शूर॒ शूरै॑रु॒त त्वोता॑सो ब॒र्हणा॑ ।\nपु॒रु॒त्रा ते॒ वि पू॒र्तयो॒ नव॑न्त क्षो॒णयो॑ यथा ॥",
     "iast": "tvaṃ na̭ indra śūra̱ śūrai̭ru̱ta tvotā̭so ba̱rhaṇā̭ |\npu̱ru̱trā te̱ vi pū̱rtayo̱ nava̭nta kṣo̱ṇayo̭ yathā ||",

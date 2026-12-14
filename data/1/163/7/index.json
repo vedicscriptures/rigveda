@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 163,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अत्रा॑ ते रू॒पमु॑त्त॒मम॑पश्यं॒ जिगी॑षमाणमि॒ष आ प॒दे गोः ।\nय॒दा ते॒ मर्तो॒ अनु॒ भोग॒मान॒ळादिद्ग्रसि॑ष्ठ॒ ओष॑धीरजीगः ॥",
     "iast": "atrā̭ te rū̱pamṷtta̱mama̭paśya̱ṃ jigī̭ṣamāṇami̱ṣa ā pa̱de goḥ |\nya̱dā te̱ marto̱ anu̱ bhoga̱māna̱ḻādidgrasi̭ṣṭha̱ oṣa̭dhīrajīgaḥ ||",

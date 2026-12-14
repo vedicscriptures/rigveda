@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 25
+    },
     "number": 25,
     "text": "यदि॑न्द्र पृत॒नाज्ये॑ दे॒वास्त्वा॑ दधि॒रे पु॒रः ।\nआदित्ते॑ हर्य॒ता हरी॑ ववक्षतुः ॥",
     "iast": "yadi̭ndra pṛta̱nājyḙ de̱vāstvā̭ dadhi̱re pu̱raḥ |\nādittḙ harya̱tā harī̭ vavakṣatuḥ ||",

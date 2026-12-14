@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 17,
+        "mantra": 7
+    },
     "number": 7,
     "text": "इन्द्रा॑वरुण वाम॒हं हु॒वे चि॒त्राय॒ राध॑से ।\nअ॒स्मान्सु जि॒ग्युष॑स्कृतम् ॥",
     "iast": "indrā̭varuṇa vāma̱haṃ hu̱ve ci̱trāya̱ rādha̭se |\na̱smānsu ji̱gyuṣa̭skṛtam ||",

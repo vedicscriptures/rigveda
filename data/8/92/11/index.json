@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अया॑म॒ धीव॑तो॒ धियोऽर्व॑द्भिः शक्र गोदरे ।\nजये॑म पृ॒त्सु व॑ज्रिवः ॥",
     "iast": "ayā̭ma̱ dhīva̭to̱ dhiyo'rva̭dbhiḥ śakra godare |\njayḙma pṛ̱tsu va̭jrivaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 16
+    },
     "number": 16,
     "text": "यस्त॑ इन्द्र म॒हीर॒पः स्त॑भू॒यमा॑न॒ आश॑यत् ।\nनि तं पद्या॑सु शिश्नथः ॥",
     "iast": "yasta̭ indra ma̱hīra̱paḥ sta̭bhū̱yamā̭na̱ āśa̭yat |\nni taṃ padyā̭su śiśnathaḥ ||",

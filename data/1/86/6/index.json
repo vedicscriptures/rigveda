@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 86,
+        "mantra": 6
+    },
     "number": 6,
     "text": "पू॒र्वीभि॒र्हि द॑दाशि॒म श॒रद्भि॑र्मरुतो व॒यम् ।\nअवो॑भिश्चर्षणी॒नाम् ॥",
     "iast": "pū̱rvībhi̱rhi da̭dāśi̱ma śa̱radbhi̭rmaruto va̱yam |\navo̭bhiścarṣaṇī̱nām ||",

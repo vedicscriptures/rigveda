@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 28,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उ॒त स्म॑ ते वनस्पते॒ वातो॒ वि वा॒त्यग्र॒मित् ।\nअथो॒ इन्द्रा॑य॒ पात॑वे सु॒नु सोम॑मुलूखल ॥",
     "iast": "u̱ta sma̭ te vanaspate̱ vāto̱ vi vā̱tyagra̱mit |\natho̱ indrā̭ya̱ pāta̭ve su̱nu soma̭mulūkhala ||",

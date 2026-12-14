@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 30,
+        "mantra": 17
+    },
     "number": 17,
     "text": "उद्वृ॑ह॒ रक्ष॑ः स॒हमू॑लमिन्द्र वृ॒श्चा मध्यं॒ प्रत्यग्रं॑ शृणीहि ।\nआ कीव॑तः सल॒लूकं॑ चकर्थ ब्रह्म॒द्विषे॒ तपु॑षिं हे॒तिम॑स्य ॥",
     "iast": "udvṛ̭ha̱ rakṣa̭ḥ sa̱hamṷ̄lamindra vṛ̱ścā madhya̱ṃ pratyagra̭ṃ śṛṇīhi |\nā kīva̭taḥ sala̱lūka̭ṃ cakartha brahma̱dviṣe̱ tapṷṣiṃ he̱tima̭sya ||",

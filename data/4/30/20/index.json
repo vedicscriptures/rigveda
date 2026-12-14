@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 20
+    },
     "number": 20,
     "text": "श॒तम॑श्म॒न्मयी॑नां पु॒रामिन्द्रो॒ व्या॑स्यत् ।\nदिवो॑दासाय दा॒शुषे॑ ॥",
     "iast": "śa̱tama̭śma̱nmayī̭nāṃ pu̱rāmindro̱ vyā̭syat |\ndivo̭dāsāya dā̱śuṣḙ ||",

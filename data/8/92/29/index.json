@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 29
+    },
     "number": 29,
     "text": "ए॒वा रा॒तिस्तु॑वीमघ॒ विश्वे॑भिर्धायि धा॒तृभि॑ः ।\nअधा॑ चिदिन्द्र मे॒ सचा॑ ॥",
     "iast": "e̱vā rā̱tistṷvīmagha̱ viśvḙbhirdhāyi dhā̱tṛbhi̭ḥ |\nadhā̭ cidindra me̱ sacā̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 17
+    },
     "number": 17,
     "text": "तं त्रि॑पृ॒ष्ठे त्रि॑वन्धु॒रे रथे॑ युञ्जन्ति॒ यात॑वे ।\nऋषी॑णां स॒प्त धी॒तिभि॑ः ॥",
     "iast": "taṃ tri̭pṛ̱ṣṭhe tri̭vandhu̱re rathḙ yuñjanti̱ yāta̭ve |\nṛṣī̭ṇāṃ sa̱pta dhī̱tibhi̭ḥ ||",

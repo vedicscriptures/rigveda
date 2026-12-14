@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 29,
+        "mantra": 5
+    },
     "number": 5,
     "text": "समि॑न्द्र गर्द॒भं मृ॑ण नु॒वन्तं॑ पा॒पया॑मु॒या ।\nआ तू न॑ इन्द्र शंसय॒ गोष्वश्वे॑षु शु॒भ्रिषु॑ स॒हस्रे॑षु तुवीमघ ॥",
     "iast": "sami̭ndra garda̱bhaṃ mṛ̭ṇa nu̱vanta̭ṃ pā̱payā̭mu̱yā |\nā tū na̭ indra śaṃsaya̱ goṣvaśvḙṣu śu̱bhriṣṷ sa̱hasrḙṣu tuvīmagha ||",

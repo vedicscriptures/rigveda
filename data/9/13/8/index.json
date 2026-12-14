@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 13,
+        "mantra": 8
+    },
     "number": 8,
     "text": "जुष्ट॒ इन्द्रा॑य मत्स॒रः पव॑मान॒ कनि॑क्रदत् ।\nविश्वा॒ अप॒ द्विषो॑ जहि ॥",
     "iast": "juṣṭa̱ indrā̭ya matsa̱raḥ pava̭māna̱ kani̭kradat |\nviśvā̱ apa̱ dviṣo̭ jahi ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 27,
+        "mantra": 11
+    },
     "number": 11,
     "text": "इ॒दा हि व॒ उप॑स्तुतिमि॒दा वा॒मस्य॑ भ॒क्तये॑ ।\nउप॑ वो विश्ववेदसो नम॒स्युराँ असृ॒क्ष्यन्या॑मिव ॥",
     "iast": "i̱dā hi va̱ upa̭stutimi̱dā vā̱masya̭ bha̱ktayḙ |\nupa̭ vo viśvavedaso nama̱syurām̐ asṛ̱kṣyanyā̭miva ||",

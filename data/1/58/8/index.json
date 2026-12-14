@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 58,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अच्छि॑द्रा सूनो सहसो नो अ॒द्य स्तो॒तृभ्यो॑ मित्रमह॒ः शर्म॑ यच्छ ।\nअग्ने॑ गृ॒णन्त॒मंह॑स उरु॒ष्योर्जो॑ नपात्पू॒र्भिराय॑सीभिः ॥",
     "iast": "acchi̭drā sūno sahaso no a̱dya sto̱tṛbhyo̭ mitramaha̱ḥ śarma̭ yaccha |\nagnḙ gṛ̱ṇanta̱maṃha̭sa uru̱ṣyorjo̭ napātpū̱rbhirāya̭sībhiḥ ||",

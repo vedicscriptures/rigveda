@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 24
+    },
     "number": 24,
     "text": "अरं॑ त इन्द्र कु॒क्षये॒ सोमो॑ भवतु वृत्रहन् ।\nअरं॒ धाम॑भ्य॒ इन्द॑वः ॥",
     "iast": "ara̭ṃ ta indra ku̱kṣaye̱ somo̭ bhavatu vṛtrahan |\nara̱ṃ dhāma̭bhya̱ inda̭vaḥ ||",

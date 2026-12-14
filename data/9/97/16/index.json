@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 16
+    },
     "number": 16,
     "text": "जु॒ष्ट्वी न॑ इन्दो सु॒पथा॑ सु॒गान्यु॒रौ प॑वस्व॒ वरि॑वांसि कृ॒ण्वन् ।\nघ॒नेव॒ विष्व॑ग्दुरि॒तानि॑ वि॒घ्नन्नधि॒ ष्णुना॑ धन्व॒ सानो॒ अव्ये॑ ॥",
     "iast": "ju̱ṣṭvī na̭ indo su̱pathā̭ su̱gānyu̱rau pa̭vasva̱ vari̭vāṃsi kṛ̱ṇvan |\ngha̱neva̱ viṣva̭gduri̱tāni̭ vi̱ghnannadhi̱ ṣṇunā̭ dhanva̱ sāno̱ avyḙ ||",

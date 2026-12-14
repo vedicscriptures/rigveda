@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 49,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒स्मे इ॑न्द्राबृहस्पती र॒यिं ध॑त्तं शत॒ग्विन॑म् ।\nअश्वा॑वन्तं सह॒स्रिण॑म् ॥",
     "iast": "a̱sme i̭ndrābṛhaspatī ra̱yiṃ dha̭ttaṃ śata̱gvina̭m |\naśvā̭vantaṃ saha̱sriṇa̭m ||",

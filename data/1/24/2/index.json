@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 24,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒ग्नेर्व॒यं प्र॑थ॒मस्या॒मृता॑नां॒ मना॑महे॒ चारु॑ दे॒वस्य॒ नाम॑ ।\nस नो॑ म॒ह्या अदि॑तये॒ पुन॑र्दात्पि॒तरं॑ च दृ॒शेयं॑ मा॒तरं॑ च ॥",
     "iast": "a̱gnerva̱yaṃ pra̭tha̱masyā̱mṛtā̭nā̱ṃ manā̭mahe̱ cārṷ de̱vasya̱ nāma̭ |\nsa no̭ ma̱hyā adi̭taye̱ puna̭rdātpi̱tara̭ṃ ca dṛ̱śeya̭ṃ mā̱tara̭ṃ ca ||",

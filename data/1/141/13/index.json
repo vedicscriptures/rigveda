@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 141,
+        "mantra": 13
+    },
     "number": 13,
     "text": "अस्ता॑व्य॒ग्निः शिमी॑वद्भिर॒र्कैः साम्रा॑ज्याय प्रत॒रं दधा॑नः ।\nअ॒मी च॒ ये म॒घवा॑नो व॒यं च॒ मिहं॒ न सूरो॒ अति॒ निष्ट॑तन्युः ॥",
     "iast": "astā̭vya̱gniḥ śimī̭vadbhira̱rkaiḥ sāmrā̭jyāya prata̱raṃ dadhā̭naḥ |\na̱mī ca̱ ye ma̱ghavā̭no va̱yaṃ ca̱ miha̱ṃ na sūro̱ ati̱ niṣṭa̭tanyuḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 64,
+        "mantra": 8
+    },
     "number": 8,
     "text": "कस्य॑ स्वि॒त्सव॑नं॒ वृषा॑ जुजु॒ष्वाँ अव॑ गच्छति ।\nइन्द्रं॒ क उ॑ स्वि॒दा च॑के ॥",
     "iast": "kasya̭ svi̱tsava̭na̱ṃ vṛṣā̭ juju̱ṣvām̐ ava̭ gacchati |\nindra̱ṃ ka ṷ svi̱dā ca̭ke ||",

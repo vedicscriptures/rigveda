@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 5,
+        "mantra": 13
+    },
     "number": 13,
     "text": "नि षु ब्रह्म॒ जना॑नां॒ यावि॑ष्टं॒ तूय॒मा ग॑तम् ।\nमो ष्व१॒॑न्याँ उपा॑रतम् ॥",
     "iast": "ni ṣu brahma̱ janā̭nā̱ṃ yāvi̭ṣṭa̱ṃ tūya̱mā ga̭tam |\nmo ṣva1̱̭nyām̐ upā̭ratam ||",

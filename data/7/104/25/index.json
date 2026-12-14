@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 104,
+        "mantra": 25
+    },
     "number": 25,
     "text": "प्रति॑ चक्ष्व॒ वि च॒क्ष्वेन्द्र॑श्च सोम जागृतम् ।\nरक्षो॑भ्यो व॒धम॑स्यतम॒शनिं॑ यातु॒मद्भ्य॑ः ॥",
     "iast": "prati̭ cakṣva̱ vi ca̱kṣvendra̭śca soma jāgṛtam |\nrakṣo̭bhyo va̱dhama̭syatama̱śani̭ṃ yātu̱madbhya̭ḥ ||",

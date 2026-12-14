@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 21
+    },
     "number": 21,
     "text": "सम्मि॑श्लो अरु॒षो भ॑व सूप॒स्थाभि॒र्न धे॒नुभि॑ः ।\nसीद॑ञ्छ्ये॒नो न योनि॒मा ॥",
     "iast": "sammi̭ślo aru̱ṣo bha̭va sūpa̱sthābhi̱rna dhe̱nubhi̭ḥ |\nsīda̭ñchye̱no na yoni̱mā ||",

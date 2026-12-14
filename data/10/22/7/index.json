@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 22,
+        "mantra": 7
+    },
     "number": 7,
     "text": "आ न॑ इन्द्र पृक्षसे॒ऽस्माकं॒ ब्रह्मोद्य॑तम् ।\nतत्त्वा॑ याचाम॒हेऽव॒ः शुष्णं॒ यद्धन्नमा॑नुषम् ॥",
     "iast": "ā na̭ indra pṛkṣase̱'smāka̱ṃ brahmodya̭tam |\ntattvā̭ yācāma̱he'va̱ḥ śuṣṇa̱ṃ yaddhannamā̭nuṣam ||",

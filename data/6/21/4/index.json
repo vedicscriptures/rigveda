@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 21,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यस्ता च॒कार॒ स कुह॑ स्वि॒दिन्द्र॒ः कमा जनं॑ चरति॒ कासु॑ वि॒क्षु ।\nकस्ते॑ य॒ज्ञो मन॑से॒ शं वरा॑य॒ को अ॒र्क इ॑न्द्र कत॒मः स होता॑ ॥",
     "iast": "yastā ca̱kāra̱ sa kuha̭ svi̱dindra̱ḥ kamā jana̭ṃ carati̱ kāsṷ vi̱kṣu |\nkastḙ ya̱jño mana̭se̱ śaṃ varā̭ya̱ ko a̱rka i̭ndra kata̱maḥ sa hotā̭ ||",

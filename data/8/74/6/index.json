@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 74,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स॒बाधो॒ यं जना॑ इ॒मे॒३॒॑ऽग्निं ह॒व्येभि॒रीळ॑ते ।\nजुह्वा॑नासो य॒तस्रु॑चः ॥",
     "iast": "sa̱bādho̱ yaṃ janā̭ i̱me̱3̱̭'gniṃ ha̱vyebhi̱rīḻa̭te |\njuhvā̭nāso ya̱tasrṷcaḥ ||",

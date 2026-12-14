@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 45,
+        "mantra": 5
+    },
     "number": 5,
     "text": "घृता॑हवन सन्त्ये॒मा उ॒ षु श्रु॑धी॒ गिर॑ः ।\nयाभि॒ः कण्व॑स्य सू॒नवो॒ हव॒न्तेऽव॑से त्वा ॥",
     "iast": "ghṛtā̭havana santye̱mā u̱ ṣu śrṷdhī̱ gira̭ḥ |\nyābhi̱ḥ kaṇva̭sya sū̱navo̱ hava̱nte'va̭se tvā ||",

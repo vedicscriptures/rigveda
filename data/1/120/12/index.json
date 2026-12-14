@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 120,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अध॒ स्वप्न॑स्य॒ निर्वि॒देऽभु॑ञ्जतश्च रे॒वत॑ः ।\nउ॒भा ता बस्रि॑ नश्यतः ॥",
     "iast": "adha̱ svapna̭sya̱ nirvi̱de'bhṷñjataśca re̱vata̭ḥ |\nu̱bhā tā basri̭ naśyataḥ ||",

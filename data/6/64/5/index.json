@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 64,
+        "mantra": 5
+    },
     "number": 5,
     "text": "सा व॑ह॒ योक्षभि॒रवा॒तोषो॒ वरं॒ वह॑सि॒ जोष॒मनु॑ ।\nत्वं दि॑वो दुहित॒र्या ह॑ दे॒वी पू॒र्वहू॑तौ मं॒हना॑ दर्श॒ता भू॑ः ॥",
     "iast": "sā va̭ha̱ yokṣabhi̱ravā̱toṣo̱ vara̱ṃ vaha̭si̱ joṣa̱manṷ |\ntvaṃ di̭vo duhita̱ryā ha̭ de̱vī pū̱rvahṷ̄tau ma̱ṃhanā̭ darśa̱tā bhṷ̄ḥ ||",

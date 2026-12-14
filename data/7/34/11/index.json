@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 34,
+        "mantra": 11
+    },
     "number": 11,
     "text": "राजा॑ रा॒ष्ट्रानां॒ पेशो॑ न॒दीना॒मनु॑त्तमस्मै क्ष॒त्रं वि॒श्वायु॑ ॥",
     "iast": "rājā̭ rā̱ṣṭrānā̱ṃ peśo̭ na̱dīnā̱manṷttamasmai kṣa̱traṃ vi̱śvāyṷ ||",

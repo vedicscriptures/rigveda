@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 175,
+        "mantra": 4
+    },
     "number": 4,
     "text": "मु॒षा॒य सूर्यं॑ कवे च॒क्रमीशा॑न॒ ओज॑सा ।\nवह॒ शुष्णा॑य व॒धं कुत्सं॒ वात॒स्याश्वै॑ः ॥",
     "iast": "mu̱ṣā̱ya sūrya̭ṃ kave ca̱kramīśā̭na̱ oja̭sā |\nvaha̱ śuṣṇā̭ya va̱dhaṃ kutsa̱ṃ vāta̱syāśvai̭ḥ ||",

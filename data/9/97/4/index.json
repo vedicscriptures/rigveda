@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 97,
+        "mantra": 4
+    },
     "number": 4,
     "text": "प्र गा॑यता॒भ्य॑र्चाम दे॒वान्सोमं॑ हिनोत मह॒ते धना॑य ।\nस्वा॒दुः प॑वाते॒ अति॒ वार॒मव्य॒मा सी॑दाति क॒लशं॑ देव॒युर्न॑ः ॥",
     "iast": "pra gā̭yatā̱bhya̭rcāma de̱vānsoma̭ṃ hinota maha̱te dhanā̭ya |\nsvā̱duḥ pa̭vāte̱ ati̱ vāra̱mavya̱mā sī̭dāti ka̱laśa̭ṃ deva̱yurna̭ḥ ||",

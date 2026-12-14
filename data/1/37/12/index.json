@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 37,
+        "mantra": 12
+    },
     "number": 12,
     "text": "मरु॑तो॒ यद्ध॑ वो॒ बलं॒ जनाँ॑ अचुच्यवीतन ।\nगि॒रीँर॑चुच्यवीतन ॥",
     "iast": "marṷto̱ yaddha̭ vo̱ bala̱ṃ janā̭m̐ acucyavītana |\ngi̱rīm̐ra̭cucyavītana ||",

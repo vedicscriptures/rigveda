@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 136,
+        "mantra": 6
+    },
     "number": 6,
     "text": "नमो॑ दि॒वे बृ॑ह॒ते रोद॑सीभ्यां मि॒त्राय॑ वोचं॒ वरु॑णाय मी॒ळ्हुषे॑ सुमृळी॒काय॑ मी॒ळ्हुषे॑ ।\nइन्द्र॑म॒ग्निमुप॑ स्तुहि द्यु॒क्षम॑र्य॒मणं॒ भग॑म् ।\nज्योग्जीव॑न्तः प्र॒जया॑ सचेमहि॒ सोम॑स्यो॒ती स॑चेमहि ॥",
     "iast": "namo̭ di̱ve bṛ̭ha̱te roda̭sībhyāṃ mi̱trāya̭ voca̱ṃ varṷṇāya mī̱ḻhuṣḙ sumṛḻī̱kāya̭ mī̱ḻhuṣḙ |\nindra̭ma̱gnimupa̭ stuhi dyu̱kṣama̭rya̱maṇa̱ṃ bhaga̭m |\njyogjīva̭ntaḥ pra̱jayā̭ sacemahi̱ soma̭syo̱tī sa̭cemahi ||",

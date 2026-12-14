@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 18
+    },
     "number": 18,
     "text": "उ॒त त्या स॒द्य आर्या॑ स॒रयो॑रिन्द्र पा॒रत॑ः ।\nअर्णा॑चि॒त्रर॑थावधीः ॥",
     "iast": "u̱ta tyā sa̱dya āryā̭ sa̱rayo̭rindra pā̱rata̭ḥ |\narṇā̭ci̱trara̭thāvadhīḥ ||",

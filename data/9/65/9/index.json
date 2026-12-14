@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 9
+    },
     "number": 9,
     "text": "तस्य॑ ते वा॒जिनो॑ व॒यं विश्वा॒ धना॑नि जि॒ग्युष॑ः ।\nस॒खि॒त्वमा वृ॑णीमहे ॥",
     "iast": "tasya̭ te vā̱jino̭ va̱yaṃ viśvā̱ dhanā̭ni ji̱gyuṣa̭ḥ |\nsa̱khi̱tvamā vṛ̭ṇīmahe ||",

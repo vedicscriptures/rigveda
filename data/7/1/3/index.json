@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 1,
+        "mantra": 3
+    },
     "number": 3,
     "text": "प्रेद्धो॑ अग्ने दीदिहि पु॒रो नोऽज॑स्रया सू॒र्म्या॑ यविष्ठ ।\nत्वां शश्व॑न्त॒ उप॑ यन्ति॒ वाजा॑ः ॥",
     "iast": "preddho̭ agne dīdihi pu̱ro no'ja̭srayā sū̱rmyā̭ yaviṣṭha |\ntvāṃ śaśva̭nta̱ upa̭ yanti̱ vājā̭ḥ ||",

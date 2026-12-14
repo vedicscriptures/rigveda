@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 53,
+        "mantra": 1
+    },
     "number": 1,
     "text": "उ॒प॒मं त्वा॑ म॒घोनां॒ ज्येष्ठं॑ च वृष॒भाणा॑म् ।\nपू॒र्भित्त॑मं मघवन्निन्द्र गो॒विद॒मीशा॑नं रा॒य ई॑महे ॥",
     "iast": "u̱pa̱maṃ tvā̭ ma̱ghonā̱ṃ jyeṣṭha̭ṃ ca vṛṣa̱bhāṇā̭m |\npū̱rbhitta̭maṃ maghavannindra go̱vida̱mīśā̭naṃ rā̱ya ī̭mahe ||",

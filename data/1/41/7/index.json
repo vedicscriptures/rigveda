@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 41,
+        "mantra": 7
+    },
     "number": 7,
     "text": "क॒था रा॑धाम सखाय॒ः स्तोमं॑ मि॒त्रस्या॑र्य॒म्णः ।\nमहि॒ प्सरो॒ वरु॑णस्य ॥",
     "iast": "ka̱thā rā̭dhāma sakhāya̱ḥ stoma̭ṃ mi̱trasyā̭rya̱mṇaḥ |\nmahi̱ psaro̱ varṷṇasya ||",

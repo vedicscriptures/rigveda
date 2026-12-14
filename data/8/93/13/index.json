@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 13
+    },
     "number": 13,
     "text": "त्वमे॒तद॑धारयः कृ॒ष्णासु॒ रोहि॑णीषु च ।\nपरु॑ष्णीषु॒ रुश॒त्पय॑ः ॥",
     "iast": "tvame̱tada̭dhārayaḥ kṛ̱ṣṇāsu̱ rohi̭ṇīṣu ca |\nparṷṣṇīṣu̱ ruśa̱tpaya̭ḥ ||",

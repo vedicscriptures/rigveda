@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 18,
+        "mantra": 8
+    },
     "number": 8,
     "text": "उदी॑र्ष्व नार्य॒भि जी॑वलो॒कं ग॒तासु॑मे॒तमुप॑ शेष॒ एहि॑ ।\nह॒स्त॒ग्रा॒भस्य॑ दिधि॒षोस्तवे॒दं पत्यु॑र्जनि॒त्वम॒भि सं ब॑भूथ ॥",
     "iast": "udī̭rṣva nārya̱bhi jī̭valo̱kaṃ ga̱tāsṷme̱tamupa̭ śeṣa̱ ehi̭ |\nha̱sta̱grā̱bhasya̭ didhi̱ṣostave̱daṃ patyṷrjani̱tvama̱bhi saṃ ba̭bhūtha ||",

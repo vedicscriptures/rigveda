@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 32,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अ॒स्माकं॑ त्वा मती॒नामा स्तोम॑ इन्द्र यच्छतु ।\nअ॒र्वागा व॑र्तया॒ हरी॑ ॥",
     "iast": "a̱smāka̭ṃ tvā matī̱nāmā stoma̭ indra yacchatu |\na̱rvāgā va̭rtayā̱ harī̭ ||",

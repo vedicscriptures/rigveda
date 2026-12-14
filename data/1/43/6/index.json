@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 43,
+        "mantra": 6
+    },
     "number": 6,
     "text": "शं न॑ः कर॒त्यर्व॑ते सु॒गं मे॒षाय॑ मे॒ष्ये॑ ।\nनृभ्यो॒ नारि॑भ्यो॒ गवे॑ ॥",
     "iast": "śaṃ na̭ḥ kara̱tyarva̭te su̱gaṃ me̱ṣāya̭ me̱ṣyḙ |\nnṛbhyo̱ nāri̭bhyo̱ gavḙ ||",

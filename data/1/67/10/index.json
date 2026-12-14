@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 67,
+        "mantra": 10
+    },
     "number": 10,
     "text": "चित्ति॑र॒पां दमे॑ वि॒श्वायु॒ः सद्मे॑व॒ धीरा॑ः स॒म्माय॑ चक्रुः ॥",
     "iast": "citti̭ra̱pāṃ damḙ vi̱śvāyu̱ḥ sadmḙva̱ dhīrā̭ḥ sa̱mmāya̭ cakruḥ ||",

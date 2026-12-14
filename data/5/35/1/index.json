@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 35,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यस्ते॒ साधि॒ष्ठोऽव॑स॒ इन्द्र॒ क्रतु॒ष्टमा भ॑र ।\nअ॒स्मभ्यं॑ चर्षणी॒सहं॒ सस्निं॒ वाजे॑षु दु॒ष्टर॑म् ॥",
     "iast": "yaste̱ sādhi̱ṣṭho'va̭sa̱ indra̱ kratu̱ṣṭamā bha̭ra |\na̱smabhya̭ṃ carṣaṇī̱saha̱ṃ sasni̱ṃ vājḙṣu du̱ṣṭara̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 4,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ईशे॒ ह्य१॒॑ग्निर॒मृत॑स्य॒ भूरे॒रीशे॑ रा॒यः सु॒वीर्य॑स्य॒ दातो॑ः ।\nमा त्वा॑ व॒यं स॑हसावन्न॒वीरा॒ माप्स॑व॒ः परि॑ षदाम॒ मादु॑वः ॥",
     "iast": "īśe̱ hya1̱̭gnira̱mṛta̭sya̱ bhūre̱rīśḙ rā̱yaḥ su̱vīrya̭sya̱ dāto̭ḥ |\nmā tvā̭ va̱yaṃ sa̭hasāvanna̱vīrā̱ māpsa̭va̱ḥ pari̭ ṣadāma̱ mādṷvaḥ ||",

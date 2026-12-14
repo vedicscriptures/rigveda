@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 21
+    },
     "number": 21,
     "text": "वि षु द्वेषो॒ व्यं॑ह॒तिमादि॑त्यासो॒ वि संहि॑तम् ।\nविष्व॒ग्वि वृ॑हता॒ रप॑ः ॥",
     "iast": "vi ṣu dveṣo̱ vya̭ṃha̱timādi̭tyāso̱ vi saṃhi̭tam |\nviṣva̱gvi vṛ̭hatā̱ rapa̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 3,
+        "mantra": 10
+    },
     "number": 10,
     "text": "येना॑ समु॒द्रमसृ॑जो म॒हीर॒पस्तदि॑न्द्र॒ वृष्णि॑ ते॒ शव॑ः ।\nस॒द्यः सो अ॑स्य महि॒मा न सं॒नशे॒ यं क्षो॒णीर॑नुचक्र॒दे ॥",
     "iast": "yenā̭ samu̱dramasṛ̭jo ma̱hīra̱pastadi̭ndra̱ vṛṣṇi̭ te̱ śava̭ḥ |\nsa̱dyaḥ so a̭sya mahi̱mā na sa̱ṃnaśe̱ yaṃ kṣo̱ṇīra̭nucakra̱de ||",

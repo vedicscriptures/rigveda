@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 20
+    },
     "number": 20,
     "text": "तं त्वामज्मे॑षु वा॒जिनं॑ तन्वा॒ना अ॑ग्ने अध्व॒रम् ।\nवह्निं॒ होता॑रमीळते ॥",
     "iast": "taṃ tvāmajmḙṣu vā̱jina̭ṃ tanvā̱nā a̭gne adhva̱ram |\nvahni̱ṃ hotā̭ramīḻate ||",

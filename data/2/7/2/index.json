@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 7,
+        "mantra": 2
+    },
     "number": 2,
     "text": "मा नो॒ अरा॑तिरीशत दे॒वस्य॒ मर्त्य॑स्य च ।\nपर्षि॒ तस्या॑ उ॒त द्वि॒षः ॥",
     "iast": "mā no̱ arā̭tirīśata de̱vasya̱ martya̭sya ca |\nparṣi̱ tasyā̭ u̱ta dvi̱ṣaḥ ||",

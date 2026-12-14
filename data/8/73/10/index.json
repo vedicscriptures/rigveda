@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 73,
+        "mantra": 10
+    },
     "number": 10,
     "text": "इ॒हा ग॑तं वृषण्वसू शृणु॒तं म॑ इ॒मं हव॑म् ।\nअन्ति॒ षद्भू॑तु वा॒मव॑ः ॥",
     "iast": "i̱hā ga̭taṃ vṛṣaṇvasū śṛṇu̱taṃ ma̭ i̱maṃ hava̭m |\nanti̱ ṣadbhṷ̄tu vā̱mava̭ḥ ||",

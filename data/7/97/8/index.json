@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 97,
+        "mantra": 8
+    },
     "number": 8,
     "text": "दे॒वी दे॒वस्य॒ रोद॑सी॒ जनि॑त्री॒ बृह॒स्पतिं॑ वावृधतुर्महि॒त्वा ।\nद॒क्षाय्या॑य दक्षता सखाय॒ः कर॒द्ब्रह्म॑णे सु॒तरा॑ सुगा॒धा ॥",
     "iast": "de̱vī de̱vasya̱ roda̭sī̱ jani̭trī̱ bṛha̱spati̭ṃ vāvṛdhaturmahi̱tvā |\nda̱kṣāyyā̭ya dakṣatā sakhāya̱ḥ kara̱dbrahma̭ṇe su̱tarā̭ sugā̱dhā ||",

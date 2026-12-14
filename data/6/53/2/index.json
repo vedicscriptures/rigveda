@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 53,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अ॒भि नो॒ नर्यं॒ वसु॑ वी॒रं प्रय॑तदक्षिणम् ।\nवा॒मं गृ॒हप॑तिं नय ॥",
     "iast": "a̱bhi no̱ narya̱ṃ vasṷ vī̱raṃ praya̭tadakṣiṇam |\nvā̱maṃ gṛ̱hapa̭tiṃ naya ||",

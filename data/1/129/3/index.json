@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 129,
+        "mantra": 3
+    },
     "number": 3,
     "text": "द॒स्मो हि ष्मा॒ वृष॑णं॒ पिन्व॑सि॒ त्वचं॒ कं चि॑द्यावीर॒ररुं॑ शूर॒ मर्त्यं॑ परिवृ॒णक्षि॒ मर्त्य॑म् ।\nइन्द्रो॒त तुभ्यं॒ तद्दि॒वे तद्रु॒द्राय॒ स्वय॑शसे ।\nमि॒त्राय॑ वोचं॒ वरु॑णाय स॒प्रथ॑ः सुमृळी॒काय॑ स॒प्रथ॑ः ॥",
     "iast": "da̱smo hi ṣmā̱ vṛṣa̭ṇa̱ṃ pinva̭si̱ tvaca̱ṃ kaṃ ci̭dyāvīra̱rarṷṃ śūra̱ martya̭ṃ parivṛ̱ṇakṣi̱ martya̭m |\nindro̱ta tubhya̱ṃ taddi̱ve tadru̱drāya̱ svaya̭śase |\nmi̱trāya̭ voca̱ṃ varṷṇāya sa̱pratha̭ḥ sumṛḻī̱kāya̭ sa̱pratha̭ḥ ||",

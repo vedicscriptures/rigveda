@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 63,
+        "mantra": 1
+    },
     "number": 1,
     "text": "ऋत॑स्य गोपा॒वधि॑ तिष्ठथो॒ रथं॒ सत्य॑धर्माणा पर॒मे व्यो॑मनि ।\nयमत्र॑ मित्रावरु॒णाव॑थो यु॒वं तस्मै॑ वृ॒ष्टिर्मधु॑मत्पिन्वते दि॒वः ॥",
     "iast": "ṛta̭sya gopā̱vadhi̭ tiṣṭhatho̱ ratha̱ṃ satya̭dharmāṇā para̱me vyo̭mani |\nyamatra̭ mitrāvaru̱ṇāva̭tho yu̱vaṃ tasmai̭ vṛ̱ṣṭirmadhṷmatpinvate di̱vaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 111,
+        "mantra": 3
+    },
     "number": 3,
     "text": "पूर्वा॒मनु॑ प्र॒दिशं॑ याति॒ चेकि॑त॒त्सं र॒श्मिभि॑र्यतते दर्श॒तो रथो॒ दैव्यो॑ दर्श॒तो रथ॑ः ।\nअग्म॑न्नु॒क्थानि॒ पौंस्येन्द्रं॒ जैत्रा॑य हर्षयन् ।\nवज्र॑श्च॒ यद्भव॑थो॒ अन॑पच्युता स॒मत्स्वन॑पच्युता ॥",
     "iast": "pūrvā̱manṷ pra̱diśa̭ṃ yāti̱ ceki̭ta̱tsaṃ ra̱śmibhi̭ryatate darśa̱to ratho̱ daivyo̭ darśa̱to ratha̭ḥ |\nagma̭nnu̱kthāni̱ pauṃsyendra̱ṃ jaitrā̭ya harṣayan |\nvajra̭śca̱ yadbhava̭tho̱ ana̭pacyutā sa̱matsvana̭pacyutā ||",

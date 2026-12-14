@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 129,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्वं न॑ इन्द्र रा॒या परी॑णसा या॒हि प॒थाँ अ॑ने॒हसा॑ पु॒रो या॑ह्यर॒क्षसा॑ ।\nसच॑स्व नः परा॒क आ सच॑स्वास्तमी॒क आ ।\nपा॒हि नो॑ दू॒रादा॒राद॒भिष्टि॑भि॒ः सदा॑ पाह्य॒भिष्टि॑भिः ॥",
     "iast": "tvaṃ na̭ indra rā̱yā parī̭ṇasā yā̱hi pa̱thām̐ a̭ne̱hasā̭ pu̱ro yā̭hyara̱kṣasā̭ |\nsaca̭sva naḥ parā̱ka ā saca̭svāstamī̱ka ā |\npā̱hi no̭ dū̱rādā̱rāda̱bhiṣṭi̭bhi̱ḥ sadā̭ pāhya̱bhiṣṭi̭bhiḥ ||",

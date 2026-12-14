@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 53,
+        "mantra": 8
+    },
     "number": 8,
     "text": "आ या॑त मरुतो दि॒व आन्तरि॑क्षाद॒मादु॒त ।\nमाव॑ स्थात परा॒वत॑ः ॥",
     "iast": "ā yā̭ta maruto di̱va āntari̭kṣāda̱mādu̱ta |\nmāva̭ sthāta parā̱vata̭ḥ ||",

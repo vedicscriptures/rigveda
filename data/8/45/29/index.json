@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 29
+    },
     "number": 29,
     "text": "ऋ॒भु॒क्षणं॒ न वर्त॑व उ॒क्थेषु॑ तुग्र्या॒वृध॑म् ।\nइन्द्रं॒ सोमे॒ सचा॑ सु॒ते ॥",
     "iast": "ṛ̱bhu̱kṣaṇa̱ṃ na varta̭va u̱ktheṣṷ tugryā̱vṛdha̭m |\nindra̱ṃ some̱ sacā̭ su̱te ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 13
+    },
     "number": 13,
     "text": "उ॒त त्वा॑ भृगु॒वच्छु॑चे मनु॒ष्वद॑ग्न आहुत ।\nअ॒ङ्गि॒र॒स्वद्ध॑वामहे ॥",
     "iast": "u̱ta tvā̭ bhṛgu̱vacchṷce manu̱ṣvada̭gna āhuta |\na̱ṅgi̱ra̱svaddha̭vāmahe ||",

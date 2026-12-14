@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 12,
+        "mantra": 22
+    },
     "number": 22,
     "text": "इन्द्रं॑ वृ॒त्राय॒ हन्त॑वे दे॒वासो॑ दधिरे पु॒रः ।\nइन्द्रं॒ वाणी॑रनूषता॒ समोज॑से ॥",
     "iast": "indra̭ṃ vṛ̱trāya̱ hanta̭ve de̱vāso̭ dadhire pu̱raḥ |\nindra̱ṃ vāṇī̭ranūṣatā̱ samoja̭se ||",

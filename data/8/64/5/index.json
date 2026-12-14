@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 64,
+        "mantra": 5
+    },
     "number": 5,
     "text": "त्यं चि॒त्पर्व॑तं गि॒रिं श॒तव॑न्तं सह॒स्रिण॑म् ।\nवि स्तो॒तृभ्यो॑ रुरोजिथ ॥",
     "iast": "tyaṃ ci̱tparva̭taṃ gi̱riṃ śa̱tava̭ntaṃ saha̱sriṇa̭m |\nvi sto̱tṛbhyo̭ rurojitha ||",

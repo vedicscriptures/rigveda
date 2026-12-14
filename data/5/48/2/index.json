@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 48,
+        "mantra": 2
+    },
     "number": 2,
     "text": "ता अ॑त्नत व॒युनं॑ वी॒रव॑क्षणं समा॒न्या वृ॒तया॒ विश्व॒मा रज॑ः ।\nअपो॒ अपा॑ची॒रप॑रा॒ अपे॑जते॒ प्र पूर्वा॑भिस्तिरते देव॒युर्जन॑ः ॥",
     "iast": "tā a̭tnata va̱yuna̭ṃ vī̱rava̭kṣaṇaṃ samā̱nyā vṛ̱tayā̱ viśva̱mā raja̭ḥ |\napo̱ apā̭cī̱rapa̭rā̱ apḙjate̱ pra pūrvā̭bhistirate deva̱yurjana̭ḥ ||",

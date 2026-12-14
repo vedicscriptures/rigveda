@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 8,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यः कु॒क्षिः सो॑म॒पात॑मः समु॒द्र इ॑व॒ पिन्व॑ते ।\nउ॒र्वीरापो॒ न का॒कुद॑ः ॥",
     "iast": "yaḥ ku̱kṣiḥ so̭ma̱pāta̭maḥ samu̱dra i̭va̱ pinva̭te |\nu̱rvīrāpo̱ na kā̱kuda̭ḥ ||",

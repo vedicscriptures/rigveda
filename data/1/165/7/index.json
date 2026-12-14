@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 165,
+        "mantra": 7
+    },
     "number": 7,
     "text": "भूरि॑ चकर्थ॒ युज्ये॑भिर॒स्मे स॑मा॒नेभि॑र्वृषभ॒ पौंस्ये॑भिः ।\nभूरी॑णि॒ हि कृ॒णवा॑मा शवि॒ष्ठेन्द्र॒ क्रत्वा॑ मरुतो॒ यद्वशा॑म ॥",
     "iast": "bhūri̭ cakartha̱ yujyḙbhira̱sme sa̭mā̱nebhi̭rvṛṣabha̱ pauṃsyḙbhiḥ |\nbhūrī̭ṇi̱ hi kṛ̱ṇavā̭mā śavi̱ṣṭhendra̱ kratvā̭ maruto̱ yadvaśā̭ma ||",

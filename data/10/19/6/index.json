@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 19,
+        "mantra": 6
+    },
     "number": 6,
     "text": "आ नि॑वर्त॒ नि व॑र्तय॒ पुन॑र्न इन्द्र॒ गा दे॑हि ।\nजी॒वाभि॑र्भुनजामहै ॥",
     "iast": "ā ni̭varta̱ ni va̭rtaya̱ puna̭rna indra̱ gā dḙhi |\njī̱vābhi̭rbhunajāmahai ||",

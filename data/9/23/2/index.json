@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 23,
+        "mantra": 2
+    },
     "number": 2,
     "text": "अनु॑ प्र॒त्नास॑ आ॒यव॑ः प॒दं नवी॑यो अक्रमुः ।\nरु॒चे ज॑नन्त॒ सूर्य॑म् ॥",
     "iast": "anṷ pra̱tnāsa̭ ā̱yava̭ḥ pa̱daṃ navī̭yo akramuḥ |\nru̱ce ja̭nanta̱ sūrya̭m ||",

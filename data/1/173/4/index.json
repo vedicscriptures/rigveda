@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 173,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ता क॒र्माष॑तरास्मै॒ प्र च्यौ॒त्नानि॑ देव॒यन्तो॑ भरन्ते ।\nजुजो॑ष॒दिन्द्रो॑ द॒स्मव॑र्चा॒ नास॑त्येव॒ सुग्म्यो॑ रथे॒ष्ठाः ॥",
     "iast": "tā ka̱rmāṣa̭tarāsmai̱ pra cyau̱tnāni̭ deva̱yanto̭ bharante |\njujo̭ṣa̱dindro̭ da̱smava̭rcā̱ nāsa̭tyeva̱ sugmyo̭ rathe̱ṣṭhāḥ ||",

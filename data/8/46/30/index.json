@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 30
+    },
     "number": 30,
     "text": "गावो॒ न यू॒थमुप॑ यन्ति॒ वध्र॑य॒ उप॒ मा य॑न्ति॒ वध्र॑यः ॥",
     "iast": "gāvo̱ na yū̱thamupa̭ yanti̱ vadhra̭ya̱ upa̱ mā ya̭nti̱ vadhra̭yaḥ ||",

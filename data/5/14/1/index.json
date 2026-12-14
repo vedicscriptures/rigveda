@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 14,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अ॒ग्निं स्तोमे॑न बोधय समिधा॒नो अम॑र्त्यम् ।\nह॒व्या दे॒वेषु॑ नो दधत् ॥",
     "iast": "a̱gniṃ stomḙna bodhaya samidhā̱no ama̭rtyam |\nha̱vyā de̱veṣṷ no dadhat ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 82,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तुभ्या॒यमद्रि॑भिः सु॒तो गोभि॑ः श्री॒तो मदा॑य॒ कम् ।\nप्र सोम॑ इन्द्र हूयते ॥",
     "iast": "tubhyā̱yamadri̭bhiḥ su̱to gobhi̭ḥ śrī̱to madā̭ya̱ kam |\npra soma̭ indra hūyate ||",

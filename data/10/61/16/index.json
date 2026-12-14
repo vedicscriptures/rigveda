@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 61,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अ॒यं स्तु॒तो राजा॑ वन्दि वे॒धा अ॒पश्च॒ विप्र॑स्तरति॒ स्वसे॑तुः ।\nस क॒क्षीव॑न्तं रेजय॒त्सो अ॒ग्निं ने॒मिं न च॒क्रमर्व॑तो रघु॒द्रु ॥",
     "iast": "a̱yaṃ stu̱to rājā̭ vandi ve̱dhā a̱paśca̱ vipra̭starati̱ svasḙtuḥ |\nsa ka̱kṣīva̭ntaṃ rejaya̱tso a̱gniṃ ne̱miṃ na ca̱kramarva̭to raghu̱dru ||",

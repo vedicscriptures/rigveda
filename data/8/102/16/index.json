@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 102,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अग्ने॑ घृ॒तस्य॑ धी॒तिभि॑स्तेपा॒नो दे॑व शो॒चिषा॑ ।\nआ दे॒वान्व॑क्षि॒ यक्षि॑ च ॥",
     "iast": "agnḙ ghṛ̱tasya̭ dhī̱tibhi̭stepā̱no dḙva śo̱ciṣā̭ |\nā de̱vānva̭kṣi̱ yakṣi̭ ca ||",

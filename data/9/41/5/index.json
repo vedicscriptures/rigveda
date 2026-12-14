@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 41,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स प॑वस्व विचर्षण॒ आ म॒ही रोद॑सी पृण ।\nउ॒षाः सूर्यो॒ न र॒श्मिभि॑ः ॥",
     "iast": "sa pa̭vasva vicarṣaṇa̱ ā ma̱hī roda̭sī pṛṇa |\nu̱ṣāḥ sūryo̱ na ra̱śmibhi̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 55,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यो जि॒नाति॒ न जीय॑ते॒ हन्ति॒ शत्रु॑म॒भीत्य॑ ।\nस प॑वस्व सहस्रजित् ॥",
     "iast": "yo ji̱nāti̱ na jīya̭te̱ hanti̱ śatrṷma̱bhītya̭ |\nsa pa̭vasva sahasrajit ||",

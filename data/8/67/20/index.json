@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 20
+    },
     "number": 20,
     "text": "मा नो॑ हे॒तिर्वि॒वस्व॑त॒ आदि॑त्याः कृ॒त्रिमा॒ शरु॑ः ।\nपु॒रा नु ज॒रसो॑ वधीत् ॥",
     "iast": "mā no̭ he̱tirvi̱vasva̭ta̱ ādi̭tyāḥ kṛ̱trimā̱ śarṷḥ |\npu̱rā nu ja̱raso̭ vadhīt ||",

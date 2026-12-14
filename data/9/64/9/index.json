@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 64,
+        "mantra": 9
+    },
     "number": 9,
     "text": "हि॒न्वा॒नो वाच॑मिष्यसि॒ पव॑मान॒ विध॑र्मणि ।\nअक्रा॑न्दे॒वो न सूर्य॑ः ॥",
     "iast": "hi̱nvā̱no vāca̭miṣyasi̱ pava̭māna̱ vidha̭rmaṇi |\nakrā̭nde̱vo na sūrya̭ḥ ||",

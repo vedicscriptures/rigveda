@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 191,
+        "mantra": 16
+    },
     "number": 16,
     "text": "कु॒षु॒म्भ॒कस्तद॑ब्रवीद्गि॒रेः प्र॑वर्तमान॒कः ।\nवृश्चि॑कस्यार॒सं वि॒षम॑र॒सं वृ॑श्चिक ते वि॒षम् ॥",
     "iast": "ku̱ṣu̱mbha̱kastada̭bravīdgi̱reḥ pra̭vartamāna̱kaḥ |\nvṛści̭kasyāra̱saṃ vi̱ṣama̭ra̱saṃ vṛ̭ścika te vi̱ṣam ||",

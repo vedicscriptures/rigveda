@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 18,
+        "mantra": 1
+    },
     "number": 1,
     "text": "परं॑ मृत्यो॒ अनु॒ परे॑हि॒ पन्थां॒ यस्ते॒ स्व इत॑रो देव॒याना॑त् ।\nचक्षु॑ष्मते शृण्व॒ते ते॑ ब्रवीमि॒ मा न॑ः प्र॒जां री॑रिषो॒ मोत वी॒रान् ॥",
     "iast": "para̭ṃ mṛtyo̱ anu̱ parḙhi̱ panthā̱ṃ yaste̱ sva ita̭ro deva̱yānā̭t |\ncakṣṷṣmate śṛṇva̱te tḙ bravīmi̱ mā na̭ḥ pra̱jāṃ rī̭riṣo̱ mota vī̱rān ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 97,
+        "mantra": 4
+    },
     "number": 4,
     "text": "प्र यत्ते॑ अग्ने सू॒रयो॒ जाये॑महि॒ प्र ते॑ व॒यम् ।\nअप॑ न॒ः शोशु॑चद॒घम् ॥",
     "iast": "pra yattḙ agne sū̱rayo̱ jāyḙmahi̱ pra tḙ va̱yam |\napa̭ na̱ḥ śośṷcada̱gham ||",

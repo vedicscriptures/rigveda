@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 26,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यु॒वं व॑रो सु॒षाम्णे॑ म॒हे तने॑ नासत्या ।\nअवो॑भिर्याथो वृषणा वृषण्वसू ॥",
     "iast": "yu̱vaṃ va̭ro su̱ṣāmṇḙ ma̱he tanḙ nāsatyā |\navo̭bhiryātho vṛṣaṇā vṛṣaṇvasū ||",

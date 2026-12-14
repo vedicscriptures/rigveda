@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 91,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒सौ च॒ या न॑ उ॒र्वरादि॒मां त॒न्वं१॒॑ मम॑ ।\nअथो॑ त॒तस्य॒ यच्छिर॒ः सर्वा॒ ता रो॑म॒शा कृ॑धि ॥",
     "iast": "a̱sau ca̱ yā na̭ u̱rvarādi̱māṃ ta̱nvaṃ1̱̭ mama̭ |\natho̭ ta̱tasya̱ yacchira̱ḥ sarvā̱ tā ro̭ma̱śā kṛ̭dhi ||",

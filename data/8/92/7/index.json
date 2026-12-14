@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 92,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्यमु॑ वः सत्रा॒साहं॒ विश्वा॑सु गी॒र्ष्वाय॑तम् ।\nआ च्या॑वयस्यू॒तये॑ ॥",
     "iast": "tyamṷ vaḥ satrā̱sāha̱ṃ viśvā̭su gī̱rṣvāya̭tam |\nā cyā̭vayasyū̱tayḙ ||",

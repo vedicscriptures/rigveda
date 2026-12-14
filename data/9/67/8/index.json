@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 8
+    },
     "number": 8,
     "text": "क॒कु॒हः सो॒म्यो रस॒ इन्दु॒रिन्द्रा॑य पू॒र्व्यः ।\nआ॒युः प॑वत आ॒यवे॑ ॥",
     "iast": "ka̱ku̱haḥ so̱myo rasa̱ indu̱rindrā̭ya pū̱rvyaḥ |\nā̱yuḥ pa̭vata ā̱yavḙ ||",

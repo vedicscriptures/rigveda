@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 25
+    },
     "number": 25,
     "text": "तुभ्यं॒ सोमा॑ः सु॒ता इ॒मे स्ती॒र्णं ब॒र्हिर्वि॑भावसो ।\nस्तो॒तृभ्य॒ इन्द्र॒मा व॑ह ॥",
     "iast": "tubhya̱ṃ somā̭ḥ su̱tā i̱me stī̱rṇaṃ ba̱rhirvi̭bhāvaso |\nsto̱tṛbhya̱ indra̱mā va̭ha ||",

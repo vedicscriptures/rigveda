@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 15
+    },
     "number": 15,
     "text": "मा न॑ इन्द्र पीय॒त्नवे॒ मा शर्ध॑ते॒ परा॑ दाः ।\nशिक्षा॑ शचीव॒ः शची॑भिः ॥",
     "iast": "mā na̭ indra pīya̱tnave̱ mā śardha̭te̱ parā̭ dāḥ |\nśikṣā̭ śacīva̱ḥ śacī̭bhiḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 54,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒यं विश्वा॑नि तिष्ठति पुना॒नो भुव॑नो॒परि॑ ।\nसोमो॑ दे॒वो न सूर्य॑ः ॥",
     "iast": "a̱yaṃ viśvā̭ni tiṣṭhati punā̱no bhuva̭no̱pari̭ |\nsomo̭ de̱vo na sūrya̭ḥ ||",

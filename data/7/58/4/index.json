@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 58,
+        "mantra": 4
+    },
     "number": 4,
     "text": "यु॒ष्मोतो॒ विप्रो॑ मरुतः शत॒स्वी यु॒ष्मोतो॒ अर्वा॒ सहु॑रिः सह॒स्री ।\nयु॒ष्मोत॑ः स॒म्राळु॒त ह॑न्ति वृ॒त्रं प्र तद्वो॑ अस्तु धूतयो दे॒ष्णम् ॥",
     "iast": "yu̱ṣmoto̱ vipro̭ marutaḥ śata̱svī yu̱ṣmoto̱ arvā̱ sahṷriḥ saha̱srī |\nyu̱ṣmota̭ḥ sa̱mrāḻu̱ta ha̭nti vṛ̱traṃ pra tadvo̭ astu dhūtayo de̱ṣṇam ||",

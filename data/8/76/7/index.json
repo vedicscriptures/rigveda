@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 76,
+        "mantra": 7
+    },
     "number": 7,
     "text": "म॒रुत्वाँ॑ इन्द्र मीढ्व॒ः पिबा॒ सोमं॑ शतक्रतो ।\nअ॒स्मिन्य॒ज्ञे पु॑रुष्टुत ॥",
     "iast": "ma̱rutvā̭m̐ indra mīḍhva̱ḥ pibā̱ soma̭ṃ śatakrato |\na̱sminya̱jñe pṷruṣṭuta ||",

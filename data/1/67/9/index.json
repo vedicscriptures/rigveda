@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 67,
+        "mantra": 9
+    },
     "number": 9,
     "text": "वि यो वी॒रुत्सु॒ रोध॑न्महि॒त्वोत प्र॒जा उ॒त प्र॒सूष्व॒न्तः ॥",
     "iast": "vi yo vī̱rutsu̱ rodha̭nmahi̱tvota pra̱jā u̱ta pra̱sūṣva̱ntaḥ ||",

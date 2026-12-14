@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 41,
+        "mantra": 20
+    },
     "number": 20,
     "text": "सिष॑क्तु न ऊर्ज॒व्य॑स्य पु॒ष्टेः ॥",
     "iast": "siṣa̭ktu na ūrja̱vya̭sya pu̱ṣṭeḥ ||",

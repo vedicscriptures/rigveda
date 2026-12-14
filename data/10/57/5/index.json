@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 57,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पुन॑र्नः पितरो॒ मनो॒ ददा॑तु॒ दैव्यो॒ जन॑ः ।\nजी॒वं व्रातं॑ सचेमहि ॥",
     "iast": "puna̭rnaḥ pitaro̱ mano̱ dadā̭tu̱ daivyo̱ jana̭ḥ |\njī̱vaṃ vrāta̭ṃ sacemahi ||",

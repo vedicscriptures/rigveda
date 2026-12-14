@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 29,
+        "mantra": 7
+    },
     "number": 7,
     "text": "त्रीण्येक॑ उरुगा॒यो वि च॑क्रमे॒ यत्र॑ दे॒वासो॒ मद॑न्ति ॥",
     "iast": "trīṇyeka̭ urugā̱yo vi ca̭krame̱ yatra̭ de̱vāso̱ mada̭nti ||",

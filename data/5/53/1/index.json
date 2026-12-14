@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 53,
+        "mantra": 1
+    },
     "number": 1,
     "text": "को वे॑द॒ जान॑मेषां॒ को वा॑ पु॒रा सु॒म्नेष्वा॑स म॒रुता॑म् ।\nयद्यु॑यु॒ज्रे कि॑ला॒स्य॑ः ॥",
     "iast": "ko vḙda̱ jāna̭meṣā̱ṃ ko vā̭ pu̱rā su̱mneṣvā̭sa ma̱rutā̭m |\nyadyṷyu̱jre ki̭lā̱sya̭ḥ ||",

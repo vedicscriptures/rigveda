@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 173,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ध्रु॒वं ते॒ राजा॒ वरु॑णो ध्रु॒वं दे॒वो बृह॒स्पति॑ः ।\nध्रु॒वं त॒ इन्द्र॑श्चा॒ग्निश्च॑ रा॒ष्ट्रं धा॑रयतां ध्रु॒वम् ॥",
     "iast": "dhru̱vaṃ te̱ rājā̱ varṷṇo dhru̱vaṃ de̱vo bṛha̱spati̭ḥ |\ndhru̱vaṃ ta̱ indra̭ścā̱gniśca̭ rā̱ṣṭraṃ dhā̭rayatāṃ dhru̱vam ||",

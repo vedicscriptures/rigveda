@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 39,
+        "mantra": 7
+    },
     "number": 7,
     "text": "ज्योति॑र्वृणीत॒ तम॑सो विजा॒नन्ना॒रे स्या॑म दुरि॒ताद॒भीके॑ ।\nइ॒मा गिर॑ः सोमपाः सोमवृद्ध जु॒षस्वे॑न्द्र पुरु॒तम॑स्य का॒रोः ॥",
     "iast": "jyoti̭rvṛṇīta̱ tama̭so vijā̱nannā̱re syā̭ma duri̱tāda̱bhīkḙ |\ni̱mā gira̭ḥ somapāḥ somavṛddha ju̱ṣasvḙndra puru̱tama̭sya kā̱roḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 86,
+        "mantra": 36
+    },
     "number": 36,
     "text": "स॒प्त स्वसा॑रो अ॒भि मा॒तर॒ः शिशुं॒ नवं॑ जज्ञा॒नं जेन्यं॑ विप॒श्चित॑म् ।\nअ॒पां ग॑न्ध॒र्वं दि॒व्यं नृ॒चक्ष॑सं॒ सोमं॒ विश्व॑स्य॒ भुव॑नस्य रा॒जसे॑ ॥",
     "iast": "sa̱pta svasā̭ro a̱bhi mā̱tara̱ḥ śiśu̱ṃ nava̭ṃ jajñā̱naṃ jenya̭ṃ vipa̱ścita̭m |\na̱pāṃ ga̭ndha̱rvaṃ di̱vyaṃ nṛ̱cakṣa̭sa̱ṃ soma̱ṃ viśva̭sya̱ bhuva̭nasya rā̱jasḙ ||",

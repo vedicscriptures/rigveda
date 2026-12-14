@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 186,
+        "mantra": 5
+    },
     "number": 5,
     "text": "उ॒त नोऽहि॑र्बु॒ध्न्यो॒३॒॑ मय॑स्क॒ः शिशुं॒ न पि॒प्युषी॑व वेति॒ सिन्धु॑ः ।\nयेन॒ नपा॑तम॒पां जु॒नाम॑ मनो॒जुवो॒ वृष॑णो॒ यं वह॑न्ति ॥",
     "iast": "u̱ta no'hi̭rbu̱dhnyo̱3̱̭ maya̭ska̱ḥ śiśu̱ṃ na pi̱pyuṣī̭va veti̱ sindhṷḥ |\nyena̱ napā̭tama̱pāṃ ju̱nāma̭ mano̱juvo̱ vṛṣa̭ṇo̱ yaṃ vaha̭nti ||",

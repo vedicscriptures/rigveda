@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 102,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तस्मा॒ इदा॒स्ये॑ ह॒विर्जु॒होता॒ मधु॑मत्तमम् ।\nइळां॑ नः सं॒यतं॑ करत् ॥",
     "iast": "tasmā̱ idā̱syḙ ha̱virju̱hotā̱ madhṷmattamam |\niḻā̭ṃ naḥ sa̱ṃyata̭ṃ karat ||",

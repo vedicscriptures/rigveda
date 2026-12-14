@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 62,
+        "mantra": 2
+    },
     "number": 2,
     "text": "प्र वो॑ म॒हे महि॒ नमो॑ भरध्वमाङ्गू॒ष्यं॑ शवसा॒नाय॒ साम॑ ।\nयेना॑ न॒ः पूर्वे॑ पि॒तर॑ः पद॒ज्ञा अर्च॑न्तो॒ अङ्गि॑रसो॒ गा अवि॑न्दन् ॥",
     "iast": "pra vo̭ ma̱he mahi̱ namo̭ bharadhvamāṅgū̱ṣya̭ṃ śavasā̱nāya̱ sāma̭ |\nyenā̭ na̱ḥ pūrvḙ pi̱tara̭ḥ pada̱jñā arca̭nto̱ aṅgi̭raso̱ gā avi̭ndan ||",

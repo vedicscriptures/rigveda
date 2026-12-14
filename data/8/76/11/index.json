@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 76,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अनु॑ त्वा॒ रोद॑सी उ॒भे क्रक्ष॑माणमकृपेताम् ।\nइन्द्र॒ यद्द॑स्यु॒हाभ॑वः ॥",
     "iast": "anṷ tvā̱ roda̭sī u̱bhe krakṣa̭māṇamakṛpetām |\nindra̱ yadda̭syu̱hābha̭vaḥ ||",

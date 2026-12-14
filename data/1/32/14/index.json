@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 32,
+        "mantra": 14
+    },
     "number": 14,
     "text": "अहे॑र्या॒तारं॒ कम॑पश्य इन्द्र हृ॒दि यत्ते॑ ज॒घ्नुषो॒ भीरग॑च्छत् ।\nनव॑ च॒ यन्न॑व॒तिं च॒ स्रव॑न्तीः श्ये॒नो न भी॒तो अत॑रो॒ रजां॑सि ॥",
     "iast": "ahḙryā̱tāra̱ṃ kama̭paśya indra hṛ̱di yattḙ ja̱ghnuṣo̱ bhīraga̭cchat |\nnava̭ ca̱ yanna̭va̱tiṃ ca̱ srava̭ntīḥ śye̱no na bhī̱to ata̭ro̱ rajā̭ṃsi ||",

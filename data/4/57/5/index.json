@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 57,
+        "mantra": 5
+    },
     "number": 5,
     "text": "शुना॑सीरावि॒मां वाचं॑ जुषेथां॒ यद्दि॒वि च॒क्रथु॒ः पय॑ः ।\nतेने॒मामुप॑ सिञ्चतम् ॥",
     "iast": "śunā̭sīrāvi̱māṃ vāca̭ṃ juṣethā̱ṃ yaddi̱vi ca̱krathu̱ḥ paya̭ḥ |\ntene̱māmupa̭ siñcatam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 42,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अधा॑ नो विश्वसौभग॒ हिर॑ण्यवाशीमत्तम ।\nधना॑नि सु॒षणा॑ कृधि ॥",
     "iast": "adhā̭ no viśvasaubhaga̱ hira̭ṇyavāśīmattama |\ndhanā̭ni su̱ṣaṇā̭ kṛdhi ||",

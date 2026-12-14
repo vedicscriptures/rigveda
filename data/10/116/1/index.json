@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 116,
+        "mantra": 1
+    },
     "number": 1,
     "text": "पिबा॒ सोमं॑ मह॒त इ॑न्द्रि॒याय॒ पिबा॑ वृ॒त्राय॒ हन्त॑वे शविष्ठ ।\nपिब॑ रा॒ये शव॑से हू॒यमा॑न॒ः पिब॒ मध्व॑स्तृ॒पदि॒न्द्रा वृ॑षस्व ॥",
     "iast": "pibā̱ soma̭ṃ maha̱ta i̭ndri̱yāya̱ pibā̭ vṛ̱trāya̱ hanta̭ve śaviṣṭha |\npiba̭ rā̱ye śava̭se hū̱yamā̭na̱ḥ piba̱ madhva̭stṛ̱padi̱ndrā vṛ̭ṣasva ||",

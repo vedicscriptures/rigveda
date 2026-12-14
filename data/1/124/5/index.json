@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 124,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पूर्वे॒ अर्धे॒ रज॑सो अ॒प्त्यस्य॒ गवां॒ जनि॑त्र्यकृत॒ प्र के॒तुम् ।\nव्यु॑ प्रथते वित॒रं वरी॑य॒ ओभा पृ॒णन्ती॑ पि॒त्रोरु॒पस्था॑ ॥",
     "iast": "pūrve̱ ardhe̱ raja̭so a̱ptyasya̱ gavā̱ṃ jani̭tryakṛta̱ pra ke̱tum |\nvyṷ prathate vita̱raṃ varī̭ya̱ obhā pṛ̱ṇantī̭ pi̱troru̱pasthā̭ ||",

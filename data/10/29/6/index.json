@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 29,
+        "mantra": 6
+    },
     "number": 6,
     "text": "मात्रे॒ नु ते॒ सुमि॑ते इन्द्र पू॒र्वी द्यौर्म॒ज्मना॑ पृथि॒वी काव्ये॑न ।\nवरा॑य ते घृ॒तव॑न्तः सु॒तास॒ः स्वाद्म॑न्भवन्तु पी॒तये॒ मधू॑नि ॥",
     "iast": "mātre̱ nu te̱ sumi̭te indra pū̱rvī dyaurma̱jmanā̭ pṛthi̱vī kāvyḙna |\nvarā̭ya te ghṛ̱tava̭ntaḥ su̱tāsa̱ḥ svādma̭nbhavantu pī̱taye̱ madhṷ̄ni ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 45,
+        "mantra": 10
+    },
     "number": 10,
     "text": "वृ॒ज्याम॑ ते॒ परि॒ द्विषोऽरं॑ ते शक्र दा॒वने॑ ।\nग॒मेमेदि॑न्द्र॒ गोम॑तः ॥",
     "iast": "vṛ̱jyāma̭ te̱ pari̱ dviṣo'ra̭ṃ te śakra dā̱vanḙ |\nga̱memedi̭ndra̱ goma̭taḥ ||",

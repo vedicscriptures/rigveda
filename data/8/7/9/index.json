@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 7,
+        "mantra": 9
+    },
     "number": 9,
     "text": "इ॒मां मे॑ मरुतो॒ गिर॑मि॒मं स्तोम॑मृभुक्षणः ।\nइ॒मं मे॑ वनता॒ हव॑म् ॥",
     "iast": "i̱māṃ mḙ maruto̱ gira̭mi̱maṃ stoma̭mṛbhukṣaṇaḥ |\ni̱maṃ mḙ vanatā̱ hava̭m ||",

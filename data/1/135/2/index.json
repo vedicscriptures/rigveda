@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 135,
+        "mantra": 2
+    },
     "number": 2,
     "text": "तुभ्या॒यं सोम॒ः परि॑पूतो॒ अद्रि॑भिः स्पा॒र्हा वसा॑न॒ः परि॒ कोश॑मर्षति शु॒क्रा वसा॑नो अर्षति ।\nतवा॒यं भा॒ग आ॒युषु॒ सोमो॑ दे॒वेषु॑ हूयते ।\nवह॑ वायो नि॒युतो॑ याह्यस्म॒युर्जु॑षा॒णो या॑ह्यस्म॒युः ॥",
     "iast": "tubhyā̱yaṃ soma̱ḥ pari̭pūto̱ adri̭bhiḥ spā̱rhā vasā̭na̱ḥ pari̱ kośa̭marṣati śu̱krā vasā̭no arṣati |\ntavā̱yaṃ bhā̱ga ā̱yuṣu̱ somo̭ de̱veṣṷ hūyate |\nvaha̭ vāyo ni̱yuto̭ yāhyasma̱yurjṷṣā̱ṇo yā̭hyasma̱yuḥ ||",

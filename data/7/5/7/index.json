@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 5,
+        "mantra": 7
+    },
     "number": 7,
     "text": "स जाय॑मानः पर॒मे व्यो॑मन्वा॒युर्न पाथ॒ः परि॑ पासि स॒द्यः ।\nत्वं भुव॑ना ज॒नय॑न्न॒भि क्र॒न्नप॑त्याय जातवेदो दश॒स्यन् ॥",
     "iast": "sa jāya̭mānaḥ para̱me vyo̭manvā̱yurna pātha̱ḥ pari̭ pāsi sa̱dyaḥ |\ntvaṃ bhuva̭nā ja̱naya̭nna̱bhi kra̱nnapa̭tyāya jātavedo daśa̱syan ||",

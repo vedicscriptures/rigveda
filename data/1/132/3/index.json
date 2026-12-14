@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 132,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तत्तु प्रय॑ः प्र॒त्नथा॑ ते शुशुक्व॒नं यस्मि॑न्य॒ज्ञे वार॒मकृ॑ण्वत॒ क्षय॑मृ॒तस्य॒ वार॑सि॒ क्षय॑म् ।\nवि तद्वो॑चे॒रध॑ द्वि॒तान्तः प॑श्यन्ति र॒श्मिभि॑ः ।\nस घा॑ विदे॒ अन्विन्द्रो॑ ग॒वेष॑णो बन्धु॒क्षिद्भ्यो॑ ग॒वेष॑णः ॥",
     "iast": "tattu praya̭ḥ pra̱tnathā̭ te śuśukva̱naṃ yasmi̭nya̱jñe vāra̱makṛ̭ṇvata̱ kṣaya̭mṛ̱tasya̱ vāra̭si̱ kṣaya̭m |\nvi tadvo̭ce̱radha̭ dvi̱tāntaḥ pa̭śyanti ra̱śmibhi̭ḥ |\nsa ghā̭ vide̱ anvindro̭ ga̱veṣa̭ṇo bandhu̱kṣidbhyo̭ ga̱veṣa̭ṇaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 81,
+        "mantra": 3
+    },
     "number": 3,
     "text": "प्रति॑ त्वा दुहितर्दिव॒ उषो॑ जी॒रा अ॑भुत्स्महि ।\nया वह॑सि पु॒रु स्पा॒र्हं व॑नन्वति॒ रत्नं॒ न दा॒शुषे॒ मय॑ः ॥",
     "iast": "prati̭ tvā duhitardiva̱ uṣo̭ jī̱rā a̭bhutsmahi |\nyā vaha̭si pu̱ru spā̱rhaṃ va̭nanvati̱ ratna̱ṃ na dā̱śuṣe̱ maya̭ḥ ||",

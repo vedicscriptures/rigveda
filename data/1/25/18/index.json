@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 18
+    },
     "number": 18,
     "text": "दर्शं॒ नु वि॒श्वद॑र्शतं॒ दर्शं॒ रथ॒मधि॒ क्षमि॑ ।\nए॒ता जु॑षत मे॒ गिर॑ः ॥",
     "iast": "darśa̱ṃ nu vi̱śvada̭rśata̱ṃ darśa̱ṃ ratha̱madhi̱ kṣami̭ |\ne̱tā jṷṣata me̱ gira̭ḥ ||",

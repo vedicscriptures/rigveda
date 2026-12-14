@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 1,
+        "mantra": 23
+    },
     "number": 23,
     "text": "स मर्तो॑ अग्ने स्वनीक रे॒वानम॑र्त्ये॒ य आ॑जु॒होति॑ ह॒व्यम् ।\nस दे॒वता॑ वसु॒वनिं॑ दधाति॒ यं सू॒रिर॒र्थी पृ॒च्छमा॑न॒ एति॑ ॥",
     "iast": "sa marto̭ agne svanīka re̱vānama̭rtye̱ ya ā̭ju̱hoti̭ ha̱vyam |\nsa de̱vatā̭ vasu̱vani̭ṃ dadhāti̱ yaṃ sū̱rira̱rthī pṛ̱cchamā̭na̱ eti̭ ||",

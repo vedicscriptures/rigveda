@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 36,
+        "mantra": 5
+    },
     "number": 5,
     "text": "म॒हाँ उ॒ग्रो वा॑वृधे वी॒र्या॑य स॒माच॑क्रे वृष॒भः काव्ये॑न ।\nइन्द्रो॒ भगो॑ वाज॒दा अ॑स्य॒ गाव॒ः प्र जा॑यन्ते॒ दक्षि॑णा अस्य पू॒र्वीः ॥",
     "iast": "ma̱hām̐ u̱gro vā̭vṛdhe vī̱ryā̭ya sa̱māca̭kre vṛṣa̱bhaḥ kāvyḙna |\nindro̱ bhago̭ vāja̱dā a̭sya̱ gāva̱ḥ pra jā̭yante̱ dakṣi̭ṇā asya pū̱rvīḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 73,
+        "mantra": 3
+    },
     "number": 3,
     "text": "उप॑ स्तृणीत॒मत्र॑ये हि॒मेन॑ घ॒र्मम॑श्विना ।\nअन्ति॒ षद्भू॑तु वा॒मव॑ः ॥",
     "iast": "upa̭ stṛṇīta̱matra̭ye hi̱mena̭ gha̱rmama̭śvinā |\nanti̱ ṣadbhṷ̄tu vā̱mava̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 20,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उ॒त त्यं च॑म॒सं नवं॒ त्वष्टु॑र्दे॒वस्य॒ निष्कृ॑तम् ।\nअक॑र्त च॒तुर॒ः पुन॑ः ॥",
     "iast": "u̱ta tyaṃ ca̭ma̱saṃ nava̱ṃ tvaṣṭṷrde̱vasya̱ niṣkṛ̭tam |\naka̭rta ca̱tura̱ḥ puna̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 38,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ए॒तं त्यं ह॒रितो॒ दश॑ मर्मृ॒ज्यन्ते॑ अप॒स्युव॑ः ।\nयाभि॒र्मदा॑य॒ शुम्भ॑ते ॥",
     "iast": "e̱taṃ tyaṃ ha̱rito̱ daśa̭ marmṛ̱jyantḙ apa̱syuva̭ḥ |\nyābhi̱rmadā̭ya̱ śumbha̭te ||",

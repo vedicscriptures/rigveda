@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 21
+    },
     "number": 21,
     "text": "यदन्ति॒ यच्च॑ दूर॒के भ॒यं वि॒न्दति॒ मामि॒ह ।\nपव॑मान॒ वि तज्ज॑हि ॥",
     "iast": "yadanti̱ yacca̭ dūra̱ke bha̱yaṃ vi̱ndati̱ māmi̱ha |\npava̭māna̱ vi tajja̭hi ||",

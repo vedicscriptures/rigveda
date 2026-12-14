@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 30
+    },
     "number": 30,
     "text": "गिर॑श्च॒ यास्ते॑ गिर्वाह उ॒क्था च॒ तुभ्यं॒ तानि॑ ।\nस॒त्रा द॑धि॒रे शवां॑सि ॥",
     "iast": "gira̭śca̱ yāstḙ girvāha u̱kthā ca̱ tubhya̱ṃ tāni̭ |\nsa̱trā da̭dhi̱re śavā̭ṃsi ||",

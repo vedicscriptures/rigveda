@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 7,
+        "mantra": 6
+    },
     "number": 6,
     "text": "द्र्व॑न्नः स॒र्पिरा॑सुतिः प्र॒त्नो होता॒ वरे॑ण्यः ।\nसह॑सस्पु॒त्रो अद्भु॑तः ॥",
     "iast": "drva̭nnaḥ sa̱rpirā̭sutiḥ pra̱tno hotā̱ varḙṇyaḥ |\nsaha̭saspu̱tro adbhṷtaḥ ||",

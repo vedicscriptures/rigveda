@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 68,
+        "mantra": 5
+    },
     "number": 5,
     "text": "चि॒त्रं ह॒ यद्वां॒ भोज॑नं॒ न्वस्ति॒ न्यत्र॑ये॒ महि॑ष्वन्तं युयोतम् ।\nयो वा॑मो॒मानं॒ दध॑ते प्रि॒यः सन् ॥",
     "iast": "ci̱traṃ ha̱ yadvā̱ṃ bhoja̭na̱ṃ nvasti̱ nyatra̭ye̱ mahi̭ṣvantaṃ yuyotam |\nyo vā̭mo̱māna̱ṃ dadha̭te pri̱yaḥ san ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 60,
+        "mantra": 4
+    },
     "number": 4,
     "text": "इन्द्र॑स्य सोम॒ राध॑से॒ शं प॑वस्व विचर्षणे ।\nप्र॒जाव॒द्रेत॒ आ भ॑र ॥",
     "iast": "indra̭sya soma̱ rādha̭se̱ śaṃ pa̭vasva vicarṣaṇe |\npra̱jāva̱dreta̱ ā bha̭ra ||",

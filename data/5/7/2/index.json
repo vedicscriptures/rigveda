@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 7,
+        "mantra": 2
+    },
     "number": 2,
     "text": "कुत्रा॑ चि॒द्यस्य॒ समृ॑तौ र॒ण्वा नरो॑ नृ॒षद॑ने ।\nअर्ह॑न्तश्चि॒द्यमि॑न्ध॒ते सं॑ज॒नय॑न्ति ज॒न्तव॑ः ॥",
     "iast": "kutrā̭ ci̱dyasya̱ samṛ̭tau ra̱ṇvā naro̭ nṛ̱ṣada̭ne |\narha̭ntaści̱dyami̭ndha̱te sa̭ṃja̱naya̭nti ja̱ntava̭ḥ ||",

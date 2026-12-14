@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 156,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तमु॑ स्तोतारः पू॒र्व्यं यथा॑ वि॒द ऋ॒तस्य॒ गर्भं॑ ज॒नुषा॑ पिपर्तन ।\nआस्य॑ जा॒नन्तो॒ नाम॑ चिद्विवक्तन म॒हस्ते॑ विष्णो सुम॒तिं भ॑जामहे ॥",
     "iast": "tamṷ stotāraḥ pū̱rvyaṃ yathā̭ vi̱da ṛ̱tasya̱ garbha̭ṃ ja̱nuṣā̭ pipartana |\nāsya̭ jā̱nanto̱ nāma̭ cidvivaktana ma̱hastḙ viṣṇo suma̱tiṃ bha̭jāmahe ||",

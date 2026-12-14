@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 3
+    },
     "number": 3,
     "text": "आ यस्य॑ ते महि॒मानं॒ शत॑मूते॒ शत॑क्रतो ।\nगी॒र्भिर्गृ॒णन्ति॑ का॒रव॑ः ॥",
     "iast": "ā yasya̭ te mahi̱māna̱ṃ śata̭mūte̱ śata̭krato |\ngī̱rbhirgṛ̱ṇanti̭ kā̱rava̭ḥ ||",

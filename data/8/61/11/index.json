@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 61,
+        "mantra": 11
+    },
     "number": 11,
     "text": "न पा॒पासो॑ मनामहे॒ नारा॑यासो॒ न जळ्ह॑वः ।\nयदिन्न्विन्द्रं॒ वृष॑णं॒ सचा॑ सु॒ते सखा॑यं कृ॒णवा॑महै ॥",
     "iast": "na pā̱pāso̭ manāmahe̱ nārā̭yāso̱ na jaḻha̭vaḥ |\nyadinnvindra̱ṃ vṛṣa̭ṇa̱ṃ sacā̭ su̱te sakhā̭yaṃ kṛ̱ṇavā̭mahai ||",

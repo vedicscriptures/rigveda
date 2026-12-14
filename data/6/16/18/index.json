@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 16,
+        "mantra": 18
+    },
     "number": 18,
     "text": "न॒हि ते॑ पू॒र्तम॑क्षि॒पद्भुव॑न्नेमानां वसो ।\nअथा॒ दुवो॑ वनवसे ॥",
     "iast": "na̱hi tḙ pū̱rtama̭kṣi̱padbhuva̭nnemānāṃ vaso |\nathā̱ duvo̭ vanavase ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 1
+    },
     "number": 1,
     "text": "य आन॑यत्परा॒वत॒ः सुनी॑ती तु॒र्वशं॒ यदु॑म् ।\nइन्द्र॒ः स नो॒ युवा॒ सखा॑ ॥",
     "iast": "ya āna̭yatparā̱vata̱ḥ sunī̭tī tu̱rvaśa̱ṃ yadṷm |\nindra̱ḥ sa no̱ yuvā̱ sakhā̭ ||",

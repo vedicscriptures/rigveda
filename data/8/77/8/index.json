@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 77,
+        "mantra": 8
+    },
     "number": 8,
     "text": "तेन॑ स्तो॒तृभ्य॒ आ भ॑र॒ नृभ्यो॒ नारि॑भ्यो॒ अत्त॑वे ।\nस॒द्यो जा॒त ऋ॑भुष्ठिर ॥",
     "iast": "tena̭ sto̱tṛbhya̱ ā bha̭ra̱ nṛbhyo̱ nāri̭bhyo̱ atta̭ve |\nsa̱dyo jā̱ta ṛ̭bhuṣṭhira ||",

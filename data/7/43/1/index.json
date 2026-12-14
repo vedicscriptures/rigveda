@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 43,
+        "mantra": 1
+    },
     "number": 1,
     "text": "प्र वो॑ य॒ज्ञेषु॑ देव॒यन्तो॑ अर्च॒न्द्यावा॒ नमो॑भिः पृथि॒वी इ॒षध्यै॑ ।\nयेषां॒ ब्रह्मा॒ण्यस॑मानि॒ विप्रा॒ विष्व॑ग्वि॒यन्ति॑ व॒निनो॒ न शाखा॑ः ॥",
     "iast": "pra vo̭ ya̱jñeṣṷ deva̱yanto̭ arca̱ndyāvā̱ namo̭bhiḥ pṛthi̱vī i̱ṣadhyai̭ |\nyeṣā̱ṃ brahmā̱ṇyasa̭māni̱ viprā̱ viṣva̭gvi̱yanti̭ va̱nino̱ na śākhā̭ḥ ||",

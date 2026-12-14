@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 69,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उ॒क्षा मि॑माति॒ प्रति॑ यन्ति धे॒नवो॑ दे॒वस्य॑ दे॒वीरुप॑ यन्ति निष्कृ॒तम् ।\nअत्य॑क्रमी॒दर्जु॑नं॒ वार॑म॒व्यय॒मत्कं॒ न नि॒क्तं परि॒ सोमो॑ अव्यत ॥",
     "iast": "u̱kṣā mi̭māti̱ prati̭ yanti dhe̱navo̭ de̱vasya̭ de̱vīrupa̭ yanti niṣkṛ̱tam |\natya̭kramī̱darjṷna̱ṃ vāra̭ma̱vyaya̱matka̱ṃ na ni̱ktaṃ pari̱ somo̭ avyata ||",

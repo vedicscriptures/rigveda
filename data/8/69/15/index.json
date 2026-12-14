@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 69,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अ॒र्भ॒को न कु॑मार॒कोऽधि॑ तिष्ठ॒न्नवं॒ रथ॑म् ।\nस प॑क्षन्महि॒षं मृ॒गं पि॒त्रे मा॒त्रे वि॑भु॒क्रतु॑म् ॥",
     "iast": "a̱rbha̱ko na kṷmāra̱ko'dhi̭ tiṣṭha̱nnava̱ṃ ratha̭m |\nsa pa̭kṣanmahi̱ṣaṃ mṛ̱gaṃ pi̱tre mā̱tre vi̭bhu̱kratṷm ||",

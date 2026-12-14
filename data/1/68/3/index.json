@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 68,
+        "mantra": 3
+    },
     "number": 3,
     "text": "आदित्ते॒ विश्वे॒ क्रतुं॑ जुषन्त॒ शुष्का॒द्यद्दे॑व जी॒वो जनि॑ष्ठाः ॥",
     "iast": "āditte̱ viśve̱ kratṷṃ juṣanta̱ śuṣkā̱dyaddḙva jī̱vo jani̭ṣṭhāḥ ||",

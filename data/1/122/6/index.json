@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 122,
+        "mantra": 6
+    },
     "number": 6,
     "text": "श्रु॒तं मे॑ मित्रावरुणा॒ हवे॒मोत श्रु॑तं॒ सद॑ने वि॒श्वत॑ः सीम् ।\nश्रोतु॑ न॒ः श्रोतु॑रातिः सु॒श्रोतु॑ः सु॒क्षेत्रा॒ सिन्धु॑र॒द्भिः ॥",
     "iast": "śru̱taṃ mḙ mitrāvaruṇā̱ have̱mota śrṷta̱ṃ sada̭ne vi̱śvata̭ḥ sīm |\nśrotṷ na̱ḥ śrotṷrātiḥ su̱śrotṷḥ su̱kṣetrā̱ sindhṷra̱dbhiḥ ||",

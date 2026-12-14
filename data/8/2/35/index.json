@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 2,
+        "mantra": 35
+    },
     "number": 35,
     "text": "प्रभ॑र्ता॒ रथं॑ ग॒व्यन्त॑मपा॒काच्चि॒द्यमव॑ति ।\nइ॒नो वसु॒ स हि वोळ्हा॑ ॥",
     "iast": "prabha̭rtā̱ ratha̭ṃ ga̱vyanta̭mapā̱kācci̱dyamava̭ti |\ni̱no vasu̱ sa hi voḻhā̭ ||",

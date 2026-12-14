@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 17,
+        "mantra": 15
+    },
     "number": 15,
     "text": "असि॑क्न्यां॒ यज॑मानो॒ न होता॑ ॥",
     "iast": "asi̭knyā̱ṃ yaja̭māno̱ na hotā̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 62,
+        "mantra": 14
+    },
     "number": 14,
     "text": "सोमो॑ अ॒स्मभ्यं॑ द्वि॒पदे॒ चतु॑ष्पदे च प॒शवे॑ ।\nअ॒न॒मी॒वा इष॑स्करत् ॥",
     "iast": "somo̭ a̱smabhya̭ṃ dvi̱pade̱ catṷṣpade ca pa̱śavḙ |\na̱na̱mī̱vā iṣa̭skarat ||",

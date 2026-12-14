@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 66,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त इदु॒ग्राः शव॑सा धृ॒ष्णुषे॑णा उ॒भे यु॑जन्त॒ रोद॑सी सु॒मेके॑ ।\nअध॑ स्मैषु रोद॒सी स्वशो॑चि॒राम॑वत्सु तस्थौ॒ न रोक॑ः ॥",
     "iast": "ta idu̱grāḥ śava̭sā dhṛ̱ṣṇuṣḙṇā u̱bhe yṷjanta̱ roda̭sī su̱mekḙ |\nadha̭ smaiṣu roda̱sī svaśo̭ci̱rāma̭vatsu tasthau̱ na roka̭ḥ ||",

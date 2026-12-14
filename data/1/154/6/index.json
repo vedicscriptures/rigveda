@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 154,
+        "mantra": 6
+    },
     "number": 6,
     "text": "ता वां॒ वास्तू॑न्युश्मसि॒ गम॑ध्यै॒ यत्र॒ गावो॒ भूरि॑शृङ्गा अ॒यास॑ः ।\nअत्राह॒ तदु॑रुगा॒यस्य॒ वृष्ण॑ः पर॒मं प॒दमव॑ भाति॒ भूरि॑ ॥",
     "iast": "tā vā̱ṃ vāstṷ̄nyuśmasi̱ gama̭dhyai̱ yatra̱ gāvo̱ bhūri̭śṛṅgā a̱yāsa̭ḥ |\natrāha̱ tadṷrugā̱yasya̱ vṛṣṇa̭ḥ para̱maṃ pa̱damava̭ bhāti̱ bhūri̭ ||",

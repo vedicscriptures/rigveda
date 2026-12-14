@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 108,
+        "mantra": 10
+    },
     "number": 10,
     "text": "नाहं वे॑द भ्रातृ॒त्वं नो स्व॑सृ॒त्वमिन्द्रो॑ विदु॒रङ्गि॑रसश्च घो॒राः ।\nगोका॑मा मे अच्छदय॒न्यदाय॒मपात॑ इत पणयो॒ वरी॑यः ॥",
     "iast": "nāhaṃ vḙda bhrātṛ̱tvaṃ no sva̭sṛ̱tvamindro̭ vidu̱raṅgi̭rasaśca gho̱rāḥ |\ngokā̭mā me acchadaya̱nyadāya̱mapāta̭ ita paṇayo̱ varī̭yaḥ ||",

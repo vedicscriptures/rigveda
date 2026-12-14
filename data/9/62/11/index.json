@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 11
+    },
     "number": 11,
     "text": "ए॒ष वृषा॒ वृष॑व्रत॒ः पव॑मानो अशस्ति॒हा ।\nकर॒द्वसू॑नि दा॒शुषे॑ ॥",
     "iast": "e̱ṣa vṛṣā̱ vṛṣa̭vrata̱ḥ pava̭māno aśasti̱hā |\nkara̱dvasṷ̄ni dā̱śuṣḙ ||",

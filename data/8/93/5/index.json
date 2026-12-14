@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यद्वा॑ प्रवृद्ध सत्पते॒ न म॑रा॒ इति॒ मन्य॑से ।\nउ॒तो तत्स॒त्यमित्तव॑ ॥",
     "iast": "yadvā̭ pravṛddha satpate̱ na ma̭rā̱ iti̱ manya̭se |\nu̱to tatsa̱tyamittava̭ ||",

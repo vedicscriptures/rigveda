@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 33,
+        "mantra": 15
+    },
     "number": 15,
     "text": "ए॒वा ब॑भ्रो वृषभ चेकितान॒ यथा॑ देव॒ न हृ॑णी॒षे न हंसि॑ ।\nह॒व॒न॒श्रुन्नो॑ रुद्रे॒ह बो॑धि बृ॒हद्व॑देम वि॒दथे॑ सु॒वीरा॑ः ॥",
     "iast": "e̱vā ba̭bhro vṛṣabha cekitāna̱ yathā̭ deva̱ na hṛ̭ṇī̱ṣe na haṃsi̭ |\nha̱va̱na̱śrunno̭ rudre̱ha bo̭dhi bṛ̱hadva̭dema vi̱dathḙ su̱vīrā̭ḥ ||",

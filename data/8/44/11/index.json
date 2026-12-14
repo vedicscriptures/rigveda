@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 44,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अग्ने॒ नि पा॑हि न॒स्त्वं प्रति॑ ष्म देव॒ रीष॑तः ।\nभि॒न्धि द्वेष॑ः सहस्कृत ॥",
     "iast": "agne̱ ni pā̭hi na̱stvaṃ prati̭ ṣma deva̱ rīṣa̭taḥ |\nbhi̱ndhi dveṣa̭ḥ sahaskṛta ||",

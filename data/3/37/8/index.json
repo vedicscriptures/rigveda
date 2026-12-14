@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 37,
+        "mantra": 8
+    },
     "number": 8,
     "text": "शु॒ष्मिन्त॑मं न ऊ॒तये॑ द्यु॒म्निनं॑ पाहि॒ जागृ॑विम् ।\nइन्द्र॒ सोमं॑ शतक्रतो ॥",
     "iast": "śu̱ṣminta̭maṃ na ū̱tayḙ dyu̱mnina̭ṃ pāhi̱ jāgṛ̭vim |\nindra̱ soma̭ṃ śatakrato ||",

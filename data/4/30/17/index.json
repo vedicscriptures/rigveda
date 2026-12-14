@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 17
+    },
     "number": 17,
     "text": "उ॒त त्या तु॒र्वशा॒यदू॑ अस्ना॒तारा॒ शची॒पति॑ः ।\nइन्द्रो॑ वि॒द्वाँ अ॑पारयत् ॥",
     "iast": "u̱ta tyā tu̱rvaśā̱yadṷ̄ asnā̱tārā̱ śacī̱pati̭ḥ |\nindro̭ vi̱dvām̐ a̭pārayat ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 45,
+        "mantra": 9
+    },
     "number": 9,
     "text": "प्रा॒त॒र्याव्ण॑ः सहस्कृत सोम॒पेया॑य सन्त्य ।\nइ॒हाद्य दैव्यं॒ जनं॑ ब॒र्हिरा सा॑दया वसो ॥",
     "iast": "prā̱ta̱ryāvṇa̭ḥ sahaskṛta soma̱peyā̭ya santya |\ni̱hādya daivya̱ṃ jana̭ṃ ba̱rhirā sā̭dayā vaso ||",

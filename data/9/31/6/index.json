@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 31,
+        "mantra": 6
+    },
     "number": 6,
     "text": "स्वा॒यु॒धस्य॑ ते स॒तो भुव॑नस्य पते व॒यम् ।\nइन्दो॑ सखि॒त्वमु॑श्मसि ॥",
     "iast": "svā̱yu̱dhasya̭ te sa̱to bhuva̭nasya pate va̱yam |\nindo̭ sakhi̱tvamṷśmasi ||",

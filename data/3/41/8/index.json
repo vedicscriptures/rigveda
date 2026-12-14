@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 41,
+        "mantra": 8
+    },
     "number": 8,
     "text": "मारे अ॒स्मद्वि मु॑मुचो॒ हरि॑प्रिया॒र्वाङ्या॑हि ।\nइन्द्र॑ स्वधावो॒ मत्स्वे॒ह ॥",
     "iast": "māre a̱smadvi mṷmuco̱ hari̭priyā̱rvāṅyā̭hi |\nindra̭ svadhāvo̱ matsve̱ha ||",

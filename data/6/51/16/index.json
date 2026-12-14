@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 51,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अपि॒ पन्था॑मगन्महि स्वस्ति॒गाम॑ने॒हस॑म् ।\nयेन॒ विश्वा॒ः परि॒ द्विषो॑ वृ॒णक्ति॑ वि॒न्दते॒ वसु॑ ॥",
     "iast": "api̱ panthā̭maganmahi svasti̱gāma̭ne̱hasa̭m |\nyena̱ viśvā̱ḥ pari̱ dviṣo̭ vṛ̱ṇakti̭ vi̱ndate̱ vasṷ ||",

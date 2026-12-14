@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 14,
+        "mantra": 6
+    },
     "number": 6,
     "text": "त्वद्धि पु॑त्र सहसो॒ वि पू॒र्वीर्दे॒वस्य॒ यन्त्यू॒तयो॒ वि वाजा॑ः ।\nत्वं दे॑हि सह॒स्रिणं॑ र॒यिं नो॑ऽद्रो॒घेण॒ वच॑सा स॒त्यम॑ग्ने ॥",
     "iast": "tvaddhi pṷtra sahaso̱ vi pū̱rvīrde̱vasya̱ yantyū̱tayo̱ vi vājā̭ḥ |\ntvaṃ dḙhi saha̱sriṇa̭ṃ ra̱yiṃ no̭'dro̱gheṇa̱ vaca̭sā sa̱tyama̭gne ||",

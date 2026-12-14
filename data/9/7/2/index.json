@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 7,
+        "mantra": 2
+    },
     "number": 2,
     "text": "प्र धारा॒ मध्वो॑ अग्रि॒यो म॒हीर॒पो वि गा॑हते ।\nह॒विर्ह॒विष्षु॒ वन्द्य॑ः ॥",
     "iast": "pra dhārā̱ madhvo̭ agri̱yo ma̱hīra̱po vi gā̭hate |\nha̱virha̱viṣṣu̱ vandya̭ḥ ||",

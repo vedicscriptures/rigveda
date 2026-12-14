@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 42,
+        "mantra": 8
+    },
     "number": 8,
     "text": "तुभ्येदि॑न्द्र॒ स्व ओ॒क्ये॒३॒॑ सोमं॑ चोदामि पी॒तये॑ ।\nए॒ष रा॑रन्तु ते हृ॒दि ॥",
     "iast": "tubhyedi̭ndra̱ sva o̱kye̱3̱̭ soma̭ṃ codāmi pī̱tayḙ |\ne̱ṣa rā̭rantu te hṛ̱di ||",

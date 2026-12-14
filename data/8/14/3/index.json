@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 14,
+        "mantra": 3
+    },
     "number": 3,
     "text": "धे॒नुष्ट॑ इन्द्र सू॒नृता॒ यज॑मानाय सुन्व॒ते ।\nगामश्वं॑ पि॒प्युषी॑ दुहे ॥",
     "iast": "dhe̱nuṣṭa̭ indra sū̱nṛtā̱ yaja̭mānāya sunva̱te |\ngāmaśva̭ṃ pi̱pyuṣī̭ duhe ||",

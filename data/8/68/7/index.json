@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 68,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तंत॒मिद्राध॑से म॒ह इन्द्रं॑ चोदामि पी॒तये॑ ।\nयः पू॒र्व्यामनु॑ष्टुति॒मीशे॑ कृष्टी॒नां नृ॒तुः ॥",
     "iast": "taṃta̱midrādha̭se ma̱ha indra̭ṃ codāmi pī̱tayḙ |\nyaḥ pū̱rvyāmanṷṣṭuti̱mīśḙ kṛṣṭī̱nāṃ nṛ̱tuḥ ||",

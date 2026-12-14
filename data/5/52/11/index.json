@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 52,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अधा॒ नरो॒ न्यो॑ह॒तेऽधा॑ नि॒युत॑ ओहते ।\nअधा॒ पारा॑वता॒ इति॑ चि॒त्रा रू॒पाणि॒ दर्श्या॑ ॥",
     "iast": "adhā̱ naro̱ nyo̭ha̱te'dhā̭ ni̱yuta̭ ohate |\nadhā̱ pārā̭vatā̱ iti̭ ci̱trā rū̱pāṇi̱ darśyā̭ ||",

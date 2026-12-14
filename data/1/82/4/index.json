@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 82,
+        "mantra": 4
+    },
     "number": 4,
     "text": "स घा॒ तं वृष॑णं॒ रथ॒मधि॑ तिष्ठाति गो॒विद॑म् ।\nयः पात्रं॑ हारियोज॒नं पू॒र्णमि॑न्द्र॒ चिके॑तति॒ योजा॒ न्वि॑न्द्र ते॒ हरी॑ ॥",
     "iast": "sa ghā̱ taṃ vṛṣa̭ṇa̱ṃ ratha̱madhi̭ tiṣṭhāti go̱vida̭m |\nyaḥ pātra̭ṃ hāriyoja̱naṃ pū̱rṇami̭ndra̱ cikḙtati̱ yojā̱ nvi̭ndra te̱ harī̭ ||",

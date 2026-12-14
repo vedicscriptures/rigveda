@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 27,
+        "mantra": 7
+    },
     "number": 7,
     "text": "होता॑ दे॒वो अम॑र्त्यः पु॒रस्ता॑देति मा॒यया॑ ।\nवि॒दथा॑नि प्रचो॒दय॑न् ॥",
     "iast": "hotā̭ de̱vo ama̭rtyaḥ pu̱rastā̭deti mā̱yayā̭ |\nvi̱dathā̭ni praco̱daya̭n ||",

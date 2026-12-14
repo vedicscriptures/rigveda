@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 119,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उप॑ मा म॒तिर॑स्थित वा॒श्रा पु॒त्रमि॑व प्रि॒यम् ।\nकु॒वित्सोम॒स्यापा॒मिति॑ ॥",
     "iast": "upa̭ mā ma̱tira̭sthita vā̱śrā pu̱trami̭va pri̱yam |\nku̱vitsoma̱syāpā̱miti̭ ||",

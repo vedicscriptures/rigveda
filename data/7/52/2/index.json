@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 52,
+        "mantra": 2
+    },
     "number": 2,
     "text": "मि॒त्रस्तन्नो॒ वरु॑णो मामहन्त॒ शर्म॑ तो॒काय॒ तन॑याय गो॒पाः ।\nमा वो॑ भुजेमा॒न्यजा॑त॒मेनो॒ मा तत्क॑र्म वसवो॒ यच्चय॑ध्वे ॥",
     "iast": "mi̱trastanno̱ varṷṇo māmahanta̱ śarma̭ to̱kāya̱ tana̭yāya go̱pāḥ |\nmā vo̭ bhujemā̱nyajā̭ta̱meno̱ mā tatka̭rma vasavo̱ yaccaya̭dhve ||",

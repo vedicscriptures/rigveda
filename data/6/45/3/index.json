@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 45,
+        "mantra": 3
+    },
     "number": 3,
     "text": "म॒हीर॑स्य॒ प्रणी॑तयः पू॒र्वीरु॒त प्रश॑स्तयः ।\nनास्य॑ क्षीयन्त ऊ॒तय॑ः ॥",
     "iast": "ma̱hīra̭sya̱ praṇī̭tayaḥ pū̱rvīru̱ta praśa̭stayaḥ |\nnāsya̭ kṣīyanta ū̱taya̭ḥ ||",

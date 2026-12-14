@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 67,
+        "mantra": 30
+    },
     "number": 30,
     "text": "अ॒लाय्य॑स्य पर॒शुर्न॑नाश॒ तमा प॑वस्व देव सोम ।\nआ॒खुं चि॑दे॒व दे॑व सोम ॥",
     "iast": "a̱lāyya̭sya para̱śurna̭nāśa̱ tamā pa̭vasva deva soma |\nā̱khuṃ ci̭de̱va dḙva soma ||",

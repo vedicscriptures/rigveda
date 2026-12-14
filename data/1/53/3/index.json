@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 53,
+        "mantra": 3
+    },
     "number": 3,
     "text": "शची॑व इन्द्र पुरुकृद्द्युमत्तम॒ तवेदि॒दम॒भित॑श्चेकिते॒ वसु॑ ।\nअत॑ः सं॒गृभ्या॑भिभूत॒ आ भ॑र॒ मा त्वा॑य॒तो ज॑रि॒तुः काम॑मूनयीः ॥",
     "iast": "śacī̭va indra purukṛddyumattama̱ tavedi̱dama̱bhita̭ścekite̱ vasṷ |\nata̭ḥ sa̱ṃgṛbhyā̭bhibhūta̱ ā bha̭ra̱ mā tvā̭ya̱to ja̭ri̱tuḥ kāma̭mūnayīḥ ||",

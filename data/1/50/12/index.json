@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 50,
+        "mantra": 12
+    },
     "number": 12,
     "text": "शुके॑षु मे हरि॒माणं॑ रोप॒णाका॑सु दध्मसि ।\nअथो॑ हारिद्र॒वेषु॑ मे हरि॒माणं॒ नि द॑ध्मसि ॥",
     "iast": "śukḙṣu me hari̱māṇa̭ṃ ropa̱ṇākā̭su dadhmasi |\natho̭ hāridra̱veṣṷ me hari̱māṇa̱ṃ ni da̭dhmasi ||",

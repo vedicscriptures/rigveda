@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 32,
+        "mantra": 19
+    },
     "number": 19,
     "text": "शिक्षे॑य॒मिन्म॑हय॒ते दि॒वेदि॑वे रा॒य आ कु॑हचि॒द्विदे॑ ।\nन॒हि त्वद॒न्यन्म॑घवन्न॒ आप्यं॒ वस्यो॒ अस्ति॑ पि॒ता च॒न ॥",
     "iast": "śikṣḙya̱minma̭haya̱te di̱vedi̭ve rā̱ya ā kṷhaci̱dvidḙ |\nna̱hi tvada̱nyanma̭ghavanna̱ āpya̱ṃ vasyo̱ asti̭ pi̱tā ca̱na ||",

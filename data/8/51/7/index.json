@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 51,
+        "mantra": 7
+    },
     "number": 7,
     "text": "क॒दा च॒न स्त॒रीर॑सि॒ नेन्द्र॑ सश्चसि दा॒शुषे॑ ।\nउपो॒पेन्नु म॑घव॒न्भूय॒ इन्नु ते॒ दानं॑ दे॒वस्य॑ पृच्यते ॥",
     "iast": "ka̱dā ca̱na sta̱rīra̭si̱ nendra̭ saścasi dā̱śuṣḙ |\nupo̱pennu ma̭ghava̱nbhūya̱ innu te̱ dāna̭ṃ de̱vasya̭ pṛcyate ||",

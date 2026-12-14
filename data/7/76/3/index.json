@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 76,
+        "mantra": 3
+    },
     "number": 3,
     "text": "तानीदहा॑नि बहु॒लान्या॑स॒न्या प्रा॒चीन॒मुदि॑ता॒ सूर्य॑स्य ।\nयत॒ः परि॑ जा॒र इ॑वा॒चर॒न्त्युषो॑ ददृ॒क्षे न पुन॑र्य॒तीव॑ ॥",
     "iast": "tānīdahā̭ni bahu̱lānyā̭sa̱nyā prā̱cīna̱mudi̭tā̱ sūrya̭sya |\nyata̱ḥ pari̭ jā̱ra i̭vā̱cara̱ntyuṣo̭ dadṛ̱kṣe na puna̭rya̱tīva̭ ||",

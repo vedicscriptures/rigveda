@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 112,
+        "mantra": 9
+    },
     "number": 9,
     "text": "याभि॒ः सिन्धुं॒ मधु॑मन्त॒मस॑श्चतं॒ वसि॑ष्ठं॒ याभि॑रजरा॒वजि॑न्वतम् ।\nयाभि॒ः कुत्सं॑ श्रु॒तर्यं॒ नर्य॒माव॑तं॒ ताभि॑रू॒ षु ऊ॒तिभि॑रश्वि॒ना ग॑तम् ॥",
     "iast": "yābhi̱ḥ sindhu̱ṃ madhṷmanta̱masa̭ścata̱ṃ vasi̭ṣṭha̱ṃ yābhi̭rajarā̱vaji̭nvatam |\nyābhi̱ḥ kutsa̭ṃ śru̱tarya̱ṃ narya̱māva̭ta̱ṃ tābhi̭rū̱ ṣu ū̱tibhi̭raśvi̱nā ga̭tam ||",

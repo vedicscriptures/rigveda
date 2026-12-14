@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 66,
+        "mantra": 17
+    },
     "number": 17,
     "text": "काव्ये॑भिरदा॒भ्या या॑तं वरुण द्यु॒मत् ।\nमि॒त्रश्च॒ सोम॑पीतये ॥",
     "iast": "kāvyḙbhiradā̱bhyā yā̭taṃ varuṇa dyu̱mat |\nmi̱traśca̱ soma̭pītaye ||",

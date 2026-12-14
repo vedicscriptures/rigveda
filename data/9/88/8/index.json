@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 88,
+        "mantra": 8
+    },
     "number": 8,
     "text": "राज्ञो॒ नु ते॒ वरु॑णस्य व्र॒तानि॑ बृ॒हद्ग॑भी॒रं तव॑ सोम॒ धाम॑ ।\nशुचि॒ष्ट्वम॑सि प्रि॒यो न मि॒त्रो द॒क्षाय्यो॑ अर्य॒मेवा॑सि सोम ॥",
     "iast": "rājño̱ nu te̱ varṷṇasya vra̱tāni̭ bṛ̱hadga̭bhī̱raṃ tava̭ soma̱ dhāma̭ |\nśuci̱ṣṭvama̭si pri̱yo na mi̱tro da̱kṣāyyo̭ arya̱mevā̭si soma ||",

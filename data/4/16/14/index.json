@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 16,
+        "mantra": 14
+    },
     "number": 14,
     "text": "सूर॑ उपा॒के त॒न्वं१॒॑ दधा॑नो॒ वि यत्ते॒ चेत्य॒मृत॑स्य॒ वर्प॑ः ।\nमृ॒गो न ह॒स्ती तवि॑षीमुषा॒णः सिं॒हो न भी॒म आयु॑धानि॒ बिभ्र॑त् ॥",
     "iast": "sūra̭ upā̱ke ta̱nvaṃ1̱̭ dadhā̭no̱ vi yatte̱ cetya̱mṛta̭sya̱ varpa̭ḥ |\nmṛ̱go na ha̱stī tavi̭ṣīmuṣā̱ṇaḥ si̱ṃho na bhī̱ma āyṷdhāni̱ bibhra̭t ||",

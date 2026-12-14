@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 64,
+        "mantra": 12
+    },
     "number": 12,
     "text": "यां मे॒ धियं॒ मरु॑त॒ इन्द्र॒ देवा॒ अद॑दात वरुण मित्र यू॒यम् ।\nतां पी॑पयत॒ पय॑सेव धे॒नुं कु॒विद्गिरो॒ अधि॒ रथे॒ वहा॑थ ॥",
     "iast": "yāṃ me̱ dhiya̱ṃ marṷta̱ indra̱ devā̱ ada̭dāta varuṇa mitra yū̱yam |\ntāṃ pī̭payata̱ paya̭seva dhe̱nuṃ ku̱vidgiro̱ adhi̱ rathe̱ vahā̭tha ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 61,
+        "mantra": 18
+    },
     "number": 18,
     "text": "उ॒त मे॑ वोचता॒दिति॑ सु॒तसो॑मे॒ रथ॑वीतौ ।\nन कामो॒ अप॑ वेति मे ॥",
     "iast": "u̱ta mḙ vocatā̱diti̭ su̱taso̭me̱ ratha̭vītau |\nna kāmo̱ apa̭ veti me ||",

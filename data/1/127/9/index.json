@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 127,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्वम॑ग्ने॒ सह॑सा॒ सह॑न्तमः शु॒ष्मिन्त॑मो जायसे दे॒वता॑तये र॒यिर्न दे॒वता॑तये ।\nशु॒ष्मिन्त॑मो॒ हि ते॒ मदो॑ द्यु॒म्निन्त॑म उ॒त क्रतु॑ः ।\nअध॑ स्मा ते॒ परि॑ चरन्त्यजर श्रुष्टी॒वानो॒ नाज॑र ॥",
     "iast": "tvama̭gne̱ saha̭sā̱ saha̭ntamaḥ śu̱ṣminta̭mo jāyase de̱vatā̭taye ra̱yirna de̱vatā̭taye |\nśu̱ṣminta̭mo̱ hi te̱ mado̭ dyu̱mninta̭ma u̱ta kratṷḥ |\nadha̭ smā te̱ pari̭ carantyajara śruṣṭī̱vāno̱ nāja̭ra ||",

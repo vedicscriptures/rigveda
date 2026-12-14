@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 66,
+        "mantra": 6
+    },
     "number": 6,
     "text": "उ॒त स्व॒राजो॒ अदि॑ति॒रद॑ब्धस्य व्र॒तस्य॒ ये ।\nम॒हो राजा॑न ईशते ॥",
     "iast": "u̱ta sva̱rājo̱ adi̭ti̱rada̭bdhasya vra̱tasya̱ ye |\nma̱ho rājā̭na īśate ||",

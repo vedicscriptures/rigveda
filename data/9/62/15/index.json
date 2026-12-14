@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 62,
+        "mantra": 15
+    },
     "number": 15,
     "text": "गि॒रा जा॒त इ॒ह स्तु॒त इन्दु॒रिन्द्रा॑य धीयते ।\nविर्योना॑ वस॒तावि॑व ॥",
     "iast": "gi̱rā jā̱ta i̱ha stu̱ta indu̱rindrā̭ya dhīyate |\nviryonā̭ vasa̱tāvi̭va ||",

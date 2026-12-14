@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 66,
+        "mantra": 22
+    },
     "number": 22,
     "text": "पव॑मानो॒ अति॒ स्रिधो॒ऽभ्य॑र्षति सुष्टु॒तिम् ।\nसूरो॒ न वि॒श्वद॑र्शतः ॥",
     "iast": "pava̭māno̱ ati̱ sridho̱'bhya̭rṣati suṣṭu̱tim |\nsūro̱ na vi̱śvada̭rśataḥ ||",

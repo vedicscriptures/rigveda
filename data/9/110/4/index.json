@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 110,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अजी॑जनो अमृत॒ मर्त्ये॒ष्वाँ ऋ॒तस्य॒ धर्म॑न्न॒मृत॑स्य॒ चारु॑णः ।\nसदा॑सरो॒ वाज॒मच्छा॒ सनि॑ष्यदत् ॥",
     "iast": "ajī̭jano amṛta̱ martye̱ṣvām̐ ṛ̱tasya̱ dharma̭nna̱mṛta̭sya̱ cārṷṇaḥ |\nsadā̭saro̱ vāja̱macchā̱ sani̭ṣyadat ||",

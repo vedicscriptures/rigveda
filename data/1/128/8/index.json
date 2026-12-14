@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 128,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अ॒ग्निं होता॑रमीळते॒ वसु॑धितिं प्रि॒यं चेति॑ष्ठमर॒तिं न्ये॑रिरे हव्य॒वाहं॒ न्ये॑रिरे ।\nवि॒श्वायुं॑ वि॒श्ववे॑दसं॒ होता॑रं यज॒तं क॒विम् ।\nदे॒वासो॑ र॒ण्वमव॑से वसू॒यवो॑ गी॒र्भी र॒ण्वं व॑सू॒यव॑ः ॥",
     "iast": "a̱gniṃ hotā̭ramīḻate̱ vasṷdhitiṃ pri̱yaṃ ceti̭ṣṭhamara̱tiṃ nyḙrire havya̱vāha̱ṃ nyḙrire |\nvi̱śvāyṷṃ vi̱śvavḙdasa̱ṃ hotā̭raṃ yaja̱taṃ ka̱vim |\nde̱vāso̭ ra̱ṇvamava̭se vasū̱yavo̭ gī̱rbhī ra̱ṇvaṃ va̭sū̱yava̭ḥ ||",

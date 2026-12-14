@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 70,
+        "mantra": 12
+    },
     "number": 12,
     "text": "त्वं न॑ इन्द्रासां॒ हस्ते॑ शविष्ठ दा॒वने॑ ।\nधा॒नानां॒ न सं गृ॑भायास्म॒युर्द्विः सं गृ॑भायास्म॒युः ॥",
     "iast": "tvaṃ na̭ indrāsā̱ṃ hastḙ śaviṣṭha dā̱vanḙ |\ndhā̱nānā̱ṃ na saṃ gṛ̭bhāyāsma̱yurdviḥ saṃ gṛ̭bhāyāsma̱yuḥ ||",

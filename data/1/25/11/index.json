@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 25,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अतो॒ विश्वा॒न्यद्भु॑ता चिकि॒त्वाँ अ॒भि प॑श्यति ।\nकृ॒तानि॒ या च॒ कर्त्वा॑ ॥",
     "iast": "ato̱ viśvā̱nyadbhṷtā ciki̱tvām̐ a̱bhi pa̭śyati |\nkṛ̱tāni̱ yā ca̱ kartvā̭ ||",

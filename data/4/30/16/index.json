@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 30,
+        "mantra": 16
+    },
     "number": 16,
     "text": "उ॒त त्यं पु॒त्रम॒ग्रुव॒ः परा॑वृक्तं श॒तक्र॑तुः ।\nउ॒क्थेष्विन्द्र॒ आभ॑जत् ॥",
     "iast": "u̱ta tyaṃ pu̱trama̱gruva̱ḥ parā̭vṛktaṃ śa̱takra̭tuḥ |\nu̱ktheṣvindra̱ ābha̭jat ||",

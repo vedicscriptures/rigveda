@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 126,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उपो॑प मे॒ परा॑ मृश॒ मा मे॑ द॒भ्राणि॑ मन्यथाः ।\nसर्वा॒हम॑स्मि रोम॒शा ग॒न्धारी॑णामिवावि॒का ॥",
     "iast": "upo̭pa me̱ parā̭ mṛśa̱ mā mḙ da̱bhrāṇi̭ manyathāḥ |\nsarvā̱hama̭smi roma̱śā ga̱ndhārī̭ṇāmivāvi̱kā ||",

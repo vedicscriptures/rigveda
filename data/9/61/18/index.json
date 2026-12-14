@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 18
+    },
     "number": 18,
     "text": "पव॑मान॒ रस॒स्तव॒ दक्षो॒ वि रा॑जति द्यु॒मान् ।\nज्योति॒र्विश्वं॒ स्व॑र्दृ॒शे ॥",
     "iast": "pava̭māna̱ rasa̱stava̱ dakṣo̱ vi rā̭jati dyu̱mān |\njyoti̱rviśva̱ṃ sva̭rdṛ̱śe ||",

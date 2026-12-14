@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 72,
+        "mantra": 15
+    },
     "number": 15,
     "text": "उप॒ स्रक्वे॑षु॒ बप्स॑तः कृण्व॒ते ध॒रुणं॑ दि॒वि ।\nइन्द्रे॑ अ॒ग्ना नम॒ः स्व॑ः ॥",
     "iast": "upa̱ srakvḙṣu̱ bapsa̭taḥ kṛṇva̱te dha̱ruṇa̭ṃ di̱vi |\nindrḙ a̱gnā nama̱ḥ sva̭ḥ ||",

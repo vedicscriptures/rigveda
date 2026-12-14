@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 45,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तया॑ पवस्व॒ धार॑या॒ यया॑ पी॒तो वि॒चक्ष॑से ।\nइन्दो॑ स्तो॒त्रे सु॒वीर्य॑म् ॥",
     "iast": "tayā̭ pavasva̱ dhāra̭yā̱ yayā̭ pī̱to vi̱cakṣa̭se |\nindo̭ sto̱tre su̱vīrya̭m ||",

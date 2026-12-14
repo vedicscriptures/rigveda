@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 74,
+        "mantra": 4
+    },
     "number": 4,
     "text": "आ॒त्म॒न्वन्नभो॑ दुह्यते घृ॒तं पय॑ ऋ॒तस्य॒ नाभि॑र॒मृतं॒ वि जा॑यते ।\nस॒मी॒ची॒नाः सु॒दान॑वः प्रीणन्ति॒ तं नरो॑ हि॒तमव॑ मेहन्ति॒ पेर॑वः ॥",
     "iast": "ā̱tma̱nvannabho̭ duhyate ghṛ̱taṃ paya̭ ṛ̱tasya̱ nābhi̭ra̱mṛta̱ṃ vi jā̭yate |\nsa̱mī̱cī̱nāḥ su̱dāna̭vaḥ prīṇanti̱ taṃ naro̭ hi̱tamava̭ mehanti̱ pera̭vaḥ ||",

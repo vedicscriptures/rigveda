@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 121,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अनु॑ त्वा म॒ही पाज॑सी अच॒क्रे द्यावा॒क्षामा॑ मदतामिन्द्र॒ कर्म॑न् ।\nत्वं वृ॒त्रमा॒शया॑नं सि॒रासु॑ म॒हो वज्रे॑ण सिष्वपो व॒राहु॑म् ॥",
     "iast": "anṷ tvā ma̱hī pāja̭sī aca̱kre dyāvā̱kṣāmā̭ madatāmindra̱ karma̭n |\ntvaṃ vṛ̱tramā̱śayā̭naṃ si̱rāsṷ ma̱ho vajrḙṇa siṣvapo va̱rāhṷm ||",

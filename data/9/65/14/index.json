@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 65,
+        "mantra": 14
+    },
     "number": 14,
     "text": "आ क॒लशा॑ अनूष॒तेन्दो॒ धारा॑भि॒रोज॑सा ।\nएन्द्र॑स्य पी॒तये॑ विश ॥",
     "iast": "ā ka̱laśā̭ anūṣa̱tendo̱ dhārā̭bhi̱roja̭sā |\nendra̭sya pī̱tayḙ viśa ||",

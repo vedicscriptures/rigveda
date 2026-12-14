@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 12,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यः सोम॑ः क॒लशे॒ष्वाँ अ॒न्तः प॒वित्र॒ आहि॑तः ।\nतमिन्दु॒ः परि॑ षस्वजे ॥",
     "iast": "yaḥ soma̭ḥ ka̱laśe̱ṣvām̐ a̱ntaḥ pa̱vitra̱ āhi̭taḥ |\ntamindu̱ḥ pari̭ ṣasvaje ||",

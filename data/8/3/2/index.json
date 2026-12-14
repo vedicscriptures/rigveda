@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 3,
+        "mantra": 2
+    },
     "number": 2,
     "text": "भू॒याम॑ ते सुम॒तौ वा॒जिनो॑ व॒यं मा न॑ः स्तर॒भिमा॑तये ।\nअ॒स्माञ्चि॒त्राभि॑रवताद॒भिष्टि॑भि॒रा न॑ः सु॒म्नेषु॑ यामय ॥",
     "iast": "bhū̱yāma̭ te suma̱tau vā̱jino̭ va̱yaṃ mā na̭ḥ stara̱bhimā̭taye |\na̱smāñci̱trābhi̭ravatāda̱bhiṣṭi̭bhi̱rā na̭ḥ su̱mneṣṷ yāmaya ||",

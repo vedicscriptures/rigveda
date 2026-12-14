@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 104,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अव॒ त्मना॑ भरते॒ केत॑वेदा॒ अव॒ त्मना॑ भरते॒ फेन॑मु॒दन् ।\nक्षी॒रेण॑ स्नात॒ः कुय॑वस्य॒ योषे॑ ह॒ते ते स्या॑तां प्रव॒णे शिफा॑याः ॥",
     "iast": "ava̱ tmanā̭ bharate̱ keta̭vedā̱ ava̱ tmanā̭ bharate̱ phena̭mu̱dan |\nkṣī̱reṇa̭ snāta̱ḥ kuya̭vasya̱ yoṣḙ ha̱te te syā̭tāṃ prava̱ṇe śiphā̭yāḥ ||",

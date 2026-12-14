@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 60,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ताभि॒रा ग॑च्छतं न॒रोपे॒दं सव॑नं सु॒तम् ।\nइन्द्रा॑ग्नी॒ सोम॑पीतये ॥",
     "iast": "tābhi̱rā ga̭cchataṃ na̱rope̱daṃ sava̭naṃ su̱tam |\nindrā̭gnī̱ soma̭pītaye ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 4,
+        "sukta": 25,
+        "mantra": 2
+    },
     "number": 2,
     "text": "को ना॑नाम॒ वच॑सा सो॒म्याय॑ मना॒युर्वा॑ भवति॒ वस्त॑ उ॒स्राः ।\nक इन्द्र॑स्य॒ युज्यं॒ कः स॑खि॒त्वं को भ्रा॒त्रं व॑ष्टि क॒वये॒ क ऊ॒ती ॥",
     "iast": "ko nā̭nāma̱ vaca̭sā so̱myāya̭ manā̱yurvā̭ bhavati̱ vasta̭ u̱srāḥ |\nka indra̭sya̱ yujya̱ṃ kaḥ sa̭khi̱tvaṃ ko bhrā̱traṃ va̭ṣṭi ka̱vaye̱ ka ū̱tī ||",

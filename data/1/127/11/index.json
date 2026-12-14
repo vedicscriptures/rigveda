@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 127,
+        "mantra": 11
+    },
     "number": 11,
     "text": "स नो॒ नेदि॑ष्ठं॒ ददृ॑शान॒ आ भ॒राग्ने॑ दे॒वेभि॒ः सच॑नाः सुचे॒तुना॑ म॒हो रा॒यः सु॑चे॒तुना॑ ।\nमहि॑ शविष्ठ नस्कृधि सं॒चक्षे॑ भु॒जे अ॒स्यै ।\nमहि॑ स्तो॒तृभ्यो॑ मघवन्सु॒वीर्यं॒ मथी॑रु॒ग्रो न शव॑सा ॥",
     "iast": "sa no̱ nedi̭ṣṭha̱ṃ dadṛ̭śāna̱ ā bha̱rāgnḙ de̱vebhi̱ḥ saca̭nāḥ suce̱tunā̭ ma̱ho rā̱yaḥ sṷce̱tunā̭ |\nmahi̭ śaviṣṭha naskṛdhi sa̱ṃcakṣḙ bhu̱je a̱syai |\nmahi̭ sto̱tṛbhyo̭ maghavansu̱vīrya̱ṃ mathī̭ru̱gro na śava̭sā ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 84,
+        "mantra": 17
+    },
     "number": 17,
     "text": "क ई॑षते तु॒ज्यते॒ को बि॑भाय॒ को मं॑सते॒ सन्त॒मिन्द्रं॒ को अन्ति॑ ।\nकस्तो॒काय॒ क इभा॑यो॒त रा॒येऽधि॑ ब्रवत्त॒न्वे॒३॒॑ को जना॑य ॥",
     "iast": "ka ī̭ṣate tu̱jyate̱ ko bi̭bhāya̱ ko ma̭ṃsate̱ santa̱mindra̱ṃ ko anti̭ |\nkasto̱kāya̱ ka ibhā̭yo̱ta rā̱ye'dhi̭ bravatta̱nve̱3̱̭ ko janā̭ya ||",

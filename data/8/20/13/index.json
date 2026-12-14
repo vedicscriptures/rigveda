@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 20,
+        "mantra": 13
+    },
     "number": 13,
     "text": "येषा॒मर्णो॒ न स॒प्रथो॒ नाम॑ त्वे॒षं शश्व॑ता॒मेक॒मिद्भु॒जे ।\nवयो॒ न पित्र्यं॒ सह॑ः ॥",
     "iast": "yeṣā̱marṇo̱ na sa̱pratho̱ nāma̭ tve̱ṣaṃ śaśva̭tā̱meka̱midbhu̱je |\nvayo̱ na pitrya̱ṃ saha̭ḥ ||",

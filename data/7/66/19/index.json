@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 66,
+        "mantra": 19
+    },
     "number": 19,
     "text": "आ या॑तं मित्रावरुणा जुषा॒णावाहु॑तिं नरा ।\nपा॒तं सोम॑मृतावृधा ॥",
     "iast": "ā yā̭taṃ mitrāvaruṇā juṣā̱ṇāvāhṷtiṃ narā |\npā̱taṃ soma̭mṛtāvṛdhā ||",

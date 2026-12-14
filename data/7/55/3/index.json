@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 55,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स्ते॒नं रा॑य सारमेय॒ तस्क॑रं वा पुनःसर ।\nस्तो॒तॄनिन्द्र॑स्य रायसि॒ किम॒स्मान्दु॑च्छुनायसे॒ नि षु स्व॑प ॥",
     "iast": "ste̱naṃ rā̭ya sārameya̱ taska̭raṃ vā punaḥsara |\nsto̱tṝnindra̭sya rāyasi̱ kima̱smāndṷcchunāyase̱ ni ṣu sva̭pa ||",

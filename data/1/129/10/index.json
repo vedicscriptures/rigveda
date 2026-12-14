@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 129,
+        "mantra": 10
+    },
     "number": 10,
     "text": "त्वं न॑ इन्द्र रा॒या तरू॑षसो॒ग्रं चि॑त्त्वा महि॒मा स॑क्ष॒दव॑से म॒हे मि॒त्रं नाव॑से ।\nओजि॑ष्ठ॒ त्रात॒रवि॑ता॒ रथं॒ कं चि॑दमर्त्य ।\nअ॒न्यम॒स्मद्रि॑रिषे॒ः कं चि॑दद्रिवो॒ रिरि॑क्षन्तं चिदद्रिवः ॥",
     "iast": "tvaṃ na̭ indra rā̱yā tarṷ̄ṣaso̱graṃ ci̭ttvā mahi̱mā sa̭kṣa̱dava̭se ma̱he mi̱traṃ nāva̭se |\noji̭ṣṭha̱ trāta̱ravi̭tā̱ ratha̱ṃ kaṃ ci̭damartya |\na̱nyama̱smadri̭riṣe̱ḥ kaṃ ci̭dadrivo̱ riri̭kṣantaṃ cidadrivaḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 82,
+        "mantra": 3
+    },
     "number": 3,
     "text": "स हि रत्ना॑नि दा॒शुषे॑ सु॒वाति॑ सवि॒ता भग॑ः ।\nतं भा॒गं चि॒त्रमी॑महे ॥",
     "iast": "sa hi ratnā̭ni dā̱śuṣḙ su̱vāti̭ savi̱tā bhaga̭ḥ |\ntaṃ bhā̱gaṃ ci̱tramī̭mahe ||",

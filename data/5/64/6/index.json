@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 64,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यु॒वं नो॒ येषु॑ वरुण क्ष॒त्रं बृ॒हच्च॑ बिभृ॒थः ।\nउ॒रु णो॒ वाज॑सातये कृ॒तं रा॒ये स्व॒स्तये॑ ॥",
     "iast": "yu̱vaṃ no̱ yeṣṷ varuṇa kṣa̱traṃ bṛ̱hacca̭ bibhṛ̱thaḥ |\nu̱ru ṇo̱ vāja̭sātaye kṛ̱taṃ rā̱ye sva̱stayḙ ||",

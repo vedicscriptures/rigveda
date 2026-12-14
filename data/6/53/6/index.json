@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 53,
+        "mantra": 6
+    },
     "number": 6,
     "text": "वि पू॑ष॒न्नार॑या तुद प॒णेरि॑च्छ हृ॒दि प्रि॒यम् ।\nअथे॑म॒स्मभ्यं॑ रन्धय ॥",
     "iast": "vi pṷ̄ṣa̱nnāra̭yā tuda pa̱ṇeri̭ccha hṛ̱di pri̱yam |\nathḙma̱smabhya̭ṃ randhaya ||",

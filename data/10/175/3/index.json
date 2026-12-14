@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 175,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ग्रावा॑ण॒ उप॑रे॒ष्वा म॑ही॒यन्ते॑ स॒जोष॑सः ।\nवृष्णे॒ दध॑तो॒ वृष्ण्य॑म् ॥",
     "iast": "grāvā̭ṇa̱ upa̭re̱ṣvā ma̭hī̱yantḙ sa̱joṣa̭saḥ |\nvṛṣṇe̱ dadha̭to̱ vṛṣṇya̭m ||",

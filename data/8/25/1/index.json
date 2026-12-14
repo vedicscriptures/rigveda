@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 25,
+        "mantra": 1
+    },
     "number": 1,
     "text": "ता वां॒ विश्व॑स्य गो॒पा दे॒वा दे॒वेषु॑ य॒ज्ञिया॑ ।\nऋ॒तावा॑ना यजसे पू॒तद॑क्षसा ॥",
     "iast": "tā vā̱ṃ viśva̭sya go̱pā de̱vā de̱veṣṷ ya̱jñiyā̭ |\nṛ̱tāvā̭nā yajase pū̱tada̭kṣasā ||",

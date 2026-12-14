@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 6,
+        "mantra": 20
+    },
     "number": 20,
     "text": "या इ॑न्द्र प्र॒स्व॑स्त्वा॒सा गर्भ॒मच॑क्रिरन् ।\nपरि॒ धर्मे॑व॒ सूर्य॑म् ॥",
     "iast": "yā i̭ndra pra̱sva̭stvā̱sā garbha̱maca̭kriran |\npari̱ dharmḙva̱ sūrya̭m ||",

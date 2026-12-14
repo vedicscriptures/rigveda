@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 87,
+        "mantra": 2
+    },
     "number": 2,
     "text": "आ॒त्मा ते॒ वातो॒ रज॒ आ न॑वीनोत्प॒शुर्न भूर्णि॒र्यव॑से सस॒वान् ।\nअ॒न्तर्म॒ही बृ॑ह॒ती रोद॑सी॒मे विश्वा॑ ते॒ धाम॑ वरुण प्रि॒याणि॑ ॥",
     "iast": "ā̱tmā te̱ vāto̱ raja̱ ā na̭vīnotpa̱śurna bhūrṇi̱ryava̭se sasa̱vān |\na̱ntarma̱hī bṛ̭ha̱tī roda̭sī̱me viśvā̭ te̱ dhāma̭ varuṇa pri̱yāṇi̭ ||",

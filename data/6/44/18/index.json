@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 44,
+        "mantra": 18
+    },
     "number": 18,
     "text": "आ॒सु ष्मा॑ णो मघवन्निन्द्र पृ॒त्स्व१॒॑स्मभ्यं॒ महि॒ वरि॑वः सु॒गं क॑ः ।\nअ॒पां तो॒कस्य॒ तन॑यस्य जे॒ष इन्द्र॑ सू॒रीन्कृ॑णु॒हि स्मा॑ नो अ॒र्धम् ॥",
     "iast": "ā̱su ṣmā̭ ṇo maghavannindra pṛ̱tsva1̱̭smabhya̱ṃ mahi̱ vari̭vaḥ su̱gaṃ ka̭ḥ |\na̱pāṃ to̱kasya̱ tana̭yasya je̱ṣa indra̭ sū̱rīnkṛ̭ṇu̱hi smā̭ no a̱rdham ||",

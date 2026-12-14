@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 126,
+        "mantra": 6
+    },
     "number": 6,
     "text": "नेता॑र ऊ॒ षु ण॑स्ति॒रो वरु॑णो मि॒त्रो अ॑र्य॒मा ।\nअति॒ विश्वा॑नि दुरि॒ता राजा॑नश्चर्षणी॒नामति॒ द्विष॑ः ॥",
     "iast": "netā̭ra ū̱ ṣu ṇa̭sti̱ro varṷṇo mi̱tro a̭rya̱mā |\nati̱ viśvā̭ni duri̱tā rājā̭naścarṣaṇī̱nāmati̱ dviṣa̭ḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 2,
+        "sukta": 12,
+        "mantra": 11
+    },
     "number": 11,
     "text": "यः शम्ब॑रं॒ पर्व॑तेषु क्षि॒यन्तं॑ चत्वारिं॒श्यां श॒रद्य॒न्ववि॑न्दत् ।\nओ॒जा॒यमा॑नं॒ यो अहिं॑ ज॒घान॒ दानुं॒ शया॑नं॒ स ज॑नास॒ इन्द्र॑ः ॥",
     "iast": "yaḥ śamba̭ra̱ṃ parva̭teṣu kṣi̱yanta̭ṃ catvāri̱ṃśyāṃ śa̱radya̱nvavi̭ndat |\no̱jā̱yamā̭na̱ṃ yo ahi̭ṃ ja̱ghāna̱ dānu̱ṃ śayā̭na̱ṃ sa ja̭nāsa̱ indra̭ḥ ||",

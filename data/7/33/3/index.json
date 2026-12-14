@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 33,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ए॒वेन्नु कं॒ सिन्धु॑मेभिस्ततारे॒वेन्नु कं॑ भे॒दमे॑भिर्जघान ।\nए॒वेन्नु कं॑ दाशरा॒ज्ञे सु॒दासं॒ प्राव॒दिन्द्रो॒ ब्रह्म॑णा वो वसिष्ठाः ॥",
     "iast": "e̱vennu ka̱ṃ sindhṷmebhistatāre̱vennu ka̭ṃ bhe̱damḙbhirjaghāna |\ne̱vennu ka̭ṃ dāśarā̱jñe su̱dāsa̱ṃ prāva̱dindro̱ brahma̭ṇā vo vasiṣṭhāḥ ||",

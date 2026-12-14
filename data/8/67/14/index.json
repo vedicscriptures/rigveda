@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 67,
+        "mantra": 14
+    },
     "number": 14,
     "text": "ते न॑ आ॒स्नो वृका॑णा॒मादि॑त्यासो मु॒मोच॑त ।\nस्ते॒नं ब॒द्धमि॑वादिते ॥",
     "iast": "te na̭ ā̱sno vṛkā̭ṇā̱mādi̭tyāso mu̱moca̭ta |\nste̱naṃ ba̱ddhami̭vādite ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 93,
+        "mantra": 17
+    },
     "number": 17,
     "text": "अ॒या धि॒या च॑ गव्य॒या पुरु॑णाम॒न्पुरु॑ष्टुत ।\nयत्सोमे॑सोम॒ आभ॑वः ॥",
     "iast": "a̱yā dhi̱yā ca̭ gavya̱yā purṷṇāma̱npurṷṣṭuta |\nyatsomḙsoma̱ ābha̭vaḥ ||",

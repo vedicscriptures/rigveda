@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 63,
+        "mantra": 1
+    },
     "number": 1,
     "text": "स पू॒र्व्यो म॒हानां॑ वे॒नः क्रतु॑भिरानजे ।\nयस्य॒ द्वारा॒ मनु॑ष्पि॒ता दे॒वेषु॒ धिय॑ आन॒जे ॥",
     "iast": "sa pū̱rvyo ma̱hānā̭ṃ ve̱naḥ kratṷbhirānaje |\nyasya̱ dvārā̱ manṷṣpi̱tā de̱veṣu̱ dhiya̭ āna̱je ||",

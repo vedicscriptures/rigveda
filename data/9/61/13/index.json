@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 61,
+        "mantra": 13
+    },
     "number": 13,
     "text": "उपो॒ षु जा॒तम॒प्तुरं॒ गोभि॑र्भ॒ङ्गं परि॑ष्कृतम् ।\nइन्दुं॑ दे॒वा अ॑यासिषुः ॥",
     "iast": "upo̱ ṣu jā̱tama̱ptura̱ṃ gobhi̭rbha̱ṅgaṃ pari̭ṣkṛtam |\nindṷṃ de̱vā a̭yāsiṣuḥ ||",

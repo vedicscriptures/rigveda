@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 56,
+        "mantra": 6
+    },
     "number": 6,
     "text": "यु॒ङ्ग्ध्वं ह्यरु॑षी॒ रथे॑ यु॒ङ्ग्ध्वं रथे॑षु रो॒हित॑ः ।\nयु॒ङ्ग्ध्वं हरी॑ अजि॒रा धु॒रि वोळ्ह॑वे॒ वहि॑ष्ठा धु॒रि वोळ्ह॑वे ॥",
     "iast": "yu̱ṅgdhvaṃ hyarṷṣī̱ rathḙ yu̱ṅgdhvaṃ rathḙṣu ro̱hita̭ḥ |\nyu̱ṅgdhvaṃ harī̭ aji̱rā dhu̱ri voḻha̭ve̱ vahi̭ṣṭhā dhu̱ri voḻha̭ve ||",

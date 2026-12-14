@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 30,
+        "mantra": 14
+    },
     "number": 14,
     "text": "आ घ॒ त्वावा॒न्त्मना॒प्तः स्तो॒तृभ्यो॑ धृष्णविया॒नः ।\nऋ॒णोरक्षं॒ न च॒क्र्यो॑ः ॥",
     "iast": "ā gha̱ tvāvā̱ntmanā̱ptaḥ sto̱tṛbhyo̭ dhṛṣṇaviyā̱naḥ |\nṛ̱ṇorakṣa̱ṃ na ca̱kryo̭ḥ ||",

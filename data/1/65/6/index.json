@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 65,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अत्यो॒ नाज्म॒न्सर्ग॑प्रतक्त॒ः सिन्धु॒र्न क्षोद॒ः क ईं॑ वराते ॥",
     "iast": "atyo̱ nājma̱nsarga̭pratakta̱ḥ sindhu̱rna kṣoda̱ḥ ka ī̭ṃ varāte ||",

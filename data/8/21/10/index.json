@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 21,
+        "mantra": 10
+    },
     "number": 10,
     "text": "हर्य॑श्वं॒ सत्प॑तिं चर्षणी॒सहं॒ स हि ष्मा॒ यो अम॑न्दत ।\nआ तु न॒ः स व॑यति॒ गव्य॒मश्व्यं॑ स्तो॒तृभ्यो॑ म॒घवा॑ श॒तम् ॥",
     "iast": "harya̭śva̱ṃ satpa̭tiṃ carṣaṇī̱saha̱ṃ sa hi ṣmā̱ yo ama̭ndata |\nā tu na̱ḥ sa va̭yati̱ gavya̱maśvya̭ṃ sto̱tṛbhyo̭ ma̱ghavā̭ śa̱tam ||",

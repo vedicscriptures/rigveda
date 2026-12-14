@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 57,
+        "mantra": 5
+    },
     "number": 5,
     "text": "तां पू॒ष्णः सु॑म॒तिं व॒यं वृ॒क्षस्य॒ प्र व॒यामि॑व ।\nइन्द्र॑स्य॒ चा र॑भामहे ॥",
     "iast": "tāṃ pū̱ṣṇaḥ sṷma̱tiṃ va̱yaṃ vṛ̱kṣasya̱ pra va̱yāmi̭va |\nindra̭sya̱ cā ra̭bhāmahe ||",

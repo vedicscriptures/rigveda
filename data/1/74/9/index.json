@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 74,
+        "mantra": 9
+    },
     "number": 9,
     "text": "उ॒त द्यु॒मत्सु॒वीर्यं॑ बृ॒हद॑ग्ने विवाससि ।\nदे॒वेभ्यो॑ देव दा॒शुषे॑ ॥",
     "iast": "u̱ta dyu̱matsu̱vīrya̭ṃ bṛ̱hada̭gne vivāsasi |\nde̱vebhyo̭ deva dā̱śuṣḙ ||",

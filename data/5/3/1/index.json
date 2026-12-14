@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 3,
+        "mantra": 1
+    },
     "number": 1,
     "text": "त्वम॑ग्ने॒ वरु॑णो॒ जाय॑से॒ यत्त्वं मि॒त्रो भ॑वसि॒ यत्समि॑द्धः ।\nत्वे विश्वे॑ सहसस्पुत्र दे॒वास्त्वमिन्द्रो॑ दा॒शुषे॒ मर्त्या॑य ॥",
     "iast": "tvama̭gne̱ varṷṇo̱ jāya̭se̱ yattvaṃ mi̱tro bha̭vasi̱ yatsami̭ddhaḥ |\ntve viśvḙ sahasasputra de̱vāstvamindro̭ dā̱śuṣe̱ martyā̭ya ||",

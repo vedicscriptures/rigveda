@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 50,
+        "mantra": 4
+    },
     "number": 4,
     "text": "आ प॑वस्व मदिन्तम प॒वित्रं॒ धार॑या कवे ।\nअ॒र्कस्य॒ योनि॑मा॒सद॑म् ॥",
     "iast": "ā pa̭vasva madintama pa̱vitra̱ṃ dhāra̭yā kave |\na̱rkasya̱ yoni̭mā̱sada̭m ||",

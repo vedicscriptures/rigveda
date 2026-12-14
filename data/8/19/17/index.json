@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 17
+    },
     "number": 17,
     "text": "ते घेद॑ग्ने स्वा॒ध्यो॒३॒॑ ये त्वा॑ विप्र निदधि॒रे नृ॒चक्ष॑सम् ।\nविप्रा॑सो देव सु॒क्रतु॑म् ॥",
     "iast": "te gheda̭gne svā̱dhyo̱3̱̭ ye tvā̭ vipra nidadhi̱re nṛ̱cakṣa̭sam |\nviprā̭so deva su̱kratṷm ||",

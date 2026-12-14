@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 31,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ऊ॒र्ध्वास॒स्त्वान्विन्द॑वो॒ भुव॑न्द॒स्ममुप॒ द्यवि॑ ।\nसं ते॑ नमन्त कृ॒ष्टय॑ः ॥",
     "iast": "ū̱rdhvāsa̱stvānvinda̭vo̱ bhuva̭nda̱smamupa̱ dyavi̭ |\nsaṃ tḙ namanta kṛ̱ṣṭaya̭ḥ ||",

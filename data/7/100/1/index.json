@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 7,
+        "sukta": 100,
+        "mantra": 1
+    },
     "number": 1,
     "text": "नू मर्तो॑ दयते सनि॒ष्यन्यो विष्ण॑व उरुगा॒याय॒ दाश॑त् ।\nप्र यः स॒त्राचा॒ मन॑सा॒ यजा॑त ए॒ताव॑न्तं॒ नर्य॑मा॒विवा॑सात् ॥",
     "iast": "nū marto̭ dayate sani̱ṣyanyo viṣṇa̭va urugā̱yāya̱ dāśa̭t |\npra yaḥ sa̱trācā̱ mana̭sā̱ yajā̭ta e̱tāva̭nta̱ṃ narya̭mā̱vivā̭sāt ||",

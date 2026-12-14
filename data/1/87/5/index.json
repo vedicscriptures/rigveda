@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 87,
+        "mantra": 5
+    },
     "number": 5,
     "text": "पि॒तुः प्र॒त्नस्य॒ जन्म॑ना वदामसि॒ सोम॑स्य जि॒ह्वा प्र जि॑गाति॒ चक्ष॑सा ।\nयदी॒मिन्द्रं॒ शम्यृक्वा॑ण॒ आश॒तादिन्नामा॑नि य॒ज्ञिया॑नि दधिरे ॥",
     "iast": "pi̱tuḥ pra̱tnasya̱ janma̭nā vadāmasi̱ soma̭sya ji̱hvā pra ji̭gāti̱ cakṣa̭sā |\nyadī̱mindra̱ṃ śamyṛkvā̭ṇa̱ āśa̱tādinnāmā̭ni ya̱jñiyā̭ni dadhire ||",

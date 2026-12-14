@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 119,
+        "mantra": 6
+    },
     "number": 6,
     "text": "न॒हि मे॑ अक्षि॒पच्च॒नाच्छा॑न्त्सु॒ः पञ्च॑ कृ॒ष्टय॑ः ।\nकु॒वित्सोम॒स्यापा॒मिति॑ ॥",
     "iast": "na̱hi mḙ akṣi̱pacca̱nācchā̭ntsu̱ḥ pañca̭ kṛ̱ṣṭaya̭ḥ |\nku̱vitsoma̱syāpā̱miti̭ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 9,
+        "sukta": 95,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒पामि॒वेदू॒र्मय॒स्तर्तु॑राणा॒ः प्र म॑नी॒षा ई॑रते॒ सोम॒मच्छ॑ ।\nन॒म॒स्यन्ती॒रुप॑ च॒ यन्ति॒ सं चा च॑ विशन्त्युश॒तीरु॒शन्त॑म् ॥",
     "iast": "a̱pāmi̱vedū̱rmaya̱startṷrāṇā̱ḥ pra ma̭nī̱ṣā ī̭rate̱ soma̱maccha̭ |\nna̱ma̱syantī̱rupa̭ ca̱ yanti̱ saṃ cā ca̭ viśantyuśa̱tīru̱śanta̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 5,
+        "sukta": 50,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ए॒ष ते॑ देव नेता॒ रथ॒स्पति॒ः शं र॒यिः ।\nशं रा॒ये शं स्व॒स्तय॑ इष॒ःस्तुतो॑ मनामहे देव॒स्तुतो॑ मनामहे ॥",
     "iast": "e̱ṣa tḙ deva netā̱ ratha̱spati̱ḥ śaṃ ra̱yiḥ |\nśaṃ rā̱ye śaṃ sva̱staya̭ iṣa̱ḥstuto̭ manāmahe deva̱stuto̭ manāmahe ||",

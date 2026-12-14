@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 21,
+        "mantra": 9
+    },
     "number": 9,
     "text": "यो न॑ इ॒दमि॑दं पु॒रा प्र वस्य॑ आनि॒नाय॒ तमु॑ वः स्तुषे ।\nसखा॑य॒ इन्द्र॑मू॒तये॑ ॥",
     "iast": "yo na̭ i̱dami̭daṃ pu̱rā pra vasya̭ āni̱nāya̱ tamṷ vaḥ stuṣe |\nsakhā̭ya̱ indra̭mū̱tayḙ ||",

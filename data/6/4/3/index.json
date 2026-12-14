@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 4,
+        "mantra": 3
+    },
     "number": 3,
     "text": "द्यावो॒ न यस्य॑ प॒नय॒न्त्यभ्वं॒ भासां॑सि वस्ते॒ सूर्यो॒ न शु॒क्रः ।\nवि य इ॒नोत्य॒जर॑ः पाव॒कोऽश्न॑स्य चिच्छिश्नथत्पू॒र्व्याणि॑ ॥",
     "iast": "dyāvo̱ na yasya̭ pa̱naya̱ntyabhva̱ṃ bhāsā̭ṃsi vaste̱ sūryo̱ na śu̱kraḥ |\nvi ya i̱notya̱jara̭ḥ pāva̱ko'śna̭sya cicchiśnathatpū̱rvyāṇi̭ ||",

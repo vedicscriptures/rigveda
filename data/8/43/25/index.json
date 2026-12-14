@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 43,
+        "mantra": 25
+    },
     "number": 25,
     "text": "अ॒ग्निं वि॒श्वायु॑वेपसं॒ मर्यं॒ न वा॒जिनं॑ हि॒तम् ।\nसप्तिं॒ न वा॑जयामसि ॥",
     "iast": "a̱gniṃ vi̱śvāyṷvepasa̱ṃ marya̱ṃ na vā̱jina̭ṃ hi̱tam |\nsapti̱ṃ na vā̭jayāmasi ||",

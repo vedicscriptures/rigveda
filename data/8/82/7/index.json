@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 82,
+        "mantra": 7
+    },
     "number": 7,
     "text": "य इ॑न्द्र चम॒सेष्वा सोम॑श्च॒मूषु॑ ते सु॒तः ।\nपिबेद॑स्य॒ त्वमी॑शिषे ॥",
     "iast": "ya i̭ndra cama̱seṣvā soma̭śca̱mūṣṷ te su̱taḥ |\npibeda̭sya̱ tvamī̭śiṣe ||",

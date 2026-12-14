@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 69,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इन्द्रा॑विष्णू॒ तत्प॑न॒याय्यं॑ वां॒ सोम॑स्य॒ मद॑ उ॒रु च॑क्रमाथे ।\nअकृ॑णुतम॒न्तरि॑क्षं॒ वरी॒योऽप्र॑थतं जी॒वसे॑ नो॒ रजां॑सि ॥",
     "iast": "indrā̭viṣṇū̱ tatpa̭na̱yāyya̭ṃ vā̱ṃ soma̭sya̱ mada̭ u̱ru ca̭kramāthe |\nakṛ̭ṇutama̱ntari̭kṣa̱ṃ varī̱yo'pra̭thataṃ jī̱vasḙ no̱ rajā̭ṃsi ||",

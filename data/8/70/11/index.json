@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 70,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अ॒न्यव्र॑त॒ममा॑नुष॒मय॑ज्वान॒मदे॑वयुम् ।\nअव॒ स्वः सखा॑ दुधुवीत॒ पर्व॑तः सु॒घ्नाय॒ दस्युं॒ पर्व॑तः ॥",
     "iast": "a̱nyavra̭ta̱mamā̭nuṣa̱maya̭jvāna̱madḙvayum |\nava̱ svaḥ sakhā̭ dudhuvīta̱ parva̭taḥ su̱ghnāya̱ dasyu̱ṃ parva̭taḥ ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 162,
+        "mantra": 22
+    },
     "number": 22,
     "text": "सु॒गव्यं॑ नो वा॒जी स्वश्व्यं॑ पुं॒सः पु॒त्राँ उ॒त वि॑श्वा॒पुषं॑ र॒यिम् ।\nअ॒ना॒गा॒स्त्वं नो॒ अदि॑तिः कृणोतु क्ष॒त्रं नो॒ अश्वो॑ वनतां ह॒विष्मा॑न् ॥",
     "iast": "su̱gavya̭ṃ no vā̱jī svaśvya̭ṃ pu̱ṃsaḥ pu̱trām̐ u̱ta vi̭śvā̱puṣa̭ṃ ra̱yim |\na̱nā̱gā̱stvaṃ no̱ adi̭tiḥ kṛṇotu kṣa̱traṃ no̱ aśvo̭ vanatāṃ ha̱viṣmā̭n ||",

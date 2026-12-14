@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 46,
+        "mantra": 25
+    },
     "number": 25,
     "text": "आ नो॑ वायो म॒हे तने॑ या॒हि म॒खाय॒ पाज॑से ।\nव॒यं हि ते॑ चकृ॒मा भूरि॑ दा॒वने॑ स॒द्यश्चि॒न्महि॑ दा॒वने॑ ॥",
     "iast": "ā no̭ vāyo ma̱he tanḙ yā̱hi ma̱khāya̱ pāja̭se |\nva̱yaṃ hi tḙ cakṛ̱mā bhūri̭ dā̱vanḙ sa̱dyaści̱nmahi̭ dā̱vanḙ ||",

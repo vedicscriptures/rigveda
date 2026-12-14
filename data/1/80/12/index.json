@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 80,
+        "mantra": 12
+    },
     "number": 12,
     "text": "न वेप॑सा॒ न त॑न्य॒तेन्द्रं॑ वृ॒त्रो वि बी॑भयत् ।\nअ॒भ्ये॑नं॒ वज्र॑ आय॒सः स॒हस्र॑भृष्टिराय॒तार्च॒न्ननु॑ स्व॒राज्य॑म् ॥",
     "iast": "na vepa̭sā̱ na ta̭nya̱tendra̭ṃ vṛ̱tro vi bī̭bhayat |\na̱bhyḙna̱ṃ vajra̭ āya̱saḥ sa̱hasra̭bhṛṣṭirāya̱tārca̱nnanṷ sva̱rājya̭m ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 10,
+        "sukta": 9,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ईशा॑ना॒ वार्या॑णां॒ क्षय॑न्तीश्चर्षणी॒नाम् ।\nअ॒पो या॑चामि भेष॒जम् ॥",
     "iast": "īśā̭nā̱ vāryā̭ṇā̱ṃ kṣaya̭ntīścarṣaṇī̱nām |\na̱po yā̭cāmi bheṣa̱jam ||",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 57,
+        "mantra": 6
+    },
     "number": 6,
     "text": "या ते॑ अग्ने॒ पर्व॑तस्येव॒ धारास॑श्चन्ती पी॒पय॑द्देव चि॒त्रा ।\nताम॒स्मभ्यं॒ प्रम॑तिं जातवेदो॒ वसो॒ रास्व॑ सुम॒तिं वि॒श्वज॑न्याम् ॥",
     "iast": "yā tḙ agne̱ parva̭tasyeva̱ dhārāsa̭ścantī pī̱paya̭ddeva ci̱trā |\ntāma̱smabhya̱ṃ prama̭tiṃ jātavedo̱ vaso̱ rāsva̭ suma̱tiṃ vi̱śvaja̭nyām ||",

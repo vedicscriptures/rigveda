@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 77,
+        "mantra": 4
+    },
     "number": 4,
     "text": "एक॑या प्रति॒धापि॑बत्सा॒कं सरां॑सि त्रिं॒शत॑म् ।\nइन्द्र॒ः सोम॑स्य काणु॒का ॥",
     "iast": "eka̭yā prati̱dhāpi̭batsā̱kaṃ sarā̭ṃsi tri̱ṃśata̭m |\nindra̱ḥ soma̭sya kāṇu̱kā ||",

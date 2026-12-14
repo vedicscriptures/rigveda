@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 13,
+        "mantra": 24
+    },
     "number": 24,
     "text": "तमी॑महे पुरुष्टु॒तं य॒ह्वं प्र॒त्नाभि॑रू॒तिभि॑ः ।\nनि ब॒र्हिषि॑ प्रि॒ये स॑द॒दध॑ द्वि॒ता ॥",
     "iast": "tamī̭mahe puruṣṭu̱taṃ ya̱hvaṃ pra̱tnābhi̭rū̱tibhi̭ḥ |\nni ba̱rhiṣi̭ pri̱ye sa̭da̱dadha̭ dvi̱tā ||",

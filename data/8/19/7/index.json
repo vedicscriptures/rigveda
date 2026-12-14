@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 19,
+        "mantra": 7
+    },
     "number": 7,
     "text": "स्व॒ग्नयो॑ वो अ॒ग्निभि॒ः स्याम॑ सूनो सहस ऊर्जां पते ।\nसु॒वीर॒स्त्वम॑स्म॒युः ॥",
     "iast": "sva̱gnayo̭ vo a̱gnibhi̱ḥ syāma̭ sūno sahasa ūrjāṃ pate |\nsu̱vīra̱stvama̭sma̱yuḥ ||",

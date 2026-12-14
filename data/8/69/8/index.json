@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 8,
+        "sukta": 69,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अर्च॑त॒ प्रार्च॑त॒ प्रिय॑मेधासो॒ अर्च॑त ।\nअर्च॑न्तु पुत्र॒का उ॒त पुरं॒ न धृ॒ष्ण्व॑र्चत ॥",
     "iast": "arca̭ta̱ prārca̭ta̱ priya̭medhāso̱ arca̭ta |\narca̭ntu putra̱kā u̱ta pura̱ṃ na dhṛ̱ṣṇva̭rcata ||",

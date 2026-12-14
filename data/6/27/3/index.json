@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 6,
+        "sukta": 27,
+        "mantra": 3
+    },
     "number": 3,
     "text": "न॒हि नु ते॑ महि॒मन॑ः समस्य॒ न म॑घवन्मघव॒त्त्वस्य॑ वि॒द्म ।\nन राध॑सोराधसो॒ नूत॑न॒स्येन्द्र॒ नकि॑र्ददृश इन्द्रि॒यं ते॑ ॥",
     "iast": "na̱hi nu tḙ mahi̱mana̭ḥ samasya̱ na ma̭ghavanmaghava̱ttvasya̭ vi̱dma |\nna rādha̭sorādhaso̱ nūta̭na̱syendra̱ naki̭rdadṛśa indri̱yaṃ tḙ ||",

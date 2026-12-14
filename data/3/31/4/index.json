@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 3,
+        "sukta": 31,
+        "mantra": 4
+    },
     "number": 4,
     "text": "अ॒भि जैत्री॑रसचन्त स्पृधा॒नं महि॒ ज्योति॒स्तम॑सो॒ निर॑जानन् ।\nतं जा॑न॒तीः प्रत्युदा॑यन्नु॒षास॒ः पति॒र्गवा॑मभव॒देक॒ इन्द्र॑ः ॥",
     "iast": "a̱bhi jaitrī̭rasacanta spṛdhā̱naṃ mahi̱ jyoti̱stama̭so̱ nira̭jānan |\ntaṃ jā̭na̱tīḥ pratyudā̭yannu̱ṣāsa̱ḥ pati̱rgavā̭mabhava̱deka̱ indra̭ḥ ||",

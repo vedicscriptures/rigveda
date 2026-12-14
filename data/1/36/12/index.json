@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "rigveda",
+        "mandala": 1,
+        "sukta": 36,
+        "mantra": 12
+    },
     "number": 12,
     "text": "रा॒यस्पू॑र्धि स्वधा॒वोऽस्ति॒ हि तेऽग्ने॑ दे॒वेष्वाप्य॑म् ।\nत्वं वाज॑स्य॒ श्रुत्य॑स्य राजसि॒ स नो॑ मृळ म॒हाँ अ॑सि ॥",
     "iast": "rā̱yaspṷ̄rdhi svadhā̱vo'sti̱ hi te'gnḙ de̱veṣvāpya̭m |\ntvaṃ vāja̭sya̱ śrutya̭sya rājasi̱ sa no̭ mṛḻa ma̱hām̐ a̭si ||",
