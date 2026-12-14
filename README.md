@@ -23,7 +23,7 @@ The canonical JSON lives under `data/<mandala>/`. The mandala and its suktas hav
 
 ## Source and license
 
-The Sanskrit text follows the accented _Ṛgveda Saṃhitā_. [Dataset license](LICENSE)
+The Sanskrit text follows the accented _Ṛgveda Saṃhitā_. [Dataset license](LICENSE) · [Transcription notice](NOTICE.md)
 
 The import replaces the prefixed line identifiers with numeric mandala, sukta and mantra fields. It preserves the wording, accents, punctuation and line breaks within each mantra. Numbering follows this edition, including all 103 suktas of mandala 8. Each mandala file identifies its specific source revision and license.
 
@@ -525,7 +525,7 @@ All 6,184 mantras in these five mandalas have an English translation. For 4,398 
 
 **Hindi editions.** Swami Dayananda Saraswati’s _Ṛgvedabhāṣyam_ provides the Hindi word glosses for mandala 6 and through 7.61.2. Pandit Aryamuni’s continuation provides the remaining 325 mantras of mandala 7, 576 in mandala 8, and all 1,108 in mandala 9. The six historical volumes of Aryamuni’s commentary appeared in Varanasi in Vikram Saṃvat 1974–1980. The text of 9.7.2 was transcribed from printed p. 59.
 
-Pandit Shivshankar Sharma Kavyatirtha’s published _Ṛgvedabhāṣya_ supplies another 647 mantras in mandala 8. In part of the online transcription the Hindi commentary is attached three mantras later than the Sanskrit it explains. The API matches each Hindi gloss to its Sanskrit mantra. The gloss for 8.74.14 follows printed p. 282.
+Pandit Shivshankar Sharma Kavyatirtha’s published _Ṛgvedabhāṣya_ supplies another 647 mantras in mandala 8. The API matches each Hindi gloss to its Sanskrit mantra. The gloss for 8.74.14 follows printed p. 282.
 
 Dayananda also quotes and explains individual mantras in his separately published _Ṛgvedādibhāṣyabhūmikā_. This supplies 37 Hindi passages beyond his running Rigveda commentary. The initial release identified 255 mantras that repeat the Sanskrit of a passage with a published Hindi interpretation in Dayananda’s Rigveda or Yajurveda commentary, or Kshemkarandas Trivedi’s Atharvaveda commentary. Matches were made on the full Sanskrit verse, disregarding accents, punctuation and spacing. The source addresses below distinguish these interpretations from commentary written at the Rigveda address. Source verse numbers follow the cited edition. In 10.81.1–3 the Bhūmikā edition quotes Dayananda’s Yajurveda commentary. At 10.90.1, 5 and 11 and 10.189.1 it comments on a parallel reading with minor wording differences. At 10.129.2 the Bhūmikā explains only the opening words. For 10.129.2–6, see [Sapre’s complete rendering](#additional-hindi-sources-for-mandalas-8-and-10).
 
