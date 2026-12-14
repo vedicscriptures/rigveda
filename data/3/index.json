@@ -1,0 +1,10 @@
+{
+    "number": 3,
+    "sukta_count": 62,
+    "mantra_count": 617,
+    "source": {
+        "title": "ऋग्वेदः/संहिता/सस्वरपाठः/१-५",
+        "attribution": "Sanskrit Wikisource contributors",
+        "changes": "Source line identifiers replaced with numeric JSON addresses. Lines of each mantra joined with newlines."
+    }
+}
